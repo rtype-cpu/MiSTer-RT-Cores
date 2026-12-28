@@ -15,7 +15,7 @@ A MiSTer screenshot, taken during play.
 | Futari Mahjong Ron II (set 1) | `ron2` |
 | Futari Mahjong Ron II (set 2) | `ron2a` |
 
-The game is made for an upright monitor turned counter-clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
+The game is made for an upright monitor turned counter-clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included: [ROMS.md](ROMS.md) lists the zip files and the ROMs inside, with sizes and CRCs.
 
 ## Controls
 

@@ -20,7 +20,7 @@ War Mission, drawn by the core in simulation.
 | War Mission | `mag_war` |
 | War Mission (WM 09-04-87) | `mag_wara` |
 
-The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
+The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included: [ROMS.md](ROMS.md) lists the zip files and the ROMs inside, with sizes and CRCs.
 
 ## Controls
 

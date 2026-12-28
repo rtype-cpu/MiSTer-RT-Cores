@@ -19,7 +19,7 @@ A MiSTer screenshot, taken during play.
 | Mahjong Block Jongbou (Japan) | `jongbou` |
 | Mahjong Block Jongbou 2 (Japan) | `jongbou2` |
 
-The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
+The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included: [ROMS.md](ROMS.md) lists the zip files and the ROMs inside, with sizes and CRCs.
 
 ## Controls
 

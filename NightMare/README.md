@@ -14,7 +14,7 @@ A maze during play, with the colours of the original board. The picture was draw
 | --- | --- |
 | Night Mare (Spain) | `nightmare` |
 
-The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
+The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included: [ROMS.md](ROMS.md) lists the zip files and the ROMs inside, with sizes and CRCs.
 
 ## Controls
 

@@ -15,7 +15,7 @@ A MiSTer screenshot, taken during play.
 | Fast Invaders (6845 version) | `fi6845` |
 | Fast Invaders (8275 version) | `fi8275` |
 
-The game is made for an upright monitor turned counter-clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
+The game is made for an upright monitor turned counter-clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included: [ROMS.md](ROMS.md) lists the zip files and the ROMs inside, with sizes and CRCs.
 
 ## Controls
 

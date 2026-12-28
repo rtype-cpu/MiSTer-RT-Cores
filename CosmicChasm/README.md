@@ -15,7 +15,7 @@ A MiSTer screenshot, taken during play.
 | Cosmic Chasm (set 1) | `cchasm` |
 | Cosmic Chasm (set 2) | `cchasm1` |
 
-The game is made for an upright monitor turned counter-clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
+The game is made for an upright monitor turned counter-clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included: [ROMS.md](ROMS.md) lists the zip files and the ROMs inside, with sizes and CRCs.
 
 ## Controls
 

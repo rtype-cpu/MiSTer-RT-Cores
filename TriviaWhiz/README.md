@@ -17,7 +17,7 @@ A MiSTer screenshot, taken during play.
 | Trivia ? Whiz Edition 2 (6221-05, Alt Sex trivia) | `trvwz2a` |
 | Trivia ? Whiz Edition 3 (6221-04, U5-0E, Vertical) | `trvwz3v` |
 
-The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
+The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included: [ROMS.md](ROMS.md) lists the zip files and the ROMs inside, with sizes and CRCs.
 
 ## Controls
 

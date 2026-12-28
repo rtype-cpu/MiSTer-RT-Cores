@@ -19,7 +19,7 @@ If you would rather not add a file, put these two lines at the end of `downloade
 db_url = https://raw.githubusercontent.com/rtype-cpu/MiSTer-RT-Cores-DB/db/db.json.zip
 ```
 
-The games then appear in the Arcade menu. ROMs are not included: put the MAME zips of the games in `games/mame`. Each game's page lists its MAME sets.
+The games then appear in the Arcade menu. ROMs are not included: put the MAME zips of the games in `games/mame`. Each core's folder has a `ROMS.md` that names the zip files for merged, split and non-merged sets, with every file, its size and its CRC (MAME 0.289).
 
 The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Cores-DB). To stop the updates, delete the file or the two lines.
 
@@ -144,6 +144,7 @@ The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Co
 | | |
 | --- | --- |
 | `README.md` | Screenshot, controls, settings, known issues, credits and sources |
+| `ROMS.md` | The ROM zips and files each game needs, with sizes and CRCs |
 | `releases` | Game files (`.mra`), without ROMs |
 | `rtl` | The core's source |
 | `sys` | The MiSTer framework |
