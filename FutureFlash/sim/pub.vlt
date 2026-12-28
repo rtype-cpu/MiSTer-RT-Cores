@@ -1,0 +1,11 @@
+`verilator_config
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rw -module "futureflash" -var "tcx"
+public_flat_rw -module "futureflash" -var "tcy"
+public_flat_rw -module "futureflash" -var "tdx"
+public_flat_rw -module "futureflash" -var "tdy"
+public_flat_rw -module "futureflash" -var "pal"
+public_flat_rw -module "futureflash" -var "ctl1"
+public_flat_rw -module "futureflash" -var "ctl2"
+public_flat_rw -module "futureflash" -var "hx"
+public_flat_rw -module "futureflash" -var "vy"

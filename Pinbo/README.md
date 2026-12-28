@@ -8,6 +8,10 @@ Jaleco's video pinball with a circus on the table, and SNK's western game Lasso 
 
 A MiSTer screenshot, taken during play.
 
+<img src="screenshot_2.png" alt="Pinbo / Lasso" width="336">
+
+A MiSTer screenshot, taken during play.
+
 ## Versions
 
 | Game | MAME set |
@@ -39,12 +43,13 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 ## Tested
 
-Pinbo ran on a cabinet with a 15 kHz CRT at 15.63 kHz and 59.19 Hz: coin, start, play, points and a long pause were fine. Lasso ran there at 15.69 kHz and 61.27 Hz and was only looked at for 3 minutes, not played. On one 15 kHz tube turned clockwise, Pinbo fitted at H Position -4.
+Pinbo ran on a cabinet with a 15 kHz CRT at 15.63 kHz and 59.19 Hz: coin, start, play, points and a long pause were fine. Lasso ran there at 15.69 kHz and 61.27 Hz: coin, start, moving, throwing the lasso and pause were fine. On one 15 kHz tube turned clockwise, Pinbo fitted at H Position -4.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
 ## Known issues
 
+- In Lasso no bullet was seen when Shoot was pressed on the cabinet, so the shot is not confirmed yet.
 - The line and picture rates have not been measured on a board. They follow from the crystals and the length of the music.
 - On the board the game stands still while a coin switch is closed. Here every coin press is a short pulse.
 

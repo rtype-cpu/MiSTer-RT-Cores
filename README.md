@@ -123,6 +123,7 @@ The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Co
 | <a href="ElFinDelTiempo"><img src="ElFinDelTiempo/screenshot.png" alt="El Fin Del Tiempo" width="130"></a> | [**El Fin Del Tiempo**](ElFinDelTiempo) | 1981 | Niemer | On a 15 kHz CRT |
 | <a href="SpaceBugger"><img src="SpaceBugger/screenshot.png" alt="Space Bugger" width="130" height="173"></a> | [**Space Bugger**](SpaceBugger) | 1981 | Game-A-Tron | On a 15 kHz CRT |
 | <a href="AstroFighter"><img src="AstroFighter/screenshot.png" alt="Astro Fighter" width="130"></a> | [**Astro Fighter**](AstroFighter) | 1980 | Olympia | On a 15 kHz CRT |
+| <a href="FutureFlash"><img src="FutureFlash/screenshot.png" alt="Future Flash / Laser Base" width="130"></a> | [**Future Flash / Laser Base**](FutureFlash) | 1980 | Hoei | On a 15 kHz CRT, other versions in simulation |
 | <a href="Quasar"><img src="Quasar/screenshot.png" alt="Quasar" width="130"></a> | [**Quasar**](Quasar) | 1980 | Zaccaria / Zelco | On a 15 kHz CRT, other versions in simulation |
 | <a href="SpaceForce"><img src="SpaceForce/screenshot.png" alt="Space Force / Meteoroids" width="130"></a> | [**Space Force / Meteoroids**](SpaceForce) | 1980 | Venture Line | On a 15 kHz CRT |
 | <a href="MadAlien"><img src="MadAlien/screenshot.png" alt="Mad Alien" width="130"></a> | [**Mad Alien**](MadAlien) | 1980 | Data East | On a 15 kHz CRT, other versions in simulation |
