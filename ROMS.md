@@ -322,9 +322,9 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## 18 Holes Pro Golf
 
-Core: [ProGolf](ProGolf)
+[Page of this core](ProGolf)
 
-### Files for 18 Holes Pro Golf (set 1) (`progolf`)
+**18 Holes Pro Golf (set 1) (`progolf`)**
 
 ```text
 File      Bytes  CRC32
@@ -342,7 +342,7 @@ gbm.k4       32  1ea3319f
 gam.k11      32  b9665de3
 ```
 
-### Files for 18 Holes Pro Golf (set 2) (`progolfa`)
+**18 Holes Pro Golf (set 2) (`progolfa`)**
 
 ```text
 File      Bytes  CRC32     Zip in a split set
@@ -364,9 +364,9 @@ gam.k11      32  b9665de3  progolf.zip
 
 ## 3-D Bowling
 
-Core: [3DBowling](3DBowling)
+[Page of this core](3DBowling)
 
-### Files for 3-D Bowling (`bowl3d`)
+**3-D Bowling (`bowl3d`)**
 
 ```text
 File     Bytes  CRC32
@@ -380,7 +380,7 @@ b3d.a5   1,024  4b657f8a
 b3d.a13  1,024  ca7f33b9
 ```
 
-### Notes
+**Notes**
 
 - 3-D Bowling: never dumped: `82s115.a6`, `82s115.c6`, `82s123.r8`.
 
@@ -388,9 +388,9 @@ b3d.a13  1,024  ca7f33b9
 
 ## 4nin-uchi Mahjong Jantotsu
 
-Core: [Jantotsu](Jantotsu)
+[Page of this core](Jantotsu)
 
-### Files for 4nin-uchi Mahjong Jantotsu (`jantotsu`)
+**4nin-uchi Mahjong Jantotsu (`jantotsu`)**
 
 ```text
 File        Bytes  CRC32
@@ -411,9 +411,9 @@ jat-60.10p     32  65528ae0
 
 ## Alien Invaders
 
-Core: [AlienInvaders](AlienInvaders)
+[Page of this core](AlienInvaders)
 
-### Files for Alien Invaders (`alinvade`)
+**Alien Invaders (`alinvade`)**
 
 ```text
 File         Bytes  CRC32
@@ -425,7 +425,7 @@ alien32.708  1,024  332dd234
 alien33.708  1,024  e0d57fc7
 ```
 
-### Notes
+**Notes**
 
 - Alien Invaders: never dumped: `prom`.
 
@@ -433,9 +433,9 @@ alien33.708  1,024  e0d57fc7
 
 ## Astro Fighter
 
-Core: [AstroFighter](AstroFighter)
+[Page of this core](AstroFighter)
 
-### Files for Asterion (`asterion`)
+**Asterion (`asterion`)**
 
 ```text
 File                   Bytes  CRC32
@@ -455,7 +455,7 @@ sn74s470.bin             256  3bf3ccb0
 sn74s472.bin             512  d437a9d8
 ```
 
-### Files for Astro Battle (set 1) (`abattle`)
+**Astro Battle (set 1) (`abattle`)**
 
 ```text
 File         Bytes  CRC32
@@ -475,7 +475,7 @@ File         Bytes  CRC32
 2h-prot.bin    256  a6bdd18c
 ```
 
-### Files for Astro Battle (set 2) (`abattle2`)
+**Astro Battle (set 2) (`abattle2`)**
 
 ```text
 File         Bytes  CRC32
@@ -495,7 +495,7 @@ sidam-5.bin  1,024  6ddd78ff
 2h-prot.bin    256  a6bdd18c
 ```
 
-### Files for Astro Combat (encrypted) (`acombat4`)
+**Astro Combat (encrypted) (`acombat4`)**
 
 ```text
 File        Bytes  CRC32
@@ -515,7 +515,7 @@ File        Bytes  CRC32
 74471.cpu     256  a6bdd18c
 ```
 
-### Files for Astro Combat (newer, CB) (`acombat`)
+**Astro Combat (newer, CB) (`acombat`)**
 
 ```text
 File       Bytes  CRC32     Zip in a split set
@@ -534,7 +534,7 @@ a.bin      1,024  ce8b6e4f  acombat.zip
 astrf.clr     32  61329fd1  astrof.zip
 ```
 
-### Files for Astro Combat (older, PZ) (`acombato`)
+**Astro Combat (older, PZ) (`acombato`)**
 
 ```text
 File       Bytes  CRC32     Zip in a split set
@@ -553,7 +553,7 @@ a.bin      1,024  ce8b6e4f  acombato.zip
 astrf.clr     32  61329fd1  astrof.zip
 ```
 
-### Files for Astro Combat (unencrypted) (`acombat3`)
+**Astro Combat (unencrypted) (`acombat3`)**
 
 ```text
 File        Bytes  CRC32
@@ -572,7 +572,7 @@ e.bin       1,024  2acae469
 8f-clr.bin    256  3bf3ccb0
 ```
 
-### Files for Astro Fighter (Famaresa bootleg, set 1) (`astroff`)
+**Astro Fighter (Famaresa bootleg, set 1) (`astroff`)**
 
 ```text
 File              Bytes  CRC32     Zip in a split set
@@ -591,7 +591,7 @@ a.4c              1,024  2344521c  astroff.zip
 im5610-82s123.2f     32  61329fd1  astrof.zip
 ```
 
-### Files for Astro Fighter (Famaresa bootleg, set 2) (`astroff2`)
+**Astro Fighter (Famaresa bootleg, set 2) (`astroff2`)**
 
 ```text
 File              Bytes  CRC32     Zip in a split set
@@ -610,7 +610,7 @@ a.4c              1,024  2344521c  astroff2.zip
 im5610-82s123.2f     32  61329fd1  astrof.zip
 ```
 
-### Files for Astro Fighter (Taito) (`astroft`)
+**Astro Fighter (Taito) (`astroft`)**
 
 ```text
 File        Bytes  CRC32     Zip in a split set
@@ -623,7 +623,7 @@ as_14.bin   2,048  91476301  astroft.zip
 74s288.bin     32  61329fd1  astrof.zip
 ```
 
-### Files for Astro Fighter (set 1) (`astrof`)
+**Astro Fighter (set 1) (`astrof`)**
 
 ```text
 File       Bytes  CRC32
@@ -636,7 +636,7 @@ afii.1     2,048  322c09d2
 astrf.clr     32  61329fd1
 ```
 
-### Files for Astro Fighter (set 2) (`astrof2`)
+**Astro Fighter (set 2) (`astrof2`)**
 
 ```text
 File       Bytes  CRC32     Zip in a split set
@@ -655,7 +655,7 @@ af583.00   1,024  f699dda3  astrof2.zip
 astrf.clr     32  61329fd1  astrof.zip
 ```
 
-### Files for Astro Fighter (set 3) (`astrof3`)
+**Astro Fighter (set 3) (`astrof3`)**
 
 ```text
 File       Bytes  CRC32     Zip in a split set
@@ -674,7 +674,7 @@ kei        1,024  fce4718d  astrof3.zip
 astrf.clr     32  61329fd1  astrof.zip
 ```
 
-### Files for Astro Fire (`afire`)
+**Astro Fire (`afire`)**
 
 ```text
 File       Bytes  CRC32     Zip in a split set
@@ -693,7 +693,7 @@ a.bin      1,024  ce8b6e4f  afire.zip
 astrf.clr     32  61329fd1  astrof.zip
 ```
 
-### Files for Saturn: Space Fighter 3D (`satsf3d`)
+**Saturn: Space Fighter 3D (`satsf3d`)**
 
 ```text
 File                 Bytes  CRC32
@@ -709,7 +709,7 @@ b0-1.5k              1,024  c79a8346
 709-5.1a (bad dump)     32  61329fd1
 ```
 
-### Files for Space Fighter Mark II (set 1) (`spfghmk2`)
+**Space Fighter Mark II (set 1) (`spfghmk2`)**
 
 ```text
 File      Bytes  CRC32
@@ -723,7 +723,7 @@ File      Bytes  CRC32
 709-5.1a     32  61329fd1
 ```
 
-### Files for Space Fighter Mark II (set 2) (`spfghmk22`)
+**Space Fighter Mark II (set 2) (`spfghmk22`)**
 
 ```text
 File         Bytes  CRC32     Zip in a split set
@@ -737,7 +737,7 @@ File         Bytes  CRC32     Zip in a split set
 709-5.1a        32  61329fd1  spfghmk2.zip
 ```
 
-### Files for Star Fighter (bootleg of Astro Fighter) (`strfight`)
+**Star Fighter (bootleg of Astro Fighter) (`strfight`)**
 
 ```text
 File            Bytes  CRC32
@@ -750,7 +750,7 @@ sf05.bin        2,048  f4669140
 mmi6341-1j.12c    512  528034d3
 ```
 
-### Files for Super Star Battle (`sstarbtl`)
+**Super Star Battle (`sstarbtl`)**
 
 ```text
 File       Bytes  CRC32     Zip in a split set
@@ -769,7 +769,7 @@ a.rom      1,024  5a75891d  sstarbtl.zip
 astrf.clr     32  61329fd1  astrof.zip
 ```
 
-### Files for Tomahawk 777 (rev 1) (`tomahawk1`)
+**Tomahawk 777 (rev 1) (`tomahawk1`)**
 
 ```text
 File      Bytes  CRC32     Zip in a split set
@@ -785,7 +785,7 @@ l0-1      1,024  42edbc28  tomahawk1.zip
 t777.clr     32  d6a528fd  tomahawk.zip
 ```
 
-### Files for Tomahawk 777 (rev 5) (`tomahawk`)
+**Tomahawk 777 (rev 5) (`tomahawk`)**
 
 ```text
 File      Bytes  CRC32
@@ -801,7 +801,7 @@ thawk.l0  1,024  d21a1eba
 t777.clr     32  d6a528fd
 ```
 
-### Notes
+**Notes**
 
 - Saturn: Space Fighter 3D: marked in MAME as a bad dump: `709-5.1a`.
 - Astro Combat (newer, CB); Astro Combat (older, PZ); Astro Fire; Super Star Battle: 256 bytes come from the game file itself, not from a zip (a plain counting table, for versions without the protection PROM).
@@ -810,9 +810,9 @@ t777.clr     32  d6a528fd
 
 ## Attack UFO
 
-Core: [AttackUFO](AttackUFO)
+[Page of this core](AttackUFO)
 
-### Files for Attack UFO (`attckufo`)
+**Attack UFO (`attckufo`)**
 
 ```text
 File  Bytes  CRC32
@@ -830,9 +830,9 @@ File  Bytes  CRC32
 
 ## Bandit
 
-Core: [Bandit](Bandit)
+[Page of this core](Bandit)
 
-### Files for Bandit (US prototype) (`bandit`)
+**Bandit (US prototype) (`bandit`)**
 
 ```text
 File              Bytes  CRC32
@@ -865,7 +865,7 @@ File              Bytes  CRC32
 mb7122e_a-2.17e   1,024  a5cda23e
 ```
 
-### Notes
+**Notes**
 
 - Bandit (US prototype): in the MAME zip but not used by the core: `hb31.9a`, `mb7116e_a-1.12c`.
 
@@ -873,9 +873,9 @@ mb7122e_a-2.17e   1,024  a5cda23e
 
 ## Beam Invader / Dora-chan
 
-Core: [BeamInvader](BeamInvader)
+[Page of this core](BeamInvader)
 
-### Files for Beam Invader (`beaminv`)
+**Beam Invader (`beaminv`)**
 
 ```text
 File  Bytes  CRC32
@@ -887,7 +887,7 @@ File  Bytes  CRC32
 5a    1,024  ec08bc1f
 ```
 
-### Files for CTA Invader (`ctainv`)
+**CTA Invader (`ctainv`)**
 
 ```text
 File   Bytes  CRC32
@@ -900,7 +900,7 @@ File   Bytes  CRC32
 6.bin  1,024  06dcb63c
 ```
 
-### Files for Dora-chan (Japan) (`dorachan`)
+**Dora-chan (Japan) (`dorachan`)**
 
 ```text
 File     Bytes  CRC32
@@ -920,7 +920,7 @@ d13.rom  1,024  24ccfcf9
 d14.rom  1,024  c0d3ee84
 ```
 
-### Files for Pacom Invader (set 1) (`pacominv`)
+**Pacom Invader (set 1) (`pacominv`)**
 
 ```text
 File   Bytes  CRC32
@@ -932,7 +932,7 @@ rom_4  1,024  920bb3f0
 rom_5  1,024  3f6980e4
 ```
 
-### Files for Pacom Invader (set 2) (`pacominva`)
+**Pacom Invader (set 2) (`pacominva`)**
 
 ```text
 File   Bytes  CRC32
@@ -944,7 +944,7 @@ File   Bytes  CRC32
 5.bin  1,024  72972e81
 ```
 
-### Files for World Invader (`worldinv`)
+**World Invader (`worldinv`)**
 
 ```text
 File  Bytes  CRC32     Zip in a split set
@@ -960,9 +960,9 @@ File  Bytes  CRC32     Zip in a split set
 
 ## Black Hole (EFG Sanremo)
 
-Core: [BlackHoleEFG](BlackHoleEFG)
+[Page of this core](BlackHoleEFG)
 
-### Files for Black Hole (EFG Sanremo) (`blackhol`)
+**Black Hole (EFG Sanremo) (`blackhol`)**
 
 ```text
 File  Bytes  CRC32
@@ -981,9 +981,9 @@ File  Bytes  CRC32
 
 ## Block Fever
 
-Core: [BlockFever](BlockFever)
+[Page of this core](BlockFever)
 
-### Files for Block Fever (`blockfvr`)
+**Block Fever (`blockfvr`)**
 
 ```text
 File      Bytes  CRC32
@@ -999,9 +999,9 @@ mr006.20    512  eadec4c5
 
 ## Car Jamboree
 
-Core: [CarJamboree](CarJamboree)
+[Page of this core](CarJamboree)
 
-### Files for Car Jamboree (`carjmbre`)
+**Car Jamboree (`carjmbre`)**
 
 ```text
 File   Bytes  CRC32
@@ -1028,9 +1028,9 @@ c.d18     32  7b9ed1b0
 
 ## Cat and Mouse
 
-Core: [CatAndMouse](CatAndMouse)
+[Page of this core](CatAndMouse)
 
-### Files for Cat and Mouse (type 01 program) (`catnmousa`)
+**Cat and Mouse (type 01 program) (`catnmousa`)**
 
 ```text
 File                               Bytes  CRC32     Zip in a split set
@@ -1054,7 +1054,7 @@ cat_n_mouse_sound_01_mem_n_1d.1d   4,096  f65cb9d0  catnmous.zip
 cat_n_mouse_sound_01_mem_n_1e.1e   4,096  1bd90c93  catnmous.zip
 ```
 
-### Files for Cat and Mouse (type 02 program) (`catnmous`)
+**Cat and Mouse (type 02 program) (`catnmous`)**
 
 ```text
 File                                Bytes  CRC32
@@ -1078,7 +1078,7 @@ cat_n_mouse_sound_01_mem_n_1d.1d    4,096  f65cb9d0
 cat_n_mouse_sound_01_mem_n_1e.1e    4,096  1bd90c93
 ```
 
-### Notes
+**Notes**
 
 - Cat and Mouse (type 01 program): marked in MAME as a bad dump: `cnm_82s100.10m`.
 
@@ -1086,9 +1086,9 @@ cat_n_mouse_sound_01_mem_n_1e.1e    4,096  1bd90c93
 
 ## Championship Bowling
 
-Core: [ChampionshipBowling](ChampionshipBowling)
+[Page of this core](ChampionshipBowling)
 
-### Files for Championship Bowling (location test) (`champbwla`)
+**Championship Bowling (location test) (`champbwla`)**
 
 ```text
 File            Bytes  CRC32     Zip in a split set
@@ -1106,7 +1106,7 @@ ab003003.3-3  262,144  ad40ad10  champbwl.zip
 champbwla.nv    2,048  b8b1a40d  champbwla.zip
 ```
 
-### Files for Championship Bowling (`champbwl`)
+**Championship Bowling (`champbwl`)**
 
 ```text
 File            Bytes  CRC32
@@ -1128,9 +1128,9 @@ champbwl.nv     2,048  1d46aa8e
 
 ## Chanbara
 
-Core: [Chanbara](Chanbara)
+[Page of this core](Chanbara)
 
-### Files for Chanbara (Japan) (`chanbara`)
+**Chanbara (Japan) (`chanbara`)**
 
 ```text
 File         Bytes  CRC32
@@ -1158,9 +1158,9 @@ cp15.6k        256  655936eb
 
 ## Chicken Farm
 
-Core: [ChickenFarm](ChickenFarm)
+[Page of this core](ChickenFarm)
 
-### Files for Chicken Farm (Version 2.0) (`cfarm`)
+**Chicken Farm (Version 2.0) (`cfarm`)**
 
 ```text
 File               Bytes  CRC32
@@ -1177,7 +1177,7 @@ cf-s-u21.bin     524,288  bc27e3d5
 cf-s-u18.bin     524,288  63984658
 ```
 
-### Notes
+**Notes**
 
 - Chicken Farm (Version 2.0): in the MAME zip but not used by the core: `vc-12.jed`, `vc-16.jed`, `vc-22.jed`, `vc-23.jed`, `vc-24.jed`.
 
@@ -1185,9 +1185,9 @@ cf-s-u18.bin     524,288  63984658
 
 ## Chinese Hero / Dynamic Ski
 
-Core: [ChineseHero](ChineseHero)
+[Page of this core](ChineseHero)
 
-### Files for Chinese Hero (older, set 1) (`chinhero2`)
+**Chinese Hero (older, set 1) (`chinhero2`)**
 
 ```text
 File       Bytes  CRC32     Zip in a split set
@@ -1215,7 +1215,7 @@ v_ic12       256  0de07e89  chinhero.zip
 v_ic15_p     256  7e0a0581  chinhero.zip
 ```
 
-### Files for Chinese Hero (older, set 2) (`chinhero3`)
+**Chinese Hero (older, set 2) (`chinhero3`)**
 
 ```text
 File           Bytes  CRC32     Zip in a split set
@@ -1243,7 +1243,7 @@ v_ic12           256  0de07e89  chinhero.zip
 v_ic15_p         256  7e0a0581  chinhero.zip
 ```
 
-### Files for Chinese Hero (`chinhero`)
+**Chinese Hero (`chinhero`)**
 
 ```text
 File      Bytes  CRC32
@@ -1275,7 +1275,7 @@ v_ic12      256  0de07e89
 v_ic15_p    256  7e0a0581
 ```
 
-### Files for Chinese Heroe (Taito) (`chinherot`)
+**Chinese Heroe (Taito) (`chinherot`)**
 
 ```text
 File            Bytes  CRC32     Zip in a split set
@@ -1303,7 +1303,7 @@ v_ic12            256  0de07e89  chinhero.zip
 v_ic15_p          256  7e0a0581  chinhero.zip
 ```
 
-### Files for Dynamic Ski (`dynamski`)
+**Dynamic Ski (`dynamski`)**
 
 ```text
 File         Bytes  CRC32
@@ -1326,7 +1326,7 @@ dynski.4g      256  761fe465
 dynski.11e     256  e625aa09
 ```
 
-### Notes
+**Notes**
 
 - Chinese Hero (older, set 1); Chinese Hero (older, set 2); Chinese Hero; Chinese Heroe (Taito): in the MAME zip but not used by the core: `v_ic8`, `ic8`, `ic22`, `ic42`.
 
@@ -1334,9 +1334,9 @@ dynski.11e     256  e625aa09
 
 ## Cosmic Chasm
 
-Core: [CosmicChasm](CosmicChasm)
+[Page of this core](CosmicChasm)
 
-### Files for Cosmic Chasm (set 1) (`cchasm`)
+**Cosmic Chasm (set 1) (`cchasm`)**
 
 ```text
 File       Bytes  CRC32
@@ -1359,7 +1359,7 @@ chasm.u13  4,096  877e849c
 2732.bin   4,096  715adc4a
 ```
 
-### Files for Cosmic Chasm (set 2) (`cchasm1`)
+**Cosmic Chasm (set 2) (`cchasm1`)**
 
 ```text
 File       Bytes  CRC32     Zip in a split set
@@ -1382,7 +1382,7 @@ chasm.u13  4,096  877e849c  cchasm.zip
 2732.bin   4,096  715adc4a  cchasm.zip
 ```
 
-### Notes
+**Notes**
 
 - Cosmic Chasm (set 1): in the MAME zip but not used by the core: `pal12l6.u76`, `pal12l6.u77`.
 
@@ -1390,9 +1390,9 @@ chasm.u13  4,096  877e849c  cchasm.zip
 
 ## Counter Steer
 
-Core: [CounterSteer](CounterSteer)
+[Page of this core](CounterSteer)
 
-### Files for Counter Steer (Japan) (`cntsteer`)
+**Counter Steer (Japan) (`cntsteer`)**
 
 ```text
 File      Bytes  CRC32
@@ -1426,9 +1426,9 @@ by23.j6     256  08dfd511
 
 ## Dai 3 Wakusei / Warp-1 / Runaway
 
-Core: [Dai3Wakusei](Dai3Wakusei)
+[Page of this core](Dai3Wakusei)
 
-### Files for Dai 3 Wakusei (Japan) (`dai3wksi`)
+**Dai 3 Wakusei (Japan) (`dai3wksi`)**
 
 ```text
 File      Bytes  CRC32
@@ -1438,7 +1438,7 @@ tvg_15.8  2,048  cf44bd60
 tvg_16.9  1,024  ae723f56
 ```
 
-### Files for Runaway (Sun Electronics, Japan) (`runaways`)
+**Runaway (Sun Electronics, Japan) (`runaways`)**
 
 ```text
 File  Bytes  CRC32
@@ -1447,7 +1447,7 @@ gf11  2,048  a67b889f
 gf12  2,048  10350c4c
 ```
 
-### Files for Warp-1 (Japan, Taito license) (`warp1t`)
+**Warp-1 (Japan, Taito license) (`warp1t`)**
 
 ```text
 File      Bytes  CRC32     Zip in a split set
@@ -1457,7 +1457,7 @@ tvg_25.8  2,048  5aa6eb1e  warp1.zip
 tvg_26.9  1,024  6bf25327  warp1t.zip
 ```
 
-### Files for Warp-1 (Japan, bootleg) (`warp1bl`)
+**Warp-1 (Japan, bootleg) (`warp1bl`)**
 
 ```text
 File  Bytes  CRC32
@@ -1470,7 +1470,7 @@ File  Bytes  CRC32
 6     1,024  44e9327f
 ```
 
-### Files for Warp-1 (Japan) (`warp1`)
+**Warp-1 (Japan) (`warp1`)**
 
 ```text
 File      Bytes  CRC32
@@ -1484,9 +1484,9 @@ tvg_26.9  1,024  840c1a75
 
 ## Dai-Fugo
 
-Core: [Daifugo](Daifugo)
+[Page of this core](Daifugo)
 
-### Files for Daifugo (Japan) (`daifugo`)
+**Daifugo (Japan) (`daifugo`)**
 
 ```text
 File          Bytes  CRC32
@@ -1501,7 +1501,7 @@ tbp18s030.7l     32  bd674823
 tbp24s10.6k     256  6bd28c7a
 ```
 
-### Notes
+**Notes**
 
 - Daifugo (Japan): in the MAME zip but not used by the core: `iomcu.bin`.
 
@@ -1509,9 +1509,9 @@ tbp24s10.6k     256  6bd28c7a
 
 ## Darwin 4078
 
-Core: [Darwin4078](Darwin4078)
+[Page of this core](Darwin4078)
 
-### Files for Darwin 4078 (Japan) (`darwin`)
+**Darwin 4078 (Japan) (`darwin`)**
 
 ```text
 File          Bytes  CRC32
@@ -1531,7 +1531,7 @@ df.13           256  d595e91d
 darw_08.rom  32,768  6b580d58
 ```
 
-### Notes
+**Notes**
 
 - Darwin 4078 (Japan): in the MAME zip but not used by the core: `1-pal16r4pc.bin`, `2-pal16r4pc.bin`, `3-pal16r4pc.bin`.
 
@@ -1539,11 +1539,11 @@ darw_08.rom  32,768  6b580d58
 
 ## A Day In Space / War Mission
 
-Core: [CedarMagnet](CedarMagnet)
+[Page of this core](CedarMagnet)
 
 **BIOS and chip files:** `cedmag.zip` with `magnet-master-vid-e03.bin` (8,192 bytes, CRC `86c4a4f0`)
 
-### Files for A Day In Space (31/03/87) (`mag_day`)
+**A Day In Space (31/03/87) (`mag_day`)**
 
 ```text
 File                         Bytes  CRC32
@@ -1551,7 +1551,7 @@ magnet-master-vid-e03.bin    8,192  86c4a4f0
 adayinspace 31_3_87.img    983,040  bc65302d
 ```
 
-### Files for War Mission (WM 09/04/87) (`mag_wara`)
+**War Mission (WM 09/04/87) (`mag_wara`)**
 
 ```text
 File                         Bytes  CRC32
@@ -1559,7 +1559,7 @@ magnet-master-vid-e03.bin    8,192  86c4a4f0
 war mission wm 9_4_87.img  983,040  6296ea6f
 ```
 
-### Files for War Mission (WM 04/06/87) (`mag_war`)
+**War Mission (WM 04/06/87) (`mag_war`)**
 
 ```text
 File                         Bytes  CRC32
@@ -1571,9 +1571,9 @@ war mission wm 4_6_87.img  983,040  7c813520
 
 ## D-Day (Jaleco)
 
-Core: [DDay](DDay)
+[Page of this core](DDay)
 
-### Files for D-Day (Jaleco, set 1) (`ddayjlc`)
+**D-Day (Jaleco, set 1) (`ddayjlc`)**
 
 ```text
 File    Bytes  CRC32
@@ -1603,7 +1603,7 @@ File    Bytes  CRC32
 3l.bin    256  da6fe846
 ```
 
-### Files for D-Day (Jaleco, set 2) (`ddayjlca`)
+**D-Day (Jaleco, set 2) (`ddayjlca`)**
 
 ```text
 File    Bytes  CRC32     Zip in a split set
@@ -1637,9 +1637,9 @@ File    Bytes  CRC32     Zip in a split set
 
 ## The Deep / Run Deep
 
-Core: [TheDeep](TheDeep)
+[Page of this core](TheDeep)
 
-### Files for Run Deep (`rundeep`)
+**Run Deep (`rundeep`)**
 
 ```text
 File        Bytes  CRC32     Zip in a split set
@@ -1660,7 +1660,7 @@ fi-2          512  f305c8d5  thedeep.zip
 fi-3          512  f61a9686  thedeep.zip
 ```
 
-### Files for The Deep (Japan) (`thedeep`)
+**The Deep (Japan) (`thedeep`)**
 
 ```text
 File        Bytes  CRC32
@@ -1681,7 +1681,7 @@ fi-2          512  f305c8d5
 fi-3          512  f61a9686
 ```
 
-### Notes
+**Notes**
 
 - Run Deep; The Deep (Japan): in the MAME zip but not used by the core: `fi-1`.
 
@@ -1689,9 +1689,9 @@ fi-3          512  f61a9686
 
 ## Disco Boy / DJ Girl
 
-Core: [DiscoBoy](DiscoBoy)
+[Page of this core](DiscoBoy)
 
-### Files for DJ Girl (Promat license) (`djgirl`)
+**DJ Girl (Promat license) (`djgirl`)**
 
 ```text
 File           Bytes  CRC32     Zip in a split set
@@ -1713,7 +1713,7 @@ djgirl.u46   262,144  3853d794  djgirl.zip
 djgirl.u49   262,144  b3f580c5  djgirl.zip
 ```
 
-### Files for Disco Boy (Promat license) (`discoboyp`)
+**Disco Boy (Promat license) (`discoboyp`)**
 
 ```text
 File           Bytes  CRC32     Zip in a split set
@@ -1735,7 +1735,7 @@ discob.u46   262,144  835c513b  discoboyp.zip
 discob.u49   262,144  9f884db4  discoboyp.zip
 ```
 
-### Files for Disco Boy (`discoboy`)
+**Disco Boy (`discoboy`)**
 
 ```text
 File      Bytes  CRC32
@@ -1761,9 +1761,9 @@ u49     131,072  0b6c0d8d
 
 ## Dive Bomber Squad
 
-Core: [DiveBomber](DiveBomber)
+[Page of this core](DiveBomber)
 
-### Files for Kyuukoukabakugekitai - Dive Bomber Squad (Japan, prototype) (`divebomb`)
+**Kyuukoukabakugekitai - Dive Bomber Squad (Japan, prototype) (`divebomb`)**
 
 ```text
 File              Bytes  CRC32
@@ -1804,9 +1804,9 @@ u81.mb7114.bin      256  c59b0857
 
 ## Dynamic Trial 7
 
-Core: [DynamicTrial7](DynamicTrial7)
+[Page of this core](DynamicTrial7)
 
-### Files for DT7 (prototype) (`dt7`)
+**DT7 (prototype) (`dt7`)**
 
 ```text
 File         Bytes  CRC32
@@ -1834,7 +1834,7 @@ main.11    524,288  01646c22
 7adpcm.43  262,144  aefce555
 ```
 
-### Notes
+**Notes**
 
 - Dynamic Trial 7: the game file changes 17 bytes after loading, because without that the coins give no credit.
 
@@ -1842,9 +1842,9 @@ main.11    524,288  01646c22
 
 ## El Fin Del Tiempo
 
-Core: [ElFinDelTiempo](ElFinDelTiempo)
+[Page of this core](ElFinDelTiempo)
 
-### Files for El Fin Del Tiempo (`efdt`)
+**El Fin Del Tiempo (`efdt`)**
 
 ```text
 File               Bytes  CRC32
@@ -1873,9 +1873,9 @@ ft1-tbp28l22n.bin    256  04d7b68c
 
 ## Equites
 
-Core: [Equites](Equites)
+[Page of this core](Equites)
 
-### Files for Bull Fighter (Sega) (`bullfgtrs`)
+**Bull Fighter (Sega) (`bullfgtrs`)**
 
 ```text
 File                     Bytes  CRC32     Zip in a split set
@@ -1912,7 +1912,7 @@ hs4vr.bin                8,192  578ace7b  bullfgtr.zip
 24s10n.b10                 256  8835a069  bullfgtr.zip
 ```
 
-### Files for Bull Fighter (`bullfgtr`)
+**Bull Fighter (`bullfgtr`)**
 
 ```text
 File                     Bytes  CRC32
@@ -1949,7 +1949,7 @@ hs4vr.bin                8,192  578ace7b
 24s10n.b10                 256  8835a069
 ```
 
-### Files for Equites (Sega) (`equitess`)
+**Equites (Sega) (`equitess`)**
 
 ```text
 File                     Bytes  CRC32     Zip in a split set
@@ -1988,7 +1988,7 @@ bprom.9b                   256  6294cddf  equites.zip
 bprom.10b                  256  6294cddf  equites.zip
 ```
 
-### Files for Equites (`equites`)
+**Equites (`equites`)**
 
 ```text
 File                     Bytes  CRC32
@@ -2027,7 +2027,7 @@ bprom.9b                   256  6294cddf
 bprom.10b                  256  6294cddf
 ```
 
-### Files for Gekisou (Japan) (`gekisou`)
+**Gekisou (Japan) (`gekisou`)**
 
 ```text
 File                                 Bytes  CRC32
@@ -2055,7 +2055,7 @@ alpha-8505_44801c57.bin (bad dump)   8,192  1f5a1405
 5n.bpr                                 256  c7333120
 ```
 
-### Files for The Koukou Yakyuu (`kouyakyu`)
+**The Koukou Yakyuu (`kouyakyu`)**
 
 ```text
 File                                Bytes  CRC32
@@ -2094,7 +2094,7 @@ pr6630c.bpr                           256  d6e202da
 pr6630d.bpr                           256  d6e202da
 ```
 
-### Notes
+**Notes**
 
 - Bull Fighter (Sega); Bull Fighter: in the MAME zip but not used by the core: `18s030.h3`.
 - Equites (Sega); Equites: in the MAME zip but not used by the core: `bprom.3h`.
@@ -2107,9 +2107,9 @@ pr6630d.bpr                           256  d6e202da
 
 ## Fail Gate
 
-Core: [FailGate](FailGate)
+[Page of this core](FailGate)
 
-### Files for Fail Gate (`failgate`)
+**Fail Gate (`failgate`)**
 
 ```text
 File             Bytes  CRC32
@@ -2133,9 +2133,9 @@ obj.fail.2a        256  5d11f0de
 
 ## Fast Invaders
 
-Core: [FastInvaders](FastInvaders)
+[Page of this core](FastInvaders)
 
-### Files for Fast Invaders (6845 version) (`fi6845`)
+**Fast Invaders (6845 version) (`fi6845`)**
 
 ```text
 File       Bytes  CRC32
@@ -2161,7 +2161,7 @@ c1.3a        512  284ae4eb
 93427.bin    256  f59c8573
 ```
 
-### Files for Fast Invaders (8275 version) (`fi8275`)
+**Fast Invaders (8275 version) (`fi8275`)**
 
 ```text
 File       Bytes  CRC32     Zip in a split set
@@ -2191,9 +2191,9 @@ c2.2h        512  284ae4eb  fi6845.zip
 
 ## Field Combat
 
-Core: [FieldCombat](FieldCombat)
+[Page of this core](FieldCombat)
 
-### Files for Field Combat (`fcombat`)
+**Field Combat (`fcombat`)**
 
 ```text
 File           Bytes  CRC32
@@ -2217,9 +2217,9 @@ fcprom_b.c4      256  ac9049f6
 
 ## Field Goal
 
-Core: [FieldGoal](FieldGoal)
+[Page of this core](FieldGoal)
 
-### Files for Field Goal (set 2) (`fgoala`)
+**Field Goal (set 2) (`fgoala`)**
 
 ```text
 File      Bytes  CRC32     Zip in a split set
@@ -2236,7 +2236,7 @@ tf09.m13    256  b0fc4b80  fgoal.zip
 tf10.m6     256  7b30b15d  fgoal.zip
 ```
 
-### Files for Field Goal (set 1) (`fgoal`)
+**Field Goal (set 1) (`fgoal`)**
 
 ```text
 File      Bytes  CRC32
@@ -2256,9 +2256,9 @@ tf10.m6     256  7b30b15d
 
 ## Five a Side Soccer
 
-Core: [FiveASide](FiveASide)
+[Page of this core](FiveASide)
 
-### Files for Five a Side Soccer (ver UAA) (`fiveside`)
+**Five a Side Soccer (ver UAA) (`fiveside`)**
 
 ```text
 File            Bytes  CRC32
@@ -2276,9 +2276,9 @@ fiveside.nv       128  aad11072
 
 ## Flipper Jack
 
-Core: [FlipperJack](FlipperJack)
+[Page of this core](FlipperJack)
 
-### Files for Flipper Jack (`flipjack`)
+**Flipper Jack (`flipjack`)**
 
 ```text
 File          Bytes  CRC32
@@ -2298,9 +2298,9 @@ m3-7611-5.f8    256  f0248102
 
 ## Futari Mahjong Ron II
 
-Core: [Ron2](Ron2)
+[Page of this core](Ron2)
 
-### Files for Futari Mahjong Ron II (set 1) (`ron2`)
+**Futari Mahjong Ron II (set 1) (`ron2`)**
 
 ```text
 File                      Bytes  CRC32     Zip in a split set
@@ -2319,7 +2319,7 @@ r0_a2.4l                  2,048  2fe4a54f  ron2.zip
 rn_v0.4c, from ron2a.zip  4,096  6d6ba272  ron2a.zip
 ```
 
-### Files for Futari Mahjong Ron II (set 2) (`ron2a`)
+**Futari Mahjong Ron II (set 2) (`ron2a`)**
 
 ```text
 File                    Bytes  CRC32     Zip in a split set
@@ -2338,7 +2338,7 @@ rn_a2.4l                2,048  2fe4a54f  ron2.zip
 82s129_4.2m (bad dump)    256  f3c05d59  ron2.zip
 ```
 
-### Notes
+**Notes**
 
 - Futari Mahjong Ron II (set 1): in the MAME zip but not used by the core: `r0_v0.4c`, `82s123_1.6b`, `82s123_2.6c`.
 - Futari Mahjong Ron II (set 2): marked in MAME as a bad dump: `82s123_5.1n`, `82s129_3.2n`, `82s129_4.2m`.
@@ -2348,9 +2348,9 @@ rn_a2.4l                2,048  2fe4a54f  ron2.zip
 
 ## Future Flash / Laser Base
 
-Core: [FutureFlash](FutureFlash)
+[Page of this core](FutureFlash)
 
-### Files for Future Flash (set 1) (`futflash`)
+**Future Flash (set 1) (`futflash`)**
 
 ```text
 File  Bytes  CRC32
@@ -2364,7 +2364,7 @@ ff.7  4,096  9d2148d7
 ff.8  2,048  623f558f
 ```
 
-### Files for Future Flash (set 2) (`futflasha`)
+**Future Flash (set 2) (`futflasha`)**
 
 ```text
 File   Bytes  CRC32     Zip in a split set
@@ -2378,7 +2378,7 @@ File   Bytes  CRC32     Zip in a split set
 8.b10  2,048  a539dd18  futflasha.zip
 ```
 
-### Files for Laser Base (set 2) (`laserbasa`)
+**Laser Base (set 2) (`laserbasa`)**
 
 ```text
 File        Bytes  CRC32     Zip in a split set
@@ -2392,7 +2392,7 @@ mbm2732.u4  4,096  00f9d909  laserbasa.zip
 mb8516.u8   2,048  623f558f  futflash.zip
 ```
 
-### Files for Laser Base (set 1) (`laserbas`)
+**Laser Base (set 1) (`laserbas`)**
 
 ```text
 File      Bytes  CRC32     Zip in a split set
@@ -2410,9 +2410,9 @@ mb8516.8  2,048  623f558f  futflash.zip
 
 ## Galaxia / Astro Wars
 
-Core: [Galaxia](Galaxia)
+[Page of this core](Galaxia)
 
-### Files for Astro Wars (set 1) (`astrowar`)
+**Astro Wars (set 1) (`astrowar`)**
 
 ```text
 File       Bytes  CRC32
@@ -2430,7 +2430,7 @@ astro.1d   1,024  6053f834
 astro.3d   1,024  822505aa
 ```
 
-### Files for Astro Wars (set 2) (`astrowara`)
+**Astro Wars (set 2) (`astrowara`)**
 
 ```text
 File    Bytes  CRC32
@@ -2448,7 +2448,7 @@ File    Bytes  CRC32
 2.3d    1,024  d301503d
 ```
 
-### Files for Galaxia (set 1) (`galaxia`)
+**Galaxia (set 1) (`galaxia`)**
 
 ```text
 File         Bytes  CRC32
@@ -2467,7 +2467,7 @@ galaxia.1d   1,024  2dd50aab
 prom.11o       512  ae816417
 ```
 
-### Files for Galaxia (set 2) (`galaxiaa`)
+**Galaxia (set 2) (`galaxiaa`)**
 
 ```text
 File         Bytes  CRC32     Zip in a split set
@@ -2486,7 +2486,7 @@ galaxia.1d   1,024  2dd50aab  galaxia.zip
 prom.11o       512  ae816417  galaxia.zip
 ```
 
-### Files for Galaxia (set 3) (`galaxiab`)
+**Galaxia (set 3) (`galaxiab`)**
 
 ```text
 File         Bytes  CRC32     Zip in a split set
@@ -2509,9 +2509,9 @@ prom.11o       512  ae816417  galaxia.zip
 
 ## Galaxy Game
 
-Core: [GalaxyGame](GalaxyGame)
+[Page of this core](GalaxyGame)
 
-### Files for Galaxy Game (`galgame`)
+**Galaxy Game (`galgame`)**
 
 ```text
 File        Bytes  CRC32
@@ -2522,9 +2522,9 @@ sw97.lst  127,074  838018a5
 
 ## Galaxy Gunners
 
-Core: [GalaxyGunners](GalaxyGunners)
+[Page of this core](GalaxyGunners)
 
-### Files for Galaxy Gunners (1990 year hack) (`galaxygnh`)
+**Galaxy Gunners (1990 year hack) (`galaxygnh`)**
 
 ```text
 File                      Bytes  CRC32     Zip in a split set
@@ -2561,7 +2561,7 @@ File                      Bytes  CRC32     Zip in a split set
 30_ci8_b.bin             65,536  ded7cacf  galaxygn.zip
 ```
 
-### Files for Galaxy Gunners (`galaxygn`)
+**Galaxy Gunners (`galaxygn`)**
 
 ```text
 File       Bytes  CRC32
@@ -2598,7 +2598,7 @@ gg46.bin  65,536  5f1bf8ad
 gg30.bin  65,536  ded7cacf
 ```
 
-### Notes
+**Notes**
 
 - Galaxy Gunners (1990 year hack): never dumped: `pal10_as_a_palce16v8h-25pc.bin`, `pal11_de_a_tibpal16r4-25cn.bin`, `pal12_dd_a_palce16v8h-25pc.bin`, `pal13_d_a_palce16v8h-25pc.bin`, `pal14_c_a_palce16v8h-25pc.bin`, `pal15_a_a_tibpal16r8-25cn.bin`, `pal16_ag_a_tibpal16r4-25cn.bin`, `pal18_ah_a_tibpal16r4-25cn.bin`, `pal19_ai_a_tibpal16r4-25cn.bin`, `pal1_ae_a_palce16v8h-25pc.bin`, `pal2_ad_a_tibpal16r8-25cn.bin`, `pal3_af_a_palce16v8h-25pc.bin`, `pal5_x_b_pal20l10acns.bin`, `pal6_ar_a_palce16v8h-25pc.bin`, `pal7_dc_a_palce16v8h-25pc.bin`, `pal8_db_a_pal20l8acns.bin`, `pal9_da_a_pal20l8acns.bin`.
 - Galaxy Gunners (1990 year hack): marked in MAME as a bad dump: `22_ci0_b.bin`.
@@ -2608,9 +2608,9 @@ gg30.bin  65,536  ded7cacf
 
 ## Gemcrush
 
-Core: [Gemcrush](Gemcrush)
+[Page of this core](Gemcrush)
 
-### Files for Gemcrush (Japan, prototype) (`gemcrush`)
+**Gemcrush (Japan, prototype) (`gemcrush`)**
 
 ```text
 File           Bytes  CRC32
@@ -2622,9 +2622,9 @@ gcj_01.ic10  524,288  5b9e7a6e
 
 ## Gigas / Free Kick / Omega
 
-Core: [Gigas](Gigas)
+[Page of this core](Gigas)
 
-### Files for Counter Run (bootleg set 1) (`countrunb`)
+**Counter Run (bootleg set 1) (`countrunb`)**
 
 ```text
 File          Bytes  CRC32     Zip in a split set
@@ -2644,7 +2644,7 @@ c-run.r1     16,384  4bb4a3e3  countrun.zip
 24s10n.7h       256  c77d0077  countrun.zip
 ```
 
-### Files for Counter Run (bootleg set 3) (`countrunb3`)
+**Counter Run (bootleg set 3) (`countrunb3`)**
 
 ```text
 File             Bytes  CRC32     Zip in a split set
@@ -2664,7 +2664,7 @@ n82s129n.9m        256  33e87550  countrun.zip
 n82s129n.8m        256  c77d0077  countrun.zip
 ```
 
-### Files for Free Kick (NS6201-A 1987.10) (`freekick`)
+**Free Kick (NS6201-A 1987.10) (`freekick`)**
 
 ```text
 File                             Bytes  CRC32
@@ -2684,7 +2684,7 @@ ns6201-a_1987.10_free_kick.cpu  53,248  6d172850
 24s10n.7h                          256  a507f941
 ```
 
-### Files for Free Kick (NS6201-A 1987.9) (`freekicka`)
+**Free Kick (NS6201-A 1987.9) (`freekicka`)**
 
 ```text
 File                            Bytes  CRC32     Zip in a split set
@@ -2704,7 +2704,7 @@ ns6201-a_1987.9_free_kick.cpu  53,248  acc0a278  freekicka.zip
 24s10n.7h                         256  a507f941  freekick.zip
 ```
 
-### Files for Free Kick (bootleg set 1) (`freekickb1`)
+**Free Kick (bootleg set 1) (`freekickb1`)**
 
 ```text
 File          Bytes  CRC32     Zip in a split set
@@ -2724,7 +2724,7 @@ freekbl8.q7  65,536  4208cfe5  freekickb1.zip
 24s10n.7h       256  a507f941  freekick.zip
 ```
 
-### Files for Free Kick (bootleg set 2) (`freekickb2`)
+**Free Kick (bootleg set 2) (`freekickb2`)**
 
 ```text
 File        Bytes  CRC32     Zip in a split set
@@ -2744,7 +2744,7 @@ File        Bytes  CRC32     Zip in a split set
 24s10n.7h     256  a507f941  freekick.zip
 ```
 
-### Files for Free Kick (bootleg set 3) (`freekickb3`)
+**Free Kick (bootleg set 3) (`freekickb3`)**
 
 ```text
 File        Bytes  CRC32     Zip in a split set
@@ -2765,7 +2765,7 @@ File        Bytes  CRC32     Zip in a split set
 24s10n.7h     256  a507f941  freekick.zip
 ```
 
-### Files for Gigas (MC-8123, 317-5002) (`gigas`)
+**Gigas (MC-8123, 317-5002) (`gigas`)**
 
 ```text
 File           Bytes  CRC32
@@ -2786,7 +2786,7 @@ tbp24s10n.3b     256  5796cc4a
 tbp24s10n.3c     256  28b5ee4c
 ```
 
-### Files for Gigas (bootleg) (`gigasb`)
+**Gigas (bootleg) (`gigasb`)**
 
 ```text
 File      Bytes  CRC32     Zip in a split set
@@ -2806,7 +2806,7 @@ g-2.3r   16,384  3a46e354  gigas.zip
 3.pr        256  28b5ee4c  gigas.zip
 ```
 
-### Files for Gigas Mark II (MC-8123, 317-5002) (`gigasm2`)
+**Gigas Mark II (MC-8123, 317-5002) (`gigasm2`)**
 
 ```text
 File           Bytes  CRC32
@@ -2827,7 +2827,7 @@ tbp24s10n.3b     256  5796cc4a
 tbp24s10n.3c     256  28b5ee4c
 ```
 
-### Files for Gigas Mark II (bootleg) (`gigasm2b`)
+**Gigas Mark II (bootleg) (`gigasm2b`)**
 
 ```text
 File    Bytes  CRC32     Zip in a split set
@@ -2848,7 +2848,7 @@ File    Bytes  CRC32     Zip in a split set
 3.pr      256  28b5ee4c  gigasm2.zip
 ```
 
-### Files for Oigas (bootleg) (`oigas`)
+**Oigas (bootleg) (`oigas`)**
 
 ```text
 File    Bytes  CRC32     Zip in a split set
@@ -2868,7 +2868,7 @@ g-2    16,384  3a46e354  gigas.zip
 3.pr      256  28b5ee4c  gigas.zip
 ```
 
-### Files for Omega (earlier) (`omegaa`)
+**Omega (earlier) (`omegaa`)**
 
 ```text
 File           Bytes  CRC32     Zip in a split set
@@ -2889,7 +2889,7 @@ tbp24s10n.3e     256  899e089d  omega.zip
 tbp24s10n.4e     256  28321dd8  omega.zip
 ```
 
-### Files for Omega (`omega`)
+**Omega (`omega`)**
 
 ```text
 File           Bytes  CRC32
@@ -2910,7 +2910,7 @@ tbp24s10n.3e     256  899e089d
 tbp24s10n.4e     256  28321dd8
 ```
 
-### Files for Perfect Billiard (MC-8123, 317-0030) (`pbillrds`)
+**Perfect Billiard (MC-8123, 317-0030) (`pbillrds`)**
 
 ```text
 File            Bytes  CRC32     Zip in a split set
@@ -2932,7 +2932,7 @@ pr10629.3b        256  7fdc872c  pbillrd.zip
 pr10630.3c        256  cc1657e5  pbillrd.zip
 ```
 
-### Files for Perfect Billiard (MC-8123, 317-5008) (`pbillrdsa`)
+**Perfect Billiard (MC-8123, 317-5008) (`pbillrdsa`)**
 
 ```text
 File           Bytes  CRC32     Zip in a split set
@@ -2954,7 +2954,7 @@ pb.6          16,384  b5c3f6f6  pbillrd.zip
 82s129.3c        256  cc1657e5  pbillrd.zip
 ```
 
-### Files for Perfect Billiard (bootleg) (`pbillrdbl`)
+**Perfect Billiard (bootleg) (`pbillrdbl`)**
 
 ```text
 File            Bytes  CRC32     Zip in a split set
@@ -2975,7 +2975,7 @@ dm74s287n.3b      256  7fdc872c  pbillrd.zip
 dm74s287n.3c      256  cc1657e5  pbillrd.zip
 ```
 
-### Files for Perfect Billiard (`pbillrd`)
+**Perfect Billiard (`pbillrd`)**
 
 ```text
 File        Bytes  CRC32
@@ -2996,7 +2996,7 @@ pb.6       16,384  b5c3f6f6
 82s129.3c     256  cc1657e5
 ```
 
-### Notes
+**Notes**
 
 - Free Kick (bootleg set 1): never dumped: `pal16l8.q10.bin`, `pal16l8.r1.bin`, `pal16l8.s1.bin`.
 - Free Kick (bootleg set 3): in the MAME zip but not used by the core: `n82s123an`.
@@ -3006,9 +3006,9 @@ pb.6       16,384  b5c3f6f6
 
 ## Gomoku Narabe Renju
 
-Core: [Gomoku](Gomoku)
+[Page of this core](Gomoku)
 
-### Files for Gomoku Narabe Renju (`gomoku`)
+**Gomoku Narabe Renju (`gomoku`)**
 
 ```text
 File        Bytes  CRC32
@@ -3026,7 +3026,7 @@ rj_prom.7p    256  5b5464f8
 rj_prom.7r    256  3004585a
 ```
 
-### Notes
+**Notes**
 
 - Gomoku Narabe Renju: in the MAME zip but not used by the core: `rj_prom.9k`.
 
@@ -3034,9 +3034,9 @@ rj_prom.7r    256  3004585a
 
 ## Grand Cross
 
-Core: [GrandCross](GrandCross)
+[Page of this core](GrandCross)
 
-### Files for Grand Cross (v1.02F) (`gcpinbal`)
+**Grand Cross (v1.02F) (`gcpinbal`)**
 
 ```text
 File                 Bytes  CRC32
@@ -3051,7 +3051,7 @@ u55                524,288  b3063351
 u56              2,097,152  092b2c0f
 ```
 
-### Files for Power Flipper Pinball Shooting (v1.33) (`pwrflip`)
+**Power Flipper Pinball Shooting (v1.33) (`pwrflip`)**
 
 ```text
 File              Bytes  CRC32
@@ -3066,7 +3066,7 @@ u55             524,288  b3063351
 u56           2,097,152  092b2c0f
 ```
 
-### Notes
+**Notes**
 
 - Grand Cross (v1.02F); Power Flipper Pinball Shooting (v1.33): never dumped: `a.u72`, `b.u73`.
 
@@ -3074,9 +3074,9 @@ u56           2,097,152  092b2c0f
 
 ## G.T. Block Challenger / TV Game 8080
 
-Core: [BlockChallenger](BlockChallenger)
+[Page of this core](BlockChallenger)
 
-### Files for G.T. Block Challenger (`blockch`)
+**G.T. Block Challenger (`blockch`)**
 
 ```text
 File  Bytes  CRC32
@@ -3086,7 +3086,7 @@ File  Bytes  CRC32
 4.59  1,024  edf84910
 ```
 
-### Files for TV Game 8080 (`tvgm8080`)
+**TV Game 8080 (`tvgm8080`)**
 
 ```text
 File  Bytes  CRC32
@@ -3100,9 +3100,9 @@ File  Bytes  CRC32
 
 ## Gun Dealer
 
-Core: [GunDealer](GunDealer)
+[Page of this core](GunDealer)
 
-### Files for Gun Dealer (Japan) (`gundealrt`)
+**Gun Dealer (Japan) (`gundealrt`)**
 
 ```text
 File    Bytes  CRC32     Zip in a split set
@@ -3111,7 +3111,7 @@ File    Bytes  CRC32     Zip in a split set
 2.6b  131,072  508ed0d0  gundealrt.zip
 ```
 
-### Files for Gun Dealer (Yam! Yam!? hardware, set 1) (`gundealrbl`)
+**Gun Dealer (Yam! Yam!? hardware, set 1) (`gundealrbl`)**
 
 ```text
 File                 Bytes  CRC32     Zip in a split set
@@ -3120,7 +3120,7 @@ File                 Bytes  CRC32     Zip in a split set
 22.1.d27c010.a16   131,072  7874ec41  gundealr.zip
 ```
 
-### Files for Gun Dealer (Yam! Yam!? hardware, set 2) (`gundealrbl2`)
+**Gun Dealer (Yam! Yam!? hardware, set 2) (`gundealrbl2`)**
 
 ```text
 File       Bytes  CRC32     Zip in a split set
@@ -3129,7 +3129,7 @@ gd3.512   65,536  01f99de2  gundealr.zip
 gd1.010  131,072  7cbb2b1e  gundealrbl2.zip
 ```
 
-### Files for Gun Dealer (alt card set) (`gundealra`)
+**Gun Dealer (alt card set) (`gundealra`)**
 
 ```text
 File             Bytes  CRC32
@@ -3138,7 +3138,7 @@ gundeala.3.6p   65,536  836cf1a3
 gundeala.2.6b  131,072  4b5fb53c
 ```
 
-### Files for Gun Dealer (`gundealr`)
+**Gun Dealer (`gundealr`)**
 
 ```text
 File    Bytes  CRC32
@@ -3147,7 +3147,7 @@ File    Bytes  CRC32
 2.6b  131,072  7874ec41
 ```
 
-### Notes
+**Notes**
 
 - Gun Dealer (Japan); Gun Dealer (alt card set); Gun Dealer: never dumped: `82s129.7i`, `82s135.7l`.
 - Gun Dealer (Yam! Yam!? hardware, set 1): never dumped: `ep320pc.jed`.
@@ -3157,9 +3157,9 @@ File    Bytes  CRC32
 
 ## Halley's Comet
 
-Core: [HalleysComet](HalleysComet)
+[Page of this core](HalleysComet)
 
-### Files for Halley's Comet '87 (`halleysc87`)
+**Halley's Comet '87 (`halleysc87`)**
 
 ```text
 File        Bytes  CRC32     Zip in a split set
@@ -3179,7 +3179,7 @@ a62_07.91  16,384  64c95e8b  halleysc.zip
 a62_05.90  16,384  c3c877ef  halleysc.zip
 ```
 
-### Files for Halley's Comet (Japan) (`halleyscja`)
+**Halley's Comet (Japan) (`halleyscja`)**
 
 ```text
 File        Bytes  CRC32     Zip in a split set
@@ -3199,7 +3199,7 @@ a62_07.91  16,384  64c95e8b  halleysc.zip
 a62_05.90  16,384  c3c877ef  halleysc.zip
 ```
 
-### Files for Halley's Comet (Japan, prototype) (`halleyscjp`)
+**Halley's Comet (Japan, prototype) (`halleyscjp`)**
 
 ```text
 File            Bytes  CRC32     Zip in a split set
@@ -3219,7 +3219,7 @@ ic-91_8b4c.91  16,384  64c95e8b  halleysc.zip
 ic-90_057c.90  16,384  c3c877ef  halleysc.zip
 ```
 
-### Files for Halley's Comet (Japan, rev 1) (`halleyscj`)
+**Halley's Comet (Japan, rev 1) (`halleyscj`)**
 
 ```text
 File          Bytes  CRC32     Zip in a split set
@@ -3239,7 +3239,7 @@ a62_07.91    16,384  64c95e8b  halleysc.zip
 a62_05.90    16,384  c3c877ef  halleysc.zip
 ```
 
-### Files for Halley's Comet (US) (`halleysc`)
+**Halley's Comet (US) (`halleysc`)**
 
 ```text
 File        Bytes  CRC32
@@ -3259,7 +3259,7 @@ a62_07.91  16,384  64c95e8b
 a62_05.90  16,384  c3c877ef
 ```
 
-### Notes
+**Notes**
 
 - Halley's Comet '87; Halley's Comet (Japan); Halley's Comet (Japan, prototype); Halley's Comet (Japan, rev 1); Halley's Comet (US): in the MAME zip but not used by the core: `a26-13.109`, `a26-13.110`, `a26-13.111`.
 
@@ -3267,9 +3267,9 @@ a62_05.90  16,384  c3c877ef
 
 ## Hayaoshi Taisen Quiz Hyhoo 1 and 2
 
-Core: [Hyhoo](Hyhoo)
+[Page of this core](Hyhoo)
 
-### Files for Hayaoshi Taisen Quiz Hyhoo (Japan) (`hyhoo`)
+**Hayaoshi Taisen Quiz Hyhoo (Japan) (`hyhoo`)**
 
 ```text
 File           Bytes  CRC32
@@ -3282,7 +3282,7 @@ hy1506-1.4i  524,288  df26de46
 hyhoo.3       65,536  b641c5a6
 ```
 
-### Files for Hayaoshi Taisen Quiz Hyhoo 2 (Japan) (`hyhoo2`)
+**Hayaoshi Taisen Quiz Hyhoo 2 (Japan) (`hyhoo2`)**
 
 ```text
 File           Bytes  CRC32
@@ -3311,9 +3311,9 @@ hyhoo2.s12    65,536  92a07b8a
 
 ## Himeshikibu / Android
 
-Core: [Himeshikibu](Himeshikibu)
+[Page of this core](Himeshikibu)
 
-### Files for Android (prototype, early build) (`androidpo`)
+**Android (prototype, early build) (`androidpo`)**
 
 ```text
 File                                      Bytes  CRC32
@@ -3326,7 +3326,7 @@ mitsubishi__ad-6__m5l27512k.botpcb.def9  65,536  5e42984e
 mitsubishi__ad-7__m5l27512k.botpcb.bc9   65,536  611ff400
 ```
 
-### Files for Android (prototype, later build) (`androidp`)
+**Android (prototype, later build) (`androidp`)**
 
 ```text
 File        Bytes  CRC32
@@ -3338,7 +3338,7 @@ andr6.bin  65,536  122b7dd1
 andr7.bin  65,536  fc0f9234
 ```
 
-### Files for Himeshikibu (Japan) (`himesiki`)
+**Himeshikibu (Japan) (`himesiki`)**
 
 ```text
 File    Bytes  CRC32
@@ -3359,7 +3359,7 @@ File    Bytes  CRC32
 11.4c  65,536  aa032946
 ```
 
-### Notes
+**Notes**
 
 - Android (prototype, early build): in the MAME zip but not used by the core: `ricoh_7a2_19__epl10p8bp_japan_i.f1.jed`, `ricoh_7a2_19__epl10p8bp_japan_m.j3.jed`.
 
@@ -3367,9 +3367,9 @@ File    Bytes  CRC32
 
 ## Imola Grand Prix
 
-Core: [ImolaGP](ImolaGP)
+[Page of this core](ImolaGP)
 
-### Files for Imola Grand Prix (set 1) (`imolagp`)
+**Imola Grand Prix (set 1) (`imolagp`)**
 
 ```text
 File    Bytes  CRC32
@@ -3387,7 +3387,7 @@ File    Bytes  CRC32
 05.bin  2,048  f59e426e
 ```
 
-### Files for Imola Grand Prix (set 2) (`imolagpo`)
+**Imola Grand Prix (set 2) (`imolagpo`)**
 
 ```text
 File    Bytes  CRC32
@@ -3413,9 +3413,9 @@ xe.bin  1,024  e0e81120
 
 ## Indy 800
 
-Core: [Indy800](Indy800)
+[Page of this core](Indy800)
 
-### Files for Indy 800 (`indy800`)
+**Indy 800 (`indy800`)**
 
 ```text
 File       Bytes  CRC32
@@ -3423,7 +3423,7 @@ File       Bytes  CRC32
 003187.f7     32  01dca5b9
 ```
 
-### Notes
+**Notes**
 
 - Indy 800: never dumped: `003188.e5`, `003189.f4`.
 - Indy 800: 288 bytes come from the game file itself, not from a zip (two PROMs that were never dumped, recreated from the manual).
@@ -3432,9 +3432,9 @@ File       Bytes  CRC32
 
 ## Joinem / Uncle Poo / Super Triv / Lover Boy
 
-Core: [Joinem](Joinem)
+[Page of this core](Joinem)
 
-### Files for Joinem (`joinem`)
+**Joinem (`joinem`)**
 
 ```text
 File         Bytes  CRC32
@@ -3449,7 +3449,7 @@ l82s129.11n    256  7b724211
 h82s129.12n    256  2e81c5ff
 ```
 
-### Files for Lover Boy (`loverboy`)
+**Lover Boy (`loverboy`)**
 
 ```text
 File       Bytes  CRC32
@@ -3465,7 +3465,7 @@ color.n11    512  cf4a16ae
 color.n12    512  4b11ac21
 ```
 
-### Files for Super Triv (English questions) (`striv`)
+**Super Triv (English questions) (`striv`)**
 
 ```text
 File                Bytes  CRC32
@@ -3493,7 +3493,7 @@ s.triv_tg0.u14     32,768  8fc9c76d
 s.triv_tg1.u15     32,768  981a2a43
 ```
 
-### Files for Super Triv (French questions) (`strivf`)
+**Super Triv (French questions) (`strivf`)**
 
 ```text
 File        Bytes  CRC32     Zip in a split set
@@ -3521,7 +3521,7 @@ tbft1.u14  32,768  d36246cf  strivf.zip
 tbfd1.u15  32,768  745db398  strivf.zip
 ```
 
-### Files for Uncle Poo (`unclepoo`)
+**Uncle Poo (`unclepoo`)**
 
 ```text
 File          Bytes  CRC32
@@ -3537,7 +3537,7 @@ diatec_l.bin    256  b04d466a
 diatec_h.bin    256  938601b1
 ```
 
-### Notes
+**Notes**
 
 - Super Triv (English questions): marked in MAME as a bad dump: `pr3.5f`.
 - Super Triv (French questions): in the MAME zip but not used by the core: `tbfd0.u21`.
@@ -3547,9 +3547,9 @@ diatec_h.bin    256  938601b1
 
 ## Jolly Jogger / Frog & Spiders
 
-Core: [JollyJogger](JollyJogger)
+[Page of this core](JollyJogger)
 
-### Files for Frog & Spiders (bootleg?) (`fspiderb`)
+**Frog & Spiders (bootleg?) (`fspiderb`)**
 
 ```text
 File       Bytes  CRC32
@@ -3567,7 +3567,7 @@ File       Bytes  CRC32
 82s123.1f     32  cda6001a
 ```
 
-### Files for Jolly Jogger (`jollyjgr`)
+**Jolly Jogger (`jollyjgr`)**
 
 ```text
 File     Bytes  CRC32
@@ -3590,9 +3590,9 @@ kd13.1f  4,096  4f4e4e13
 
 ## Joshi Volleyball
 
-Core: [JoshiVolleyball](JoshiVolleyball)
+[Page of this core](JoshiVolleyball)
 
-### Files for Joshi Volleyball (`josvolly`)
+**Joshi Volleyball (`josvolly`)**
 
 ```text
 File       Bytes  CRC32
@@ -3616,7 +3616,7 @@ a3.9j        256  1312718b
 a4.8c        256  1dcec967
 ```
 
-### Notes
+**Notes**
 
 - Joshi Volleyball: in the MAME zip but not used by the core: `003.4e`, `004.4d`, `005.3h`.
 
@@ -3624,9 +3624,9 @@ a4.8c        256  1dcec967
 
 ## Joyful Road / Munch Mobile
 
-Core: [JoyfulRoad](JoyfulRoad)
+[Page of this core](JoyfulRoad)
 
-### Files for Joyful Road (Japan) (`joyfulr`)
+**Joyful Road (Japan) (`joyfulr`)**
 
 ```text
 File       Bytes  CRC32
@@ -3644,7 +3644,7 @@ h          8,192  332584de
 a2001.clr    256  1b16b907
 ```
 
-### Files for Munch Mobile (US) (`mnchmobl`)
+**Munch Mobile (US) (`mnchmobl`)**
 
 ```text
 File       Bytes  CRC32     Zip in a split set
@@ -3666,9 +3666,9 @@ a2001.clr    256  1b16b907  joyfulr.zip
 
 ## Koi Koi / Koi Koi Part 2
 
-Core: [KoiKoi](KoiKoi)
+[Page of this core](KoiKoi)
 
-### Files for Koi Koi (`koikoi`)
+**Koi Koi (`koikoi`)**
 
 ```text
 File       Bytes  CRC32
@@ -3681,7 +3681,7 @@ kc.ic18    4,096  016d9b11
 prom.ic23    256  de68cb19
 ```
 
-### Files for Koi Koi Part 2 (`koikoip2`)
+**Koi Koi Part 2 (`koikoip2`)**
 
 ```text
 File       Bytes  CRC32
@@ -3694,7 +3694,7 @@ ic18       4,096  c209362d
 prom.ic23    256  f1d169a6
 ```
 
-### Notes
+**Notes**
 
 - Koi Koi; Koi Koi Part 2: never dumped: `prom.x`.
 - Koi Koi; Koi Koi Part 2: in the MAME zip but not used by the core: `pal16r8-10_pink.ic9`, `pal16r8-10_green.ic15`, `pal16r8a_yellow.ic8`, `pal16r8a_brown.ic11`, `pal16r8a_red.ic10`.
@@ -3703,9 +3703,9 @@ prom.ic23    256  f1d169a6
 
 ## Lady Frog / Touche Me
 
-Core: [LadyFrog](LadyFrog)
+[Page of this core](LadyFrog)
 
-### Files for Lady Frog (`ladyfrog`)
+**Lady Frog (`ladyfrog`)**
 
 ```text
 File    Bytes  CRC32
@@ -3719,7 +3719,7 @@ File    Bytes  CRC32
 8.10   65,536  8c73baa1
 ```
 
-### Files for Touche Me (set 1) (`toucheme`)
+**Touche Me (set 1) (`toucheme`)**
 
 ```text
 File      Bytes  CRC32
@@ -3733,7 +3733,7 @@ File      Bytes  CRC32
 8.ic10   65,536  fc6808bf
 ```
 
-### Files for Touche Me (set 2, harder) (`touchemea`)
+**Touche Me (set 2, harder) (`touchemea`)**
 
 ```text
 File      Bytes  CRC32     Zip in a split set
@@ -3751,9 +3751,9 @@ File      Bytes  CRC32     Zip in a split set
 
 ## Looping / Sky Bumper
 
-Core: [Looping](Looping)
+[Page of this core](Looping)
 
-### Files for Looping (Europe) (`looping`)
+**Looping (Europe) (`looping`)**
 
 ```text
 File          Bytes  CRC32
@@ -3773,7 +3773,7 @@ loopaa6.bin   2,048  c434c14c
 loopvp1.bin      32  6a0c7d87
 ```
 
-### Files for Looping (US, set 1) (`loopingu`)
+**Looping (US, set 1) (`loopingu`)**
 
 ```text
 File         Bytes  CRC32     Zip in a split set
@@ -3790,7 +3790,7 @@ log1-9-3.6a  2,048  c434c14c  looping.zip
 18s030.11b      32  6a0c7d87  looping.zip
 ```
 
-### Files for Looping (US, set 2) (`loopingua`)
+**Looping (US, set 2) (`loopingua`)**
 
 ```text
 File         Bytes  CRC32     Zip in a split set
@@ -3808,7 +3808,7 @@ log1-9-3.6a  2,048  c434c14c  looping.zip
 18s030.11b      32  6a0c7d87  looping.zip
 ```
 
-### Files for Looping (US, set 3) (`loopingub`)
+**Looping (US, set 3) (`loopingub`)**
 
 ```text
 File           Bytes  CRC32     Zip in a split set
@@ -3828,7 +3828,7 @@ cop420-njd_n   1,024  d47fecec  looping.zip
 tbp18s030.11b     32  6a0c7d87  looping.zip
 ```
 
-### Files for Looping (US, set 4) (`loopinguc`)
+**Looping (US, set 4) (`loopinguc`)**
 
 ```text
 File           Bytes  CRC32     Zip in a split set
@@ -3848,7 +3848,7 @@ video.a6       2,048  c434c14c  looping.zip
 tbp18s030.b11     32  6a0c7d87  looping.zip
 ```
 
-### Files for Sky Bumper (`skybump`)
+**Sky Bumper (`skybump`)**
 
 ```text
 File     Bytes  CRC32
@@ -3865,7 +3865,7 @@ vid.6a   2,048  12ebbe74
 vid.clr     32  6a0c7d87
 ```
 
-### Notes
+**Notes**
 
 - Looping (US, set 4): never dumped: `looping.b6`.
 
@@ -3873,9 +3873,9 @@ vid.clr     32  6a0c7d87
 
 ## Mad Alien
 
-Core: [MadAlien](MadAlien)
+[Page of this core](MadAlien)
 
-### Files for Mad Alien (set 1) (`madalien`)
+**Mad Alien (set 1) (`madalien`)**
 
 ```text
 File     Bytes  CRC32
@@ -3898,7 +3898,7 @@ mb-.5cd  2,048  cb801e49
 mg.7e       32  3395b31f
 ```
 
-### Files for Mad Alien (set 2) (`madaliena`)
+**Mad Alien (set 2) (`madaliena`)**
 
 ```text
 File      Bytes  CRC32     Zip in a split set
@@ -3923,7 +3923,7 @@ mb-.5cd   2,048  cb801e49  madalien.zip
 prom.7e      32  e622396a  madaliena.zip
 ```
 
-### Files for Mad Alien (set 2, alt gfx) (`madalienb`)
+**Mad Alien (set 2, alt gfx) (`madalienb`)**
 
 ```text
 File                Bytes  CRC32     Zip in a split set
@@ -3948,7 +3948,7 @@ mb-.5cd             2,048  cb801e49  madalien.zip
 prom.7e                32  e622396a  madalienb.zip
 ```
 
-### Notes
+**Notes**
 
 - Mad Alien (set 2, alt gfx): marked in MAME as a bad dump: `mc-1.3k`.
 
@@ -3956,9 +3956,9 @@ prom.7e                32  e622396a  madalienb.zip
 
 ## Mahjong Block Jongbou 1 and 2
 
-Core: [Jongbou](Jongbou)
+[Page of this core](Jongbou)
 
-### Files for Mahjong Block Jongbou (Japan) (`jongbou`)
+**Mahjong Block Jongbou (Japan) (`jongbou`)**
 
 ```text
 File     Bytes  CRC32
@@ -3976,7 +3976,7 @@ l.l10      256  51676dac
 p3.i15   8,192  8c09cd2a
 ```
 
-### Files for Mahjong Block Jongbou 2 (Japan) (`jongbou2`)
+**Mahjong Block Jongbou 2 (Japan) (`jongbou2`)**
 
 ```text
 File                    Bytes  CRC32
@@ -3994,7 +3994,7 @@ j.b24.16j.27c512       65,536  7dad0bda
 j.b3.16i.2764           8,192  d13a1c02
 ```
 
-### Notes
+**Notes**
 
 - Mahjong Block Jongbou (Japan); Mahjong Block Jongbou 2 (Japan): never dumped: `alpha.mcu`.
 
@@ -4002,9 +4002,9 @@ j.b3.16i.2764           8,192  d13a1c02
 
 ## Mahjong Satsujin Jiken / Telephone Mahjong
 
-Core: [MahjongSatsujinJiken](MahjongSatsujinJiken)
+[Page of this core](MahjongSatsujinJiken)
 
-### Files for Mahjong Satsujin Jiken (Japan 881017) (`msjiken`)
+**Mahjong Satsujin Jiken (Japan 881017) (`msjiken`)**
 
 ```text
 File           Bytes  CRC32
@@ -4029,7 +4029,7 @@ msjn_09r.bin  65,536  552167d9
 msjn_09.bin   65,536  df62249e
 ```
 
-### Files for Telephone Mahjong (Japan 890111) (`telmahjn`)
+**Telephone Mahjong (Japan 890111) (`telmahjn`)**
 
 ```text
 File           Bytes  CRC32
@@ -4059,9 +4059,9 @@ telm_m1.bin  262,144  2199e3e9
 
 ## Marine Date
 
-Core: [MarineDate](MarineDate)
+[Page of this core](MarineDate)
 
-### Files for Marine Date (`marinedt`)
+**Marine Date (`marinedt`)**
 
 ```text
 File      Bytes  CRC32
@@ -4087,9 +4087,9 @@ mg17.bpr     32  13261a02
 
 ## Megadon / Eeekk! and other Epos games
 
-Core: [EposTristar](EposTristar)
+[Page of this core](EposTristar)
 
-### Files for Beastie Feastie (`beastf`)
+**Beastie Feastie (`beastf`)**
 
 ```text
 File                                       Bytes  CRC32
@@ -4100,7 +4100,7 @@ u_4__beastie__feastie__b09084.m5l2764k.u4  8,192  c8cd9640
 beastf.nv                                  4,096  98017b09
 ```
 
-### Files for Catapult (`catapult`)
+**Catapult (`catapult`)**
 
 ```text
 File                   Bytes  CRC32
@@ -4115,7 +4115,7 @@ co3223.u11             2,048  08fb8c28
 co3223.u66                32  e7de76a7
 ```
 
-### Files for Eeekk! (`eeekk`)
+**Eeekk! (`eeekk`)**
 
 ```text
 File            Bytes  CRC32
@@ -4130,7 +4130,7 @@ u11_e12063.u11  2,048  417faff0
 74s288.u66         32  f2078c38
 ```
 
-### Files for IGMO (`igmo`)
+**IGMO (`igmo`)**
 
 ```text
 File                 Bytes  CRC32
@@ -4145,7 +4145,7 @@ u11_igmo_i05134.u11  2,048  8c675837
 82s123.u66              32  1ba03ffe
 ```
 
-### Files for Megadon (`megadon`)
+**Megadon (`megadon`)**
 
 ```text
 File          Bytes  CRC32
@@ -4160,7 +4160,7 @@ File          Bytes  CRC32
 74s288.bin       32  c779ea99
 ```
 
-### Files for Revenger '84 (newer) (`revngr84`)
+**Revenger '84 (newer) (`revngr84`)**
 
 ```text
 File                                              Bytes  CRC32
@@ -4171,7 +4171,7 @@ u_4__revenger__r06254__=c=_epos_corp.m5l2764k.u4  8,192  d6e6cfa8
 revngr84.nv                                       4,096  a4417770
 ```
 
-### Files for Revenger '84 (older) (`revenger`)
+**Revenger '84 (older) (`revenger`)**
 
 ```text
 File                  Bytes  CRC32     Zip in a split set
@@ -4182,7 +4182,7 @@ r06124.u4 (bad dump)  8,192  0b81c303  revenger.zip
 revngr84.nv           4,096  a4417770  revngr84.zip
 ```
 
-### Files for Super Glob (`suprglob`)
+**Super Glob (`suprglob`)**
 
 ```text
 File        Bytes  CRC32
@@ -4197,7 +4197,7 @@ u11         2,048  d45b740d
 82s123.u66     32  f4f6ddc5
 ```
 
-### Files for The Dealer (`dealer`)
+**The Dealer (`dealer`)**
 
 ```text
 File       Bytes  CRC32
@@ -4208,7 +4208,7 @@ u4.bin     8,192  ddb903e4
 dealer.nv  4,096  a6f88459
 ```
 
-### Files for The Glob (earlier) (`theglob2`)
+**The Glob (earlier) (`theglob2`)**
 
 ```text
 File        Bytes  CRC32     Zip in a split set
@@ -4223,7 +4223,7 @@ File        Bytes  CRC32     Zip in a split set
 82s123.u66     32  f4f6ddc5  suprglob.zip
 ```
 
-### Files for The Glob (set 3) (`theglob3`)
+**The Glob (set 3) (`theglob3`)**
 
 ```text
 File          Bytes  CRC32     Zip in a split set
@@ -4238,7 +4238,7 @@ theglob3.u11  2,048  0e2e6359  theglob3.zip
 82s123.u66       32  f4f6ddc5  suprglob.zip
 ```
 
-### Files for The Glob (`theglob`)
+**The Glob (`theglob`)**
 
 ```text
 File         Bytes  CRC32     Zip in a split set
@@ -4253,7 +4253,7 @@ globu11.bin  2,048  9e05dee3  theglob.zip
 82s123.u66      32  f4f6ddc5  suprglob.zip
 ```
 
-### Notes
+**Notes**
 
 - Catapult: marked in MAME as a bad dump: `co3223.u08`.
 - Revenger '84 (newer); Revenger '84 (older): in the MAME zip but not used by the core: `dm74s288n.u60`.
@@ -4263,9 +4263,9 @@ globu11.bin  2,048  9e05dee3  theglob.zip
 
 ## Merlin's Money Maze
 
-Core: [MerlinsMoneyMaze](MerlinsMoneyMaze)
+[Page of this core](MerlinsMoneyMaze)
 
-### Files for Merlin's Money Maze (`merlinmm`)
+**Merlin's Money Maze (`merlinmm`)**
 
 ```text
 File           Bytes  CRC32
@@ -4281,11 +4281,11 @@ pingpong.11j     256  09d96b08
 
 ## Metal Freezer
 
-Core: [MetalFreezer](MetalFreezer)
+[Page of this core](MetalFreezer)
 
 **BIOS and chip files:** `t5182.zip` with `t5182.rom` (8,192 bytes, CRC `d354c8fc`)
 
-### Files for Metal Freezer (Japan) (`metlfrzr`)
+**Metal Freezer (Japan) (`metlfrzr`)**
 
 ```text
 File                        Bytes  CRC32
@@ -4303,7 +4303,7 @@ File                        Bytes  CRC32
 t5182.rom, from t5182.zip   8,192  d354c8fc
 ```
 
-### Notes
+**Notes**
 
 - Metal Freezer (Japan): in the MAME zip but not used by the core: `n8s129a.7f`, `n82s135n.9c`, `pld3.14h.bin`, `pld8.4d.bin`.
 
@@ -4311,9 +4311,9 @@ t5182.rom, from t5182.zip   8,192  d354c8fc
 
 ## Micon-Kit Part II / Space Micon Kit
 
-Core: [MiconKit](MiconKit)
+[Page of this core](MiconKit)
 
-### Files for Micon-Kit Part II (`micon2`)
+**Micon-Kit Part II (`micon2`)**
 
 ```text
 File      Bytes  CRC32
@@ -4323,7 +4323,7 @@ ufo_no_2  1,024  bf246cd7
 ufo_no_3  1,024  0e93b4f0
 ```
 
-### Files for Space Micon Kit (`smiconk`)
+**Space Micon Kit (`smiconk`)**
 
 ```text
 File  Bytes  CRC32
@@ -4338,9 +4338,9 @@ File  Bytes  CRC32
 
 ## Mighty Guy
 
-Core: [MightyGuy](MightyGuy)
+[Page of this core](MightyGuy)
 
-### Files for Mighty Guy (`mightguy`)
+**Mighty Guy (`mightguy`)**
 
 ```text
 File      Bytes  CRC32
@@ -4363,7 +4363,7 @@ clr.19d     256  19b66ac6
 2e          256  d9c45126
 ```
 
-### Notes
+**Notes**
 
 - Mighty Guy: in the MAME zip but not used by the core: `13b`.
 
@@ -4371,9 +4371,9 @@ clr.19d     256  19b66ac6
 
 ## Mini Golf
 
-Core: [MiniGolf](MiniGolf)
+[Page of this core](MiniGolf)
 
-### Files for Mini Golf (Atari, prototype) (`mgolf`)
+**Mini Golf (Atari, prototype) (`mgolf`)**
 
 ```text
 File         Bytes  CRC32
@@ -4391,7 +4391,7 @@ File         Bytes  CRC32
 33527-01.e5    256  d482bdf2
 ```
 
-### Notes
+**Notes**
 
 - Mini Golf (Atari, prototype): in the MAME zip but not used by the core: `33756-01.m7`.
 
@@ -4399,9 +4399,9 @@ File         Bytes  CRC32
 
 ## Monkey Magic
 
-Core: [MonkeyMagic](MonkeyMagic)
+[Page of this core](MonkeyMagic)
 
-### Files for Monkey Magic (`mmagic`)
+**Monkey Magic (`mmagic`)**
 
 ```text
 File     Bytes  CRC32
@@ -4420,9 +4420,9 @@ File     Bytes  CRC32
 
 ## Night Mare
 
-Core: [NightMare](NightMare)
+[Page of this core](NightMare)
 
-### Files for Night Mare (Spain) (`nightmare`)
+**Night Mare (Spain) (`nightmare`)**
 
 ```text
 File          Bytes  CRC32
@@ -4437,9 +4437,9 @@ eeprom.ic7       64  7824e1f8
 
 ## Oh! Paipee
 
-Core: [OhPaipee](OhPaipee)
+[Page of this core](OhPaipee)
 
-### Files for Oh! Paipee (Japan 890227) (`ohpaipee`)
+**Oh! Paipee (Japan 890227) (`ohpaipee`)**
 
 ```text
 File    Bytes  CRC32
@@ -4456,7 +4456,7 @@ File    Bytes  CRC32
 11.8m  65,536  d779661b
 ```
 
-### Notes
+**Notes**
 
 - Oh! Paipee (Japan 890227): in the MAME zip but not used by the core: `4i.bin`.
 
@@ -4464,11 +4464,11 @@ File    Bytes  CRC32
 
 ## Panic Road
 
-Core: [PanicRoad](PanicRoad)
+[Page of this core](PanicRoad)
 
 **BIOS and chip files:** `t5182.zip` with `t5182.rom` (8,192 bytes, CRC `d354c8fc`)
 
-### Files for Panic Road (Germany) (`panicrg`)
+**Panic Road (Germany) (`panicrg`)**
 
 ```text
 File                         Bytes  CRC32     Zip in a split set
@@ -4496,7 +4496,7 @@ d.9b                           256  f99cac4b  panicr.zip
 t5182.rom, from t5182.zip    8,192  d354c8fc  t5182.zip
 ```
 
-### Files for Panic Road (Japan) (`panicr`)
+**Panic Road (Japan) (`panicr`)**
 
 ```text
 File                         Bytes  CRC32
@@ -4528,9 +4528,9 @@ t5182.rom, from t5182.zip    8,192  d354c8fc
 
 ## Parallel Turn
 
-Core: [ParallelTurn](ParallelTurn)
+[Page of this core](ParallelTurn)
 
-### Files for Parallel Turn (`pturn`)
+**Parallel Turn (`pturn`)**
 
 ```text
 File         Bytes  CRC32
@@ -4558,9 +4558,9 @@ prom10.16d   8,192  a96e3c95
 
 ## Pinbo / Lasso
 
-Core: [Pinbo](Pinbo)
+[Page of this core](Pinbo)
 
-### Files for Lasso (`lasso`)
+**Lasso (`lasso`)**
 
 ```text
 File       Bytes  CRC32
@@ -4576,7 +4576,7 @@ wm2        8,192  9e7d0b6f
 82s123.70     32  09060f8c
 ```
 
-### Files for Pinbo (bootleg) (`pinbos`)
+**Pinbo (bootleg) (`pinbos`)**
 
 ```text
 File        Bytes  CRC32     Zip in a split set
@@ -4593,7 +4593,7 @@ green.k10     256  1bf2d335  pinbo.zip
 blue.n10      256  e41250ad  pinbo.zip
 ```
 
-### Files for Pinbo (set 1) (`pinbo`)
+**Pinbo (set 1) (`pinbo`)**
 
 ```text
 File        Bytes  CRC32
@@ -4610,7 +4610,7 @@ green.k10     256  1bf2d335
 blue.n10      256  e41250ad
 ```
 
-### Files for Pinbo (set 2) (`pinboa`)
+**Pinbo (set 2) (`pinboa`)**
 
 ```text
 File        Bytes  CRC32     Zip in a split set
@@ -4631,9 +4631,9 @@ blue.n10      256  e41250ad  pinbo.zip
 
 ## Ping-Pong King
 
-Core: [PingPongKing](PingPongKing)
+[Page of this core](PingPongKing)
 
-### Files for Ping-Pong King (`ppking`)
+**Ping-Pong King (`ppking`)**
 
 ```text
 File       Bytes  CRC32
@@ -4657,7 +4657,7 @@ q0_9.p1    8,192  74cc94b2
 q0_10.r1   8,192  af438cc6
 ```
 
-### Notes
+**Notes**
 
 - Ping-Pong King: in the MAME zip but not used by the core: `q1`, `q2`.
 
@@ -4665,9 +4665,9 @@ q0_10.r1   8,192  af438cc6
 
 ## Popper
 
-Core: [Popper](Popper)
+[Page of this core](Popper)
 
-### Files for Popper (`popper`)
+**Popper (`popper`)**
 
 ```text
 File  Bytes  CRC32
@@ -4686,9 +4686,9 @@ p.m4     32  384de5c1
 
 ## The Predators
 
-Core: [ThePredators](ThePredators)
+[Page of this core](ThePredators)
 
-### Files for The Predators (prototype) (`predtors`)
+**The Predators (prototype) (`predtors`)**
 
 ```text
 File             Bytes  CRC32
@@ -4748,9 +4748,9 @@ condor_u5.bin      512  f8aeaa23
 
 ## Pro Baseball Skill Tryout
 
-Core: [Tryout](Tryout)
+[Page of this core](Tryout)
 
-### Files for Pro Baseball Skill Tryout (Japan) (`tryout`)
+**Pro Baseball Skill Tryout (Japan) (`tryout`)**
 
 ```text
 File         Bytes  CRC32
@@ -4775,9 +4775,9 @@ ch14.bpr        32  8ce19925
 
 ## Progressive Music Trivia / Super Trivia Master
 
-Core: [ProgressiveMusicTrivia](ProgressiveMusicTrivia)
+[Page of this core](ProgressiveMusicTrivia)
 
-### Files for Progressive Music Trivia (Question set 1) (`promutrv`)
+**Progressive Music Trivia (Question set 1) (`promutrv`)**
 
 ```text
 File           Bytes  CRC32
@@ -4798,7 +4798,7 @@ wars.lo3      32,768  c437f9a8
 soaps.hi3     32,768  9e20614d
 ```
 
-### Files for Progressive Music Trivia (Question set 2) (`promutrva`)
+**Progressive Music Trivia (Question set 2) (`promutrva`)**
 
 ```text
 File           Bytes  CRC32     Zip in a split set
@@ -4819,7 +4819,7 @@ sex.lo3       32,768  397b9c47  promutrva.zip
 enter3.hi3    32,768  a8cf603b  promutrv.zip
 ```
 
-### Files for Progressive Music Trivia (Question set 3) (`promutrvb`)
+**Progressive Music Trivia (Question set 3) (`promutrvb`)**
 
 ```text
 File              Bytes  CRC32     Zip in a split set
@@ -4840,7 +4840,7 @@ enter3.lo3.u2    32,768  a8cf603b  promutrv.zip
 geninfo.hi3.u1   32,768  2747fd74  promutrvb.zip
 ```
 
-### Files for Progressive Music Trivia (Question set 4) (`promutrvc`)
+**Progressive Music Trivia (Question set 4) (`promutrvc`)**
 
 ```text
 File              Bytes  CRC32     Zip in a split set
@@ -4861,7 +4861,7 @@ sex3.lo3.u2      32,768  1a2322be  promutrvc.zip
 geninfo.hi3.u1   32,768  2747fd74  promutrvc.zip
 ```
 
-### Files for Super Trivia Master (`strvmstr`)
+**Super Trivia Master (`strvmstr`)**
 
 ```text
 File                          Bytes  CRC32     Zip in a split set
@@ -4882,7 +4882,7 @@ entrtn.hi3                   32,768  a8cf603b  strvmstr.zip
 ic63.prm, from promutrv.zip     256  749da5a8  promutrv.zip
 ```
 
-### Notes
+**Notes**
 
 - Progressive Music Trivia (Question set 3); Progressive Music Trivia (Question set 4): in the MAME zip but not used by the core: `pal16l8a-ep-0.u10`, `pal16l8a-ep-0.u9`.
 - Super Trivia Master: marked in MAME as a bad dump: `stm64.prm`.
@@ -4892,9 +4892,9 @@ ic63.prm, from promutrv.zip     256  749da5a8  promutrv.zip
 
 ## Puzzle Star / Sexy Boom
 
-Core: [PuzzleStar](PuzzleStar)
+[Page of this core](PuzzleStar)
 
-### Files for Puzzle Star (Sang Ho Soft) (`pzlestar`)
+**Puzzle Star (Sang Ho Soft) (`pzlestar`)**
 
 ```text
 File         Bytes  CRC32
@@ -4913,7 +4913,7 @@ rom12.bin  131,072  baa82727
 rom13.bin  131,072  8b4b6a2c
 ```
 
-### Files for Sexy Boom (`sexyboom`)
+**Sexy Boom (`sexyboom`)**
 
 ```text
 File         Bytes  CRC32
@@ -4935,9 +4935,9 @@ rom12.bin  131,072  cd8b6b5d
 
 ## Quantum
 
-Core: [Quantum](Quantum)
+[Page of this core](Quantum)
 
-### Files for Quantum (prototype) (`quantump`)
+**Quantum (prototype) (`quantump`)**
 
 ```text
 File           Bytes  CRC32     Zip in a split set
@@ -4954,7 +4954,7 @@ quantump.3l    8,192  e19de844  quantump.zip
 136002-125.6h    256  5903af03  quantum.zip
 ```
 
-### Files for Quantum (rev 1) (`quantum1`)
+**Quantum (rev 1) (`quantum1`)**
 
 ```text
 File            Bytes  CRC32     Zip in a split set
@@ -4971,7 +4971,7 @@ File            Bytes  CRC32     Zip in a split set
 136002-125.6h     256  5903af03  quantum.zip
 ```
 
-### Files for Quantum (rev 2) (`quantum`)
+**Quantum (rev 2) (`quantum`)**
 
 ```text
 File            Bytes  CRC32
@@ -4988,7 +4988,7 @@ File            Bytes  CRC32
 136002-125.6h     256  5903af03
 ```
 
-### Notes
+**Notes**
 
 - Quantum (prototype); Quantum (rev 1); Quantum (rev 2): in the MAME zip but not used by the core: `cf2038n.1b`.
 
@@ -4996,9 +4996,9 @@ File            Bytes  CRC32
 
 ## Quasar
 
-Core: [Quasar](Quasar)
+[Page of this core](Quasar)
 
-### Files for Quasar (set 1) (`quasar`)
+**Quasar (set 1) (`quasar`)**
 
 ```text
 File        Bytes  CRC32
@@ -5019,7 +5019,7 @@ quasar.snd  2,048  9e489768
 12m_q.bin     512  1ab8633d
 ```
 
-### Files for Quasar (set 2) (`quasara`)
+**Quasar (set 2) (`quasara`)**
 
 ```text
 File        Bytes  CRC32     Zip in a split set
@@ -5044,9 +5044,9 @@ quasar.snd  2,048  9e489768  quasar.zip
 
 ## Quiz Punch 1 and 2
 
-Core: [QuizPunch](QuizPunch)
+[Page of this core](QuizPunch)
 
-### Files for Quiz Punch (`quizpun`)
+**Quiz Punch (`quizpun`)**
 
 ```text
 File          Bytes  CRC32
@@ -5068,7 +5068,7 @@ File          Bytes  CRC32
 02.u2        65,536  9294a19c
 ```
 
-### Files for Quiz Punch II (`quizpun2`)
+**Quiz Punch II (`quizpun2`)**
 
 ```text
 File              Bytes  CRC32
@@ -5090,7 +5090,7 @@ u1               65,536  58506040
 u2               65,536  9294a19c
 ```
 
-### Notes
+**Notes**
 
 - Quiz Punch II: marked in MAME as a bad dump: `u118`.
 
@@ -5098,9 +5098,9 @@ u2               65,536  9294a19c
 
 ## R2D Tank
 
-Core: [R2DTank](R2DTank)
+[Page of this core](R2DTank)
 
-### Files for R2D Tank (`r2dtank`)
+**R2D Tank (`r2dtank`)**
 
 ```text
 File     Bytes  CRC32
@@ -5115,9 +5115,9 @@ r2d5.7l  2,048  c49bed15
 
 ## Redline Racer
 
-Core: [RedlineRacer](RedlineRacer)
+[Page of this core](RedlineRacer)
 
-### Files for Redline Racer (2 players) (`redlin2p`)
+**Redline Racer (2 players) (`redlin2p`)**
 
 ```text
 File                  Bytes  CRC32
@@ -5145,7 +5145,7 @@ u28t                 65,536  7aa21b2c
 eeprom-redlin2p.bin     128  e632970c
 ```
 
-### Notes
+**Notes**
 
 - Redline Racer (2 players): never dumped: `pal16l8-2601.25t`.
 - Redline Racer (2 players): in the MAME zip but not used by the core: `pl20x10-0501.u21`.
@@ -5154,9 +5154,9 @@ eeprom-redlin2p.bin     128  e632970c
 
 ## Rock'n Tread / Rock'n 2 / 3 / 4
 
-Core: [RocknTread](RocknTread)
+[Page of this core](RocknTread)
 
-### Files for Rock'n 3 (Japan) (`rockn3`)
+**Rock'n 3 (Japan) (`rockn3`)**
 
 ```text
 File                           Bytes  CRC32
@@ -5190,7 +5190,7 @@ mr99029-20.ic21            4,194,304  9efdae1c
 mr99029-21.ic22            4,194,304  5f301b83
 ```
 
-### Files for Rock'n 4 (Japan, prototype) (`rockn4`)
+**Rock'n 4 (Japan, prototype) (`rockn4`)**
 
 ```text
 File                          Bytes  CRC32
@@ -5213,7 +5213,7 @@ sound08                   4,194,304  6e7e3f23
 sound09                   4,194,304  39fa512f
 ```
 
-### Files for Rock'n Tread (Japan) (`rockn`)
+**Rock'n Tread (Japan) (`rockn`)**
 
 ```text
 File                          Bytes  CRC32
@@ -5241,7 +5241,7 @@ sound13                   4,194,304  9ec1459b
 sound14                   4,194,304  b26f9a81
 ```
 
-### Files for Rock'n Tread (Japan, alternate) (`rockna`)
+**Rock'n Tread (Japan, alternate) (`rockna`)**
 
 ```text
 File                          Bytes  CRC32     Zip in a split set
@@ -5269,7 +5269,7 @@ sound13                   4,194,304  9ec1459b  rockn.zip
 sound14                   4,194,304  b26f9a81  rockn.zip
 ```
 
-### Files for Rock'n Tread 2 (Japan) (`rockn2`)
+**Rock'n Tread 2 (Japan) (`rockn2`)**
 
 ```text
 File                           Bytes  CRC32
@@ -5308,9 +5308,9 @@ sound21                    4,194,304  13db74bd
 
 ## Rotary Fighter / Space Stranger
 
-Core: [RotaryFighter](RotaryFighter)
+[Page of this core](RotaryFighter)
 
-### Files for Rotary Fighter (`rotaryf`)
+**Rotary Fighter (`rotaryf`)**
 
 ```text
 File       Bytes  CRC32
@@ -5322,7 +5322,7 @@ krf-5.bin  1,024  ae233f07
 krf-6.bin  1,024  e28b3713
 ```
 
-### Files for Space Stranger 2 (`sstrangr2`)
+**Space Stranger 2 (`sstrangr2`)**
 
 ```text
 File     Bytes  CRC32
@@ -5331,7 +5331,7 @@ File     Bytes  CRC32
 2708.15  1,024  c176a89d
 ```
 
-### Files for Space Stranger (`sstrangr`)
+**Space Stranger (`sstrangr`)**
 
 ```text
 File       Bytes  CRC32
@@ -5349,9 +5349,9 @@ hss-08.65  1,024  bd14d0b0
 
 ## Safari Rally
 
-Core: [SafariRally](SafariRally)
+[Page of this core](SafariRally)
 
-### Files for Safari Rally (Japan) (`safarirj`)
+**Safari Rally (Japan) (`safarirj`)**
 
 ```text
 File      Bytes  CRC32     Zip in a split set
@@ -5365,7 +5365,7 @@ rl-08.43  1,024  d6a50aac  safarirj.zip
 rl-07.40  1,024  ba525203  safarir.zip
 ```
 
-### Files for Safari Rally (World) (`safarir`)
+**Safari Rally (World) (`safarir`)**
 
 ```text
 File      Bytes  CRC32
@@ -5383,9 +5383,9 @@ rl-07.40  1,024  ba525203
 
 ## Sky Fox / Exerizer
 
-Core: [SkyFox](SkyFox)
+[Page of this core](SkyFox)
 
-### Files for Exerizer (Japan) (`exerizer`)
+**Exerizer (Japan) (`exerizer`)**
 
 ```text
 File     Bytes  CRC32     Zip in a split set
@@ -5404,7 +5404,7 @@ g.1b       256  fb73d434  skyfox.zip
 b.1d       256  60d2ab41  skyfox.zip
 ```
 
-### Files for Exerizer (bootleg) (`exerizerb`)
+**Exerizer (bootleg) (`exerizerb`)**
 
 ```text
 File           Bytes  CRC32     Zip in a split set
@@ -5423,7 +5423,7 @@ sfoxgprm.bin     256  fb73d434  skyfox.zip
 sfoxbprm.bin     256  60d2ab41  skyfox.zip
 ```
 
-### Files for Sky Fox (`skyfox`)
+**Sky Fox (`skyfox`)**
 
 ```text
 File           Bytes  CRC32
@@ -5446,9 +5446,9 @@ sfoxbprm.bin     256  60d2ab41
 
 ## Space Bugger
 
-Core: [SpaceBugger](SpaceBugger)
+[Page of this core](SpaceBugger)
 
-### Files for Space Bugger (set 2) (`sbuggera`)
+**Space Bugger (set 2) (`sbuggera`)**
 
 ```text
 File                    Bytes  CRC32     Zip in a split set
@@ -5462,7 +5462,7 @@ bug_d10.u32 (bad dump)  2,048  c807742f  sbuggera.zip
 spbugger.gfx            4,096  d3f345b5  sbugger.zip
 ```
 
-### Notes
+**Notes**
 
 - Space Bugger (set 2): marked in MAME as a bad dump: `bug_d10.u32`.
 
@@ -5470,9 +5470,9 @@ spbugger.gfx            4,096  d3f345b5  sbugger.zip
 
 ## Space Force / Meteoroids
 
-Core: [SpaceForce](SpaceForce)
+[Page of this core](SpaceForce)
 
-### Files for Meteoroids (`meteor`)
+**Meteoroids (`meteor`)**
 
 ```text
 File  Bytes  CRC32
@@ -5492,7 +5492,7 @@ bm1v  2,048  cc97c890
 bm2v  2,048  2858cf5c
 ```
 
-### Files for Meteors (`meteors`)
+**Meteors (`meteors`)**
 
 ```text
 File         Bytes  CRC32     Zip in a split set
@@ -5512,7 +5512,7 @@ bm1h1_2.6nm  2,048  f9501c8e  meteors.zip
 bm2h1_2.7nm  2,048  2858cf5c  meteors.zip
 ```
 
-### Files for Space Force (set 2) (`spcforc2`)
+**Space Force (set 2) (`spcforc2`)**
 
 ```text
 File         Bytes  CRC32     Zip in a split set
@@ -5532,7 +5532,7 @@ bm1v2.6m     2,048  130869ce  spcforce.zip
 bm2v1.7m     2,048  472f0a9b  spcforce.zip
 ```
 
-### Files for Space Force (set 1) (`spcforce`)
+**Space Force (set 1) (`spcforce`)**
 
 ```text
 File      Bytes  CRC32
@@ -5556,9 +5556,9 @@ bm2v1.7m  2,048  472f0a9b
 
 ## Space Guerrilla
 
-Core: [SpaceGuerrilla](SpaceGuerrilla)
+[Page of this core](SpaceGuerrilla)
 
-### Files for Space Guerrilla (`spaceg`)
+**Space Guerrilla (`spaceg`)**
 
 ```text
 File       Bytes  CRC32
@@ -5582,9 +5582,9 @@ File       Bytes  CRC32
 
 ## Special Forces 1 and 2
 
-Core: [SpecialForces](SpecialForces)
+[Page of this core](SpecialForces)
 
-### Files for Special Forces - Kung Fu Commando (`spclforc`)
+**Special Forces - Kung Fu Commando (`spclforc`)**
 
 ```text
 File        Bytes  CRC32
@@ -5600,7 +5600,7 @@ File        Bytes  CRC32
 82s126.2n     256  9735998d
 ```
 
-### Files for Special Forces II (`spcfrcii`)
+**Special Forces II (`spcfrcii`)**
 
 ```text
 File       Bytes  CRC32
@@ -5616,7 +5616,7 @@ spfc2.2f     256  1026d438
 spfc2.2n     256  9735998d
 ```
 
-### Notes
+**Notes**
 
 - Special Forces - Kung Fu Commando; Special Forces II: never dumped: `pls153h.bin`.
 - Special Forces - Kung Fu Commando; Special Forces II: in the MAME zip but not used by the core: `82s147.prm`.
@@ -5625,9 +5625,9 @@ spfc2.2n     256  9735998d
 
 ## Strike Bowling
 
-Core: [StrikeBowling](StrikeBowling)
+[Page of this core](StrikeBowling)
 
-### Files for Strike Bowling (`sbowling`)
+**Strike Bowling (`sbowling`)**
 
 ```text
 File      Bytes  CRC32
@@ -5646,9 +5646,9 @@ kb09.6m   1,024  e29191a6
 
 ## Stunt Air
 
-Core: [StuntAir](StuntAir)
+[Page of this core](StuntAir)
 
-### Files for Stunt Air (`stuntair`)
+**Stunt Air (`stuntair`)**
 
 ```text
 File           Bytes  CRC32
@@ -5672,9 +5672,9 @@ dm74s288n.7a      32  5779e751
 
 ## Super Free Kick
 
-Core: [SuperFreeKick](SuperFreeKick)
+[Page of this core](SuperFreeKick)
 
-### Files for Hec's Spinkick (`spinkick`)
+**Hec's Spinkick (`spinkick`)**
 
 ```text
 File          Bytes  CRC32     Zip in a split set
@@ -5687,7 +5687,7 @@ spinkick.r7  32,768  8cd94c63  sfkick.zip
 spinkick.r1  32,768  2f5e3b7a  sfkick.zip
 ```
 
-### Files for Super Free Kick (set 2) (`sfkicka`)
+**Super Free Kick (set 2) (`sfkicka`)**
 
 ```text
 File       Bytes  CRC32     Zip in a split set
@@ -5700,7 +5700,7 @@ c151.bin  32,768  8cd94c63  sfkick.zip
 c130.bin  32,768  2f5e3b7a  sfkick.zip
 ```
 
-### Files for Super Free Kick (set 1) (`sfkick`)
+**Super Free Kick (set 1) (`sfkick`)**
 
 ```text
 File         Bytes  CRC32
@@ -5717,9 +5717,9 @@ sfkick1.c5  32,768  2f5e3b7a
 
 ## Super Paint 'N Puzzle
 
-Core: [SuperPaintNPuzzle](SuperPaintNPuzzle)
+[Page of this core](SuperPaintNPuzzle)
 
-### Files for Paint 'N Puzzle Super (`pntnpuzls`)
+**Paint 'N Puzzle Super (`pntnpuzls`)**
 
 ```text
 File                     Bytes  CRC32
@@ -5733,9 +5733,9 @@ pnp_1.1d_font_odd.u5   262,144  6c0aa161
 
 ## Super Pinball Action
 
-Core: [SuperPinballAction](SuperPinballAction)
+[Page of this core](SuperPinballAction)
 
-### Files for Super Pinball Action (Japan) (`spbactnj`)
+**Super Pinball Action (Japan) (`spbactnj`)**
 
 ```text
 File       Bytes  CRC32     Zip in a split set
@@ -5751,7 +5751,7 @@ b-u110   262,144  862ebacd  spbactn.zip
 b-u111   262,144  1cc1379a  spbactn.zip
 ```
 
-### Files for Super Pinball Action (US) (`spbactn`)
+**Super Pinball Action (US) (`spbactn`)**
 
 ```text
 File        Bytes  CRC32
@@ -5771,9 +5771,9 @@ b-u111    262,144  1cc1379a
 
 ## Super Rider
 
-Core: [SuperRider](SuperRider)
+[Page of this core](SuperRider)
 
-### Files for Super Rider (`suprridr`)
+**Super Rider (`suprridr`)**
 
 ```text
 File    Bytes  CRC32
@@ -5805,9 +5805,9 @@ clr.8a     32  917eabcd
 
 ## Super Speed Race
 
-Core: [SuperSpeedRace](SuperSpeedRace)
+[Page of this core](SuperSpeedRace)
 
-### Files for Super Speed Race (`sspeedr`)
+**Super Speed Race (`sspeedr`)**
 
 ```text
 File         Bytes  CRC32
@@ -5822,9 +5822,9 @@ ssrm762c.l3  2,048  ebaad3ee
 
 ## Super Tank
 
-Core: [SuperTank](SuperTank)
+[Page of this core](SuperTank)
 
-### Files for Super Tank (`supertnk`)
+**Super Tank (`supertnk`)**
 
 ```text
 File          Bytes  CRC32
@@ -5836,7 +5836,7 @@ supertnk.9d   4,096  a34a494a
 supertnk.clr     32  9ae1faee
 ```
 
-### Notes
+**Notes**
 
 - Super Tank: in the MAME zip but not used by the core: `supertnk.s`, `supertnk.t`.
 
@@ -5844,9 +5844,9 @@ supertnk.clr     32  9ae1faee
 
 ## Super Wing
 
-Core: [SuperWing](SuperWing)
+[Page of this core](SuperWing)
 
-### Files for Super Wing (`superwng`)
+**Super Wing (`superwng`)**
 
 ```text
 File              Bytes  CRC32
@@ -5859,7 +5859,7 @@ File              Bytes  CRC32
 7.8p             16,384  b472603c
 ```
 
-### Notes
+**Notes**
 
 - Super Wing: never dumped: `bprom.bin`.
 - Super Wing: marked in MAME as a bad dump: `6.8s`.
@@ -5870,9 +5870,9 @@ File              Bytes  CRC32
 
 ## Swinging Singles
 
-Core: [SwingingSingles](SwingingSingles)
+[Page of this core](SwingingSingles)
 
-### Files for Swinging Singles (US) (`ssingles`)
+**Swinging Singles (US) (`ssingles`)**
 
 ```text
 File     Bytes  CRC32
@@ -5894,9 +5894,9 @@ File     Bytes  CRC32
 
 ## Tank Busters
 
-Core: [TankBusters](TankBusters)
+[Page of this core](TankBusters)
 
-### Files for Tank Busters (`tankbust`)
+**Tank Busters (`tankbust`)**
 
 ```text
 File          Bytes  CRC32
@@ -5924,9 +5924,9 @@ tb-prom.4k8      32  624f40d2
 
 ## Taxi Driver
 
-Core: [TaxiDriver](TaxiDriver)
+[Page of this core](TaxiDriver)
 
-### Files for Taxi Driver (`taxidriv`)
+**Taxi Driver (`taxidriv`)**
 
 ```text
 File           Bytes  CRC32
@@ -5952,9 +5952,9 @@ tbp18s030.ic2     32  c366a9c5
 
 ## Ten Spot
 
-Core: [TenSpot](TenSpot)
+[Page of this core](TenSpot)
 
-### Files for Ten Spot (`tenspot`)
+**Ten Spot (`tenspot`)**
 
 ```text
 File        Bytes  CRC32
@@ -6031,9 +6031,9 @@ u1.u1         256  f18006f7
 
 ## Time Attacker
 
-Core: [TimeAttacker](TimeAttacker)
+[Page of this core](TimeAttacker)
 
-### Files for Time Attacker (`tattack`)
+**Time Attacker (`tattack`)**
 
 ```text
 File    Bytes  CRC32
@@ -6041,7 +6041,7 @@ rom.9a  4,096  47120994
 rom.6c  4,096  88ce45cf
 ```
 
-### Notes
+**Notes**
 
 - Time Attacker: never dumped: `7910cq`.
 
@@ -6049,9 +6049,9 @@ rom.6c  4,096  88ce45cf
 
 ## Time Limit / Progress
 
-Core: [TimeLimit](TimeLimit)
+[Page of this core](TimeLimit)
 
-### Files for Progress (`progress`)
+**Progress (`progress`)**
 
 ```text
 File      Bytes  CRC32
@@ -6072,7 +6072,7 @@ pg3.bin   8,192  2b21c2fb
 57.bin       32  18455a79
 ```
 
-### Files for Time Limit (`timelimt`)
+**Time Limit (`timelimt`)**
 
 ```text
 File    Bytes  CRC32
@@ -6098,9 +6098,9 @@ clr.57     32  3a9f5394
 
 ## Tournament Arkanoid
 
-Core: [TournamentArkanoid](TournamentArkanoid)
+[Page of this core](TournamentArkanoid)
 
-### Files for Tournament Arkanoid (US, older) (`arkatour`)
+**Tournament Arkanoid (US, older) (`arkatour`)**
 
 ```text
 File           Bytes  CRC32
@@ -6119,9 +6119,9 @@ a75-35.ic22      512  38acfd3b
 
 ## Tri-Sports
 
-Core: [TriSports](TriSports)
+[Page of this core](TriSports)
 
-### Files for Tri-Sports (`trisport`)
+**Tri-Sports (`trisport`)**
 
 ```text
 File                      Bytes  CRC32
@@ -6140,7 +6140,7 @@ tri_sports_h18_la2.h18  131,072  f7637a18
 tri_sports_h14_la2.h14  131,072  403f9401
 ```
 
-### Notes
+**Notes**
 
 - Tri-Sports: never dumped: `pal16l8.d6`, `pal16l8.f8`, `pal16r4.e10`, `pal16r4a.c11`, `pal16r6a.e11`, `pal20l8.d4`, `pal20l8.g5`, `pal20x10.e9`, `pal20x10.f7`, `pls153a.e19`.
 - Tri-Sports: in the MAME zip but not used by the core: `pls153a.f14`, `pls153a.f15`.
@@ -6149,9 +6149,9 @@ tri_sports_h14_la2.h14  131,072  403f9401
 
 ## Trivia ? Whiz
 
-Core: [TriviaWhiz](TriviaWhiz)
+[Page of this core](TriviaWhiz)
 
-### Files for Trivia ? Whiz (6221-02, Vertical) (`trvwzv`)
+**Trivia ? Whiz (6221-02, Vertical) (`trvwzv`)**
 
 ```text
 File            Bytes  CRC32
@@ -6170,7 +6170,7 @@ spo-001_02     32,768  148b63ee
 spo-001_03     32,768  a6af8e41
 ```
 
-### Files for Trivia ? Whiz Edition 2 (6221-05, Original rev Sex trivia ROMs) (`trvwz2a`)
+**Trivia ? Whiz Edition 2 (6221-05, Original rev Sex trivia ROMs) (`trvwz2a`)**
 
 ```text
 File               Bytes  CRC32     Zip in a split set
@@ -6192,7 +6192,7 @@ sex-101.01        32,768  069b59a3  trvwz2a.zip
 sex-101.02        32,768  938d319f  trvwz2a.zip
 ```
 
-### Files for Trivia ? Whiz Edition 2 (6221-05, Rev A question ROMs) (`trvwz2`)
+**Trivia ? Whiz Edition 2 (6221-05, Rev A question ROMs) (`trvwz2`)**
 
 ```text
 File               Bytes  CRC32
@@ -6214,7 +6214,7 @@ sex-101.01a       32,768  301d65c2
 sex-101.02a       32,768  2596091b
 ```
 
-### Files for Trivia ? Whiz Edition 3 (6221-04, U5-0E, vertical) (`trvwz3v`)
+**Trivia ? Whiz Edition 3 (6221-04, U5-0E, vertical) (`trvwz3v`)**
 
 ```text
 File               Bytes  CRC32     Zip in a split set
@@ -6236,7 +6236,7 @@ sex-002_01        32,768  15d16703  trvwz3v.zip
 sex-002_02        32,768  647f3394  trvwz3v.zip
 ```
 
-### Notes
+**Notes**
 
 - Trivia ? Whiz (6221-02, Vertical): in the MAME zip but not used by the core: `sc-001`.
 - Trivia ? Whiz Edition 2 (6221-05, Original rev Sex trivia ROMs); Trivia ? Whiz Edition 2 (6221-05, Rev A question ROMs); Trivia ? Whiz Edition 3 (6221-04, U5-0E, vertical): in the MAME zip but not used by the core: `sc-002`.
@@ -6245,9 +6245,9 @@ sex-002_02        32,768  647f3394  trvwz3v.zip
 
 ## Tunnel Hunt
 
-Core: [TunnelHunt](TunnelHunt)
+[Page of this core](TunnelHunt)
 
-### Files for Tunnel Hunt (Centuri) (`tunhuntc`)
+**Tunnel Hunt (Centuri) (`tunhuntc`)**
 
 ```text
 File     Bytes  CRC32     Zip in a split set
@@ -6266,7 +6266,7 @@ File     Bytes  CRC32     Zip in a split set
 018.h9   1,024  6547c208  tunhunt.zip
 ```
 
-### Files for Tunnel Hunt (`tunhunt`)
+**Tunnel Hunt (`tunhunt`)**
 
 ```text
 File        Bytes  CRC32
@@ -6289,9 +6289,9 @@ File        Bytes  CRC32
 
 ## Up Your Alley / Alley Master
 
-Core: [UpYourAlley](UpYourAlley)
+[Page of this core](UpYourAlley)
 
-### Files for Alley Master (`alleymas`)
+**Alley Master (`alleymas`)**
 
 ```text
 File                  Bytes  CRC32     Zip in a split set
@@ -6319,7 +6319,7 @@ File                  Bytes  CRC32     Zip in a split set
 eeprom-alleymas.bin     128  8c622ba1  upyoural.zip
 ```
 
-### Files for Up Your Alley (`upyoural`)
+**Up Your Alley (`upyoural`)**
 
 ```text
 File                            Bytes  CRC32
@@ -6349,7 +6349,7 @@ File                            Bytes  CRC32
 eeprom-upyoural.bin               128  8c622ba1
 ```
 
-### Notes
+**Notes**
 
 - Up Your Alley: 506 bytes come from the game file itself, not from a zip (first contents of the battery memory).
 
@@ -6357,9 +6357,9 @@ eeprom-upyoural.bin               128  8c622ba1
 
 ## Vampire
 
-Core: [Vampire](Vampire)
+[Page of this core](Vampire)
 
-### Files for Vampire (prototype?) (`vampire`)
+**Vampire (prototype?) (`vampire`)**
 
 ```text
 File         Bytes  CRC32
@@ -6378,9 +6378,9 @@ tb24s10.16b    256  aa6b627b
 
 ## Vega
 
-Core: [Vega](Vega)
+[Page of this core](Vega)
 
-### Files for Vega (`vega`)
+**Vega (`vega`)**
 
 ```text
 File        Bytes  CRC32
@@ -6406,9 +6406,9 @@ rom1.bin    2,048  a0c0e0af
 
 ## Video Pinball / Solar War
 
-Core: [VideoPinball](VideoPinball)
+[Page of this core](VideoPinball)
 
-### Files for Solar War (`solarwar`)
+**Solar War (`solarwar`)**
 
 ```text
 File         Bytes  CRC32
@@ -6433,7 +6433,7 @@ File         Bytes  CRC32
 34257-01.m1     32  50245866
 ```
 
-### Files for Video Pinball (4 ROMs version) (`videopina`)
+**Video Pinball (4 ROMs version) (`videopina`)**
 
 ```text
 File          Bytes  CRC32     Zip in a split set
@@ -6446,7 +6446,7 @@ File          Bytes  CRC32     Zip in a split set
 34257-01.m1      32  50245866  videopin.zip
 ```
 
-### Files for Video Pinball (16 PROMs version) (`videopin`)
+**Video Pinball (16 PROMs version) (`videopin`)**
 
 ```text
 File         Bytes  CRC32
@@ -6471,7 +6471,7 @@ File         Bytes  CRC32
 34257-01.m1     32  50245866
 ```
 
-### Notes
+**Notes**
 
 - Solar War; Video Pinball (4 ROMs version); Video Pinball (16 PROMs version): in the MAME zip but not used by the core: `9402-01.h4`.
 
@@ -6479,9 +6479,9 @@ File         Bytes  CRC32
 
 ## Vs. Hot Smash
 
-Core: [HotSmash](HotSmash)
+[Page of this core](HotSmash)
 
-### Files for Vs. Hot Smash (`hotsmash`)
+**Vs. Hot Smash (`hotsmash`)**
 
 ```text
 File         Bytes  CRC32
@@ -6497,9 +6497,9 @@ b18-03.1t   16,384  1c82717d
 
 ## Warp & Warp / Gee Bee / Bomb Bee / Cutie Q
 
-Core: [WarpWarp](WarpWarp)
+[Page of this core](WarpWarp)
 
-### Files for Bomb Bee (`bombbee`)
+**Bomb Bee (`bombbee`)**
 
 ```text
 File       Bytes  CRC32
@@ -6508,7 +6508,7 @@ tmm333.1k  4,096  81f805b3
 tmm334.4c  2,048  5f37d569
 ```
 
-### Files for Cutie Q (`cutieq`)
+**Cutie Q (`cutieq`)**
 
 ```text
 File       Bytes  CRC32
@@ -6516,7 +6516,7 @@ cutieq.1k  8,192  6486cdca
 cutieq.4c  2,048  0e1618c9
 ```
 
-### Files for Gee Bee (Europe) (`geebeeb`)
+**Gee Bee (Europe) (`geebeeb`)**
 
 ```text
 File       Bytes  CRC32     Zip in a split set
@@ -6527,7 +6527,7 @@ File       Bytes  CRC32     Zip in a split set
 geebee.3a  1,024  f257b21b  geebee.zip
 ```
 
-### Files for Gee Bee (Japan) (`geebee`)
+**Gee Bee (Japan) (`geebee`)**
 
 ```text
 File       Bytes  CRC32
@@ -6535,7 +6535,7 @@ geebee.1k  4,096  8a5577e0
 geebee.3a  1,024  f257b21b
 ```
 
-### Files for Gee Bee (UK) (`geebeea`)
+**Gee Bee (UK) (`geebeea`)**
 
 ```text
 File   Bytes  CRC32
@@ -6546,7 +6546,7 @@ File   Bytes  CRC32
 a_136  1,024  bd01437d
 ```
 
-### Files for Gee Bee (US) (`geebeeg`)
+**Gee Bee (US) (`geebeeg`)**
 
 ```text
 File        Bytes  CRC32     Zip in a split set
@@ -6554,7 +6554,7 @@ geebee.1k   4,096  8a5577e0  geebee.zip
 geebeeg.3a  1,024  a45932ba  geebeeg.zip
 ```
 
-### Files for Kaitei Takara Sagashi (Namco license) (`kaitein`)
+**Kaitei Takara Sagashi (Namco license) (`kaitein`)**
 
 ```text
 File         Bytes  CRC32
@@ -6563,7 +6563,7 @@ kaitein.p2   2,048  aa9b5763
 kaitein.chr  2,048  3125af4d
 ```
 
-### Files for Kaitei Takara Sagashi (`kaitei`)
+**Kaitei Takara Sagashi (`kaitei`)**
 
 ```text
 File          Bytes  CRC32
@@ -6576,7 +6576,7 @@ kaitei_5.bin  1,024  60fdb795
 kaitei_6.bin  1,024  21399ace
 ```
 
-### Files for Navarone (`navarone`)
+**Navarone (`navarone`)**
 
 ```text
 File          Bytes  CRC32
@@ -6585,7 +6585,7 @@ navarone.p2   2,048  b1c86fe3
 navarone.chr  2,048  b26c6170
 ```
 
-### Files for SOS (`sos`)
+**SOS (`sos`)**
 
 ```text
 File     Bytes  CRC32
@@ -6594,7 +6594,7 @@ sos.p2   2,048  58e9c480
 sos.chr  2,048  66f983e4
 ```
 
-### Files for Warp & Warp (`warpwarp`)
+**Warp & Warp (`warpwarp`)**
 
 ```text
 File          Bytes  CRC32
@@ -6604,7 +6604,7 @@ ww1_prg3.s4   4,096  bdd1dec5
 ww1_chg1.s12  2,048  380994c8
 ```
 
-### Files for Warp Warp (Rock-Ola set 1) (`warpwarpr`)
+**Warp Warp (Rock-Ola set 1) (`warpwarpr`)**
 
 ```text
 File        Bytes  CRC32
@@ -6615,7 +6615,7 @@ g-09613.1t  2,048  60a67e76
 g-9611.4c   2,048  00e6a326
 ```
 
-### Files for Warp Warp (Rock-Ola set 2) (`warpwarpr2`)
+**Warp Warp (Rock-Ola set 2) (`warpwarpr2`)**
 
 ```text
 File        Bytes  CRC32
@@ -6630,9 +6630,9 @@ g-9611.4c   2,048  00e6a326
 
 ## Wiping / Rug Rats / Fire Battle
 
-Core: [Wiping](Wiping)
+[Page of this core](Wiping)
 
-### Files for Alone Shettle Crew (`shettle`)
+**Alone Shettle Crew (`shettle`)**
 
 ```text
 File        Bytes  CRC32
@@ -6650,7 +6650,7 @@ prom-2.bin    256  bd2c080b
 prom-3.bin    256  4017a2a6
 ```
 
-### Files for Fire Battle (`firebatl`)
+**Fire Battle (`firebatl`)**
 
 ```text
 File       Bytes  CRC32
@@ -6682,7 +6682,7 @@ prom3.j4     256  bd2c080b
 prom2.k2     256  4017a2a6
 ```
 
-### Files for Rug Rats (`rugrats`)
+**Rug Rats (`rugrats`)**
 
 ```text
 File       Bytes  CRC32     Zip in a split set
@@ -6701,7 +6701,7 @@ e8.8e        256  bd2c080b  wiping.zip
 e9.9e        256  4017a2a6  wiping.zip
 ```
 
-### Files for Wiping (`wiping`)
+**Wiping (`wiping`)**
 
 ```text
 File         Bytes  CRC32
@@ -6720,7 +6720,7 @@ wip-e8.bin     256  bd2c080b
 wip-e9.bin     256  4017a2a6
 ```
 
-### Notes
+**Notes**
 
 - Alone Shettle Crew: in the MAME zip but not used by the core: `prom-7.7b`, `prom-1.bin`.
 - Fire Battle: in the MAME zip but not used by the core: `prom1.n2`.
