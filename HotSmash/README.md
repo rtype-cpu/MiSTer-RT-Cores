@@ -4,7 +4,7 @@ Kaneko / Taito, 1987. An arcade core for MiSTer FPGA.
 
 A ball and bat duel against the machine or a second player.
 
-<img src="screenshot.png" alt="Vs. Hot Smash" width="336">
+<img src="screenshot.png" alt="Vs. Hot Smash" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

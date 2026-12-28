@@ -4,7 +4,7 @@ Nintendo, 1978. An arcade core for MiSTer FPGA.
 
 Nintendo's ball and paddle game of 1978.
 
-<img src="screenshot.png" alt="Block Fever" width="336">
+<img src="screenshot.png" alt="Block Fever" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

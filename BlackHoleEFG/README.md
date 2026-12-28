@@ -4,7 +4,7 @@ EFG Sanremo, 1981. An arcade core for MiSTer FPGA.
 
 A ladder game from Italy in the style of Space Panic: dig holes, let the monsters fall in and fill the holes again. It is not the other Black Hole, which runs on Galaxian boards.
 
-<img src="screenshot.png" alt="Black Hole (EFG Sanremo)" width="336">
+<img src="screenshot.png" alt="Black Hole (EFG Sanremo)" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

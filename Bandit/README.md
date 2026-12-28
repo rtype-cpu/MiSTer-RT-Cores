@@ -4,7 +4,7 @@ Data East USA, 1989. An arcade core for MiSTer FPGA.
 
 An armed car race seen from above. A Data East USA prototype that was never sold.
 
-<img src="screenshot.png" alt="Bandit" width="336">
+<img src="screenshot.png" alt="Bandit" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

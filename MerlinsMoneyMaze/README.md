@@ -4,7 +4,7 @@ Zilec-Zenitone, 1986. An arcade core for MiSTer FPGA.
 
 A British payout game: find the way through the maze before the computer does.
 
-<img src="screenshot.png" alt="Merlin's Money Maze" width="336">
+<img src="screenshot.png" alt="Merlin's Money Maze" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

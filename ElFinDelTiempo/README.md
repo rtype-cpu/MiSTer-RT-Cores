@@ -4,7 +4,7 @@ Niemer, 1981. An arcade core for MiSTer FPGA.
 
 A shooter from Spain.
 
-<img src="screenshot.png" alt="El Fin Del Tiempo" width="336">
+<img src="screenshot.png" alt="El Fin Del Tiempo" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

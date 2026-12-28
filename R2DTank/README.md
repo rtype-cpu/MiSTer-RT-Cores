@@ -4,7 +4,7 @@ Sigma Enterprises, 1980. An arcade core for MiSTer FPGA.
 
 A tank game by Sigma, with speech and a big tank that flashes on the title.
 
-<img src="screenshot.png" alt="R2D Tank" width="336">
+<img src="screenshot.png" alt="R2D Tank" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

@@ -4,15 +4,15 @@ Kasco, 1979. An arcade core for MiSTer FPGA.
 
 Three invaders games by Kasco and Yachiyo on two related boards.
 
-<img src="screenshot.png" alt="Rotary Fighter / Space Stranger" width="336">
+<img src="screenshot.png" alt="Rotary Fighter / Space Stranger" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="Rotary Fighter / Space Stranger" width="336">
+<img src="screenshot_2.png" alt="Rotary Fighter / Space Stranger" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_3.png" alt="Rotary Fighter / Space Stranger" width="336">
+<img src="screenshot_3.png" alt="Rotary Fighter / Space Stranger" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

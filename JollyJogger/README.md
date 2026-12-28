@@ -4,11 +4,11 @@ Taito Corporation, 1982. An arcade core for MiSTer FPGA.
 
 Fence in the pastures while the wolves chase you, and catch spiders as a frog.
 
-<img src="screenshot.png" alt="Jolly Jogger / Frog & Spiders" width="336">
+<img src="screenshot.png" alt="Jolly Jogger / Frog & Spiders" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="Jolly Jogger / Frog & Spiders" width="336">
+<img src="screenshot_2.png" alt="Jolly Jogger / Frog & Spiders" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

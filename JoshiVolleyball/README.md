@@ -4,7 +4,7 @@ Allumer / Taito, 1983. An arcade core for MiSTer FPGA.
 
 Women's volleyball against the computer or a second player in turn. MAME lists this game as not working.
 
-<img src="screenshot.png" alt="Joshi Volleyball" width="336">
+<img src="screenshot.png" alt="Joshi Volleyball" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

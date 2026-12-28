@@ -4,7 +4,7 @@ Jaleco, 1984. An arcade core for MiSTer FPGA.
 
 Move the sights with the stick and sink the fleet before it reaches you. This is Jaleco's D-Day, not the Olympia / Centuri game of the same name.
 
-<img src="screenshot.png" alt="D-Day (Jaleco)" width="336">
+<img src="screenshot.png" alt="D-Day (Jaleco)" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

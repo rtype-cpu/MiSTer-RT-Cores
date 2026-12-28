@@ -4,7 +4,7 @@ Hi-Soft / Nasco, 1989. An arcade core for MiSTer FPGA.
 
 A Japanese adventure of 1989 and the unreleased shooter Android on the same board. An SDRAM module is needed.
 
-<img src="screenshot.png" alt="Himeshikibu / Android" width="336">
+<img src="screenshot.png" alt="Himeshikibu / Android" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

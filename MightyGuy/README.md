@@ -4,7 +4,7 @@ Nichibutsu, 1986. An arcade core for MiSTer FPGA.
 
 A run and gun game by Nichibutsu.
 
-<img src="screenshot.png" alt="Mighty Guy" width="336">
+<img src="screenshot.png" alt="Mighty Guy" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

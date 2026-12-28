@@ -4,15 +4,15 @@ Taito, 1981. An arcade core for MiSTer FPGA.
 
 Taito's race of 1981 from above, through rain, fog, dark tunnels, towns and over bridges, with a wheel, a pedal and a gear lever.
 
-<img src="screenshot.png" alt="Grand Champion" width="336">
+<img src="screenshot.png" alt="Grand Champion" width="336" height="448">
 
 A MiSTer screenshot, taken during play with an earlier build.
 
-<img src="screenshot_2.png" alt="Grand Champion" width="336">
+<img src="screenshot_2.png" alt="Grand Champion" width="336" height="448">
 
 Drawn by the core in simulation.
 
-<img src="screenshot_3.png" alt="Grand Champion" width="336">
+<img src="screenshot_3.png" alt="Grand Champion" width="336" height="448">
 
 Drawn by the core in simulation.
 

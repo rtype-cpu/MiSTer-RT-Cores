@@ -4,7 +4,7 @@ Nichibutsu, 1982. An arcade core for MiSTer FPGA.
 
 Clean the house with a vacuum cleaner before the bugs undo it. Two more games run on the boards that followed.
 
-<img src="screenshot.png" alt="Wiping / Rug Rats / Fire Battle" width="336">
+<img src="screenshot.png" alt="Wiping / Rug Rats / Fire Battle" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

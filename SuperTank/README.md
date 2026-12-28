@@ -4,7 +4,7 @@ Video Games GmbH, 1981. An arcade core for MiSTer FPGA.
 
 A tank maze game by the makers of Looping.
 
-<img src="screenshot.png" alt="Super Tank" width="336">
+<img src="screenshot.png" alt="Super Tank" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

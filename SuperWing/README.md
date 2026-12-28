@@ -4,7 +4,7 @@ Wing, 1985. An arcade core for MiSTer FPGA.
 
 A video pinball by Wing. MAME lists this game as not working.
 
-<img src="screenshot.png" alt="Super Wing" width="336">
+<img src="screenshot.png" alt="Super Wing" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

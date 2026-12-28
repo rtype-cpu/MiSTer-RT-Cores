@@ -4,7 +4,7 @@ Forbes?, 1980. An arcade core for MiSTer FPGA.
 
 A small bar-top machine in the style of Space Invaders, in black and white behind coloured foil. MAME lists this game as not working.
 
-<img src="screenshot.png" alt="Alien Invaders" width="336">
+<img src="screenshot.png" alt="Alien Invaders" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

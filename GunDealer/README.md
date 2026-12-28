@@ -4,7 +4,7 @@ Dooyong, 1990. An arcade core for MiSTer FPGA.
 
 A card game crossed with Columns: build poker hands from falling cards.
 
-<img src="screenshot.png" alt="Gun Dealer" width="336">
+<img src="screenshot.png" alt="Gun Dealer" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

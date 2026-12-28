@@ -4,7 +4,7 @@ Jaleco, 1984. An arcade core for MiSTer FPGA.
 
 A skiing game: race down the slope, jump, and stay clear of trees and other skiers.
 
-<img src="screenshot.png" alt="Parallel Turn" width="336">
+<img src="screenshot.png" alt="Parallel Turn" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

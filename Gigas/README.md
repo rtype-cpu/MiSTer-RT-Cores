@@ -4,7 +4,7 @@ Sega, 1986. An arcade core for MiSTer FPGA.
 
 Nihon System's board of 1986 and 1987 with its bat and ball games: Gigas, Gigas Mark II, Free Kick, Omega, Counter Run and Perfect Billiard.
 
-<img src="screenshot.png" alt="Gigas / Free Kick / Omega" width="336">
+<img src="screenshot.png" alt="Gigas / Free Kick / Omega" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

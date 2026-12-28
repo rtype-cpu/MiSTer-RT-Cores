@@ -4,7 +4,7 @@ Seta Kikaku / Sega (Esco Trading Co license), 1983. An arcade core for MiSTer FP
 
 A Japanese card game for one or two players. The text is Japanese.
 
-<img src="screenshot.png" alt="Dai-Fugo" width="336">
+<img src="screenshot.png" alt="Dai-Fugo" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

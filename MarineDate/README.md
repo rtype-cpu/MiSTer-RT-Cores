@@ -4,7 +4,7 @@ Taito, 1981. An arcade core for MiSTer FPGA.
 
 An octopus looks for its partner through a sea maze. Built for a trackball.
 
-<img src="screenshot.png" alt="Marine Date" width="336">
+<img src="screenshot.png" alt="Marine Date" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

@@ -4,11 +4,11 @@ SNK, 1983. An arcade core for MiSTer FPGA.
 
 Drive with the stick and grab food along the road with the car's long arm.
 
-<img src="screenshot.png" alt="Joyful Road / Munch Mobile" width="336">
+<img src="screenshot.png" alt="Joyful Road / Munch Mobile" width="336" height="448">
 
 Munch Mobile. A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="Joyful Road / Munch Mobile" width="336">
+<img src="screenshot_2.png" alt="Joyful Road / Munch Mobile" width="336" height="448">
 
 Joyful Road. A MiSTer screenshot, taken during the demo.
 

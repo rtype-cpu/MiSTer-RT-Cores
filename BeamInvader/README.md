@@ -4,11 +4,11 @@ Teknon Kogyo, 1979. An arcade core for MiSTer FPGA.
 
 Two related boards of 1979 and 1980: the invaders game Beam Invader with its versions, and the maze game Dora-chan.
 
-<img src="screenshot.png" alt="Beam Invader / Dora-chan" width="336">
+<img src="screenshot.png" alt="Beam Invader / Dora-chan" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="Beam Invader / Dora-chan" width="336">
+<img src="screenshot_2.png" alt="Beam Invader / Dora-chan" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

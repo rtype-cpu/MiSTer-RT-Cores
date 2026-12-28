@@ -4,7 +4,7 @@ SNK, 1979. An arcade core for MiSTer FPGA.
 
 Drive through the safari park, eat the dots and avoid the animals.
 
-<img src="screenshot.png" alt="Safari Rally" width="336">
+<img src="screenshot.png" alt="Safari Rally" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

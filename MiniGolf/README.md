@@ -4,7 +4,7 @@ Atari, 1978. An arcade core for MiSTer FPGA.
 
 Atari's miniature golf, a prototype of 1978. MAME runs it at under half speed and without sound.
 
-<img src="screenshot.png" alt="Mini Golf" width="336">
+<img src="screenshot.png" alt="Mini Golf" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

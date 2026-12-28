@@ -4,7 +4,7 @@ Success, 1991. An arcade core for MiSTer FPGA.
 
 A two-player action game by Success and Seibu Kaihatsu. An SDRAM module is needed.
 
-<img src="screenshot.png" alt="Fail Gate" width="336">
+<img src="screenshot.png" alt="Fail Gate" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

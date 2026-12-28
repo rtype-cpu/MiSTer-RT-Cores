@@ -4,7 +4,7 @@ Zaccaria / Zelco, 1980. An arcade core for MiSTer FPGA.
 
 A space game in several phases by Zaccaria, on the board that followed Galaxia.
 
-<img src="screenshot.png" alt="Quasar" width="336">
+<img src="screenshot.png" alt="Quasar" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

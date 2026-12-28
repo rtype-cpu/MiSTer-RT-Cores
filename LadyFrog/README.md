@@ -4,11 +4,11 @@ Mondial Games, 1990. An arcade core for MiSTer FPGA.
 
 Two maze games about uncovering pictures, on a board made from Taito parts. The game is for adults only. An SDRAM module is needed.
 
-<img src="screenshot.png" alt="Lady Frog / Touche Me" width="336">
+<img src="screenshot.png" alt="Lady Frog / Touche Me" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="Lady Frog / Touche Me" width="336">
+<img src="screenshot_2.png" alt="Lady Frog / Touche Me" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

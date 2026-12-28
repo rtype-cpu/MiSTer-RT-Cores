@@ -4,7 +4,7 @@ Seibu Kaihatsu, 1989. An arcade core for MiSTer FPGA.
 
 A maze action game by Seibu Kaihatsu, the makers of Raiden: freeze the robots before they get you.
 
-<img src="screenshot.png" alt="Metal Freezer" width="336">
+<img src="screenshot.png" alt="Metal Freezer" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

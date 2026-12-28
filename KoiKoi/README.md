@@ -4,7 +4,7 @@ Chubukiko / Best Data System, 1982. An arcade core for MiSTer FPGA.
 
 Hanafuda, the Japanese flower card game, on two versions of a board from 1982. Koi Koi is played for credits, Part 2 against the computer or a second player. The text is Japanese.
 
-<img src="screenshot.png" alt="Koi Koi / Koi Koi Part 2" width="336">
+<img src="screenshot.png" alt="Koi Koi / Koi Koi Part 2" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

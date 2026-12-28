@@ -4,7 +4,7 @@ Namco, 1978 to 1981. An arcade core for MiSTer FPGA.
 
 Namco's first arcade boards: the ball games Gee Bee, Bomb Bee and Cutie Q, the shooters SOS and Navarone, Kaitei Takara Sagashi, and the maze shooter Warp & Warp.
 
-<img src="screenshot.png" alt="Warp & Warp / Gee Bee / Bomb Bee / Cutie Q" width="336">
+<img src="screenshot.png" alt="Warp & Warp / Gee Bee / Bomb Bee / Cutie Q" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

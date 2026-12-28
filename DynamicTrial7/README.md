@@ -4,7 +4,7 @@ Toaplan, 1993. An arcade core for MiSTer FPGA.
 
 Toaplan's armed racing game with two screens, a prototype. MAME marks it as not working properly. An SDRAM module is needed.
 
-<img src="screenshot.png" alt="Dynamic Trial 7" width="336">
+<img src="screenshot.png" alt="Dynamic Trial 7" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

@@ -4,7 +4,7 @@ Tehkan / Valadon Automation, 1985. An arcade core for MiSTer FPGA.
 
 A tank game by Tehkan with a big scrolling map and a turret that turns on its own button.
 
-<img src="screenshot.png" alt="Tank Busters" width="336">
+<img src="screenshot.png" alt="Tank Busters" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

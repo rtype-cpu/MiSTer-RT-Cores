@@ -4,11 +4,11 @@ Jaleco, 1984. An arcade core for MiSTer FPGA.
 
 Jaleco's video pinball with a circus on the table, and SNK's western game Lasso on a board of the same family.
 
-<img src="screenshot.png" alt="Pinbo / Lasso" width="336">
+<img src="screenshot.png" alt="Pinbo / Lasso" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="Pinbo / Lasso" width="336">
+<img src="screenshot_2.png" alt="Pinbo / Lasso" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

@@ -4,7 +4,7 @@ Shonan, 1983. An arcade core for MiSTer FPGA.
 
 A ball and bat game against the clock.
 
-<img src="screenshot.png" alt="Time Attacker" width="336">
+<img src="screenshot.png" alt="Time Attacker" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

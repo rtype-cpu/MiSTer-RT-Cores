@@ -4,7 +4,7 @@ Sanritsu, 1983. An arcade core for MiSTer FPGA.
 
 Mahjong for four, one or two of them players. The text is Japanese.
 
-<img src="screenshot.png" alt="4nin-uchi Mahjong Jantotsu" width="336">
+<img src="screenshot.png" alt="4nin-uchi Mahjong Jantotsu" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

@@ -4,7 +4,7 @@ Atari, 1979. An arcade core for MiSTer FPGA.
 
 Atari's pinball table on a screen. The walls and bumpers were printed on a panel in the cabinet, so the core can draw an outline of them.
 
-<img src="screenshot.png" alt="Video Pinball / Solar War" width="336">
+<img src="screenshot.png" alt="Video Pinball / Solar War" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

@@ -4,7 +4,7 @@ Olympia, 1980. An arcade core for MiSTer FPGA.
 
 Data East's first arcade board, with Astro Fighter and its many versions. Each wave has other enemies, and the last boss refuels you.
 
-<img src="screenshot.png" alt="Astro Fighter" width="336">
+<img src="screenshot.png" alt="Astro Fighter" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

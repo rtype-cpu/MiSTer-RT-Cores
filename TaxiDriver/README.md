@@ -4,7 +4,7 @@ Graphic Techno, 1984. An arcade core for MiSTer FPGA.
 
 Pick up passengers and take them through a city full of traffic.
 
-<img src="screenshot.png" alt="Taxi Driver" width="336">
+<img src="screenshot.png" alt="Taxi Driver" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

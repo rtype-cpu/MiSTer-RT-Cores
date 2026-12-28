@@ -4,7 +4,7 @@ E.F.O., 1982. An arcade core for MiSTer FPGA.
 
 A Spanish maze game: help Chuby through the maze and past the insects, with ink as the weapon.
 
-<img src="screenshot.png" alt="Night Mare" width="336">
+<img src="screenshot.png" alt="Night Mare" width="336" height="448">
 
 A maze during play, with the colours of the original board. The picture was drawn by the core in simulation.
 

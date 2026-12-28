@@ -4,11 +4,11 @@ SNK, 1987. An arcade core for MiSTer FPGA.
 
 Break blocks to collect mahjong tiles, then win the hand. The game is for adults only. The switch Show Girls turns the pictures off in the first game, and the game files start with it off.
 
-<img src="screenshot.png" alt="Mahjong Block Jongbou 1 and 2" width="336">
+<img src="screenshot.png" alt="Mahjong Block Jongbou 1 and 2" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="Mahjong Block Jongbou 1 and 2" width="336">
+<img src="screenshot_2.png" alt="Mahjong Block Jongbou 1 and 2" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

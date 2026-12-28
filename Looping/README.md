@@ -4,7 +4,7 @@ Video Games GmbH / Venture Line, 1982. An arcade core for MiSTer FPGA.
 
 Fly a plane that can loop, and shoot your way through. Sky Bumper runs on the same board.
 
-<img src="screenshot.png" alt="Looping / Sky Bumper" width="336">
+<img src="screenshot.png" alt="Looping / Sky Bumper" width="336" height="448">
 
 Looping. A MiSTer screenshot, taken during play.
 

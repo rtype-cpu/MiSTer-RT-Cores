@@ -4,7 +4,7 @@ Taito America (Romstar license), 1987. An arcade core for MiSTer FPGA.
 
 Taito's bat and ball game in its tournament version.
 
-<img src="screenshot.png" alt="Tournament Arkanoid" width="336">
+<img src="screenshot.png" alt="Tournament Arkanoid" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

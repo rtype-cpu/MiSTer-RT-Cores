@@ -4,7 +4,7 @@ Taito, 1982. An arcade core for MiSTer FPGA.
 
 Taito's bowling game with a trackball: aim, then roll the ball up the lane.
 
-<img src="screenshot.png" alt="Strike Bowling" width="336">
+<img src="screenshot.png" alt="Strike Bowling" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

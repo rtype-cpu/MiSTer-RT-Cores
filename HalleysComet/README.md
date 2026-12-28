@@ -4,7 +4,7 @@ Taito America (Coin-It license), 1986. An arcade core for MiSTer FPGA.
 
 Taito's shooter of 1986 about the comet that came that year.
 
-<img src="screenshot.png" alt="Halley's Comet" width="336">
+<img src="screenshot.png" alt="Halley's Comet" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

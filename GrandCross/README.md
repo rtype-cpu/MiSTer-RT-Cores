@@ -4,7 +4,7 @@ Excellent System, 1994. An arcade core for MiSTer FPGA.
 
 Two video pinball games on one board. An SDRAM module of any size is needed.
 
-<img src="screenshot.png" alt="Grand Cross" width="336">
+<img src="screenshot.png" alt="Grand Cross" width="336" height="448">
 
 Grand Cross. A MiSTer screenshot, taken during play.
 

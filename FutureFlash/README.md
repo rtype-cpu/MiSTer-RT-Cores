@@ -4,7 +4,7 @@ Hoei, 1980. An arcade core for MiSTer FPGA.
 
 Hoei's space shooter with a trackball: fly freely over a planet and shoot the enemies that come down. Laser Base is the version licensed to Amstar.
 
-<img src="screenshot.png" alt="Future Flash / Laser Base" width="336">
+<img src="screenshot.png" alt="Future Flash / Laser Base" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

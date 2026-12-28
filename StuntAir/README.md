@@ -4,7 +4,7 @@ Nuova Videotron, 1983. An arcade core for MiSTer FPGA.
 
 A flying game from Italy with a fast and a slow shot.
 
-<img src="screenshot.png" alt="Stunt Air" width="336">
+<img src="screenshot.png" alt="Stunt Air" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

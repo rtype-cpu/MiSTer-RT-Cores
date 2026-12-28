@@ -4,11 +4,11 @@ Epos Corporation (Photar Industries license), 1982. An arcade core for MiSTer FP
 
 Epos' Tristar boards of 1982 to 1984 with Megadon, Eeekk!, The Glob, Revenger '84, IGMO and others.
 
-<img src="screenshot.png" alt="Megadon / Eeekk! and other Epos games" width="336">
+<img src="screenshot.png" alt="Megadon / Eeekk! and other Epos games" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="Megadon / Eeekk! and other Epos games" width="336">
+<img src="screenshot_2.png" alt="Megadon / Eeekk! and other Epos games" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

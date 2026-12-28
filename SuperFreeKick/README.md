@@ -4,7 +4,7 @@ Haesung / HJ Corp, 1988. An arcade core for MiSTer FPGA.
 
 A football game played like Breakout with a dial, on a board close to an MSX2 computer.
 
-<img src="screenshot.png" alt="Super Free Kick" width="336">
+<img src="screenshot.png" alt="Super Free Kick" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

@@ -4,7 +4,7 @@ Sang Ho Soft, 1991. An arcade core for MiSTer FPGA.
 
 Two puzzle games from Korea on a board close to an MSX computer. The game is for adults only.
 
-<img src="screenshot.png" alt="Puzzle Star / Sexy Boom" width="336">
+<img src="screenshot.png" alt="Puzzle Star / Sexy Boom" width="336" height="448">
 
 Drawn by the core in simulation.
 

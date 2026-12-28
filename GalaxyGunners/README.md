@@ -4,7 +4,7 @@ Electronic Devices Italy, 1990. An arcade core for MiSTer FPGA.
 
 A shooter from Italy for one or two players at the same time. An SDRAM module is needed.
 
-<img src="screenshot.png" alt="Galaxy Gunners" width="336">
+<img src="screenshot.png" alt="Galaxy Gunners" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

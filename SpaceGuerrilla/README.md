@@ -4,7 +4,7 @@ Omori Electric Co., Ltd., 1979. An arcade core for MiSTer FPGA.
 
 Omori's space shooter with scenery and colours, rare for 1979.
 
-<img src="screenshot.png" alt="Space Guerrilla" width="336">
+<img src="screenshot.png" alt="Space Guerrilla" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

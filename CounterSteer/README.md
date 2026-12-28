@@ -4,7 +4,7 @@ Data East Corporation, 1985. An arcade core for MiSTer FPGA.
 
 A motorbike race on a road that turns and grows with the ride. MAME lists this game as not working.
 
-<img src="screenshot.png" alt="Counter Steer" width="336">
+<img src="screenshot.png" alt="Counter Steer" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

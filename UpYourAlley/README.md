@@ -4,11 +4,11 @@ Cinematronics, 1987. An arcade core for MiSTer FPGA.
 
 Two bowling games by Cinematronics with a big player and an analog stick. An SDRAM module is needed.
 
-<img src="screenshot.png" alt="Up Your Alley / Alley Master" width="336">
+<img src="screenshot.png" alt="Up Your Alley / Alley Master" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="Up Your Alley / Alley Master" width="336">
+<img src="screenshot_2.png" alt="Up Your Alley / Alley Master" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

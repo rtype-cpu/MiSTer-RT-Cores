@@ -4,7 +4,7 @@ Ryoto Electric Co., 1980. An arcade core for MiSTer FPGA.
 
 An invaders game on a MOS 6560, the picture chip that later went into the VIC-20.
 
-<img src="screenshot.png" alt="Attack UFO" width="336">
+<img src="screenshot.png" alt="Attack UFO" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

@@ -4,7 +4,7 @@ Sanritsu, 1981. An arcade core for MiSTer FPGA.
 
 Two-player mahjong with a speaking machine. MAME lists it as not working and has other colours. The text is Japanese.
 
-<img src="screenshot.png" alt="Futari Mahjong Ron II" width="336">
+<img src="screenshot.png" alt="Futari Mahjong Ron II" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

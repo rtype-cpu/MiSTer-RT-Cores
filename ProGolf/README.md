@@ -4,7 +4,7 @@ Data East Corporation, 1981. An arcade core for MiSTer FPGA.
 
 Data East's golf game of 1981, seen from above. This is the version on a board of its own, not the cassette game Tournament Pro Golf, which has its own core.
 
-<img src="screenshot.png" alt="18 Holes Pro Golf" width="336">
+<img src="screenshot.png" alt="18 Holes Pro Golf" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

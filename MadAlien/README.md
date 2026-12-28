@@ -4,7 +4,7 @@ Data East, 1980. An arcade core for MiSTer FPGA.
 
 Drive through a city and shoot the aliens. The core is written from the schematics in the operator's manual.
 
-<img src="screenshot.png" alt="Mad Alien" width="336">
+<img src="screenshot.png" alt="Mad Alien" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

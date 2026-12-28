@@ -4,7 +4,7 @@ Omori Electric, 1983. An arcade core for MiSTer FPGA.
 
 Hop over coloured cubes and kick the enemies off, by the makers of Car Jamboree.
 
-<img src="screenshot.png" alt="Popper" width="336">
+<img src="screenshot.png" alt="Popper" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

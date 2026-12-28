@@ -4,7 +4,7 @@ Woodplace, 1987. An arcade core for MiSTer FPGA.
 
 Drop depth charges on submarines before their torpedoes reach your ship. An SDRAM module is needed.
 
-<img src="screenshot.png" alt="The Deep / Run Deep" width="336">
+<img src="screenshot.png" alt="The Deep / Run Deep" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

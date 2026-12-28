@@ -4,7 +4,7 @@ RB Bologna, 1981. An arcade core for MiSTer FPGA.
 
 A racing game from Bologna that ran on two processors and kept its score on lamps above the monitor.
 
-<img src="screenshot.png" alt="Imola Grand Prix" width="336">
+<img src="screenshot.png" alt="Imola Grand Prix" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

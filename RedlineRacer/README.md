@@ -4,7 +4,7 @@ Cinematronics (Tradewest license), 1987. An arcade core for MiSTer FPGA.
 
 Cinematronics' racing game seen from above, for one or two players side by side. An SDRAM module is needed.
 
-<img src="screenshot.png" alt="Redline Racer" width="336">
+<img src="screenshot.png" alt="Redline Racer" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

@@ -4,7 +4,7 @@ Meadows Games, 1978. An arcade core for MiSTer FPGA.
 
 Bowling in perspective, on a Meadows Games board of 1978. MAME lists this game as not working.
 
-<img src="screenshot.png" alt="3-D Bowling" width="336">
+<img src="screenshot.png" alt="3-D Bowling" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

@@ -4,13 +4,13 @@ EFO SA / Cedar, 1987. An arcade core for MiSTer FPGA.
 
 Two shooters from Spain that the board loads from a floppy disk. An SDRAM module of 32 MB or more is needed.
 
-<img src="screenshot.png" alt="A Day In Space / War Mission" width="336">
+<img src="screenshot.png" alt="A Day In Space / War Mission" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="A Day In Space / War Mission" width="336">
+<img src="screenshot_2.png" alt="A Day In Space / War Mission" width="336" height="448">
 
-War Mission, drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

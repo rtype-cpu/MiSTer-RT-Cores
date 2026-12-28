@@ -4,11 +4,11 @@ Venture Line, 1980. An arcade core for MiSTer FPGA.
 
 Venture Line's space games of 1980 and 1981, among them two with asteroids.
 
-<img src="screenshot.png" alt="Space Force / Meteoroids" width="336">
+<img src="screenshot.png" alt="Space Force / Meteoroids" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="Space Force / Meteoroids" width="336">
+<img src="screenshot_2.png" alt="Space Force / Meteoroids" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

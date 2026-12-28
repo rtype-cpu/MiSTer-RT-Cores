@@ -4,11 +4,11 @@ SNK, 1978. An arcade core for MiSTer FPGA.
 
 Two of SNK's first arcade games: break the bricks with ball and paddle. Part II adds moving obstacles, Space Micon Kit a second row of bricks.
 
-<img src="screenshot.png" alt="Micon-Kit Part II / Space Micon Kit" width="336">
+<img src="screenshot.png" alt="Micon-Kit Part II / Space Micon Kit" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="Micon-Kit Part II / Space Micon Kit" width="336">
+<img src="screenshot_2.png" alt="Micon-Kit Part II / Space Micon Kit" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

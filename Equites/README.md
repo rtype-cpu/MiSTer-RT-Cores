@@ -4,11 +4,11 @@ Alpha Denshi, 1984. An arcade core for MiSTer FPGA.
 
 Alpha Denshi's 68000 board of 1984 and 1985, with Equites and three other games.
 
-<img src="screenshot.png" alt="Equites" width="336">
+<img src="screenshot.png" alt="Equites" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="Equites" width="336">
+<img src="screenshot_2.png" alt="Equites" width="336" height="448">
 
 Bull Fighter, a MiSTer screenshot taken during play.
 

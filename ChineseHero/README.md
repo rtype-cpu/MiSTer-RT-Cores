@@ -4,11 +4,11 @@ Taiyo System, 1984. An arcade core for MiSTer FPGA.
 
 A fighting game from the makers of Shanghai Kid, and a ski race on a smaller version of its board.
 
-<img src="screenshot.png" alt="Chinese Hero / Dynamic Ski" width="336">
+<img src="screenshot.png" alt="Chinese Hero / Dynamic Ski" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="Chinese Hero / Dynamic Ski" width="336">
+<img src="screenshot_2.png" alt="Chinese Hero / Dynamic Ski" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

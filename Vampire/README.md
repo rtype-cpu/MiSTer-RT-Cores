@@ -4,7 +4,7 @@ Entertainment Enterprises, Ltd., 1983. An arcade core for MiSTer FPGA.
 
 Hunt people in a town as a vampire and hide from them. Perhaps a prototype.
 
-<img src="screenshot.png" alt="Vampire" width="336">
+<img src="screenshot.png" alt="Vampire" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

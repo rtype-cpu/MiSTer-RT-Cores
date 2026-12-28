@@ -4,7 +4,7 @@ Taito America Corporation, 1985. An arcade core for MiSTer FPGA.
 
 Table tennis on the board of Taito's Gladiator.
 
-<img src="screenshot.png" alt="Ping-Pong King" width="336">
+<img src="screenshot.png" alt="Ping-Pong King" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

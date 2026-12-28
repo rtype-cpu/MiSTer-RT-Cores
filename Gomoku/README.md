@@ -4,7 +4,7 @@ Nichibutsu, 1981. An arcade core for MiSTer FPGA.
 
 Five in a row against the machine or a second player. The text is Japanese.
 
-<img src="screenshot.png" alt="Gomoku Narabe Renju" width="336">
+<img src="screenshot.png" alt="Gomoku Narabe Renju" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

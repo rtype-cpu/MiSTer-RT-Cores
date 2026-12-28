@@ -4,7 +4,7 @@ Konami, 1989. An arcade core for MiSTer FPGA.
 
 Konami's dive bomber game with rotating ground layers, a prototype that was never sold.
 
-<img src="screenshot.png" alt="Dive Bomber Squad" width="336">
+<img src="screenshot.png" alt="Dive Bomber Squad" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

@@ -4,7 +4,7 @@ Zaccaria / Zelco, 1979. An arcade core for MiSTer FPGA.
 
 Two space shooters by Zaccaria. This Galaxia has nothing to do with Namco's Galaxian.
 
-<img src="screenshot.png" alt="Galaxia / Astro Wars" width="336">
+<img src="screenshot.png" alt="Galaxia / Astro Wars" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

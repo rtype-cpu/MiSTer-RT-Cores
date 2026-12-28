@@ -4,7 +4,7 @@ Omori Electric Co., Ltd., 1983. An arcade core for MiSTer FPGA.
 
 Drive around an arena, push the other cars and pick up what they lose.
 
-<img src="screenshot.png" alt="Car Jamboree" width="336">
+<img src="screenshot.png" alt="Car Jamboree" width="336" height="448">
 
 A MiSTer screenshot of the demo.
 

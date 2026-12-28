@@ -4,7 +4,7 @@ General Computer Corporation (Atari license), 1982. An arcade core for MiSTer FP
 
 Atari's vector game of 1982: circle the particles with the trackball. Made by General Computer.
 
-<img src="screenshot.png" alt="Quantum" width="336">
+<img src="screenshot.png" alt="Quantum" width="336" height="448">
 
 Drawn by the core in simulation.
 

@@ -4,7 +4,7 @@ Data East Corporation, 1986. An arcade core for MiSTer FPGA.
 
 A shooter in which the ship evolves. This is the board of Data East's own game.
 
-<img src="screenshot.png" alt="Darwin 4078" width="336">
+<img src="screenshot.png" alt="Darwin 4078" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

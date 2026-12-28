@@ -4,7 +4,7 @@ Zaccaria, 1982. An arcade core for MiSTer FPGA.
 
 Zaccaria's Cat'n Mouse, a chase on a board that grew out of Laser Battle.
 
-<img src="screenshot.png" alt="Cat and Mouse" width="336">
+<img src="screenshot.png" alt="Cat and Mouse" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

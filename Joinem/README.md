@@ -4,15 +4,15 @@ Global Corporation, 1983. An arcade core for MiSTer FPGA.
 
 Four games on a board that came out of Jack the Giantkiller: two maze games, a jumping game and a quiz.
 
-<img src="screenshot.png" alt="Joinem / Uncle Poo / Super Triv / Lover Boy" width="336">
+<img src="screenshot.png" alt="Joinem / Uncle Poo / Super Triv / Lover Boy" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="Joinem / Uncle Poo / Super Triv / Lover Boy" width="336">
+<img src="screenshot_2.png" alt="Joinem / Uncle Poo / Super Triv / Lover Boy" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_3.png" alt="Joinem / Uncle Poo / Super Triv / Lover Boy" width="336">
+<img src="screenshot_3.png" alt="Joinem / Uncle Poo / Super Triv / Lover Boy" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

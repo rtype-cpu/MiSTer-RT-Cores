@@ -4,7 +4,7 @@ Taito, 1979. An arcade core for MiSTer FPGA.
 
 Taito's American football take on Breakout: knock out the rows of helmets with the ball. MAME has no sound for it, here all sounds are there.
 
-<img src="screenshot.png" alt="Field Goal" width="336">
+<img src="screenshot.png" alt="Field Goal" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

@@ -4,7 +4,7 @@ Yachiyo Denki / Entertainment Enterprises, 1983. An arcade core for MiSTer FPGA.
 
 A maze game with cartoon sex scenes. The game is for adults only. MAME lists this game as not working.
 
-<img src="screenshot.png" alt="Swinging Singles" width="336">
+<img src="screenshot.png" alt="Swinging Singles" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

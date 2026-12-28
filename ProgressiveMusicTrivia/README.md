@@ -4,7 +4,7 @@ Enerdyne Technologies Inc., 1985. An arcade core for MiSTer FPGA.
 
 Quiz games about music and other subjects for up to four players. Question sets 2 and 4 and Super Trivia Master have questions about sex and are for adults only.
 
-<img src="screenshot.png" alt="Progressive Music Trivia / Super Trivia Master" width="336">
+<img src="screenshot.png" alt="Progressive Music Trivia / Super Trivia Master" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

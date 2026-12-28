@@ -4,7 +4,7 @@ Data East Corporation, 1985. An arcade core for MiSTer FPGA.
 
 A sword fight with two sticks: one walks, the other swings the sword.
 
-<img src="screenshot.png" alt="Chanbara" width="336">
+<img src="screenshot.png" alt="Chanbara" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

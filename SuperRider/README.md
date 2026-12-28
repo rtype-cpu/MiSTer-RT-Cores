@@ -4,7 +4,7 @@ Taito (Venture Line license), 1983. An arcade core for MiSTer FPGA.
 
 Ride a motorbike along split roads and jump over what is in the way.
 
-<img src="screenshot.png" alt="Super Rider" width="336">
+<img src="screenshot.png" alt="Super Rider" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

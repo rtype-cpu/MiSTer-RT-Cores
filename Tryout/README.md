@@ -4,7 +4,7 @@ Data East Corporation, 1985. An arcade core for MiSTer FPGA.
 
 Data East's baseball test in batting, pitching and fielding.
 
-<img src="screenshot.png" alt="Pro Baseball Skill Tryout" width="336">
+<img src="screenshot.png" alt="Pro Baseball Skill Tryout" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

@@ -4,7 +4,7 @@ Seibu Kaihatsu (Taito license), 1986. An arcade core for MiSTer FPGA.
 
 A pinball game on a scrolling road, by Seibu Kaihatsu. MAME lists it as not working, because there the ball goes through walls and flippers. In this core it doesn't. An SDRAM module is needed.
 
-<img src="screenshot.png" alt="Panic Road" width="336">
+<img src="screenshot.png" alt="Panic Road" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

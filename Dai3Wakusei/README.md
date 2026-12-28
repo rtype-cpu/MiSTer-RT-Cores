@@ -4,7 +4,7 @@ Sun Electronics, 1979. An arcade core for MiSTer FPGA.
 
 Three games of 1979 by Sun Electronics, later known as Sunsoft.
 
-<img src="screenshot.png" alt="Dai 3 Wakusei / Warp-1 / Runaway" width="336">
+<img src="screenshot.png" alt="Dai 3 Wakusei / Warp-1 / Runaway" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

@@ -4,7 +4,7 @@ Senko Industries (Magic Electronics Inc. license), 1985. An arcade core for MiST
 
 Kung fu commandos on a changed Donkey Kong board.
 
-<img src="screenshot.png" alt="Special Forces 1 and 2" width="336">
+<img src="screenshot.png" alt="Special Forces 1 and 2" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
