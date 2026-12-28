@@ -111,6 +111,7 @@ The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Co
 | <a href="JollyJogger"><img src="JollyJogger/screenshot.png" alt="Jolly Jogger / Frog & Spiders" width="130"></a> | [**Jolly Jogger / Frog & Spiders**](JollyJogger) | 1982 | Taito Corporation | On a 15 kHz CRT |
 | <a href="KoiKoi"><img src="KoiKoi/screenshot.png" alt="Koi Koi / Koi Koi Part 2" width="130"></a> | [**Koi Koi / Koi Koi Part 2**](KoiKoi) | 1982 | Chubukiko / Best Data System | On a 15 kHz CRT, other versions in simulation |
 | <a href="EposTristar"><img src="EposTristar/screenshot.png" alt="Megadon / Eeekk! and other Epos games" width="130"></a> | [**Megadon / Eeekk! and other Epos games**](EposTristar) | 1982 | Epos Corporation (Photar Industries license) | On a 15 kHz CRT |
+| <a href="GrandChampion"><img src="GrandChampion/screenshot.png" alt="Grand Champion" width="130"></a> | [**Grand Champion**](GrandChampion) | 1981 | Taito | On a 15 kHz CRT |
 | <a href="MarineDate"><img src="MarineDate/screenshot.png" alt="Marine Date" width="130"></a> | [**Marine Date**](MarineDate) | 1981 | Taito | On a 15 kHz CRT |
 | <a href="TunnelHunt"><img src="TunnelHunt/screenshot.png" alt="Tunnel Hunt" width="130" height="173"></a> | [**Tunnel Hunt**](TunnelHunt) | 1981 | Atari | On a 15 kHz CRT |
 | <a href="WarpWarp"><img src="WarpWarp/screenshot.png" alt="Warp & Warp / Gee Bee / Bomb Bee / Cutie Q" width="130"></a> | [**Warp & Warp / Gee Bee / Bomb Bee / Cutie Q**](WarpWarp) | 1978 to 1981 | Namco | On a 15 kHz CRT |
