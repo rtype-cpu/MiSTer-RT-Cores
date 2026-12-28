@@ -80,6 +80,7 @@ The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Co
 | <a href="TriviaWhiz"><img src="TriviaWhiz/screenshot.png" alt="Trivia ? Whiz" width="130" height="173"></a> | [**Trivia ? Whiz**](TriviaWhiz) | 1985 | Merit | On a 15 kHz CRT, other versions in simulation |
 | <a href="ProgressiveMusicTrivia"><img src="ProgressiveMusicTrivia/screenshot.png" alt="Progressive Music Trivia / Super Trivia Master" width="130"></a> | [**Progressive Music Trivia / Super Trivia Master**](ProgressiveMusicTrivia) | 1985 | Enerdyne Technologies Inc. | On a 15 kHz CRT, other versions in simulation |
 | <a href="Equites"><img src="Equites/screenshot.png" alt="Equites" width="130"></a> | [**Equites**](Equites) | 1984 | Alpha Denshi | Equites, Bull Fighter and Gekisou on a 15 kHz CRT, other versions in simulation |
+| <a href="Pinbo"><img src="Pinbo/screenshot.png" alt="Pinbo / Lasso" width="130"></a> | [**Pinbo / Lasso**](Pinbo) | 1984 | Jaleco | On a 15 kHz CRT |
 | <a href="TaxiDriver"><img src="TaxiDriver/screenshot.png" alt="Taxi Driver" width="130"></a> | [**Taxi Driver**](TaxiDriver) | 1984 | Graphic Techno | On a 15 kHz CRT |
 | <a href="ChineseHero"><img src="ChineseHero/screenshot.png" alt="Chinese Hero / Dynamic Ski" width="130"></a> | [**Chinese Hero / Dynamic Ski**](ChineseHero) | 1984 | Taiyo System | On a 15 kHz CRT, other versions in simulation |
 | <a href="DDay"><img src="DDay/screenshot.png" alt="D-Day (Jaleco)" width="130"></a> | [**D-Day (Jaleco)**](DDay) | 1984 | Jaleco | On a 15 kHz CRT, other versions in simulation |
@@ -108,12 +109,14 @@ The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Co
 | <a href="StrikeBowling"><img src="StrikeBowling/screenshot.png" alt="Strike Bowling" width="130"></a> | [**Strike Bowling**](StrikeBowling) | 1982 | Taito | On a 15 kHz CRT |
 | <a href="NightMare"><img src="NightMare/screenshot.png" alt="Night Mare" width="130"></a> | [**Night Mare**](NightMare) | 1982 | E.F.O. | On a 15 kHz CRT, at 60 Hz |
 | <a href="JollyJogger"><img src="JollyJogger/screenshot.png" alt="Jolly Jogger / Frog & Spiders" width="130"></a> | [**Jolly Jogger / Frog & Spiders**](JollyJogger) | 1982 | Taito Corporation | On a 15 kHz CRT |
+| <a href="KoiKoi"><img src="KoiKoi/screenshot.png" alt="Koi Koi / Koi Koi Part 2" width="130"></a> | [**Koi Koi / Koi Koi Part 2**](KoiKoi) | 1982 | Chubukiko / Best Data System | On a 15 kHz CRT, other versions in simulation |
 | <a href="EposTristar"><img src="EposTristar/screenshot.png" alt="Megadon / Eeekk! and other Epos games" width="130"></a> | [**Megadon / Eeekk! and other Epos games**](EposTristar) | 1982 | Epos Corporation (Photar Industries license) | On a 15 kHz CRT |
 | <a href="MarineDate"><img src="MarineDate/screenshot.png" alt="Marine Date" width="130"></a> | [**Marine Date**](MarineDate) | 1981 | Taito | On a 15 kHz CRT |
 | <a href="TunnelHunt"><img src="TunnelHunt/screenshot.png" alt="Tunnel Hunt" width="130" height="173"></a> | [**Tunnel Hunt**](TunnelHunt) | 1981 | Atari | On a 15 kHz CRT |
 | <a href="WarpWarp"><img src="WarpWarp/screenshot.png" alt="Warp & Warp / Gee Bee / Bomb Bee / Cutie Q" width="130"></a> | [**Warp & Warp / Gee Bee / Bomb Bee / Cutie Q**](WarpWarp) | 1978 to 1981 | Namco | On a 15 kHz CRT |
 | <a href="ImolaGP"><img src="ImolaGP/screenshot.png" alt="Imola Grand Prix" width="130"></a> | [**Imola Grand Prix**](ImolaGP) | 1981 | RB Bologna | On a 15 kHz CRT |
 | <a href="SuperTank"><img src="SuperTank/screenshot.png" alt="Super Tank" width="130"></a> | [**Super Tank**](SuperTank) | 1981 | Video Games GmbH | On a 15 kHz CRT |
+| <a href="ProGolf"><img src="ProGolf/screenshot.png" alt="18 Holes Pro Golf" width="130"></a> | [**18 Holes Pro Golf**](ProGolf) | 1981 | Data East Corporation | On a 15 kHz CRT |
 | <a href="Ron2"><img src="Ron2/screenshot.png" alt="Futari Mahjong Ron II" width="130"></a> | [**Futari Mahjong Ron II**](Ron2) | 1981 | Sanritsu | On a 15 kHz CRT, other versions in simulation |
 | <a href="Gomoku"><img src="Gomoku/screenshot.png" alt="Gomoku Narabe Renju" width="130"></a> | [**Gomoku Narabe Renju**](Gomoku) | 1981 | Nichibutsu | On a 15 kHz CRT |
 | <a href="BlackHoleEFG"><img src="BlackHoleEFG/screenshot.png" alt="Black Hole (EFG Sanremo)" width="130"></a> | [**Black Hole (EFG Sanremo)**](BlackHoleEFG) | 1981 | EFG Sanremo | On a 15 kHz CRT |
@@ -131,6 +134,7 @@ The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Co
 | <a href="MonkeyMagic"><img src="MonkeyMagic/screenshot.png" alt="Monkey Magic" width="130"></a> | [**Monkey Magic**](MonkeyMagic) | 1979 | Nintendo | On a 15 kHz CRT |
 | <a href="SpaceGuerrilla"><img src="SpaceGuerrilla/screenshot.png" alt="Space Guerrilla" width="130"></a> | [**Space Guerrilla**](SpaceGuerrilla) | 1979 | Omori Electric Co., Ltd. | On a 15 kHz CRT |
 | <a href="BeamInvader"><img src="BeamInvader/screenshot.png" alt="Beam Invader / Dora-chan" width="130"></a> | [**Beam Invader / Dora-chan**](BeamInvader) | 1979 | Teknon Kogyo | On a 15 kHz CRT |
+| <a href="FieldGoal"><img src="FieldGoal/screenshot.png" alt="Field Goal" width="130"></a> | [**Field Goal**](FieldGoal) | 1979 | Taito | On a 15 kHz CRT, other versions in simulation |
 | <a href="SafariRally"><img src="SafariRally/screenshot.png" alt="Safari Rally" width="130"></a> | [**Safari Rally**](SafariRally) | 1979 | SNK | On a 15 kHz CRT, other versions in simulation |
 | <a href="FastInvaders"><img src="FastInvaders/screenshot.png" alt="Fast Invaders" width="130" height="173"></a> | [**Fast Invaders**](FastInvaders) | 1979 | Fiberglass | On a 15 kHz CRT |
 | <a href="Galaxia"><img src="Galaxia/screenshot.png" alt="Galaxia / Astro Wars" width="130"></a> | [**Galaxia / Astro Wars**](Galaxia) | 1979 | Zaccaria / Zelco | On a 15 kHz CRT, other versions in simulation |

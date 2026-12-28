@@ -1,0 +1,4 @@
+420 coin 1
+430 coin 0
+700 start1 1
+712 start1 0

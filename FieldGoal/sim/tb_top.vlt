@@ -1,0 +1,11 @@
+`verilator_config
+public_flat_rd -module "fgoal_board" -var "snd2"
+public_flat_rd -module "fgoal_board" -var "ball_y"
+public_flat_rd -module "fgoal_board" -var "pad1"
+public_flat_rd -module "fgoal_board" -var "pad2"
+public_flat_rd -module "fgoal_board" -var "paused"
+public_flat_rd -module "fgoal_board" -var "cpu_ce"
+public_flat_rd -module "fgoal_board" -var "rw"
+public_flat_rd -module "fgoal_board" -var "a"
+public_flat_rd -module "fgoal_board" -var "d"
+public_flat_rd -module "dpram" -var "mem"

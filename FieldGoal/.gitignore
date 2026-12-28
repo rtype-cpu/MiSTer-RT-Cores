@@ -1,0 +1,6 @@
+obj_*
+build_id.v
+output_files
+db
+incremental_db
+__pycache__

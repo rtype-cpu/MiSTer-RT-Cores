@@ -1,0 +1,8 @@
+200 sys 0x10
+205 sys 0x30
+320 sys 0xb0
+325 sys 0x30
+420 p1 0x01
+440 pause 1
+500 pause 0
+520 p1 0x12

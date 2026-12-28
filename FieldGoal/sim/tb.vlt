@@ -1,0 +1,22 @@
+`verilator_config
+public_flat_rd -module "cpu6800" -var "st"
+public_flat_rd -module "cpu6800" -var "pc"
+public_flat_rw -module "cpu6800" -var "intr" @(posedge clk)
+public_flat_rw -module "dpram" -var "mem" @(posedge clk)
+public_flat_rd -module "fgoal_board" -var "snd1"
+public_flat_rd -module "fgoal_board" -var "snd2"
+public_flat_rd -module "fgoal_board" -var "ball_x"
+public_flat_rd -module "fgoal_board" -var "ball_y"
+public_flat_rd -module "fgoal_board" -var "cpu_ce"
+public_flat_rd -module "fgoal_board" -var "irq"
+public_flat_rd -module "fgoal_board" -var "nmi"
+public_flat_rd -module "fgoal_board" -var "h"
+public_flat_rd -module "fgoal_board" -var "v"
+public_flat_rd -module "cpu6800" -var "addr"
+public_flat_rd -module "cpu6800" -var "vma"
+public_flat_rd -module "cpu6800" -var "rw"
+public_flat_rd -module "cpu6800" -var "dout"
+public_flat_rd -module "cpu6800" -var "sp"
+public_flat_rd -module "cpu6800" -var "i"
+public_flat_rd -module "cpu6800" -var "nmi_p"
+public_flat_rd -module "cpu6800" -var "din"

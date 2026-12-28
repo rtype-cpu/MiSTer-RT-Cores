@@ -1,0 +1,10 @@
+420 coin 1
+426 coin 0
+540 coin 1
+570 coin 0
+690 coin 1
+810 coin 0
+960 start1 1
+972 start1 0
+1500 tilt 1
+1520 tilt 0
