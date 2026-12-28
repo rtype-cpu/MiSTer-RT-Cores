@@ -1,0 +1,16 @@
+`verilator_config
+public_flat_rd -module "attackufo_board" -var "a"
+public_flat_rd -module "attackufo_board" -var "cpu_do"
+public_flat_rd -module "attackufo_board" -var "cpu_di"
+public_flat_rd -module "attackufo_board" -var "cpu_we"
+public_flat_rd -module "attackufo_board" -var "cpu_sync"
+public_flat_rd -module "attackufo_board" -var "ce_cpu"
+public_flat_rd -module "attackufo_board" -var "ce_cycle"
+public_flat_rw -module "attackufo_board" -var "sub"
+public_flat_rd -module "attackufo_board" -var "sound"
+public_flat_rw -module "vic6560" -var "h"
+public_flat_rw -module "vic6560" -var "line"
+public_flat_rd -module "vic6560" -var "r"
+public_flat_rd -module "cpu6502" -var "poll"
+public_flat_rw -module "dpram" -var "mem"
+lint_off

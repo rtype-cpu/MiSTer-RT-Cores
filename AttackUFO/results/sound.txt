@@ -1,0 +1,2 @@
+values tried 512, wrong 0; voices silent with bit 7 off 4 of 4
+noise at value fe: 31203 changes in 2000000 cycles, low 49.9 % of the time, highest output 225

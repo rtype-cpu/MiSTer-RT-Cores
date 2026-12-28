@@ -1,0 +1,14 @@
+Start of a game without playing (script sw, switches 0c), 1000 pictures:
+writes: MAME 206, board timing 178; the first 178 have the same order and values
+of these, picture number ours minus MAME: +0: 31, +11: 143, +12: 4
+MAME's timing:   steps of the program (line 208 seen) 1200; pictures from one to the next: 0:358 1:815 2:18 3:1 6:1 8:1 9+:5; work longer than 16965 and up to 17045 cycles 0, longer 26
+board's timing:  steps of the program (line 208 seen) 1200; pictures from one to the next: 0:347 1:826 2:18 3:1 6:1 8:1 9+:5; work longer than 16965 and up to 17045 cycles 0, longer 26
+
+Demo without any input, 3000 pictures:
+writes: MAME 579, board timing 579; the first 579 have the same order and values
+of these, picture number ours minus MAME: +0: 435, +1: 143, +2: 1
+
+Recorded two player game (script two), 3500 pictures:
+writes: MAME 5156, board timing 5776; the first 45 have the same order and values
+of these, picture number ours minus MAME: -1: 4, +0: 31, +16: 10
+first difference: MAME ('100d', 'fe', 917, 15641590) ours ('100d', '00', 934, 15860300)

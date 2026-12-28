@@ -1,0 +1,7 @@
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/dpram.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/cpu6502.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/vic6560.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/palette.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/attackufo_board.sv
+set_global_assignment -name SDC_FILE Arcade-AttackUFO.sdc
+set_global_assignment -name SYSTEMVERILOG_FILE Arcade-AttackUFO.sv

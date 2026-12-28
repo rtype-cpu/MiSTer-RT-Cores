@@ -1,0 +1,11 @@
+pictures 3000  seconds 49.7  cycles 50878100  timing board  flip 0  switches 0c
+hsync 15.7343 kHz  vsync 60.2845 Hz (last picture)  visible 201 x 252  border dots 18268
+writes by register: VIC 0:1 1:1 2:1 3:1 4:0 5:1 6:0 7:0 8:0 9:0 A:987 B:1188 C:1082 D:895 E:4 F:1  PIA 0:3 1:2 2:1 3:2
+writes total 4170  PIA reads total 283534
+pictures of a wrong size 0
+still pictures saved 100
+presses: 2_Players_Start:1 Coin_1:2 P1_Button_1:142 P1_Left:32 P1_Right:29 P2_Button_1:137 P2_Left:35 P2_Right:29
+port A outputs (bits 5,4): changes 1; value 0 for 11084605 cycles value 2 for 39793495 cycles
+instructions 15112226, undocumented: total 0
+colour numbers written: 0 2 3 4 5 6 7 8 11 14
+0800-0FFF: reads 0 writes 0; reads of 0400-07FF with something in bits 4-7: 7150

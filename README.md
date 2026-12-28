@@ -111,6 +111,7 @@ The builds are in [MiSTer-RT-Cores](https://github.com/rtype-cpu/MiSTer-RT-Cores
 | <a href="Quasar"><img src="Quasar/screenshot.png" alt="Quasar" width="130"></a> | [**Quasar**](Quasar) | 1980 | Zaccaria / Zelco | On a 15 kHz CRT, other versions in simulation |
 | <a href="SpaceForce"><img src="SpaceForce/screenshot.png" alt="Space Force / Meteoroids" width="130"></a> | [**Space Force / Meteoroids**](SpaceForce) | 1980 | Venture Line | On a 15 kHz CRT |
 | <a href="MadAlien"><img src="MadAlien/screenshot.png" alt="Mad Alien" width="130"></a> | [**Mad Alien**](MadAlien) | 1980 | Data East | On a 15 kHz CRT, other versions in simulation |
+| <a href="AttackUFO"><img src="AttackUFO/screenshot.png" alt="Attack UFO" width="130"></a> | [**Attack UFO**](AttackUFO) | 1980 | Ryoto Electric Co. | On a 15 kHz CRT |
 | <a href="R2DTank"><img src="R2DTank/screenshot.png" alt="R2D Tank" width="130"></a> | [**R2D Tank**](R2DTank) | 1980 | Sigma Enterprises | On a 15 kHz CRT |
 | <a href="AlienInvaders"><img src="AlienInvaders/screenshot.png" alt="Alien Invaders" width="130"></a> | [**Alien Invaders**](AlienInvaders) | 1980 | Forbes? | On a 15 kHz CRT |
 | <a href="SuperSpeedRace"><img src="SuperSpeedRace/screenshot.png" alt="Super Speed Race" width="130"></a> | [**Super Speed Race**](SuperSpeedRace) | 1979 | Midway (Taito license) | On a 15 kHz CRT |

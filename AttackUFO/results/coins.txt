@@ -1,0 +1,14 @@
+pictures 2400  seconds 40.0  cycles 40892099  timing mame  flip 0  switches 0c
+hsync 15.7343 kHz  vsync 59.9981 Hz (last picture)  visible 201 x 252  border dots 18268
+writes by register: VIC 0:1 1:1 2:1 3:1 4:0 5:1 6:0 7:0 8:0 9:0 A:217 B:221 C:218 D:217 E:2 F:1  PIA 0:3 1:2 2:1 3:2
+writes total 889  PIA reads total 586354
+compared with MAME: writes different 0, PIA reads different 0, not in MAME 0, changes of the cycle difference 0 (difference -1)
+RAM: 2399 samples, 2394 equal; 12282880 bytes, 5 different, of these 5 written by us with the same value in the cycle that starts at the sample
+pictures: 2392 compared, 1884 equal, 508 with differing cells; cells 1210352, differing 1415
+dot rows of 8 differing 6577: 6488 are in MAME's picture before or after, 89 in neither (34 cells, 0 of them without a write in that time)
+pictures of a wrong size 0
+presses: 1_Player_Start:1 Coin_1:150
+port A outputs (bits 5,4): changes 1; value 0 for 30739645 cycles value 1 for 10152454 cycles
+instructions 10903291, undocumented: total 0
+colour numbers written: 0 2 3 4 5 6 7 8 11 14
+0800-0FFF: reads 0 writes 0; reads of 0400-07FF with something in bits 4-7: 3257

@@ -1,0 +1,14 @@
+200 Coin_1 1
+206 Coin_1 0
+650 1_Player_Start 1
+770 1_Player_Start 0
+900 Coin_1 1
+906 Coin_1 0
+930 Coin_1 1
+936 Coin_1 0
+960 Coin_1 1
+966 Coin_1 0
+990 Coin_1 1
+996 Coin_1 0
+1020 Coin_1 1
+1026 Coin_1 0
