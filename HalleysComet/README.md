@@ -35,6 +35,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 ## Settings
 
+- **Flip Screen**, the board's own switch under *DIP Switches*, turns the picture by 180 degrees, for monitors mounted the other way round. Use Reset after a change.
 - **See-through Comet Wall**: On, Off (as in MAME).
 - **Colours**: Board PROM, As in MAME.
 - **Shorter Picture** (added) sends the same picture in less time per line, for tubes that hide its edges.

@@ -90,7 +90,7 @@ Framework: MiSTer-devel. The rest, with the 8080 processor (`rtl/cpu8080.sv`, wr
 
 ## Tested
 
-On a real MiSTer with a 15 kHz monitor (2026-12-28, both games, one player): the paddle can run off the screen at the right
-wall, no other fault seen. The cocktail table and two players have only run in simulation. In simulation: 49 runs of both games against MAME 0.276 (101,840 pictures: demo, one and two players,
+On a real MiSTer with a 15 kHz monitor (2026-12-28, both games, one player): no fault seen. At the right wall the paddle
+goes most of the way out of the picture, as in MAME: the shortest one needs that range to reach every ball. The cocktail table and two players have only run in simulation. In simulation: 49 runs of both games against MAME 0.276 (101,840 pictures: demo, one and two players,
 every switch, coins held 0.1, 0.5 and 2 s) with MAME's timing and inputs: every write of the program is the same, in the same order.
 Then 5 minutes of play with the core's own timing, 1000 random changes of the picture position, 100 random pauses, coins from 0.02 to 2 s.

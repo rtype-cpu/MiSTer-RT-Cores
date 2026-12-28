@@ -33,6 +33,7 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 
 ## Settings
 
+- **Screen** (Reverse), the board's own switch under *DIP Switches*, turns the picture by 180 degrees, for monitors mounted the other way round. Use Reset after a change.
 - **Shorter Picture** (added) sends the same picture in less time per line, for tubes that hide its edges.
 - **Stick Speed**: Normal, Slow, Fast, Fastest.
 - **Trackball Speed**: 1x, 1/2x, 2x, 4x.

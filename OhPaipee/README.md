@@ -30,6 +30,7 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 
 ## Settings
 
+- **Flip Screen**, the board's own switch under *DIP Switches*, turns the picture by 180 degrees, for monitors mounted the other way round. Use Reset after a change.
 - **Shorter Picture** (added) sends the same picture in less time per line, for tubes that hide its edges.
 - **Blitter Speed** (added): Normal, Fast.
 - **Service Switch**: Off, On.

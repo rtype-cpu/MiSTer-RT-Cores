@@ -32,6 +32,8 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 | Coin | Select |
 | Pause (added) | L |
 
+**Paddle:** it can go most of the way out of the picture at the right wall. MAME gives it the same range, and the shortest paddle needs it to reach every ball. Whether the knob of the original stopped earlier is not known.
+
 ## Settings
 
 - **Color Foil**: Green, None.
@@ -72,7 +74,6 @@ This core builds on the work of the MAME authors named below.
 
 ## Known issues
 
-- The paddle can run off the screen at the right wall.
 - There is no original sound, because nobody has described the sound circuit. Invented beeps can be switched on in the menu.
 - The speed of the ball depends on the moment of the second interrupt, which is a guess. The menu has other moments to try.
 - This may not be the real Block Challenger. The board was sold under that name, but the flyer shows a different game.
