@@ -6,7 +6,7 @@ Drive around an arena, push the other cars and pick up what they lose.
 
 <img src="screenshot.png" alt="Car Jamboree" width="336" height="448">
 
-A MiSTer screenshot of the demo.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

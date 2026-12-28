@@ -6,7 +6,7 @@ Two puzzle games from Korea on a board close to an MSX computer. The game is for
 
 <img src="screenshot.png" alt="Puzzle Star / Sexy Boom" width="336" height="448">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

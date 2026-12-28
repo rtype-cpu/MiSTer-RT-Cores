@@ -6,7 +6,7 @@ A Spanish maze game: help Chuby through the maze and past the insects, with ink 
 
 <img src="screenshot.png" alt="Night Mare" width="336" height="448">
 
-A maze during play, with the colours of the original board. The picture was drawn by the core in simulation.
+A MiSTer screenshot, taken during play. The colours are those of the original board.
 
 ## Versions
 
