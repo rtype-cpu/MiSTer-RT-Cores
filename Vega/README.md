@@ -72,13 +72,15 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | --- | --- | --- | --- |
 | `src/mame/olympia/vega.cpp` | board description | Tomasz Slanina | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 * Vega schematics, four sheets
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 * `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0. Changes, if any, are marked in the files.
 
 ### Licence

@@ -74,6 +74,8 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | --- | --- | --- | --- |
 | `src/mame/misc/efg8080.cpp` | board description | hap | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 * Photos of the board: the clock of the processor and the picture circuit
@@ -81,7 +83,7 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 * `rtl/cpu8080.sv`: 8080A processor, written for these cores
 
 ### Licence

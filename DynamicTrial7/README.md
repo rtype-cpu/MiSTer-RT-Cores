@@ -80,15 +80,17 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | `src/mame/toaplan/gp9001.cpp` | board description | Quench, David Haywood | BSD-3-Clause |
 | `src/devices/cpu/nec/necinstr.hxx` | processor | Bryan McPhail | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 No schematics or manual of the board are named in the core's records.
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 * `rtl/fx68k`: 68000 by Jorge Cwik, GPL-3.0
-* `rtl/jt51`: YM2151 by Jose Tejada, GPL-3.0
+* `rtl/jt51`: YM2151 by Jose Tejada, GPL-3.0. It builds on the work of Sauraen and Nuke.YKT
 
 ### Licence
 

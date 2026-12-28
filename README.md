@@ -174,4 +174,40 @@ Functions the original boards never had, such as Pause and most Flip Screen opti
 
 ## Credits and licence
 
-The cores are free software under the GNU General Public License, version 3 or later. Each folder's `README.md` names the parts written by others, with their licences, the MAME files that were used as a reference with their authors, and the schematics, manuals and data sheets.
+The cores are free software under the GNU General Public License, version 3 or later. They would not exist without the work of these people. Thank you!
+
+**The MiSTer project**
+
+* [MiSTer FPGA](https://github.com/MiSTer-devel) by Alexey Melnikov (Sorgelig) and its contributors. Its framework is in every core. The files name:
+  * Alexey Melnikov (Sorgelig): most of the framework
+  * Till Harbaum: the link to the processor side, SD card and scan doubler
+  * [TEMLIB](http://www.temlib.org): the video scaler
+  * Ludvig Strigeus: the hq2x filter
+  * Grabulosaure: video cropping and scaling
+  * Mike Simone: luma and chroma signals for composite and S-Video
+  * bellwood420: safe memory access when a core is changed
+  * Kitrinx: the link to [mt32-pi](https://github.com/dwhinham/mt32-pi)
+  * Ultra-Embedded.com: digital audio output
+
+**Processors and sound chips**
+
+* [Jose Tejada (jotego)](https://github.com/jotego): the sound chips jt12, jt49, jt51, jtopl and jt6295, and the processors jt65c02 and jt8051. His files name Sauraen, Nemesis, Alexey Khokholov (Nuke.YKT), Andete and Olivier Scherler for their research.
+* Daniel Wallner: the Z80 ([T80](https://opencores.org/projects/t80)), with later work by Mike Johnson (MikeJ, [fpgaarcade.com](http://www.fpgaarcade.com)), Sean Riddle, TobiFlex and Sorgelig
+* Daniel Wallner, Mike Johnson, Wolfgang Scherr and Morten Leikvoll: the 6502 (T65), with fixes by ehenciak, foft, ost and SzGy
+* Jorge Cwik: the 68000 ([fx68k](https://github.com/ijor/fx68k))
+* Greg Miller: the 6809 ([mc6809](https://github.com/cavnex/mc6809))
+* Arlet Ottens: the 6502 ([verilog-6502](https://github.com/Arlet/verilog-6502))
+* Arnim Laeuger: the COP420 (T400)
+* nand2mario: the 8086 and 8088 ([z8086](https://github.com/nand2mario/z8086))
+* Kevin Coleman: the TMS34010
+* Aitor Gómez García: the 80286 ([SPK286](https://github.com/spark2k06/SPK286))
+* Raki: the YM2413 ([IKAOPLL](https://github.com/ika-musume/IKAOPLL))
+
+**Research**
+
+* [The MAME team](https://github.com/mamedev/mame): MAME's source was the reference for most of these boards. Each core's page names the files that were used and their authors.
+* Matthew Westcott: volume levels of the AY-3-8910
+* [The openMSX project](https://openmsx.org): memory timing of the V9938 video chip
+* Everyone who scanned and shared the schematics, manuals and data sheets named on the pages
+
+Each core's page says which of these parts it uses. The full licence texts are in [LICENCES.md](LICENCES.md). Is a name missing or wrong? Please [open an issue](https://github.com/rtype-cpu/MiSTer-RT-Cores/issues).

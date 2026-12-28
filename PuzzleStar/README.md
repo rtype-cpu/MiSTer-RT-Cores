@@ -69,15 +69,18 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | --- | --- | --- | --- |
 | `src/mame/msx/sangho.cpp` | board description | David Haywood, Tomasz Slanina, Mariusz Wojcieszek | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 * V9958 and YM2413 chip manuals
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
-* `rtl/T80`: Z80 by Daniel Wallner and others, BSD style licence in the files
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
+* `rtl/T80`: Z80 by Daniel Wallner, with later work by MikeJ (Mike Johnson), Sean Riddle, TobiFlex and Sorgelig, BSD style licence in the files
 * `rtl/opll`: IKAOPLL, a YM2413 by Raki, BSD licence
+* `rtl/vdp_slots.sv`: memory timing of the video chip as measured by the [openMSX](https://openmsx.org) project
 
 ### Licence
 

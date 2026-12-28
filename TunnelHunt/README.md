@@ -59,13 +59,15 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | --- | --- | --- | --- |
 | `src/mame/atari/tunhunt.cpp` | board description | Phil Stroffolino | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 * Tunnel Hunt service manual, Centuri: schematics, sheets 1 to 8
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 
 ### Licence
 

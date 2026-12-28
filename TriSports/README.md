@@ -62,6 +62,8 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | `src/mame/bally/mcr68.cpp` | board description | Aaron Giles, Bryan McPhail | BSD-3-Clause |
 | `src/devices/sound/hc55516.cpp` | sound | Aaron Giles, Jonathan Gevaryahu | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 * Schematics of the same board type (Pigskin 621AD)
@@ -69,9 +71,9 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 * `rtl/fx68k`: 68000 by Jorge Cwik, GPL-3.0
-* `rtl/jt51`: YM2151 by Jose Tejada, GPL-3.0
+* `rtl/jt51`: YM2151 by Jose Tejada, GPL-3.0. It builds on the work of Sauraen and Nuke.YKT
 * `rtl/mc6809is.v`: 6809 by Greg Miller, BSD licence, see [mc6809_LICENSE.md](rtl/mc6809_LICENSE.md)
 
 ### Licence

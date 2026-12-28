@@ -57,13 +57,15 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | `src/mame/dataeast/madalien.cpp`, `madalien_v.cpp` | CPU board, layout of the pictures | Norbert Kehrer | GPL-2.0-or-later |
 | `src/mame/dataeast/madalien_a.cpp` | sound circuit, for comparison | Derrick Renaud | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 * [Mad Alien operator's manual](https://archive.org/details/ArcadeGameManualMadalien), Data East: schematics of the motherboard, DSP-1, ROM I/O, back controller and sound board. The CPU board's schematic isn't in it.
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 * 6502 by Arlet Ottens
 * `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0, with a volume table added: volume levels from Matthew Westcott's public domain measurement of the chip
 

@@ -62,13 +62,15 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | --- | --- | --- | --- |
 | `src/mame/snk/miconkit.cpp` | board description | hap | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 * Intel 8080A data sheet: the processor is written from it
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 * `rtl/cpu8080.sv`: 8080A processor, written for these cores
 
 ### Licence

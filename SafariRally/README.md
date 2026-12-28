@@ -71,6 +71,8 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | `src/mame/phoenix/phoenix.h` | picture timing, taken from Phoenix | Richard Davies | BSD-3-Clause |
 | `src/devices/sound/sn76477.cpp` | SN76477 sound chip | Zsolt Vasvari, with thanks to Derrick Renaud | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 * Intel 8080A data sheet: the processor is written from it
@@ -79,7 +81,7 @@ No schematics or manual of this board were found.
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 * `rtl/cpu8080.sv`: 8080A processor, GPL-2.0-or-later, from our Warp & Warp core
 
 ### Licence

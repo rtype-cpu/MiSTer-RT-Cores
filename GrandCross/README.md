@@ -74,13 +74,15 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | `src/devices/sound/msm5205.cpp` | ADPCM decoder | Aaron Giles | BSD-3-Clause |
 | `src/devices/machine/eepromser.cpp` | write time of the settings memory | Aaron Giles | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 No schematics or manual of the board are named in the core's records.
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 * 68000: fx68k by Jorge Cwik, GPL-3.0, from jotego/fx68k 3f00371
 * M6295: jt6295 by Jose Tejada, GPL-3.0, from jotego/jt6295 f55e8e2
 * SDRAM controller: after Sorgelig's sdram.v, GPL-3.0-or-later, in the version of Arcade-JalecoMS32_MiSTer by Paul Priest, 6e0b0a4. The SDRAM timing constraints follow that core too.

@@ -80,13 +80,15 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | --- | --- | --- | --- |
 | `src/mame/atari/atarittl.cpp` | board description | Fabio Priuli, Scott Stone, Couriersud, Felipe Sanches, Andrei I. Holub | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 * Indy 800 manual TM-026, Kee Games / Atari: schematics of the central board and the car boards, and the drawing of the track
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 
 ### Licence
 

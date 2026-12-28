@@ -77,13 +77,15 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | `src/devices/machine/s2636.cpp` | chip behaviour | Vas Crabb | BSD-3-Clause |
 | `src/devices/cpu/s2650/s2650.cpp` | processor | Juergen Buchmueller | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 * Astro Wars manual, Zaccaria: circuit diagram and parts list of the sound board
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 
 ### Licence
 

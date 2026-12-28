@@ -82,6 +82,8 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | `src/mame/midw8080/rotaryf.cpp` | board description | Barry Rodewald | BSD-3-Clause |
 | `src/mame/yachiyo/sstrangr.cpp` | board description | Zsolt Vasvari | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 * Super Space Stranger service manual: schematics. None are known for Rotary Fighter.
@@ -89,7 +91,7 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 
 ### Licence
 

@@ -57,6 +57,8 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | --- | --- | --- | --- |
 | `src/mame/ice/lethalj.cpp` | board description | Aaron Giles | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 * Chicken Farm operator's manual: connector list and wiring
@@ -64,7 +66,7 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 * `rtl/tms34010`: TMS34010 by Kevin Coleman, with the timing work of Chris Watson, MIT licence
 
 ### Licence

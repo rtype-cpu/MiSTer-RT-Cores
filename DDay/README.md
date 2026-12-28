@@ -70,6 +70,8 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | `src/mame/jaleco/dday.cpp` | memory map, picture, protection answers, clocks | Pierpaolo Prazzoli, Tomasz Slanina, Angelo Salese | BSD-3-Clause |
 | `src/devices/sound/ay8910.cpp` | volume levels of the AY-3-8910 | Couriersud | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 * Data sheet of the Intel 8257 DMA controller
@@ -78,8 +80,8 @@ No schematics or manual of the board are named in the core's records.
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
-* `rtl/T80`: Z80 by Daniel Wallner and others, BSD style licence in the files
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
+* `rtl/T80`: Z80 by Daniel Wallner, with later work by MikeJ (Mike Johnson), Sean Riddle, TobiFlex and Sorgelig, BSD style licence in the files
 * `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0, with a volume table added: volume levels from Matthew Westcott's public domain measurement of the chip
 * `rtl/pll`: from the MiSTer NES core, with another frequency
 

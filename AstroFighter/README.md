@@ -93,13 +93,15 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | `src/mame/dataeast/astrof.cpp` | board description | Lee Taylor | BSD-3-Clause |
 | `src/devices/sound/sn76477.cpp` | sound | Zsolt Vasvari | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 * Astro Fighter owner's manual, Gremlin: schematics 800-3014 (CPU board, picture timing) and 800-3017 (sound)
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 * `rtl/cpu6502.v`: 6502 by Arlet Ottens, free to use
 
 ### Licence

@@ -66,14 +66,17 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | `src/mame/jaleco/ms32_sprite.cpp` | board description | Luca Elia, David Haywood, Paul Priest | BSD-3-Clause |
 | `src/devices/sound/ymz280b.cpp` | sound | Aaron Giles | BSD-3-Clause |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 No schematics or manual of the board are named in the core's records.
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 * `rtl/fx68k`: 68000 by Jorge Cwik, GPL-3.0
+* `rtl/sdram`: SDRAM controller, adapted from Sorgelig's sdram.v, GPL-3.0-or-later
 
 ### Licence
 

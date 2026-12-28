@@ -62,14 +62,16 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 | `src/mame/taito/sspeedr.cpp` | board description | Stefan Jokisch | BSD-3-Clause |
 | `src/mame/taito/nl_sspeedr.cpp` | board description | Colin Douglas Howell | CC0-1.0 |
 
+MAME's licence text is in [licenses](licenses).
+
 ### Documents
 
 * Super Speed Race manual, Midway: schematics of the mother board A082-90004, game logic board A084-90704-C762, audio board A084-90900-C762 and display board A084-91335-C762
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
-* `rtl/T80`: Z80 by Daniel Wallner and others, BSD style licence in the files
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
+* `rtl/T80`: Z80 by Daniel Wallner, with later work by MikeJ (Mike Johnson), Sean Riddle, TobiFlex and Sorgelig, BSD style licence in the files
 
 ### Licence
 

@@ -87,7 +87,7 @@ MAME's licence text is in [licenses](licenses).
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 * `rtl/cpu/t400`: COP420 by Arnim Laeuger, BSD style licence in the files. Two lines for his test bench were taken out of `t400_pmem_ctrl.vhd` and `t400_stack.vhd`.
 * `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0. Changed: volume levels from Matthew Westcott's public domain measurement of the chip, and register 13 restarts the envelope's counter.
 
