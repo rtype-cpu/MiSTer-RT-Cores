@@ -48,7 +48,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 ## Tested
 
-A Day In Space and War Mission ran on a cabinet with a 15 kHz CRT, with Shorter Picture on.
+A Day In Space and War Mission ran on a cabinet with a 15 kHz CRT at 15.63 kHz and 55.41 Hz: coin, start, moving, fire and pause were fine. The games played in War Mission were under a minute each, with about 4 minutes of demo. Colours were compared by eye only. The other version of War Mission has only run in simulation. On one 15 kHz tube turned clockwise, the whole picture was visible with Shorter Picture at 12%.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
@@ -61,6 +61,7 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 - **Copy protection:** both checks get the answer that the programs expect, so the games run unchanged.
 - **Samples:** the timer that sets their speed follows the chip's manual.
 - **Scores** are saved, as the board saved them on its disk.
+- **Moving objects:** the interrupt and the memory bank of their processor follow MAME's corrections of September 2026, which came after 0.289.
 
 **Still a guess or not solved:**
 
@@ -71,6 +72,8 @@ This core builds on the work of the MAME authors named below.
 ## Known issues
 
 - The original picture rate is 50 Hz. The menu's default is 55 Hz, for arcade monitors.
+- A Day In Space misses a press of Start now and then. The program does that itself, also in MAME. Release the button and press again.
+- In War Mission the credit text can stay behind on the start screen. That is the original program too.
 
 ## Credits and sources
 

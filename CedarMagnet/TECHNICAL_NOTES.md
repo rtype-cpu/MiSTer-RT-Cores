@@ -43,12 +43,11 @@ upside down: the memories keep it until the program clears them.
   place. The line rate stays 15.625 kHz. The picture comes one line (64 us) later.
   Only without a scandoubler. H Position moves the picture along its length.
 
-## Where the core differs from MAME 0.276
+## Where the core differs from MAME (driver of December 2026)
 
 - Both copy protections answer as the programs expect: the 7 bit shift register
   at port 7C and the damaged disk block. MAME patches the checks out.
 - Settings and scores that the games write to their disk are kept.
-- The flip bits of the picture and object boards work.
 - Port CC of a picture board can be read; War Mission turns colours with it.
 - The blitter takes time and the picture is drawn line by line, so a moving
   object can show a thin strip of the next picture now and then.
@@ -56,6 +55,12 @@ upside down: the memories keep it until the program clears them.
 - A new time constant for the sample clock is taken at the end of the count, as the
   Z80 CTC manual says. MAME starts the count again at every music step. The pitch
   or volume of a note can differ by a step because of that.
+
+Taken over from MAME's driver of September 2026: the object processor's interrupt lasts
+until its program writes to port 9C (the programs of both games do), its memory bank
+is apart from the one the main board sees, a copied square ends with its block of
+memory, and the main processor sees the vertical blanking at port 20, bit 4. In MAME
+Super Contra and Cocomania need these. They were not run here, their disks are missing.
 
 Taken from the programs, not measured on a board: 50.08 Hz with 312 lines,
 5 MHz dots, the load of the sound chips (1 kOhm assumed).

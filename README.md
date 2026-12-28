@@ -57,7 +57,7 @@ The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Co
 | <a href="SkyFox"><img src="SkyFox/screenshot.png" alt="Sky Fox / Exerizer" width="130" height="173"></a> | [**Sky Fox / Exerizer**](SkyFox) | 1987 | Jaleco (Nichibutsu USA license) | On a 15 kHz CRT, other versions in simulation |
 | <a href="TheDeep"><img src="TheDeep/screenshot.png" alt="The Deep / Run Deep" width="130"></a> | [**The Deep / Run Deep**](TheDeep) | 1987 | Woodplace | On a 15 kHz CRT, other versions in simulation |
 | <a href="UpYourAlley"><img src="UpYourAlley/screenshot.png" alt="Up Your Alley / Alley Master" width="130"></a> | [**Up Your Alley / Alley Master**](UpYourAlley) | 1987 | Cinematronics | On a 15 kHz CRT |
-| <a href="CedarMagnet"><img src="CedarMagnet/screenshot.png" alt="A Day In Space / War Mission" width="130"></a> | [**A Day In Space / War Mission**](CedarMagnet) | 1987 | EFO SA / Cedar | On a 15 kHz CRT |
+| <a href="CedarMagnet"><img src="CedarMagnet/screenshot.png" alt="A Day In Space / War Mission" width="130"></a> | [**A Day In Space / War Mission**](CedarMagnet) | 1987 | EFO SA / Cedar | On a 15 kHz CRT, other versions in simulation |
 | <a href="TournamentArkanoid"><img src="TournamentArkanoid/screenshot.png" alt="Tournament Arkanoid" width="130"></a> | [**Tournament Arkanoid**](TournamentArkanoid) | 1987 | Taito America (Romstar license) | On a 15 kHz CRT |
 | <a href="Jongbou"><img src="Jongbou/screenshot.png" alt="Mahjong Block Jongbou 1 and 2" width="130"></a> | [**Mahjong Block Jongbou 1 and 2**](Jongbou) | 1987 | SNK | On a 15 kHz CRT |
 | <a href="HotSmash"><img src="HotSmash/screenshot.png" alt="Vs. Hot Smash" width="130"></a> | [**Vs. Hot Smash**](HotSmash) | 1987 | Kaneko / Taito | On a 15 kHz CRT |

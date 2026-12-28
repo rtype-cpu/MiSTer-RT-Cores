@@ -77,6 +77,11 @@ wire       skip = real_speed & ~slow_video & (phase_n < 10'd312);
 always @(posedge clk) if (vbl_tick & ~stopped) phase <= phase_n >= 10'd312 ? 9'(phase_n - 10'd312) : phase_n[8:0];
 wire irq_tick = vbl_tick & ~skip & ~stopped;
 
+// The vertical blanking as the main processor sees it, low. A picture without an interrupt does not show it either.
+reg        skipped = 0;
+always @(posedge clk) if (reset) skipped <= 0; else if (vbl_tick & ~stopped) skipped <= skip;
+wire       blank_n = ~(v >= 9'd192) | skipped;
+
 // The programs count on the time for one picture and on that of the vertical blanking. With 282 lines both are
 // shorter, 90 lines of blanking instead of 120. So with 55 interrupts the main processor runs at 4.44 MHz and has
 // the same time for each picture. The picture boards (6.67 MHz) and the object board (5.71 MHz), which only do
@@ -112,7 +117,7 @@ wire       run_p0, run_p1, run_sp, run_sn;
 z80pio ic48
 (
 	.clk(clk), .reset(reset), .wr(io_wr_stb & a[7:2] == 6'b001000), .addr(a[1:0]), .din(dout), .dout(pio0_q),
-	.pa_i({3'b111, 1'b0, coin1, 2'b11, run_p0}), .pb_i({coin2, 2'b11, run_sp, 3'b111, run_p1}),
+	.pa_i({3'b111, blank_n, coin1, 2'b11, run_p0}), .pb_i({coin2, 2'b11, run_sp, 3'b111, run_p1}),
 	.pa_o(pa48), .pb_o(pb48), .pa_wr(), .pb_wr()
 );
 z80pio ic49

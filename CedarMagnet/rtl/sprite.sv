@@ -10,7 +10,7 @@ module sprite
 
 	input             cpu_reset, run,
 	output            running,
-	output      [1:0] bank,          // the main board sees the same bank
+	output      [1:0] bank,          // the one the main board sees, the processor has its own
 
 	// processor memory in the SDRAM
 	output            mem_start, mem_we,
@@ -31,7 +31,7 @@ module sprite
 );
 wire [15:0] a;
 wire  [7:0] dout, pio0_q, pio1_q, pio2_q, pa0, pb0, pa1, pb1, pa2, pb2, fb_disp;
-wire        io_rd, io_wr, io_wr_stb, inta_end, busak, mem_rd, mem_wr, pb2_wr;
+wire        io_rd, io_wr, io_wr_stb, busak, mem_rd, mem_wr, pb2_wr;
 reg         irq = 0;
 
 assign running = ~busak & ~cpu_reset;
@@ -48,7 +48,7 @@ cpu cpu
 (
 	.clk(clk), .reset(reset | cpu_reset), .pause(pause), .rate(rate), .hold(mem_late), .irq(irq), .wait_n(~(blt_port & busy)), .busrq(~run), .busak(busak),
 	.a(a), .dout(dout), .din(din), .mem_rd(mem_rd), .mem_wr(mem_wr), .io_rd(io_rd), .io_wr(io_wr), .inta(),
-	.mem_start(mem_start), .io_wr_stb(), .mem_wr_stb(), .io_rd_end(), .inta_end(inta_end), .fetch_end(), .ce()
+	.mem_start(mem_start), .io_wr_stb(), .mem_wr_stb(), .io_rd_end(), .inta_end(), .fetch_end(), .ce()
 );
 
 reg  iowr_d = 0;
@@ -71,10 +71,10 @@ z80pio pio2 (.clk(clk), .reset(reset | cpu_reset), .wr(io_wr_stb & cs & (a[3:2] 
 
 ////////////////////   MEMORY BANKS   ////////////////////
 
-// The first write to port CA after one to 84 is for the blitter, all others are for the processor
+// The first write to port CA after one to 84 is for the blitter. All others: bits 1..0 the main board, 3..2 the processor
 reg       code_new = 0;
-reg [1:0] cpu_bank = 0, src_bank = 0;
-assign bank     = cpu_bank;
+reg [1:0] main_bank = 0, cpu_bank = 0, src_bank = 0;
+assign bank     = main_bank;
 assign mem_we   = mem_wr;
 assign mem_addr = {cpu_bank, a};
 assign mem_din  = dout;
@@ -83,11 +83,13 @@ assign mem_din  = dout;
 
 reg  [7:0] code_hi = 0, py = 0;
 reg  [7:0] px, y0;
-reg  [6:0] size;
+reg  [6:0] size, last_y;
 reg  [6:0] x, y;
 reg        erase, side, draw;
 reg  [9:0] left;                     // groups of 8 dots still to fetch
 reg [17:0] src;
+// A square ends with the block of memory of its size: one that starts further down in it has fewer lines
+wire [5:0] skip_y = pa0[1:0] == 2'd0 ? 6'd0 : pa0[1:0] == 2'd1 ? {2'd0, dout[7:6], 2'd0} : pa0[1:0] == 2'd2 ? {1'b0, code_hi[1:0], dout[7:6], 1'b0} : {code_hi[3:0], dout[7:6]};
 reg        have_next, wait_next;
 reg [63:0] line, next_line;
 reg        have;
@@ -108,11 +110,12 @@ always @(posedge clk) begin
 			busy <= 1; x <= 0; y <= 0;
 			px <= pa2; y0 <= py;
 			size <= pa0[6:0] == 7'd0 ? 7'd7 : pa0[6:0] == 7'd1 ? 7'd15 : pa0[6:0] == 7'd2 ? 7'd31 : 7'd63;
+			last_y <= pa0[6:0] == 7'd0 ? 7'd7 : pa0[6:0] == 7'd1 ? 7'd15 - skip_y : pa0[6:0] == 7'd2 ? 7'd31 - skip_y : 7'd63 - skip_y;
 			if (pa0[6:2] != 0) busy <= 0;
 			erase <= {code_hi, dout} == 0;
 			side  <= pb0[6]; draw <= pb0[1];
 			src   <= {src_bank, code_hi, dout[7:6], 6'd0};
-			left <= pa0[1:0] == 2'd0 ? 10'd8 : pa0[1:0] == 2'd1 ? 10'd32 : pa0[1:0] == 2'd2 ? 10'd128 : 10'd512;
+			left <= pa0[1:0] == 2'd0 ? 10'd8 : pa0[1:0] == 2'd1 ? 10'd32 - {3'd0, skip_y, 1'd0} : pa0[1:0] == 2'd2 ? 10'd128 - {2'd0, skip_y, 2'd0} : 10'd512 - {1'b0, skip_y, 3'd0};
 			have <= 0; have_next <= 0; wait_next <= 0;
 		end
 		else begin fb_we <= 1; fb_addr <= {py, pa2}; fb_din <= dout; end   // 8C: one dot
@@ -136,19 +139,19 @@ always @(posedge clk) begin
 			end
 			if (x == size) begin
 				x <= 0; y <= y + 1'd1;
-				if (y == size) busy <= 0;
+				if (y == last_y) busy <= 0;
 			end
 		end
 	end
 
 	if (pb2_wr) begin
 		if (code_new) begin src_bank <= pb2[1:0]; code_new <= 0; end
-		else cpu_bank <= pb2[1:0];
+		else begin main_bank <= pb2[1:0]; cpu_bank <= pb2[3:2]; end
 	end
 
 	if (irq_set) irq <= 1;
-	if (inta_end) irq <= 0;
-	if (reset) begin irq <= 0; busy <= 0; code_new <= 0; src_bank <= 0; cpu_bank <= 0; code_hi <= 0; py <= 0; end
+	if (io_wr_stb & a[7:0] == 8'h9C) irq <= 0;                   // the program ends its interrupt itself
+	if (reset) begin irq <= 0; busy <= 0; code_new <= 0; src_bank <= 0; main_bank <= 0; cpu_bank <= 0; code_hi <= 0; py <= 0; end
 end
 
 ////////////////////   PICTURE   ////////////////////
