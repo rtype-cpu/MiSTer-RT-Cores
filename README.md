@@ -2,6 +2,10 @@
 
 New cores for arcade games. Each game has its own folder with a screenshot, the controls, the settings, known issues and the full source. ROMs are not included.
 
+**These cores are work in progress and may have bugs.** Some things are guesses, because little is known about many of these boards. Each game's page lists what is known to be wrong.
+
+Found a bug? Please [open an issue](https://github.com/rtype-cpu/MiSTer-RT-Cores/issues) with the name of the game file (`.mra`), what you did and what went wrong. A photo or a short video helps, and so does anything you know about the real machine.
+
 ## Install with update_all
 
 1. Open [downloader_rt-cores.ini](downloader_rt-cores.ini) and press GitHub's download button (*Download raw file*).
