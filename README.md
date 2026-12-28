@@ -15,6 +15,23 @@ New cores for arcade games. Each game has its own folder with a screenshot, the 
 | <a href="MadAlien"><img src="MadAlien/screenshot.png" alt="Mad Alien" width="130"></a> | [**Mad Alien**](MadAlien) | 1980 | Data East | On a 15 kHz CRT |
 | <a href="SafariRally"><img src="SafariRally/screenshot.png" alt="Safari Rally" width="130"></a> | [**Safari Rally**](SafariRally) | 1979 | SNK | On a 15 kHz CRT |
 
+## Install with update_all
+
+1. Open [downloader_rtype-cpu_MiSTer-RT-Cores.ini](downloader_rtype-cpu_MiSTer-RT-Cores.ini) and press GitHub's download button (*Download raw file*).
+2. Copy the file to the root of the MiSTer's SD card (`/media/fat`), next to `downloader.ini`. Keep its name.
+3. Run update_all from the Scripts menu. It installs the cores and game files, and new versions arrive with every later update.
+
+If you would rather not add a file, put these two lines at the end of `downloader.ini` instead:
+
+```ini
+[rtype-cpu/MiSTer-RT-Cores]
+db_url = https://raw.githubusercontent.com/rtype-cpu/MiSTer-RT-Cores/db/db.json.zip
+```
+
+The games then appear in the Arcade menu. ROMs are not included: put the MAME zips of the games in `games/mame`. Each game's page lists its MAME sets.
+
+The same database also installs our Warp & Warp and Rock'n Tread cores, see [MiSTer-RT-Cores](https://github.com/rtype-cpu/MiSTer-RT-Cores). To stop the updates, delete the file or the two lines.
+
 ## What is in a folder
 
 | | |
