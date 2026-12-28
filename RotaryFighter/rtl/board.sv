@@ -24,7 +24,8 @@ module board
 	input       [7:0] dsw,          // Space Stranger: bit 7 = cocktail
 
 	input             flip,         // added: turns the whole picture
-	input             overlay,      // coloured foil of the black and white cabinet
+	input             overlay,      // coloured foil of the black and white cabinets
+	input             foil_mame,    // Rotary Fighter: foil as in MAME, not as in photos of the machine
 	input             red_flash,    // Space Stranger 2: red picture while the base explodes
 
 	input       [3:0] h_adj, v_adj, // added: moves the picture. 0 to 4, then -8 to -1; H in steps of 2 dots
@@ -327,10 +328,27 @@ wire [8:0] vs = (va > 4 ? v_syn + 9'd13 - va : v_syn - va) + 9'(mode != 0);
 
 // foil: x across, y down the upright picture
 wire [7:0] ox = fy - 8'd32, oy = 8'd255 - fx;
+// Seven strips lie on the tube of Rotary Fighter: yellow, pink, blue, yellow, blue, pink, yellow.
+// The edges are measured in two photos of one machine in play (within about 2 dots), where all
+// three yellow strips look green. MAME has them up to 7 dots away and the outer two yellower.
+wire [7:0] e1 = foil_mame ? 8'd56  : 8'd62;
+wire [7:0] e2 = foil_mame ? 8'd88  : 8'd92;
+wire [7:0] e3 = foil_mame ? 8'd120 : 8'd121;
+wire [7:0] e4 = foil_mame ? 8'd152 : 8'd147;
+wire [7:0] e5 = foil_mame ? 8'd184 : 8'd177;
+wire [7:0] e6 = foil_mame ? 8'd208 : 8'd203;
+localparam [23:0] R_VIOLET = 24'h997FE5, R_BLUE = 24'h007FFF, R_GREEN = 24'h00FF00, R_YELLOW = 24'h7FFF00;
+
 reg [23:0] foil;
 localparam [23:0] F_BLUE = 24'h1DABFA, F_GREEN = 24'h0AEB9F, F_RED = 24'hD43360, F_YEL = 24'hFFFF52, F_ORA = 24'hFFA500;
 always @(*) begin
-	if(dsw[7]) foil = (oy < 64 || oy >= 192) ? F_BLUE : F_YEL;
+	if(rot) begin
+		if(oy < e1 || oy >= e6)      foil = foil_mame ? R_YELLOW : R_GREEN;
+		else if(oy < e2 || oy >= e5) foil = R_VIOLET;
+		else if(oy < e3 || oy >= e4) foil = R_BLUE;
+		else                         foil = R_GREEN;
+	end
+	else if(dsw[7]) foil = (oy < 64 || oy >= 192) ? F_BLUE : F_YEL;
 	else if(oy < 32)  foil = (ox >= 67 && ox < 148) ? F_GREEN : F_BLUE;
 	else if(oy < 64)  foil = F_RED;
 	else if(oy < 186) foil = F_YEL;
@@ -352,7 +370,7 @@ always @(posedge clk) if(ce_dot) begin
 	if(h == hs) vsync <= v >= vs && v < vs + 9'd4;
 	dots   <= hb1 | vb1 | ~dot ? 24'd0 :
 	          col ? {{8{pen[0]}}, {8{pen[2]}}, {8{pen[1]}}} :
-	          ~rot & overlay ? foil : 24'hFFFFFF;
+	          overlay ? foil : 24'hFFFFFF;
 end
 
 shorter shorter

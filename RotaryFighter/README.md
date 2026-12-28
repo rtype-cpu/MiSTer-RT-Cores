@@ -12,6 +12,10 @@ A MiSTer screenshot, taken during play.
 
 A MiSTer screenshot, taken during play.
 
+<img src="screenshot_3.png" alt="Rotary Fighter / Space Stranger" width="336">
+
+A MiSTer screenshot, taken during play.
+
 ## Versions
 
 | Game | MAME set |
@@ -40,10 +44,11 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 - **Flip Screen** (additional functionality over original hardware) turns the picture by 180 degrees, for monitors mounted the other way round.
 - **Shorter Picture** (added) sends the same picture in less time per line, for tubes that hide its edges.
 - **H Position and V Position** (added) move the picture on a CRT.
+- **Overlay Strips** (Rotary Fighter): Photos, MAME. The strips lie as in photos of a real machine, or as MAME has them.
 
 ## Tested
 
-Rotary Fighter passed on a cabinet with a 15 kHz CRT. Space Stranger 1 and 2 ran, with the bottom row cut a little. H Position -3 should show it.
+All three games ran on a cabinet with a 15 kHz CRT at 15.63 kHz and 59.64 Hz: coins, start, play and pause were fine in Rotary Fighter, and both Space Stranger games ran with a two-player start. On some tubes the top and bottom rows are cut. Shorter Picture may help there, but that has not been tried.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
@@ -63,8 +68,8 @@ This core builds on the work of the MAME authors named below.
 
 ## Known issues
 
-- Rotary Fighter is always white here. MAME's newest source shows a colour foil in seven bands over the picture. A build with it is being made.
-- The red flash of Rotary Fighter is a guess.
+- The colour strips of Rotary Fighter are placed as in two photos of a real machine. Their exact shades are a guess.
+- When a base is lost, Space Stranger 2 flashes red, as videos of the board show. Which signal starts the flash is a guess.
 
 ## Credits and sources
 
@@ -80,6 +85,7 @@ This core was written with [MAME](https://github.com/mamedev/mame) as a referenc
 ### Documents
 
 * Super Space Stranger service manual: schematics. None are known for Rotary Fighter.
+* Two photos of a Rotary Fighter table in play, attached to [pull request 16398 of MAME](https://github.com/mamedev/mame/pull/16398): places of the colour strips
 
 ### Parts by others
 

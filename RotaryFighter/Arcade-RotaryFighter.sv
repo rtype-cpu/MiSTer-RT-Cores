@@ -52,6 +52,7 @@ localparam CONF_STR = {
 	"H0O[3],Orientation,Vert,Horz;",
 	"O[6:4],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;",
 	"h1O[7],Color Overlay,On,Off;",
+	"h3O[10],Overlay Strips,Photos,MAME;",
 	"h2O[9],Red Flash (guess),On,Off;",
 	"-;",
 	"O[8],Flip Screen (added),Off,On;",
@@ -100,7 +101,7 @@ hps_io #(.CONF_STR(CONF_STR)) hps_io
 
 	.buttons(buttons),
 	.status(status),
-	.status_menumask({13'd0, game == 1, game == 0, direct_video}),
+	.status_menumask({12'd0, game[1], game == 1, game != 1, direct_video}),
 	.forced_scandoubler(forced_scandoubler),
 	.direct_video(direct_video),
 	.video_rotated(video_rotated),
@@ -195,6 +196,7 @@ board board
 
 	.flip(status[8]),
 	.overlay(~status[7]),
+	.foil_mame(status[10]),
 	.red_flash(~status[9]),
 	.h_adj(status[19:16]), .v_adj(status[23:20]), .short_mode(status[25:24]),
 

@@ -38,6 +38,10 @@ Rotary Fighter, from the program:
 
 * The coin switch calls the coin interrupt. MAME calls it at every picture.
 * Switches MAME calls unknown: Cabinet, High Score Reward, Reward Score.
+* The seven colour strips on the tube (yellow, pink, blue, yellow, blue, pink, yellow) are placed as measured in
+  two photos of one machine in play (from MAME pull request 16398), within about 2 dots: edges at dots 62, 92,
+  121, 147, 177 and 203 from the top. MAME has 56, 88, 120, 152, 184 and 208. In the photos all three yellow
+  strips look green, MAME makes the outer two yellow-green. Menu: *Overlay Strips*, Photos or MAME.
 * The coinage switch gives 1 or 2 credits for one coin. MAME says 1 coin or 2 coins for one credit.
 
 ## Guesses
@@ -48,7 +52,7 @@ Rotary Fighter, from the program:
 * Rotary Fighter: **all sounds**. The program shows when each sound plays, but not what it sounds
   like, so the core uses the Space Stranger circuits. Also guessed: 2 MHz processor clock, the same
   line and picture rate as Space Stranger, and four timer interrupts per picture (as in MAME).
-* The colours of the foil on the black and white cabinet are MAME's.
+* The colours of the foil on the black and white cabinets are MAME's. How a photo shows them depends on the camera.
 
 ## Added
 
