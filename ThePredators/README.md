@@ -44,15 +44,16 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 ## What MAME marks as broken
 
-**In MAME 0.289:** MAME marks the graphics as imperfect. Its source calls the way it draws lines inaccurate.
+**In MAME 0.289:** MAME marks the graphics as imperfect. It draws the lines with a simplified routine that its own source calls inaccurate.
 
 **In this core:**
 
-- The picture follows MAME. Nothing better is known about how the board draws its lines.
+- **Lines:** a newer version of MAME, from November 2026, replaced that routine. Two PROMs of the board, with sine and cosine tables, set how fast each line moves across and down. That is Peter Wilhelmsen's work in MAME, and the core uses the same method with the board's PROMs.
 
 **Still a guess or not solved:**
 
-- No schematics or photos of the board were found.
+- It was compared with that version of MAME only, on the game's test pages. Whether every line matches a real machine is not proven. The newer MAME still marks the graphics as imperfect.
+- The speed of the drawing circuit is an estimate, as in MAME, and the meaning of some control bits is not certain.
 
 This core builds on the work of the MAME authors named below.
 

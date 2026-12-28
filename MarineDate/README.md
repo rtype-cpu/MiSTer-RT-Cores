@@ -58,7 +58,8 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 **Still a guess or not solved:**
 
 - **There is still no original sound.** The sound board is analogue and no schematic was found. The menu can add an invented tune, off by default.
-- The colours, the size of the octopus for collisions and the exact place of the objects are MAME's estimates.
+- **The octopus** may still get stuck and die by mistake, as MAME's notes describe. That fault was not looked into. The core uses the same collision area as MAME 0.289, and the area on the real board is not known.
+- The colours and the exact place of the objects are MAME's estimates.
 
 This core builds on the work of the MAME authors named below.
 

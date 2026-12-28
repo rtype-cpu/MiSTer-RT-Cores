@@ -43,15 +43,18 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 ## What MAME marks as broken
 
-**In MAME 0.289:** MAME marks the colours, the graphics and the sound as imperfect.
+**In MAME 0.289:** MAME marks the colours, the graphics and the sound as imperfect. Its notes ask for tests on a real board.
 
 **In this core:**
 
-- The core follows MAME, whose description comes from tests on a real board. It was not improved in these three points.
+- The core follows MAME, with the same doubts. These three points were not solved.
+- **Text over objects:** see-through text goes behind the moving objects here, and in front of them in MAME. In all the pictures compared they never met, so which is right is not known.
 
 **Still a guess or not solved:**
 
-- The colour resistors and the colour of the text are assumptions, and the speed of the music is MAME's estimate from a recording. Some parts that belong to the drums are missing here and in MAME.
+- **Colours:** the shades and the white of the text are assumptions, as in MAME.
+- **Graphics:** MAME's notes mention moving objects that sometimes flicker. That was not looked into.
+- **Sound:** the program also drives some parts of the board that nobody has traced, so their sounds are missing here and in MAME. The speed of the music is MAME's estimate from a recording. The board is said to be stereo, but which chip is on which side is not known, so both play on both sides.
 
 This core builds on the work of the MAME authors named below.
 

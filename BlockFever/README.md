@@ -48,15 +48,15 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 ## What MAME marks as broken
 
-**In MAME 0.289:** MAME marks the sound as imperfect. The game plays there.
+**In MAME 0.289:** MAME marks the sound as imperfect. It plays three plain beeps and does not say what is imperfect about them.
 
 **In this core:**
 
-- **Tones** are taken from the picture counters of the board. They come within 0.1% of the pitches that MAME has as measured.
+- The core plays the same three beeps at the same moments. It takes them from the picture lines of the board, which gives 1333.3, 666.7 and 333.3 Hz. MAME has 1332, 666 and 333 Hz. The difference can't be heard.
 
 **Still a guess or not solved:**
 
-- No schematic was found. The shape of the tones is taken from MAME.
+- No schematic or recording was found, so the pitches, the shape of the tones and their loudness are unconfirmed.
 
 This core builds on the work of the MAME authors named below.
 

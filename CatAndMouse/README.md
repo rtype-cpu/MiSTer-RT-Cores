@@ -44,15 +44,18 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 ## What MAME marks as broken
 
-**In MAME 0.289:** MAME marks the sound as imperfect. The game plays there.
+**In MAME 0.289:** MAME marks the sound as imperfect, because nobody has traced the sound board. Its connections were worked out from the sound program, and some of them are guesses.
 
 **In this core:**
 
+- The core uses the same connections as MAME. The sound was not solved further.
+- **Reset:** the game's sound reset also resets the sound chips and the chip that drives them, as MAME's source says the line does. MAME itself resets only the processor.
 - **Processor speed and timing** follow the circuit diagram of the sister game Lazarian. The game keeps its pace, only the start-up test takes longer.
 
 **Still a guess or not solved:**
 
-- The sound is not improved over MAME. No circuit diagram of the sound board is known, so its connections are the ones MAME found by following the program.
+- How loud each voice is, and the filters of the board, which are missing here and in MAME.
+- The sound was compared with MAME only, not with a real board.
 
 This core builds on the work of the MAME authors named below.
 

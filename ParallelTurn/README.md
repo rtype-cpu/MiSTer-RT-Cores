@@ -45,11 +45,12 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 **In this core:**
 
-- Nothing had to be repaired. The core shows the same colours as MAME.
+- **Snow:** the program asks for background colour set 1, and MAME shows set 25 instead. The core does the same. Set 1 itself would put yellow specks in the snow, while Jaleco's own flyer shows even snow.
 
 **Still a guess or not solved:**
 
-- MAME shows one of the background colour sets as another one, without a known reason, and the core does the same. A photo of a real screen would help.
+- Why the board shows another colour set is not known, there is no schematic.
+- The exact shades have not been checked against a real board.
 
 This core builds on the work of the MAME authors named below.
 

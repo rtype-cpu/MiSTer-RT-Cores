@@ -45,16 +45,16 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 ## What MAME marks as broken
 
-**In MAME 0.289:** MAME marks the sound as imperfect. The game plays there.
+**In MAME 0.289:** MAME marks the sound as imperfect, without giving a reason.
 
 **In this core:**
 
-- Nothing in the sound had to be repaired. The core plays the same music as MAME at the same tempo.
-- **Speed:** the main processor is as slow as the real chip. MAME's is faster.
+- No fault was found, and nothing was repaired. The game's own sound program plays the music chip, as MAME describes the board, and the tempo is within 0.1% of MAME's.
 
 **Still a guess or not solved:**
 
-- MAME does not say what is imperfect about the sound, and no recording of a board was compared.
+- No recording of a real board was found, so the pitch, the loudness and the mix are MAME's and not proven.
+- The core has a different processor for the sound than the board, set to the speed that gives MAME's tempo.
 
 This core builds on the work of the MAME authors named below.
 

@@ -58,15 +58,16 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 ## What MAME marks as broken
 
-**In MAME 0.289:** MAME marks the sound of **Navarone** and **SOS** as imperfect. The other games have no such mark.
+**In MAME 0.289:** MAME marks the sound of **Navarone** and **SOS** as imperfect, without saying what is wrong. The other games have no such mark.
 
 **In this core:**
 
-- The sound of all games follows MAME's description. It was not improved for these two.
+- Navarone and SOS: the sound follows MAME, and nothing was added for these two.
 
 **Still a guess or not solved:**
 
-- All tones may be an octave too low, in MAME and here. The menu can switch the pitch until a recording settles it.
+- It has not been compared with a real machine. Whether these two boards had extra sound parts is not known.
+- All tones may be an octave too low, in MAME and here. *Sound Pitch (test)* in the menu doubles them, for every game of this core.
 
 This core builds on the work of the MAME authors named below.
 
