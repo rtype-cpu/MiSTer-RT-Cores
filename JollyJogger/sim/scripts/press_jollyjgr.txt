@@ -1,0 +1,16 @@
+300 sys 0x04
+306 sys 0
+360 sys 0x04
+390 sys 0
+420 sys 0x04
+540 sys 0
+570 sys 0x08
+576 sys 0
+600 sys 0x08
+630 sys 0
+660 sys 0x08
+780 sys 0
+810 sys 0x01
+816 sys 0
+840 sys 0x80
+846 sys 0

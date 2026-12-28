@@ -8,6 +8,10 @@ Alpha Denshi's 68000 board of 1984 and 1985, with Equites and three other games.
 
 A MiSTer screenshot, taken during play.
 
+<img src="screenshot_2.png" alt="Equites" width="336">
+
+Bull Fighter, a MiSTer screenshot taken during play.
+
 ## Versions
 
 | Game | MAME set |
@@ -45,7 +49,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 ## Tested
 
-Equites ran on two cabinets with 15 kHz CRTs at 15.63 kHz and 59.19 Hz: coins, both starts, play, pause and flip. The other five versions have only run in simulation.
+Equites ran on two cabinets with 15 kHz CRTs at 15.63 kHz and 59.19 Hz: coins, both starts, play, pause and flip. Bull Fighter and Gekisou ran on one of them. The other three versions have only run in simulation.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 

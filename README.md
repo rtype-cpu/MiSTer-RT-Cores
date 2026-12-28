@@ -17,12 +17,13 @@ db_url = https://raw.githubusercontent.com/rtype-cpu/MiSTer-RT-Cores/db/db.json.
 
 The games then appear in the Arcade menu. ROMs are not included: put the MAME zips of the games in `games/mame`. Each game's page lists its MAME sets.
 
-The same database also installs our Warp & Warp and Rock'n Tread cores, see [MiSTer-RT-Cores](https://github.com/rtype-cpu/MiSTer-RT-Cores). To stop the updates, delete the file or the two lines.
+The builds are in [MiSTer-RT-Cores](https://github.com/rtype-cpu/MiSTer-RT-Cores). To stop the updates, delete the file or the two lines.
 
 ## Games
 
 | Screenshot | Game | Year | Maker | Tested |
 | --- | --- | --- | --- | --- |
+| <a href="RocknTread"><img src="RocknTread/screenshot.png" alt="Rock'n Tread / Rock'n 2 / 3 / 4" width="130"></a> | [**Rock'n Tread / Rock'n 2 / 3 / 4**](RocknTread) | 1999 | Jaleco | On a 15 kHz CRT |
 | <a href="ChickenFarm"><img src="ChickenFarm/screenshot.png" alt="Chicken Farm" width="130"></a> | [**Chicken Farm**](ChickenFarm) | 1999 | LAI Games | On a 15 kHz CRT |
 | <a href="Gemcrush"><img src="Gemcrush/screenshot.png" alt="Gemcrush" width="130"></a> | [**Gemcrush**](Gemcrush) | 1996 | Star Fish | On a 15 kHz CRT |
 | <a href="FiveASide"><img src="FiveASide/screenshot.png" alt="Five a Side Soccer" width="130"></a> | [**Five a Side Soccer**](FiveASide) | 1995 | Konami | On a 15 kHz CRT |
@@ -36,6 +37,7 @@ The same database also installs our Warp & Warp and Rock'n Tread cores, see [MiS
 | <a href="GalaxyGunners"><img src="GalaxyGunners/screenshot.png" alt="Galaxy Gunners" width="130"></a> | [**Galaxy Gunners**](GalaxyGunners) | 1990 | Electronic Devices Italy | On a 15 kHz CRT |
 | <a href="DiveBomber"><img src="DiveBomber/screenshot.png" alt="Dive Bomber Squad" width="130"></a> | [**Dive Bomber Squad**](DiveBomber) | 1989 | Konami | On a 15 kHz CRT |
 | <a href="Himeshikibu"><img src="Himeshikibu/screenshot.png" alt="Himeshikibu / Android" width="130"></a> | [**Himeshikibu / Android**](Himeshikibu) | 1989 | Hi-Soft / Nasco | On a 15 kHz CRT, other versions in simulation |
+| <a href="MetalFreezer"><img src="MetalFreezer/screenshot.png" alt="Metal Freezer" width="130"></a> | [**Metal Freezer**](MetalFreezer) | 1989 | Seibu Kaihatsu | On a 15 kHz CRT |
 | <a href="TriSports"><img src="TriSports/screenshot.png" alt="Tri-Sports" width="130"></a> | [**Tri-Sports**](TriSports) | 1989 | Bally Midway | On a 15 kHz CRT |
 | <a href="Bandit"><img src="Bandit/screenshot.png" alt="Bandit" width="130"></a> | [**Bandit**](Bandit) | 1989 | Data East USA | On a 15 kHz CRT |
 | <a href="ChampionshipBowling"><img src="ChampionshipBowling/screenshot.png" alt="Championship Bowling" width="130"></a> | [**Championship Bowling**](ChampionshipBowling) | 1989 | Seta / Romstar | On a 15 kHz CRT |
@@ -43,16 +45,20 @@ The same database also installs our Warp & Warp and Rock'n Tread cores, see [MiS
 | <a href="MahjongSatsujinJiken"><img src="MahjongSatsujinJiken/screenshot.png" alt="Mahjong Satsujin Jiken / Telephone Mahjong" width="130"></a> | [**Mahjong Satsujin Jiken / Telephone Mahjong**](MahjongSatsujinJiken) | 1988 | Nichibutsu | On a 15 kHz CRT |
 | <a href="QuizPunch"><img src="QuizPunch/screenshot.png" alt="Quiz Punch 1 and 2" width="130"></a> | [**Quiz Punch 1 and 2**](QuizPunch) | 1988 | Space Computer | On a 15 kHz CRT |
 | <a href="RedlineRacer"><img src="RedlineRacer/screenshot.png" alt="Redline Racer" width="130"></a> | [**Redline Racer**](RedlineRacer) | 1987 | Cinematronics (Tradewest license) | On a 15 kHz CRT |
+| <a href="SkyFox"><img src="SkyFox/screenshot.png" alt="Sky Fox / Exerizer" width="130"></a> | [**Sky Fox / Exerizer**](SkyFox) | 1987 | Jaleco (Nichibutsu USA license) | On a 15 kHz CRT, other versions in simulation |
+| <a href="TheDeep"><img src="TheDeep/screenshot.png" alt="The Deep / Run Deep" width="130"></a> | [**The Deep / Run Deep**](TheDeep) | 1987 | Woodplace | On a 15 kHz CRT, other versions in simulation |
 | <a href="UpYourAlley"><img src="UpYourAlley/screenshot.png" alt="Up Your Alley / Alley Master" width="130"></a> | [**Up Your Alley / Alley Master**](UpYourAlley) | 1987 | Cinematronics | On a 15 kHz CRT |
 | <a href="CedarMagnet"><img src="CedarMagnet/screenshot.png" alt="A Day In Space / War Mission" width="130"></a> | [**A Day In Space / War Mission**](CedarMagnet) | 1987 | EFO SA / Cedar | On a 15 kHz CRT |
 | <a href="TournamentArkanoid"><img src="TournamentArkanoid/screenshot.png" alt="Tournament Arkanoid" width="130"></a> | [**Tournament Arkanoid**](TournamentArkanoid) | 1987 | Taito America (Romstar license) | On a 15 kHz CRT |
 | <a href="Jongbou"><img src="Jongbou/screenshot.png" alt="Mahjong Block Jongbou 1 and 2" width="130"></a> | [**Mahjong Block Jongbou 1 and 2**](Jongbou) | 1987 | SNK | On a 15 kHz CRT |
 | <a href="HotSmash"><img src="HotSmash/screenshot.png" alt="Vs. Hot Smash" width="130"></a> | [**Vs. Hot Smash**](HotSmash) | 1987 | Kaneko / Taito | On a 15 kHz CRT |
 | <a href="Hyhoo"><img src="Hyhoo/screenshot.png" alt="Hayaoshi Taisen Quiz Hyhoo 1 and 2" width="130"></a> | [**Hayaoshi Taisen Quiz Hyhoo 1 and 2**](Hyhoo) | 1987 | Nichibutsu | On a 15 kHz CRT |
+| <a href="HalleysComet"><img src="HalleysComet/screenshot.png" alt="Halley's Comet" width="130"></a> | [**Halley's Comet**](HalleysComet) | 1986 | Taito America (Coin-It license) | On a 15 kHz CRT, other versions in simulation |
 | <a href="Darwin4078"><img src="Darwin4078/screenshot.png" alt="Darwin 4078" width="130"></a> | [**Darwin 4078**](Darwin4078) | 1986 | Data East Corporation | On a 15 kHz CRT |
 | <a href="PanicRoad"><img src="PanicRoad/screenshot.png" alt="Panic Road" width="130"></a> | [**Panic Road**](PanicRoad) | 1986 | Seibu Kaihatsu (Taito license) | On a 15 kHz CRT, other versions in simulation |
 | <a href="ThePredators"><img src="ThePredators/screenshot.png" alt="The Predators" width="130"></a> | [**The Predators**](ThePredators) | 1986 | Williams / Q Video System | On a 15 kHz CRT |
 | <a href="MightyGuy"><img src="MightyGuy/screenshot.png" alt="Mighty Guy" width="130"></a> | [**Mighty Guy**](MightyGuy) | 1986 | Nichibutsu | On a 15 kHz CRT |
+| <a href="Gigas"><img src="Gigas/screenshot.png" alt="Gigas / Free Kick / Omega" width="130"></a> | [**Gigas / Free Kick / Omega**](Gigas) | 1986 | Sega | On a 15 kHz CRT, other versions in simulation |
 | <a href="MerlinsMoneyMaze"><img src="MerlinsMoneyMaze/screenshot.png" alt="Merlin's Money Maze" width="130"></a> | [**Merlin's Money Maze**](MerlinsMoneyMaze) | 1986 | Zilec-Zenitone | On a 15 kHz CRT |
 | <a href="CounterSteer"><img src="CounterSteer/screenshot.png" alt="Counter Steer" width="130"></a> | [**Counter Steer**](CounterSteer) | 1985 | Data East Corporation | On a 15 kHz CRT |
 | <a href="Chanbara"><img src="Chanbara/screenshot.png" alt="Chanbara" width="130"></a> | [**Chanbara**](Chanbara) | 1985 | Data East Corporation | On a 15 kHz CRT |
@@ -60,14 +66,16 @@ The same database also installs our Warp & Warp and Rock'n Tread cores, see [MiS
 | <a href="FieldCombat"><img src="FieldCombat/screenshot.png" alt="Field Combat" width="130"></a> | [**Field Combat**](FieldCombat) | 1985 | Jaleco | On a 15 kHz CRT |
 | <a href="Tryout"><img src="Tryout/screenshot.png" alt="Pro Baseball Skill Tryout" width="130"></a> | [**Pro Baseball Skill Tryout**](Tryout) | 1985 | Data East Corporation | On a 15 kHz CRT |
 | <a href="SpecialForces"><img src="SpecialForces/screenshot.png" alt="Special Forces 1 and 2" width="130"></a> | [**Special Forces 1 and 2**](SpecialForces) | 1985 | Senko Industries (Magic Electronics Inc. license) | On a 15 kHz CRT |
+| <a href="TankBusters"><img src="TankBusters/screenshot.png" alt="Tank Busters" width="130"></a> | [**Tank Busters**](TankBusters) | 1985 | Tehkan / Valadon Automation | On a 15 kHz CRT |
 | <a href="SuperWing"><img src="SuperWing/screenshot.png" alt="Super Wing" width="130"></a> | [**Super Wing**](SuperWing) | 1985 | Wing | On a 15 kHz CRT |
 | <a href="TriviaWhiz"><img src="TriviaWhiz/screenshot.png" alt="Trivia ? Whiz" width="130"></a> | [**Trivia ? Whiz**](TriviaWhiz) | 1985 | Merit | On a 15 kHz CRT, other versions in simulation |
 | <a href="ProgressiveMusicTrivia"><img src="ProgressiveMusicTrivia/screenshot.png" alt="Progressive Music Trivia / Super Trivia Master" width="130"></a> | [**Progressive Music Trivia / Super Trivia Master**](ProgressiveMusicTrivia) | 1985 | Enerdyne Technologies Inc. | On a 15 kHz CRT, other versions in simulation |
-| <a href="Equites"><img src="Equites/screenshot.png" alt="Equites" width="130"></a> | [**Equites**](Equites) | 1984 | Alpha Denshi | Equites on a 15 kHz CRT, other versions in simulation |
+| <a href="Equites"><img src="Equites/screenshot.png" alt="Equites" width="130"></a> | [**Equites**](Equites) | 1984 | Alpha Denshi | Equites, Bull Fighter and Gekisou on a 15 kHz CRT, other versions in simulation |
 | <a href="TaxiDriver"><img src="TaxiDriver/screenshot.png" alt="Taxi Driver" width="130"></a> | [**Taxi Driver**](TaxiDriver) | 1984 | Graphic Techno | On a 15 kHz CRT |
 | <a href="ChineseHero"><img src="ChineseHero/screenshot.png" alt="Chinese Hero / Dynamic Ski" width="130"></a> | [**Chinese Hero / Dynamic Ski**](ChineseHero) | 1984 | Taiyo System | On a 15 kHz CRT, other versions in simulation |
 | <a href="DDay"><img src="DDay/screenshot.png" alt="D-Day (Jaleco)" width="130"></a> | [**D-Day (Jaleco)**](DDay) | 1984 | Jaleco | On a 15 kHz CRT, other versions in simulation |
 | <a href="ParallelTurn"><img src="ParallelTurn/screenshot.png" alt="Parallel Turn" width="130"></a> | [**Parallel Turn**](ParallelTurn) | 1984 | Jaleco | On a 15 kHz CRT |
+| <a href="SuperRider"><img src="SuperRider/screenshot.png" alt="Super Rider" width="130"></a> | [**Super Rider**](SuperRider) | 1983 | Taito (Venture Line license) | On a 15 kHz CRT |
 | <a href="CosmicChasm"><img src="CosmicChasm/screenshot.png" alt="Cosmic Chasm" width="130"></a> | [**Cosmic Chasm**](CosmicChasm) | 1983 | Cinematronics / GCE | On a 15 kHz CRT |
 | <a href="StuntAir"><img src="StuntAir/screenshot.png" alt="Stunt Air" width="130"></a> | [**Stunt Air**](StuntAir) | 1983 | Nuova Videotron | On a 15 kHz CRT |
 | <a href="JoyfulRoad"><img src="JoyfulRoad/screenshot.png" alt="Joyful Road / Munch Mobile" width="130"></a> | [**Joyful Road / Munch Mobile**](JoyfulRoad) | 1983 | SNK | On a 15 kHz CRT |
@@ -88,7 +96,9 @@ The same database also installs our Warp & Warp and Rock'n Tread cores, see [MiS
 | <a href="Looping"><img src="Looping/screenshot.png" alt="Looping / Sky Bumper" width="130"></a> | [**Looping / Sky Bumper**](Looping) | 1982 | Video Games GmbH / Venture Line | Both games on a 15 kHz CRT |
 | <a href="CatAndMouse"><img src="CatAndMouse/screenshot.png" alt="Cat and Mouse" width="130"></a> | [**Cat and Mouse**](CatAndMouse) | 1982 | Zaccaria | On a 15 kHz CRT, other versions in simulation |
 | <a href="TenSpot"><img src="TenSpot/screenshot.png" alt="Ten Spot" width="130"></a> | [**Ten Spot**](TenSpot) | 1982 | Thomas Automatics | On a 15 kHz CRT |
+| <a href="StrikeBowling"><img src="StrikeBowling/screenshot.png" alt="Strike Bowling" width="130"></a> | [**Strike Bowling**](StrikeBowling) | 1982 | Taito | On a 15 kHz CRT |
 | <a href="NightMare"><img src="NightMare/screenshot.png" alt="Night Mare" width="130"></a> | [**Night Mare**](NightMare) | 1982 | E.F.O. | On a 15 kHz CRT, at 60 Hz |
+| <a href="JollyJogger"><img src="JollyJogger/screenshot.png" alt="Jolly Jogger / Frog & Spiders" width="130"></a> | [**Jolly Jogger / Frog & Spiders**](JollyJogger) | 1982 | Taito Corporation | On a 15 kHz CRT |
 | <a href="EposTristar"><img src="EposTristar/screenshot.png" alt="Megadon / Eeekk! and other Epos games" width="130"></a> | [**Megadon / Eeekk! and other Epos games**](EposTristar) | 1982 | Epos Corporation (Photar Industries license) | On a 15 kHz CRT |
 | <a href="MarineDate"><img src="MarineDate/screenshot.png" alt="Marine Date" width="130"></a> | [**Marine Date**](MarineDate) | 1981 | Taito | On a 15 kHz CRT |
 | <a href="TunnelHunt"><img src="TunnelHunt/screenshot.png" alt="Tunnel Hunt" width="130"></a> | [**Tunnel Hunt**](TunnelHunt) | 1981 | Atari | On a 15 kHz CRT |

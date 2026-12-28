@@ -1,0 +1,7 @@
+700 nonmi 1
+703 nonmi 0
+900 noirq 1
+990 noirq 0
+1200 mute 1
+1320 mute 0
+1500 dog 1

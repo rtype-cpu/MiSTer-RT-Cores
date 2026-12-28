@@ -1,0 +1,12 @@
+0 dsw 82
+400 sys 2
+412 sys 3
+430 sys 2
+442 sys 3
+460 sys 2
+472 sys 3
+500 sys 7
+516 sys 3
+880 joy 0x11
+960 joy 0x21
+970 joy 0x11

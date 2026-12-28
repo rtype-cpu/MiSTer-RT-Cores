@@ -1,0 +1,12 @@
+`verilator_config
+public_flat_rw -module "gigas_board" -var "latch"
+public_flat_rd -module "gigas_board" -var "h"
+public_flat_rd -module "gigas_board" -var "v"
+public_flat_rd -module "gigas_board" -var "div"
+public_flat_rd -module "gigas_board" -var "mem_we"
+public_flat_rd -module "gigas_board" -var "cs_sn"
+public_flat_rd -module "gigas_board" -var "a"
+public_flat_rd -module "gigas_board" -var "cpu_do"
+public_flat_rw -module "rom" -var "mem"
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rw -module "gigas_board" -var "paused"

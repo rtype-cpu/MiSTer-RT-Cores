@@ -1,0 +1,8 @@
+0 dsw1 0x00
+0 dsw2 0x00
+150 coins 5
+156 coins 7
+250 coins 3
+256 coins 7
+330 p1 0x7f
+350 p1 0xff

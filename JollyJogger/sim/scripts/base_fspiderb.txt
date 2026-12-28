@@ -1,0 +1,2 @@
+0 dsw1 0xFF
+0 dsw2 0x70

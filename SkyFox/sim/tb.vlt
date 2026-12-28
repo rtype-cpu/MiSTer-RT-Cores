@@ -1,0 +1,18 @@
+`verilator_config
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rw -module "sdram_model" -var "mem"
+public_flat_rw -module "board" -var "ctrl"
+public_flat_rd -module "board" -var "rst_n"
+public_flat_rd -module "board" -var "halt"
+public_flat_rd -module "board" -var "ma"
+public_flat_rd -module "board" -var "mdo"
+public_flat_rd -module "board" -var "bus_wr"
+public_flat_rd -module "board" -var "sa"
+public_flat_rd -module "board" -var "sdo"
+public_flat_rd -module "board" -var "swr"
+public_flat_rd -module "board" -var "h"
+public_flat_rd -module "board" -var "v"
+public_flat_rd -module "sprite_rom" -var "ready"
+public_flat_rd -module "sprite_rom" -var "busy"
+public_flat_rd -module "video" -var "late"
+lint_off

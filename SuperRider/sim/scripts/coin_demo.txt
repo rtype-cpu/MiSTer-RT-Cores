@@ -1,0 +1,8 @@
+0 dsw 1
+0 joy 0
+300 sys 2
+306 sys 3
+330 sys 2
+360 sys 3
+384 sys 2
+504 sys 3

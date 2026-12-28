@@ -1,0 +1,9 @@
+0 dsw0 0xCF
+0 dsw2 0xF8
+300 coin 1
+306 coin 0
+330 coin 1
+336 coin 0
+400 joy 0x7F
+410 joy 0xFF
+700 joy 0xDF

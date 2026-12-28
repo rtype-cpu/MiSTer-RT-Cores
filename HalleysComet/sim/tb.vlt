@@ -1,0 +1,12 @@
+`verilator_config
+public_flat_rd -module "sound_board" -var "wr"
+public_flat_rd -module "sound_board" -var "a"
+public_flat_rd -module "sound_board" -var "cpu_do"
+public_flat_rd -module "halleys_board" -var "wr"
+public_flat_rd -module "halleys_board" -var "a"
+public_flat_rd -module "halleys_board" -var "d"
+public_flat_rd -module "halleys_board" -var "last_rom"
+public_flat_rw -module "sdram" -var "due"
+public_flat_rw -module "sdram" -var "age"
+public_flat_rd -module "halleys_board" -var "paused"
+public_flat_rw -module "halleys_board" -var "flipped"

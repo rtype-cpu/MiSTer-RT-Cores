@@ -1,0 +1,8 @@
+`verilator_config
+public_flat_rd -module "strikebowling_board" -var "a"
+public_flat_rd -module "strikebowling_board" -var "cpu_do"
+public_flat_rd -module "strikebowling_board" -var "io_wr"
+public_flat_rd -module "strikebowling_board" -var "mem_wr"
+public_flat_rd -module "strikebowling_board" -var "ay_sel"
+public_flat_rd -module "strikebowling_board" -var "v"
+lint_off

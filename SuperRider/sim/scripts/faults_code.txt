@@ -1,0 +1,3 @@
+700 noirq 1
+800 noirq 0
+1000 slip 1

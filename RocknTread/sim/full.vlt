@@ -1,0 +1,6 @@
+`verilator_config
+// the test bench fills the memory chip
+public_flat_rw -module "mem_chip" -var "m"
+// and reads the game's memory
+public_flat_rd -module "ram16*" -var "hi"
+public_flat_rd -module "ram16*" -var "lo"
