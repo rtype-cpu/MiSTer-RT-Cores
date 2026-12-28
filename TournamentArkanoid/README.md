@@ -6,7 +6,7 @@ Taito's bat and ball game in its tournament version.
 
 <img src="screenshot.png" alt="Tournament Arkanoid" width="336">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

@@ -4,7 +4,7 @@ Atari, 1981. An arcade core for MiSTer FPGA.
 
 Atari's flight through a tunnel drawn from moving frames, without any picture memory. Atari designed it, Centuri sold it.
 
-<img src="screenshot.png" alt="Tunnel Hunt" width="336">
+<img src="screenshot.png" alt="Tunnel Hunt" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

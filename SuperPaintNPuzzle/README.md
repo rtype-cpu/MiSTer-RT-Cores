@@ -4,9 +4,9 @@ Century Vending / Green Concepts International, 1994. An arcade core for MiSTer 
 
 Colour a picture as it was before, or put a sliding puzzle in order. The machine has a touch screen and ten colour buttons. MAME lists this game as not working.
 
-<img src="screenshot.png" alt="Super Paint 'N Puzzle" width="336">
+<img src="screenshot.png" alt="Super Paint 'N Puzzle" width="336" height="448">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

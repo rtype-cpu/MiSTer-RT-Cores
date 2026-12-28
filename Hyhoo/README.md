@@ -4,7 +4,7 @@ Nichibutsu, 1987. An arcade core for MiSTer FPGA.
 
 Japanese quiz games for one to four players at the same time.
 
-<img src="screenshot.png" alt="Hayaoshi Taisen Quiz Hyhoo 1 and 2" width="336">
+<img src="screenshot.png" alt="Hayaoshi Taisen Quiz Hyhoo 1 and 2" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

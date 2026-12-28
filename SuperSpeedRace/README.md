@@ -4,7 +4,7 @@ Midway (Taito license), 1979. An arcade core for MiSTer FPGA.
 
 Midway's version of Taito's racing game, with a steering wheel, a pedal and a gear lever. The score panel is drawn beside the road.
 
-<img src="screenshot.png" alt="Super Speed Race" width="336">
+<img src="screenshot.png" alt="Super Speed Race" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

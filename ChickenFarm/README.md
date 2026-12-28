@@ -4,7 +4,7 @@ LAI Games, 1999. An arcade core for MiSTer FPGA.
 
 A ticket game for one player: look through the eggs and send each one to the pan, the trash or the nest.
 
-<img src="screenshot.png" alt="Chicken Farm" width="336">
+<img src="screenshot.png" alt="Chicken Farm" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

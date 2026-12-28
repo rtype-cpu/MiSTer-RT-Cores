@@ -6,7 +6,7 @@ Toaplan's armed racing game with two screens, a prototype. MAME marks it as not 
 
 <img src="screenshot.png" alt="Dynamic Trial 7" width="336">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

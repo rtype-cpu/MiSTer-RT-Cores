@@ -1,0 +1,8 @@
+`verilator_config
+public_flat_rd -module "videopin_board" -var "a"
+public_flat_rd -module "videopin_board" -var "cpu_do"
+public_flat_rd -module "videopin_board" -var "io_wr"
+public_flat_rd -module "videopin_board" -var "line"
+public_flat_rd -module "dpram" -var "mem"
+public_flat_rw -module "videopin_board" -var "wdog"
+lint_off

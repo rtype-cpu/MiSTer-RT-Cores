@@ -4,7 +4,7 @@ Olympia, 1982. An arcade core for MiSTer FPGA.
 
 A space game by Olympia in two parts: leave the planet, then fight on the way. MAME lists this game as not working.
 
-<img src="screenshot.png" alt="Vega" width="336">
+<img src="screenshot.png" alt="Vega" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

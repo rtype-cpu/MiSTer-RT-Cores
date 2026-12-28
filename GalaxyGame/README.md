@@ -4,7 +4,7 @@ Computer Recreations, Inc, 1971. An arcade core for MiSTer FPGA.
 
 The coin-operated Spacewar of the Stanford student union, one of the first two arcade games ever. It ran on a PDP-11 minicomputer. The game has no sound.
 
-<img src="screenshot.png" alt="Galaxy Game" width="336">
+<img src="screenshot.png" alt="Galaxy Game" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

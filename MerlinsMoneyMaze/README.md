@@ -6,7 +6,7 @@ A British payout game: find the way through the maze before the computer does.
 
 <img src="screenshot.png" alt="Merlin's Money Maze" width="336">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

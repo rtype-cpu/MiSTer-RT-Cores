@@ -1,0 +1,2 @@
+300 pause 1
+361 pause 0

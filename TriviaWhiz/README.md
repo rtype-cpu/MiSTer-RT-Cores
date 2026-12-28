@@ -2,7 +2,7 @@
 
 Merit, 1985. An arcade core for MiSTer FPGA.
 
-Quiz games by Merit for up to four players. One version has questions about sex and is for adults only.
+Quiz games by Merit for up to four players. Edition 2, its other version and Edition 3 (Vertical) have questions about sex and are for adults only.
 
 <img src="screenshot.png" alt="Trivia ? Whiz" width="336">
 

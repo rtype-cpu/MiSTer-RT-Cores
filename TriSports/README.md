@@ -4,7 +4,7 @@ Bally Midway, 1989. An arcade core for MiSTer FPGA.
 
 Pool, bowling and golf on one cabinet with a trackball, by Bally Midway. An SDRAM module is needed.
 
-<img src="screenshot.png" alt="Tri-Sports" width="336">
+<img src="screenshot.png" alt="Tri-Sports" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

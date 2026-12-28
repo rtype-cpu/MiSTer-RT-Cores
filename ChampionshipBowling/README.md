@@ -4,7 +4,7 @@ Seta / Romstar, 1989. An arcade core for MiSTer FPGA.
 
 Bowling with a trackball for one to four players, who take turns.
 
-<img src="screenshot.png" alt="Championship Bowling" width="336">
+<img src="screenshot.png" alt="Championship Bowling" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

@@ -4,7 +4,7 @@ Thomas Automatics, 1982. An arcade core for MiSTer FPGA.
 
 One cabinet with ten games of the Galaxian type and a second board to pick one. MAME runs the games one at a time and lists the machine as not working. Here the menu board runs too.
 
-<img src="screenshot.png" alt="Ten Spot" width="336">
+<img src="screenshot.png" alt="Ten Spot" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

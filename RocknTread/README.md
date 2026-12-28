@@ -4,7 +4,7 @@ Jaleco, 1999. An arcade core for MiSTer FPGA.
 
 Jaleco's music game with a guitar and a drum: press the buttons as the notes reach the line. Five versions, one of them a prototype. An SDRAM module is needed.
 
-<img src="screenshot.png" alt="Rock'n Tread / Rock'n 2 / 3 / 4" width="336">
+<img src="screenshot.png" alt="Rock'n Tread / Rock'n 2 / 3 / 4" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

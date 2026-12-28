@@ -4,7 +4,7 @@ Soft Art / Promat, 1993. An arcade core for MiSTer FPGA.
 
 A two-player action game in which bubbles are popped with balls. The game is for adults only.
 
-<img src="screenshot.png" alt="Disco Boy / DJ Girl" width="336">
+<img src="screenshot.png" alt="Disco Boy / DJ Girl" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

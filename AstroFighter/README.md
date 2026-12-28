@@ -1,0 +1,91 @@
+# Astro Fighter
+
+Olympia, 1980. An arcade core for MiSTer FPGA.
+
+Data East's first arcade board, with Astro Fighter and its many versions. Each wave has other enemies, and the last boss refuels you.
+
+<img src="screenshot.png" alt="Astro Fighter" width="336">
+
+A MiSTer screenshot, taken during play.
+
+## Versions
+
+| Game | MAME set |
+| --- | --- |
+| Asterion | `asterion` |
+| Astro Battle (set 1) | `abattle` |
+| Astro Battle (set 2) | `abattle2` |
+| Astro Combat (encrypted) | `acombat4` |
+| Astro Combat (newer, CB) | `acombat` |
+| Astro Combat (older, PZ) | `acombato` |
+| Astro Combat (unencrypted) | `acombat3` |
+| Astro Fighter (Famaresa bootleg, set 1) | `astroff` |
+| Astro Fighter (Famaresa bootleg, set 2) | `astroff2` |
+| Astro Fighter (Taito) | `astroft` |
+| Astro Fighter (set 1) | `astrof` |
+| Astro Fighter (set 2) | `astrof2` |
+| Astro Fighter (set 3) | `astrof3` |
+| Astro Fire | `afire` |
+| Saturn: Space Fighter 3D | `satsf3d` |
+| Space Fighter Mark II (set 1) | `spfghmk2` |
+| Space Fighter Mark II (set 2) | `spfghmk22` |
+| Star Fighter (bootleg of Astro Fighter) | `strfight` |
+| Super Star Battle | `sstarbtl` |
+| Tomahawk 777 (rev 1) | `tomahawk1` |
+| Tomahawk 777 (rev 5) | `tomahawk` |
+
+The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
+
+## Controls
+
+| Control | Default on a MiSTer pad |
+| --- | --- |
+| Move | 2-way stick |
+| Fire | A |
+| Start, 1 player | Start |
+| Start, 2 players | R |
+| Coin | Select |
+| Service | L |
+| Pause (added) | X |
+
+## Settings
+
+- **Flip Screen** (additional functionality over original hardware) turns the picture by 180 degrees, for monitors mounted the other way round.
+- **Colour PROM Wire Mod**: None, Inverted, Low, High.
+- **Shot Sound**: Low, High.
+- **H Position and V Position** (added) move the picture on a CRT.
+
+## Tested
+
+All 21 versions ran on a cabinet with a 15 kHz CRT, upright and steady. About 9 lines were cut at the right.
+
+Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
+
+## Known issues
+
+- The tone of the player's shot is not certain. Shot Sound (test) has both.
+- The colour PROM of one version, Saturn, is marked as a bad dump, so its colours may be wrong.
+
+## Credits and sources
+
+### MAME
+
+This core was written with [MAME](https://github.com/mamedev/mame) as a reference. Thank you to the authors of these files:
+
+| File | Used for | Authors | Licence |
+| --- | --- | --- | --- |
+| `src/mame/dataeast/astrof.cpp` | board description | Lee Taylor | BSD-3-Clause |
+| `src/devices/sound/sn76477.cpp` | sound | Zsolt Vasvari | BSD-3-Clause |
+
+### Documents
+
+* Astro Fighter owner's manual, Gremlin: schematics 800-3014 (CPU board, picture timing) and 800-3017 (sound)
+
+### Parts by others
+
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `rtl/cpu6502.v`: 6502 by Arlet Ottens, free to use
+
+### Licence
+
+The core is GPL-3.0-or-later, see [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).

@@ -4,7 +4,7 @@ Star Fish, 1996. An arcade core for MiSTer FPGA.
 
 A puzzle game with falling gems, a prototype.
 
-<img src="screenshot.png" alt="Gemcrush" width="336">
+<img src="screenshot.png" alt="Gemcrush" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

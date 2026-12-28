@@ -4,7 +4,7 @@ Jaleco (Nichibutsu USA license), 1987. An arcade core for MiSTer FPGA.
 
 Jaleco's space shooter in front of a star field that rushes past. An SDRAM module is needed.
 
-<img src="screenshot.png" alt="Sky Fox / Exerizer" width="336">
+<img src="screenshot.png" alt="Sky Fox / Exerizer" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

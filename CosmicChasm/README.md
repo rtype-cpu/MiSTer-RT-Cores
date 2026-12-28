@@ -4,7 +4,7 @@ Cinematronics / GCE, 1983. An arcade core for MiSTer FPGA.
 
 A vector game: shoot your way to the reactor, plant the bomb and get out. It began on the Vectrex.
 
-<img src="screenshot.png" alt="Cosmic Chasm" width="336">
+<img src="screenshot.png" alt="Cosmic Chasm" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

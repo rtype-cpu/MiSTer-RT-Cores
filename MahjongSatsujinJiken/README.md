@@ -4,11 +4,11 @@ Nichibutsu, 1988. An arcade core for MiSTer FPGA.
 
 Two mahjong games by Nichibutsu, one of them with a murder mystery around it. The text is Japanese. An SDRAM module is needed.
 
-<img src="screenshot.png" alt="Mahjong Satsujin Jiken / Telephone Mahjong" width="336">
+<img src="screenshot.png" alt="Mahjong Satsujin Jiken / Telephone Mahjong" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
-<img src="screenshot_2.png" alt="Mahjong Satsujin Jiken / Telephone Mahjong" width="336">
+<img src="screenshot_2.png" alt="Mahjong Satsujin Jiken / Telephone Mahjong" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

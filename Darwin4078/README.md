@@ -6,7 +6,7 @@ A shooter in which the ship evolves. This is the board of Data East's own game.
 
 <img src="screenshot.png" alt="Darwin 4078" width="336">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

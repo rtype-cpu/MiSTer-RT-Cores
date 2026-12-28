@@ -4,7 +4,7 @@ Space Computer, 1988. An arcade core for MiSTer FPGA.
 
 Quiz games from Korea. MAME lists both as not working: the first stops in its protection, and the texts are drawn wrong. The text is Korean.
 
-<img src="screenshot.png" alt="Quiz Punch 1 and 2" width="336">
+<img src="screenshot.png" alt="Quiz Punch 1 and 2" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

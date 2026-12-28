@@ -6,7 +6,7 @@ Nintendo's ball and paddle game of 1979: hit the monkey's face away.
 
 <img src="screenshot.png" alt="Monkey Magic" width="336">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

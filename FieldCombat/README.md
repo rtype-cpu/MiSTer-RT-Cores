@@ -4,7 +4,7 @@ Jaleco, 1985. An arcade core for MiSTer FPGA.
 
 Lead an army over the battlefield and turn the enemy's soldiers to your side.
 
-<img src="screenshot.png" alt="Field Combat" width="336">
+<img src="screenshot.png" alt="Field Combat" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 

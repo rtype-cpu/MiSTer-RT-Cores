@@ -27,7 +27,7 @@ test menu of Rock'n Tread (rockn, rockna) needs that: it prints a text from
 own memory and stopped. What the real board gives there is not known.
 
 Builds and `.mra` files for Downloader and update_all:
-[MiSTer-RT-Cores](https://github.com/rtype-cpu/MiSTer-RT-Cores).
+[MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Cores-DB).
 
 ## Video
 

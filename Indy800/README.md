@@ -4,7 +4,7 @@ Kee Games (Atari), 1975. An arcade core for MiSTer FPGA.
 
 Eight cars, eight steering wheels and no processor at all: Kee Games' racing table of 1975, rebuilt chip by chip. MAME lists it without a picture.
 
-<img src="screenshot.png" alt="Indy 800" width="336">
+<img src="screenshot.png" alt="Indy 800" width="336" height="448">
 
 A MiSTer screenshot, taken during play.
 
