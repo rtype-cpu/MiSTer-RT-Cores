@@ -1,0 +1,17 @@
+--- a/src/mame/jaleco/dday.cpp
++++ b/src/mame/jaleco/dday.cpp
+@@ -619,12 +619,9 @@
+ 
+ 	config.set_maximum_quantum(attotime::from_hz(60000)); // for I8257
+ 
+-	// video hardware
++	config.set_perfect_quantum(m_maincpu);
+ 	SCREEN(config, m_screen, SCREEN_TYPE_RASTER);
+-	m_screen->set_refresh_hz(60);
+-	m_screen->set_vblank_time(ATTOSECONDS_IN_USEC(0));
+-	m_screen->set_size(32*8, 32*8);
+-	m_screen->set_visarea(0*8, 32*8-1, 2*8, 30*8-1);
++	m_screen->set_raw(12_MHz_XTAL / 2, 384, 0, 256, 264, 16, 240);
+ 	m_screen->set_screen_update(FUNC(dday_state::screen_update_dday));
+ 	m_screen->set_palette(m_palette);
+ 	m_screen->screen_vblank().set(FUNC(dday_state::vblank_irq));

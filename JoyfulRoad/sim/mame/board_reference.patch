@@ -1,0 +1,81 @@
+diff --git a/src/mame/snk/munchmo.cpp b/src/mame/snk/munchmo.cpp
+index 8424445a..0e7887fd 100644
+--- a/src/mame/snk/munchmo.cpp
++++ b/src/mame/snk/munchmo.cpp
+@@ -27,6 +27,8 @@ Stephh's notes (based on the game Z80 code and some tests) :
+ *******************************************************************************/
+ 
+ #include "emu.h"
++#include <cstdlib>
++#include <cstdio>
+ 
+ #include "cpu/z80/z80.h"
+ #include "machine/gen_latch.h"
+@@ -289,6 +291,7 @@ u32 munchmo_state::screen_update(screen_device &screen, bitmap_ind16 &bitmap, co
+ void munchmo_state::nmi_enable_w(int state)
+ {
+ 	m_nmi_enable = state;
++	if (!state) m_maincpu->set_input_line(INPUT_LINE_NMI, CLEAR_LINE);
+ }
+ 
+ // trusted through schematics, NMI and IRQ triggers at vblank, at the same time (!)
+@@ -300,8 +303,9 @@ void munchmo_state::vblank_irq(int state)
+ 			m_maincpu->set_input_line(INPUT_LINE_NMI, ASSERT_LINE);
+ 
+ 		m_maincpu->set_input_line(0, ASSERT_LINE);
+-		m_audiocpu->set_input_line(INPUT_LINE_NMI, ASSERT_LINE);
+ 	}
++	else // the sound processor's comes 22 lines later, when the board's line counter starts
++		m_audiocpu->set_input_line(INPUT_LINE_NMI, ASSERT_LINE);
+ }
+ 
+ IRQ_CALLBACK_MEMBER(munchmo_state::irq_ack)
+@@ -339,12 +343,11 @@ void munchmo_state::main_map(address_map &map)
+ {
+ 	map(0x0000, 0x3fff).rom();
+ 	map(0x8000, 0x83ff).ram();
+-	map(0xa000, 0xa3ff).mirror(0x0400).ram().share(m_sprite_xpos);
+-	map(0xa800, 0xabff).mirror(0x0400).ram().share(m_sprite_tile);
+-	map(0xb000, 0xb3ff).mirror(0x0400).ram().share(m_sprite_attr);
+-	map(0xb800, 0xb8ff).mirror(0x0100).ram().share(m_videoram);
+-	map(0xbaba, 0xbaba).nopw(); // ?
+-	map(0xbc00, 0xbc7f).ram().share(m_status_vram);
++	map(0xa000, 0xa7ff).ram().share(m_sprite_xpos);
++	map(0xa800, 0xafff).ram().share(m_sprite_tile);
++	map(0xb000, 0xb7ff).ram().share(m_sprite_attr);
++	map(0xb800, 0xbbff).ram().share(m_videoram);
++	map(0xbc00, 0xbcff).ram().share(m_status_vram);
+ 	map(0xbe00, 0xbe00).w(m_soundlatch, FUNC(generic_latch_8_device::write));
+ 	map(0xbe01, 0xbe01).select(0x0070).lw8(NAME([this] (offs_t offset, u8 data){ m_mainlatch->write_d0(offset >> 4, data); }));
+ 	map(0xbe02, 0xbe02).portr("DSW1");
+@@ -540,7 +543,7 @@ void munchmo_state::machine_start()
+ void munchmo_state::mnchmobl(machine_config &config)
+ {
+ 	// basic machine hardware
+-	Z80(config, m_maincpu, XTAL(15'000'000) / 4); // from pin 13 of XTAL-driven 163
++	Z80(config, m_maincpu, XTAL(15'000'000) / 4).z80_set_m1_cycles(5); // one wait state in every fetch; // from pin 13 of XTAL-driven 163
+ 	m_maincpu->set_addrmap(AS_PROGRAM, &munchmo_state::main_map);
+ 	m_maincpu->set_irq_acknowledge_callback(FUNC(munchmo_state::irq_ack)); // IORQ clears flip-flop at 1-2C
+ 
+@@ -559,14 +562,17 @@ void munchmo_state::mnchmobl(machine_config &config)
+ 
+ 	// video hardware
+ 	screen_device &screen(SCREEN(config, "screen", SCREEN_TYPE_RASTER));
+-	screen.set_refresh_hz(57);
+-	screen.set_vblank_time(ATTOSECONDS_IN_USEC(2500)); // not accurate
+-	screen.set_size(256+32+32, 256);
+-	screen.set_visarea(0, 255+32+32, 0, 255-16);
++	{
++		// comparison build: picture timing from the environment (dots per line, lines)
++		const char *t = getenv("MM_TIMING"); int ht = 474, vt = 262; if (t) sscanf(t, "%d,%d", &ht, &vt);
++		screen.set_raw(XTAL(15'000'000) / 2, ht, 0, 320, vt, 0, 240);
++	}
+ 	screen.set_screen_update(FUNC(munchmo_state::screen_update));
+ 	screen.screen_vblank().set(FUNC(munchmo_state::vblank_irq));
+ 	screen.set_palette(m_palette);
+ 
++	config.set_perfect_quantum(m_maincpu); // BOARD_REF
++
+ 	GFXDECODE(config, m_gfxdecode, m_palette, gfx_mnchmobl);
+ 	PALETTE(config, m_palette, FUNC(munchmo_state::palette), 256);
+ 

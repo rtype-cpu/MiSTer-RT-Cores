@@ -1,0 +1,6 @@
+`verilator_config
+public_flat_rd -module "looping_main" -var "dbg_*"
+public_flat_rd -module "looping_main" -var "prot_latch"
+public_flat_rd -module "looping_main" -var "rd"
+public_flat_rd -module "looping_main" -var "cs_prot"
+public_flat_rd -module "looping_main" -var "addr"

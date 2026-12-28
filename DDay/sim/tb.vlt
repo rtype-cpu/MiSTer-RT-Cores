@@ -1,0 +1,16 @@
+`verilator_config
+public_flat_rd -module "board" -var "ma"
+public_flat_rd -module "board" -var "rst_n"
+public_flat_rd -module "board" -var "wr_f080"
+public_flat_rd -module "board" -var "wr_f100"
+public_flat_rd -module "board" -var "wr_f000"
+public_flat_rd -module "board" -var "bus_a"
+public_flat_rd -module "board" -var "bus_do"
+public_flat_rd -module "board" -var "swr"
+public_flat_rd -module "board" -var "sa"
+public_flat_rd -module "board" -var "sdo"
+public_flat_rw -module "board" -var "scroll"
+public_flat_rw -module "board" -var "char_bank"
+public_flat_rw -module "board" -var "flip_latch"
+public_flat_rw -module "dpram" -var "mem"
+lint_off

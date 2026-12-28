@@ -1,0 +1,8 @@
+`verilator_config
+public_flat_rd -module "safarir_board" -var "v"
+public_flat_rd -module "safarir_board" -var "a"
+public_flat_rd -module "safarir_board" -var "cpu_do"
+public_flat_rd -module "safarir_board" -var "wr"
+public_flat_rd -module "safarir_board" -var "f1"
+public_flat_rd -module "safarir_board" -var "bank"
+public_flat_rw -module "dpram" -var "mem"
