@@ -63,7 +63,7 @@ MAME's licence text is in [licenses](licenses).
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Mike Simone, bellwood420 and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 * `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0. Changes, if any, are marked in the files.
 * `rtl/jt12`: YM2203 by Jose Tejada, GPL-3.0. It builds on the work of Sauraen, Nemesis and Alexey Khokholov (Nuke.YKT)
 * `rtl/t65`: 6502 by Daniel Wallner, Mike Johnson (MikeJ), Wolfgang Scherr (WoS) and Morten Leikvoll, with fixes by ehenciak, foft, ost and SzGy, BSD style licence in the files

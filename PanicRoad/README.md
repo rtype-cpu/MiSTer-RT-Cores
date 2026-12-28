@@ -80,7 +80,7 @@ MAME's licence text is in [licenses](licenses).
 
 ### Parts by others
 
-* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Grabulosaure, Mike Simone, bellwood420, Kitrinx and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig), Till Harbaum, Ludvig Strigeus, TEMLIB, Mike Simone, bellwood420 and Ultra-Embedded.com, GPL. The clock files in it are by Intel/Altera.
 * `rtl/T80`: Z80 by Daniel Wallner, with later work by MikeJ (Mike Johnson), Sean Riddle, TobiFlex and Sorgelig, BSD style licence in the files
 * `rtl/jt51`: YM2151 by Jose Tejada, GPL-3.0. It builds on the work of Sauraen and Nuke.YKT
 * The 8086 processor is built on z8086 by nand2mario, Apache License 2.0, changed for this core, see the files and [the licence](licenses/Apache-2.0-z8086.txt). It runs Intel's original microcode (`rtl/ucode8086.hex`), as z8086 does. As z8086's author points out, the copyright status of that microcode is open.

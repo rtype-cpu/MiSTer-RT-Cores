@@ -178,20 +178,18 @@ The cores are free software under the GNU General Public License, version 3 or l
 
 **The MiSTer project**
 
-* [MiSTer FPGA](https://github.com/MiSTer-devel) by Alexey Melnikov (Sorgelig) and its contributors. Its framework is in every core. The files name:
+* [MiSTer FPGA](https://github.com/MiSTer-devel) by Alexey Melnikov (Sorgelig) and its contributors. Its framework is in every core. These people wrote the parts of it that the cores use:
   * Alexey Melnikov (Sorgelig): most of the framework
-  * Till Harbaum: the link to the processor side, SD card and scan doubler
+  * Till Harbaum: the link to the processor side and the scan doubler
   * [TEMLIB](http://www.temlib.org): the video scaler
   * Ludvig Strigeus: the hq2x filter
-  * Grabulosaure: video cropping and scaling
   * Mike Simone: luma and chroma signals for composite and S-Video
   * bellwood420: safe memory access when a core is changed
-  * Kitrinx: the link to [mt32-pi](https://github.com/dwhinham/mt32-pi)
   * Ultra-Embedded.com: digital audio output
 
 **Processors and sound chips**
 
-* [Jose Tejada (jotego)](https://github.com/jotego): the sound chips jt12, jt49, jt51, jtopl and jt6295, and the processors jt65c02 and jt8051. His files name Sauraen, Nemesis, Alexey Khokholov (Nuke.YKT), Andete and Olivier Scherler for their research.
+* [Jose Tejada (jotego)](https://github.com/jotego): the sound chips jt12, jt49, jt51, jtopl and jt6295, and the processors jt65c02 and jt8051. His files name Sauraen, Nemesis, Alexey Khokholov (Nuke.YKT) and Andete for their research.
 * Daniel Wallner: the Z80 ([T80](https://opencores.org/projects/t80)), with later work by Mike Johnson (MikeJ, [fpgaarcade.com](http://www.fpgaarcade.com)), Sean Riddle, TobiFlex and Sorgelig
 * Daniel Wallner, Mike Johnson, Wolfgang Scherr and Morten Leikvoll: the 6502 (T65), with fixes by ehenciak, foft, ost and SzGy
 * Jorge Cwik: the 68000 ([fx68k](https://github.com/ijor/fx68k))
