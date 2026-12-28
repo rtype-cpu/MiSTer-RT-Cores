@@ -44,18 +44,31 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 - In Power Flipper the 2-player start takes credits on the title screen without starting a game. MAME does the same.
 
-## Credits and licences
+## Credits and sources
 
-GPL-3.0-or-later, see LICENSE.
+### MAME
 
-- Board description: MAME's `excellent/gcpinbal.cpp`, `excellent_spr.cpp`,
-  `es8712.cpp` (David Graves, R. Belmont, David Haywood) and `msm5205.cpp`,
-  BSD-3-Clause
-- 68000: fx68k by Jorge Cwik, GPL-3.0, from jotego/fx68k 3f00371
-- M6295: jt6295 by Jose Tejada, GPL-3.0, from jotego/jt6295 f55e8e2
-- SDRAM controller: after Sorgelig's sdram.v, GPL-3.0-or-later, the version
-  of Arcade-JalecoMS32_MiSTer by Paul Priest, 6e0b0a4. The SDRAM timing
-  constraints follow that core too.
-- `sys/`: MiSTer framework (MiSTer-devel/Template_MiSTer d6324f2)
+This core was written with [MAME](https://github.com/mamedev/mame) as a reference. Thank you to the authors of these files:
 
-The full licence is in [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).
+| File | Used for | Authors | Licence |
+| --- | --- | --- | --- |
+| `src/mame/excellent/gcpinbal.cpp` | memory map and board description | David Graves, R. Belmont, David Haywood | BSD-3-Clause |
+| `src/mame/excellent/excellent_spr.cpp` | sprites | David Haywood | BSD-3-Clause |
+| `src/devices/sound/es8712.cpp` | ES-8712 sample player | Quench, David Graves, R. Belmont | BSD-3-Clause |
+| `src/devices/sound/msm5205.cpp` | ADPCM decoder | Aaron Giles | BSD-3-Clause |
+| `src/devices/machine/eepromser.cpp` | write time of the settings memory | Aaron Giles | BSD-3-Clause |
+
+### Documents
+
+No schematics or manual of the board are named in the core's records.
+
+### Parts by others
+
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* 68000: fx68k by Jorge Cwik, GPL-3.0, from jotego/fx68k 3f00371
+* M6295: jt6295 by Jose Tejada, GPL-3.0, from jotego/jt6295 f55e8e2
+* SDRAM controller: after Sorgelig's sdram.v, GPL-3.0-or-later, in the version of Arcade-JalecoMS32_MiSTer by Paul Priest, 6e0b0a4. The SDRAM timing constraints follow that core too.
+
+### Licence
+
+The core is GPL-3.0-or-later, see [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).

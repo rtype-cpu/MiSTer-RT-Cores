@@ -48,15 +48,27 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 - V Position +3 to +7 starts the vertical sync a few lines before the picture ends.
 
-## Credits and licences
+## Credits and sources
 
-The core is GPL-3.0-or-later.
+### MAME
 
-* `sys/`: MiSTer framework, GPL
+This core was written with [MAME](https://github.com/mamedev/mame) as a reference. Thank you to the authors of these files:
+
+| File | Used for | Authors | Licence |
+| --- | --- | --- | --- |
+| `src/mame/snk/munchmo.cpp` | memory map, picture, switches | Phil Stroffolino | BSD-3-Clause |
+
+### Documents
+
+* Munch Mobile service manual, Centuri, part number 011-4641: schematics of both boards. The picture timing, scan direction, interrupts, memory pages and sprite colours follow it.
+
+### Parts by others
+
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
 * `rtl/T80`: Z80 by Daniel Wallner and others, BSD style licence in the files
-* `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0, with a volume table added
+* `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0, with a volume table added: volume levels from Matthew Westcott's public domain measurement of the chip
 * `rtl/pll`: from the MiSTer NES core, with another frequency
 
-`releases/` is written by `mra/make_mra.py`.
+### Licence
 
-The full licence is in [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).
+The core is GPL-3.0-or-later, see [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).

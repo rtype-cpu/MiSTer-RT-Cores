@@ -50,9 +50,32 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 - The refresh rate of the original board is not known for certain. 50 Hz follows MAME.
 - The speech is the only sound the game has.
 
-## Credits and licences
+## Credits and sources
 
-GPL-3.0-or-later. The framework in `sys/` is from the MiSTer project. The speech chip follows MAME's BSD-licensed
-description, see `licenses/`.
+### MAME
 
-The full licence is in [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).
+This core was written with [MAME](https://github.com/mamedev/mame) as a reference. Thank you to the authors of these files:
+
+| File | Used for | Authors | Licence |
+| --- | --- | --- | --- |
+| `src/mame/efo/nightmare.cpp` | board description, main crystal, how the two pictures are joined | Tomasz Slanina, Roberto Fresca | BSD-3-Clause |
+| `src/devices/video/tms9928a.cpp` | video chips, and the MAME colour setting | Sean Young, Nathan Woods, Aaron Giles, Wilbert Pol, hap | BSD-3-Clause |
+| `src/devices/sound/tms5220.cpp` | speech chip | Frank Palazzolo, Aaron Giles, Jonathan Gevaryahu, Raphael Nabet, Couriersud, Michael Zapf | BSD-3-Clause |
+| `src/devices/sound/tms5110r.hxx` | tables of the speech chip | Frank Palazzolo, Couriersud, Jonathan Gevaryahu | BSD-3-Clause |
+| `src/devices/cpu/cosmac/cosmac.cpp` | CDP1802 processors, for comparison | Curt Coder | BSD-3-Clause |
+| `src/devices/machine/sda2006.cpp` | settings memory | Tomasz Slanina | BSD-3-Clause |
+
+MAME's licence text is in [licenses](licenses).
+
+### Documents
+
+* Night Mare service manual, Playmatic, 30 pages: schematics of the Video IV and Sound-3 boards and the monitor. Inputs, interrupts and clocks were checked against it, and the colours are worked out from it.
+* Texas Instruments TMS9928A data manual, table 2-3: colour levels of the video chip
+
+### Parts by others
+
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+
+### Licence
+
+The core is GPL-3.0-or-later, see [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).

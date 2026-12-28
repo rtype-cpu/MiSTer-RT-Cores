@@ -46,10 +46,27 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 - The picture rate of 54.74 Hz is the board's own. Some displays may not accept it.
 
-## Credits and licences
+## Credits and sources
 
-GPL-3.0-or-later. Checked against MAME's madalien.cpp (Norbert Kehrer, GPL-2.0-or-later) and madalien_a.cpp (Derrick
-Renaud, BSD-3-Clause). 6502 by Arlet Ottens, JT49 by Jose Tejada (GPL-3.0), MiSTer framework by Sorgelig (GPL).
-Levels of the AY-3-8910: Matthew Westcott's public domain measurement.
+### MAME
 
-The full licence is in [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).
+This core was written with [MAME](https://github.com/mamedev/mame) as a reference. Thank you to the authors of these files:
+
+| File | Used for | Authors | Licence |
+| --- | --- | --- | --- |
+| `src/mame/dataeast/madalien.cpp`, `madalien_v.cpp` | CPU board, layout of the pictures | Norbert Kehrer | GPL-2.0-or-later |
+| `src/mame/dataeast/madalien_a.cpp` | sound circuit, for comparison | Derrick Renaud | BSD-3-Clause |
+
+### Documents
+
+* [Mad Alien operator's manual](https://archive.org/details/ArcadeGameManualMadalien), Data East: schematics of the motherboard, DSP-1, ROM I/O, back controller and sound board. The CPU board's schematic isn't in it.
+
+### Parts by others
+
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* 6502 by Arlet Ottens
+* `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0, with a volume table added: volume levels from Matthew Westcott's public domain measurement of the chip
+
+### Licence
+
+The core is GPL-3.0-or-later, see [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).

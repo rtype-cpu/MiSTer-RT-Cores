@@ -44,16 +44,30 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 - The exact picture rate of the board is not known. 59.19 Hz is an assumption.
 - The protection chip gives the fixed answers that the program needs.
 
-## Credits and licences
+## Credits and sources
 
-The core is GPL-3.0-or-later.
+### MAME
 
-* `sys/`: MiSTer framework, GPL
+This core was written with [MAME](https://github.com/mamedev/mame) as a reference. Thank you to the authors of these files:
+
+| File | Used for | Authors | Licence |
+| --- | --- | --- | --- |
+| `src/mame/jaleco/pturn.cpp` | memory map, picture, protection answers | Tomasz Slanina, Tatsuyuki Satoh | BSD-3-Clause |
+| `src/devices/sound/ay8910.cpp` | volume levels of the AY-3-8910 | Couriersud | BSD-3-Clause |
+
+### Documents
+
+* Jaleco's flyer: its photos were used to check the colour of the snow
+
+No schematics or manual of this board were found.
+
+### Parts by others
+
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
 * `rtl/T80`: Z80 by Daniel Wallner and others, BSD style licence in the files
-* `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0, changed: the chip's own 16 volume levels (for
-  1 kOhm loads, the board's aren't known) and envelope restart
+* `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0, changed: volume levels from Matthew Westcott's public domain measurement of the chip, for 1 kOhm loads (the board's aren't known), and envelope restart
 * `rtl/pll`: from the MiSTer NES core, with another frequency
 
-`releases/` is written by `mra/make_mra.py`.
+### Licence
 
-The full licence is in [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).
+The core is GPL-3.0-or-later, see [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).

@@ -45,12 +45,29 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 - The sound is a guess. The sound chip is known, but not how the board wires it.
 - A start button works only after the title has been up for some seconds.
 
-## Credits and licences
+## Credits and sources
 
-* The core is GPL-3.0-or-later.
-* Memory map, colours, switches: MAME `safarir.cpp`, picture timing: `phoenix.h`, SN76477: `sn76477.cpp`
-  (all BSD-3-Clause; Zsolt Vasvari, Richard Davies).
-* `rtl/cpu8080.sv`: 8080A processor written from Intel's data sheet, GPL-2.0-or-later, from the Warp Warp core.
-* `sys/`: MiSTer framework.
+### MAME
 
-The full licence is in [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).
+This core was written with [MAME](https://github.com/mamedev/mame) as a reference. Thank you to the authors of these files:
+
+| File | Used for | Authors | Licence |
+| --- | --- | --- | --- |
+| `src/mame/phoenix/safarir.cpp` | memory map, colours, switches | Zsolt Vasvari | BSD-3-Clause |
+| `src/mame/phoenix/phoenix.h` | picture timing, taken from Phoenix | Richard Davies | BSD-3-Clause |
+| `src/devices/sound/sn76477.cpp` | SN76477 sound chip | Zsolt Vasvari, with thanks to Derrick Renaud | BSD-3-Clause |
+
+### Documents
+
+* Intel 8080A data sheet: the processor is written from it
+
+No schematics or manual of this board were found.
+
+### Parts by others
+
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `rtl/cpu8080.sv`: 8080A processor, GPL-2.0-or-later, from our Warp & Warp core
+
+### Licence
+
+The core is GPL-3.0-or-later, see [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).

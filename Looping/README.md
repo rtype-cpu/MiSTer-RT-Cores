@@ -49,15 +49,32 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 - Looping (US, set 4) restarts itself about every 5 minutes. That is the original program.
 
-## Credits and licences
+## Credits and sources
 
-* The core is GPL-3.0-or-later.
-* `rtl/cpu/tms9995.sv`, `tms9980.sv` and `tms5220.sv` follow the MAME devices of the same names
-  (BSD-3-Clause, see `licenses/`). Memory map, inputs and DIP switches: MAME `looping.cpp`.
-* `rtl/cpu/t400/`: COP420 by Arnim Laeuger, BSD style licence in the files. Two lines for his test bench
-  were taken out of `t400_pmem_ctrl.vhd` and `t400_stack.vhd`.
-* `rtl/jt49/`: AY-3-8910 by Jose Tejada, GPL-3.0-or-later.
-  Changed: volume levels and envelope steps measured on an AY-3-8910 (`COMP` 7), and register 13 restarts the envelope's counter.
-* `sys/`: MiSTer framework.
+### MAME
 
-The full licence is in [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).
+This core was written with [MAME](https://github.com/mamedev/mame) as a reference. Thank you to the authors of these files:
+
+| File | Used for | Authors | Licence |
+| --- | --- | --- | --- |
+| `src/mame/videogames/looping.cpp` | memory map, inputs, DIP switches | Phil Stroffolino | BSD-3-Clause |
+| `src/devices/cpu/tms9900/tms9995.cpp` | main processor | Michael Zapf | BSD-3-Clause |
+| `src/devices/cpu/tms9900/tms9900.cpp`, `tms9980a.cpp` | sound processor | Michael Zapf | BSD-3-Clause |
+| `src/devices/sound/tms5220.cpp` | speech chip | Frank Palazzolo, Aaron Giles, Jonathan Gevaryahu, Raphael Nabet, Couriersud, Michael Zapf | BSD-3-Clause |
+| `src/devices/sound/tms5110r.hxx` | tables of the speech chip | Frank Palazzolo, Couriersud, Jonathan Gevaryahu | BSD-3-Clause |
+
+MAME's licence text is in [licenses](licenses).
+
+### Documents
+
+* [Looping schematics](https://www.arcade-museum.com/manuals-videogames/L/Looping.pdf), Video Games GmbH, with the "I/O-Speech-Sound-Board" of March 1982: wait states, video board and the analogue sound part
+
+### Parts by others
+
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `rtl/cpu/t400`: COP420 by Arnim Laeuger, BSD style licence in the files. Two lines for his test bench were taken out of `t400_pmem_ctrl.vhd` and `t400_stack.vhd`.
+* `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0. Changed: volume levels from Matthew Westcott's public domain measurement of the chip, and register 13 restarts the envelope's counter.
+
+### Licence
+
+The core is GPL-3.0-or-later, see [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).

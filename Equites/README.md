@@ -54,14 +54,35 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 - The pitch of the bongos and the length of the cymbals are guesses.
 - The dumps of The Koukou Yakyuu and of Gekisou's protection chip are marked as doubtful.
 
-## Credits and licences
+## Credits and sources
 
-* The core is GPL-3.0-or-later.
-* Memory maps, drawing rules, DIP switches and mixing levels: MAME `equites.cpp` and `ad_sound.cpp`
-  (BSD-3-Clause, Acho A. Tang, Nicola Salmoria). MSM5232: `msm5232.cpp` (GPL-2.0+, Jarek Burczynski,
-  Hiromitsu Shioya). ALPHA-8303: `alpha8201.cpp` and `hmcs40.cpp` (BSD-3-Clause, hap and others).
-* `rtl/fx68k/`: 68000 by Jorge Cwik, GPL-3.0.
-* `rtl/jt49/`: AY-3-8910 by Jose Tejada, GPL-3.0.
-* `sys/`: MiSTer framework.
+### MAME
 
-The full licence is in [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).
+This core was written with [MAME](https://github.com/mamedev/mame) as a reference. Thank you to the authors of these files:
+
+| File | Used for | Authors | Licence |
+| --- | --- | --- | --- |
+| `src/mame/alpha/equites.cpp` | memory map, drawing rules, DIP switches | Acho A. Tang, Nicola Salmoria | BSD-3-Clause |
+| `src/mame/alpha/ad_sound.cpp` | sound board and mixing levels | Acho A. Tang, Nicola Salmoria | BSD-3-Clause |
+| `src/mame/alpha/alpha8201.cpp` | wiring of the protection chip | hap | BSD-3-Clause |
+| `src/devices/cpu/hmcs40/hmcs40.cpp` | processor inside the protection chip | hap | BSD-3-Clause |
+| `src/devices/sound/msm5232.cpp` | MSM5232 tone generator | Jarek Burczynski, Hiromitsu Shioya | GPL-2.0-or-later |
+| `src/devices/cpu/i8085/i8085.cpp` | flags of the 8085 | Juergen Buchmueller, Roberto Fresca, Grull Osgo | BSD-3-Clause |
+| `src/devices/machine/i8155.cpp` | timer of the 8155 | Curt Coder, AJR | BSD-3-Clause |
+
+### Documents
+
+* Intel MCS-80/85 Family User's Manual: machine cycles of the 8085
+* Hitachi HMCS40 data book: the protection chip's processor
+
+No schematics or manual of the board are named in the core's records.
+
+### Parts by others
+
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `rtl/fx68k`: 68000 by Jorge Cwik, GPL-3.0
+* `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0, with a volume table added: volume levels from Matthew Westcott's public domain measurement of the chip
+
+### Licence
+
+The core is GPL-3.0-or-later, see [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).

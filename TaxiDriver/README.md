@@ -45,16 +45,28 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 - The traffic layer, which MAME leaves out, is worked out from the program. It was not checked against a real board.
 
-## Credits and licences
+## Credits and sources
 
-The core is GPL-3.0-or-later.
+### MAME
 
-* `sys/`: MiSTer framework, GPL
+This core was written with [MAME](https://github.com/mamedev/mame) as a reference. Thank you to the authors of these files:
+
+| File | Used for | Authors | Licence |
+| --- | --- | --- | --- |
+| `src/mame/misc/taxidriv.cpp` | memory map, inputs, clocks | Nicola Salmoria | BSD-3-Clause |
+| `src/devices/sound/ay8910.cpp` | volume levels of the AY-3-8910 | Couriersud | BSD-3-Clause |
+
+### Documents
+
+No schematics or manual of this board were found. The traffic layer and the 4-bit objects were worked out from the game's own program, see [docs](docs).
+
+### Parts by others
+
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
 * `rtl/T80`: Z80 by Daniel Wallner and others, BSD style licence in the files
-* `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0. Changed here: 16 envelope levels and
-  MAME's volume curve, marked in the files
+* `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0. Changed: 16 envelope levels and MAME's volume curve, marked in the files
 * `rtl/pll`: from the MiSTer NES core, with other frequencies
 
-`releases/` is written by `mra/make_mra.py`.
+### Licence
 
-The full licence is in [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).
+The core is GPL-3.0-or-later, see [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).
