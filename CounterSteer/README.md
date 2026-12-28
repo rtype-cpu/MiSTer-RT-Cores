@@ -51,11 +51,11 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 - **Speed:** MAME runs both processors at 2 MHz. This core uses 1.5 MHz, as on other Data East boards of that year with the same crystal and video circuit. The demo rides in the ROM are recordings of the steering. At 1 MHz the rider leaves the road, at 1.5 and 2 MHz the ride follows it.
 - **Flags in the title:** older notes speak of wrong graphics. Checked against the graphics in the ROMs, they are drawn correctly, in MAME 0.289 and here.
+- **Track flash:** MAME's notes say the track should flash when the time is running out. The game flashes it in the last stretch before the goal, in courses 1, 3 and 4, and so do MAME 0.289 and this core.
 
 **Still a guess or not solved:**
 
 - 1.5 MHz is the best estimate, not proven. MAME's 2 MHz is in the menu.
-- MAME's notes say the track should flash when time runs out. The program does nothing that would make it flash, and no video of a board was found.
 - One sound in the sound test does not stop, as in MAME. The exact timing between the two processors is unknown.
 
 This core builds on the work of the MAME authors named below.
@@ -63,7 +63,6 @@ This core builds on the work of the MAME authors named below.
 ## Known issues
 
 - The speed of the game is not known for certain. Game Speed in the menu has two values.
-- The background doesn't flash when the time runs out, as it perhaps should.
 
 ## Credits and sources
 

@@ -3,8 +3,8 @@
 An FPGA core of the arcade board of Counter Steer, MAME set `cntsteer`.
 
 **MAME marks this game as not working, and so does this core.** MAME's open points
-are the speed ("looks too easy and fast"), the strength of the colours, a sound in the sound test that does not
-stop, and the background that flashes when the time runs out. The board was never measured for this core either. The game can be
+are the speed ("looks too easy and fast"), the strength of the colours and a sound in the sound test that does not
+stop. MAME also names the flashing track as open, see below. The board was never measured for this core either. The game can be
 played from coin to game over, but the points under "Guessed" below may differ from the real machine.
 
 ## What it does
@@ -88,10 +88,10 @@ No bootleg, prototype or other revision is known to MAME, so there was nothing t
   `sim/scroll.py` measures it.
 * **USA flag at the end of the title.** Older notes speak of wrong graphics there. The flags are drawn, wiped and moved
   up without a wrong tile, in MAME 0.289 and in this core.
-* **Track flashing when the time runs out: open.** The program does have a flash. It changes the colours of the track every four steps when
-  the rider falls, and this core shows it. When the time runs out, the program writes nothing that could make the track flash. The colour
-  register keeps its value from ten seconds before the end until the game is over. If a real board flashes there, something outside the
-  known circuit does it. No video of a board was found.
+* **Track flashing.** MAME's notes say the track should flash when the time is running out. The program has two flashes. One changes the
+  colours of the track every four steps when the rider falls. The other depends on the place, not on the clock: in courses 1, 3 and 4
+  the track flashes from marker "1", the start of the last stretch, until the goal, and stops if the time runs out. Course 2 never flashes,
+  because its limits are the wrong way round in the game's own ROM. In simulation, all 2,525 compared pictures match MAME.
 * **Signal between the two processors: open.** Each processor interrupts the other by a write and waits for an answer in the shared
   memory. The whole game runs with that, but a halt or a wait for the shared memory on the board would not be noticed.
   It would make the game slower, so it belongs to guess 1. With MAME's timing the core and MAME stay
