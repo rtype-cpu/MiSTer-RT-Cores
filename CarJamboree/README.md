@@ -6,7 +6,7 @@ Drive around an arena, push the other cars and pick up what they lose.
 
 <img src="screenshot.png" alt="Car Jamboree" width="336">
 
-A MiSTer screenshot, taken during play.
+A MiSTer screenshot of the demo.
 
 ## Versions
 
@@ -35,7 +35,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 ## Tested
 
-Ran twice on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Nothing was cut off.
+Ran on a cabinet with a 15 kHz CRT at 16.00 kHz and 60.61 Hz: coins, start, steering and pause were fine. Cars stay whole on the ramps and go under the score panel. Two players and Flip Screen have not been tried on a cabinet with this build.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
@@ -45,19 +45,19 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 **In this core:**
 
-- **Known fault:** part of the player's car can vanish on a ramp now and then, and cars drive over the score panel instead of under it. The core follows an older MAME here, version 0.264. MAME's newer source corrects both, and a corrected build of this core is being made.
+- **Order of the moving objects:** the first builds of this core drew them in the wrong order, so a part of the player's car could vanish on a ramp. Now the order is that of MAME since version 0.287, and the score panel is in front of the cars.
 - **Colours** are plain sums of the three colour resistors. MAME stretches them, which makes the half bright colours darker.
 
 **Still a guess or not solved:**
 
 - The colours come from the board's PROMs, with the resistor values of Popper, a related board. Whether they are right was not looked into. No picture of a real board was found, and a photo of one would help.
+- How the board puts the score panel in front is not known.
 - The first two letters of the title, which MAME doubts, are as in MAME. That was not looked into either.
 
 This core builds on the work of the MAME authors named below.
 
 ## Known issues
 
-- Part of the player's car can vanish on a ramp now and then, and cars drive over the score panel instead of under it. A corrected build is being made.
 - MAME's notes doubt the colours. The core follows MAME.
 
 ## Credits and sources

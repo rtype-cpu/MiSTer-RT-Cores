@@ -2,7 +2,7 @@
 //  Omori Car Jamboree board, picture
 //
 //  - 32 x 32 characters of 8 x 8 dots, 4 colours each, over one background colour
-//  - 32 sprites of 16 x 16 dots, 3 colours each
+//  - 24 sprites of 16 x 16 dots, 3 colours each
 //  - 64 colours from two 32 byte PROMs
 //
 //  Everything is worked out from the position on the screen (px, py). The
@@ -56,7 +56,8 @@ wire  [1:0] char_dot = {char_q1[~tx[2:0]], char_q0[~tx[2:0]]};
 
 // ---------------------------------------------------------------- sprites
 
-// The sprite with the lowest number is in front, so it is drawn last.
+// The program moves its first sprite to the end of the list (05D6-05EA), so number
+// 23 is in front, then 0, 1 ... 22. They are drawn from the back: 22 ... 1, 0, 23.
 wire [8:0] v_next = (v == 9'd263) ? 9'd0 : v + 1'd1;
 reg  [7:0] ly;                       // py of the next line
 reg        busy = 0;
@@ -83,7 +84,7 @@ wire       obj_we  = busy && (step >= 5'd6) && !at[8] && (obj_dot != 0);
 always @(posedge clk) begin
 	if (ce_pix && h == 9'd0) begin
 		busy <= 1;
-		n    <= 5'd31;
+		n    <= 5'd22;
 		step <= 0;
 		ly   <= v_next[7:0] ^ {8{osd_flip}};
 	end
@@ -98,8 +99,8 @@ always @(posedge clk) begin
 		endcase
 		if ((step == 5'd2 && !hit) || step == 5'd21) begin
 			step <= 0;
-			n    <= n - 1'd1;
-			if (n == 0) busy <= 0;
+			n    <= (n == 0) ? 5'd23 : n - 1'd1;
+			if (n == 5'd23) busy <= 0;
 		end
 	end
 end
@@ -151,7 +152,10 @@ function [7:0] dac2(input [1:0] b);
 	dac2 = (b[0] ? 8'h52 : 8'h00) + (b[1] ? 8'hAD : 8'h00);
 endfunction
 
-wire [5:0] pen = (line_q[1:0] != 0) ? line_q : (char_dot != 0) ? {attr_q[3:0], char_dot} : {4'd0, bg_pen};
+// Characters 00-3F and 100-13F (score panel, letters) are in front of the sprites, as in
+// MAME's source of December 2026. How the board does this is not known.
+wire       front = (vram_q[7:6] == 0) && (char_dot != 0);
+wire [5:0] pen = (line_q[1:0] != 0 && !front) ? line_q : (char_dot != 0) ? {attr_q[3:0], char_dot} : {4'd0, bg_pen};
 wire [7:0] c   = prom[pen];
 
 always @(posedge clk) if (ce_pix) rgb <= {dac3(c[2:0]), dac3(c[5:3]), dac2(c[7:6])};
