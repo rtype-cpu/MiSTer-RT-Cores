@@ -42,6 +42,22 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME plays this game, but marks its protection as not emulated and its sound as imperfect. A PROM of the board was never read out.
+
+**In this core:**
+
+- **The missing PROM:** the program shows what it most likely did. It was a part of the picture circuit, not a lock. The core gives the same harmless bytes as MAME.
+- **Two players:** MAME lacks some memory, so the second player's shields come back damaged. The core has that memory.
+
+**Still a guess or not solved:**
+
+- **Sound is off by default,** because nobody knows how the board made it. The menu has the tone that MAME made up.
+- The processor speed, the picture rate and the colours of the screen foil are guesses.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The sound follows MAME, which has to guess it.

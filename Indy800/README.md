@@ -50,6 +50,22 @@ Ran on a cabinet with a 15 kHz CRT: driving works, laps count, and nothing was c
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## Not working in MAME: how it was made to work
+
+**In MAME 0.289:** MAME marks this game as *not working*. It has only the list of ROMs: no circuit, no picture, no sound. The game has no processor and no program, only logic chips.
+
+**In this core:**
+
+- **The circuit was built from the schematics in the manual,** chip by chip: the central board and eight equal car boards.
+- **To check it,** the manual's circuit was also typed into a private copy of MAME, and the pictures were compared.
+- **Two of the four PROMs were never dumped.** They were made again from the manual's drawings of the track, the check points and the score places.
+
+**Still a guess or not solved:**
+
+- A real PROM may differ in a dot. Sound levels, colours and the speed of the wheel are estimates.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - Two of the four PROMs were never read out. The track and the check points are recreated from the drawings in the manual, so a real PROM may differ in a dot. The data are in the game file.

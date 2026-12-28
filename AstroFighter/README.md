@@ -61,6 +61,22 @@ All 21 versions ran on a cabinet with a 15 kHz CRT, upright and steady. About 9 
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound of all versions as imperfect. It plays recordings for Astro Fighter, and three versions (Saturn and Space Fighter Mark II) have no sound.
+
+**In this core:**
+
+- **Astro Fighter and its copies:** the sound is calculated from the circuit of the sound board in the owner's manual, part by part. No recordings are used.
+- **Coins:** in four copies MAME counts only the first coin. Here every coin counts.
+
+**Still a guess or not solved:**
+
+- **Saturn and Space Fighter Mark II are still silent.** No drawing or recording of their sound was found.
+- The pitch of the player's shot is uncertain, the menu has both readings. The amount of echo was set by a trimmer on the board.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The tone of the player's shot is not certain. Shot Sound (test) has both.

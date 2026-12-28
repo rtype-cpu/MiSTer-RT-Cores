@@ -39,6 +39,20 @@ Ran twice on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the colours and the graphics as imperfect. Its notes say that the colours are probably wrong.
+
+**In this core:**
+
+- **Colours** are plain sums of the three colour resistors. MAME stretches them, which makes the half bright colours darker.
+
+**Still a guess or not solved:**
+
+- The resistor values are those of Popper, a related board. The order of the objects and the place of the first two letters of the title, which MAME doubts, are as in MAME. A photo of a real screen would help.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - MAME's notes doubt the colours and the order of the sprites. The core follows MAME.

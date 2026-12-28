@@ -40,6 +40,21 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Noth
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the graphics, the colours and the sound as imperfect. The notes of the music have random lengths there.
+
+**In this core:**
+
+- **Music:** the program waits for one of two timers in a row. MAME gives it the first one. With the second one every note has its right length.
+- **Drawing** takes time, as on a real chip. In MAME it is done at once.
+
+**Still a guess or not solved:**
+
+- The speed of the drawing chip, the number of lines and the mix of the sound channels are estimates. No schematic was found.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - Hiding can make the church vanish from the town and stop the game for a moment. That is the original program.

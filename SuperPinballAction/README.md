@@ -43,6 +43,21 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. The 
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the graphics as imperfect. Some mixes of picture layers show random dots there.
+
+**In this core:**
+
+- **Those mixes** follow one fixed rule here, so there are no random dots.
+- **Shaking the table** moves the picture, as the program asks for. MAME leaves this out.
+
+**Still a guess or not solved:**
+
+- The rule for the mixes and the size of the shake are guesses.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The picture shakes when the table is nudged, as the program asks for. MAME leaves this out, and it can be switched off.

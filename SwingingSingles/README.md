@@ -40,6 +40,21 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. V Po
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the colours as wrong and the sound as imperfect, because the speech is silent.
+
+**In this core:**
+
+- **Speech:** the format of the speech ROMs was worked out, so the core plays the phrases.
+
+**Still a guess or not solved:**
+
+- **All colours are a guess.** The colour PROMs were never read out and no photo of a running board was found. The menu has both sets that MAME has used.
+- The speed and loudness of the speech are guesses.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The colour PROMs were never read out, so all colours are guesses.

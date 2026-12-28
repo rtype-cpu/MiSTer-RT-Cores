@@ -42,6 +42,22 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Shor
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## Not working in MAME: how it was made to work
+
+**In MAME 0.289:** MAME marks this game as *not working*, with imperfect graphics. Its notes list the colours, the controls and the places of the objects as unfinished.
+
+**In this core:**
+
+- **The picture was built from the board's four schematic sheets.** It uses the background colour PROM that MAME leaves out, and it places the moving objects as drawn.
+- **Speed:** the crystal is the one on the drawing. MAME runs 2% faster.
+
+**Still a guess or not solved:**
+
+- **One input of the processor is a guess.** With the wiring as drawn the game could never be finished, so the core holds that input on. MAME gives it a random value.
+- The colour levels were worked out from the resistors. No photo of a real screen was found.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The original picture rate is 49 Hz. The menu's default is 55 Hz, which makes the game 13% faster unless Game Speed is set to Original.

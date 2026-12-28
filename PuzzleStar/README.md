@@ -40,6 +40,21 @@ Ran on a cabinet with a 15 kHz CRT without a fault. Part of the bottom frame was
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the colours and the sound of **Puzzle Star** as imperfect. The title has wrong colours, and MAME has to change the program, because it hangs. The other games have no such mark.
+
+**In this core:**
+
+- **The hang:** half of a program ROM with the music data is missing from MAME's memory map, so the music never ends and the program waits forever. With it the program runs unchanged.
+- **Colours:** the video chip's manual says where moving objects take their colours from in this picture mode. The core follows the manual.
+
+**Still a guess or not solved:**
+
+- No schematic is known.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - Coins are counted once for each press, however long the button is held.

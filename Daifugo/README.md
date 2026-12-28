@@ -42,6 +42,21 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Noth
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the protection as not emulated. The small processor that reads the coins and keys was never dumped, so MAME uses the changed program of a sister game.
+
+**In this core:**
+
+- **That processor is an imitation here,** written from what the main program expects. The game plays from the coin to the end.
+- **Difficulty:** MAME has Normal and Hard the wrong way round. The order here is the one in the program.
+
+**Still a guess or not solved:**
+
+- Nobody can say that every detail is that of the real board. The other protection gives only the values the program asks for, as in MAME.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The program of the board's input processor was never read out. The core imitates it.

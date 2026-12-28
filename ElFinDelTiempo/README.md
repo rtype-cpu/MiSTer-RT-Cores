@@ -41,6 +41,22 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Noth
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the graphics as imperfect. The stars and the blue sky are missing there.
+
+**In this core:**
+
+- **Stars and sky** were added from photos of the screen and a video of a real board.
+- **Shots** are dashes of four dots, as in the video.
+- **Sound commands** no longer get lost. In MAME a few are, and music then plays on or does not start.
+
+**Still a guess or not solved:**
+
+- No schematic is known. The brightness and the exact pattern of the stars and the sky are fitted to the photos and the video.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - Two players use the same controls in turn.

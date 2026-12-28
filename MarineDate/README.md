@@ -45,6 +45,23 @@ Ran on a monitor with a 15 kHz CRT: play and pause were fine.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME 0.289 marks this game as *not working*, with imperfect colours and no sound. Its newest source no longer calls it not working. The notes say that the octopus sometimes gets stuck and dies when it should not.
+
+**In this core:**
+
+- The game itself follows MAME's newest source, checked in whole games.
+- **Score:** the background behind the score is black here. The colour PROM has shades only for the play field.
+- **Settings:** a switch that MAME calls unknown was found to set the score for the extra life.
+
+**Still a guess or not solved:**
+
+- **There is still no original sound.** The sound board is analogue and no schematic was found. The menu can add an invented tune, off by default.
+- The colours, the size of the octopus for collisions and the exact place of the objects are MAME's estimates.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The sound board is not documented, so the core is silent. An invented tune can be switched on in the menu.

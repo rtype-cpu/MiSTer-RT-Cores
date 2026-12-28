@@ -47,6 +47,21 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Shor
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the colours as wrong and the sound as imperfect. It uses four fixed colours, and the spoken words are missing.
+
+**In this core:**
+
+- **Colours** come from the board's PROMs and were compared with photos of the screen.
+- **Speech:** the program of the sound processor shows how the four words are stored and started. The core plays them.
+
+**Still a guess or not solved:**
+
+- The speed and loudness of the voice are guesses, on the board a trimmer set the speed. The processor speed is a guess too. Both are in the menu.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The speed of the processor and of the voice are guesses. Both can be set in the menu.

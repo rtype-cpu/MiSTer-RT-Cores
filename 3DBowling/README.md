@@ -46,6 +46,22 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. A tw
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the game as having no sound. It also runs at half speed there, which MAME does not mention.
+
+**In this core:**
+
+- **Speed:** MAME gives the program one tick for every two pictures. The maker's drawing of the board shows one for each picture, so the bowler and the ball move twice as fast here.
+- **Bowler:** MAME leaves out one bit of the figure number. There the bowler walks to the left with the back first.
+- **Three PROMs that were never dumped** turned out not to be needed, going by the drawing.
+
+**Still a guess or not solved:**
+
+- The sound board's circuit is unknown. The menu can add invented ones, off by default.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The original sound is not known. The core is silent, and invented sounds can be switched on in the menu.

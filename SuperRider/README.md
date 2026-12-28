@@ -40,6 +40,20 @@ Ran on a cabinet with a 15 kHz CRT: coins, both starts, play and a long pause we
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound as imperfect. Its notes suspect a separate sound circuit, because the program writes to three odd addresses.
+
+**In this core:**
+
+- **Those writes** are most likely slips in the program. The addresses have two digits swapped against its list of sounds to play, so these sounds would be missing on the real board too.
+
+**Still a guess or not solved:**
+
+- The clocks of the sound chips are taken from related boards.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The manual names one button, but the program needs two: Accelerate and Jump.

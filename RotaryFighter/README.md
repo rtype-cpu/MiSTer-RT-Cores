@@ -47,6 +47,20 @@ Rotary Fighter passed on a cabinet with a 15 kHz CRT. Space Stranger 1 and 2 ran
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound of all three games as imperfect. It uses Space Invaders samples.
+
+**In this core:**
+
+- **Space Stranger 1 and 2:** the sounds are worked out from the circuits in the service manual of Super Space Stranger.
+
+**Still a guess or not solved:**
+
+- **All sounds of Rotary Fighter are a guess.** The program shows when each one plays, not what it sounds like, so the core uses the circuits of Space Stranger.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The red flash of Rotary Fighter is a guess.

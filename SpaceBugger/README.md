@@ -43,6 +43,21 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Noth
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the version used here as having wrong colours: they are random there. The other version has a badly dumped ROM and is not supported.
+
+**In this core:**
+
+- **Colours:** the board has no colour PROM, but each character has a colour byte. The program uses its first three bits as eight plain colours, and the next three fit a background colour.
+
+**Still a guess or not solved:**
+
+- This reading comes from the program. Which bit is red and which is blue is not known, so the menu can swap them.
+- The speed and pitch of the sound are MAME's guesses or close to them.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The colours, the blinking and the speed of the sound are guesses. All three can be changed in the menu.

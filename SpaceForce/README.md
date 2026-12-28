@@ -48,6 +48,21 @@ All four games ran on a cabinet with a 15 kHz CRT without a fault.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the colours of all versions as imperfect.
+
+**In this core:**
+
+- **Colours** follow a newer version of MAME's source from October 2026, where they were corrected. The title is yellow, not cyan.
+- **Sound:** the program waits for a signal of the sound chips. MAME gives it a random one, the core the real one.
+
+**Still a guess or not solved:**
+
+- A video of a real Meteors board shows moving stars behind the picture. How it makes them is not known, so they are missing here and in MAME.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - A real Meteors board shows moving stars behind the picture. How it makes them is not known, so they are missing.

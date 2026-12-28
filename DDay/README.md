@@ -40,6 +40,20 @@ Set 1 ran on two cabinets with 15 kHz CRTs at 15.63 kHz and 59.19 Hz: title, dem
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound as imperfect: the music can go silent and the coin sound cuts off.
+
+**In this core:**
+
+- The sound program was followed step by step. It reads a command and clears it in a second step, so **a command that comes in between is lost in the original program too.** The core keeps this behaviour.
+
+**Still a guess or not solved:**
+
+- The clocks of the sound chips and their volume steps follow MAME.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The exact picture rate of the board is not known. 59.19 Hz is worked out from its crystal.

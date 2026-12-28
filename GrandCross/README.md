@@ -40,6 +40,22 @@ Both games ran on cabinets with 15 kHz CRTs at 15.98 kHz and 59.63 Hz: coins, st
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the graphics of both games as imperfect. Turning the picture round is missing there.
+
+**In this core:**
+
+- **Power Flipper:** MAME ignores two things the program asks for: more colours for the backgrounds and mirrored objects. The core has both.
+- **Layers:** the core hides layers when the games ask for it, for wipes and while a screen is built.
+- **Flip Screen,** the board's own switch, works.
+
+**Still a guess or not solved:**
+
+- The exact timing of the picture is an interpretation of what the games write to the video chip.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - In Power Flipper the 2-player start takes credits on the title screen without starting a game. MAME does the same.

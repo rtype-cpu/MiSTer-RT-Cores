@@ -50,6 +50,20 @@ Joinem and Super Triv ran on a cabinet with a 15 kHz CRT without a fault. Uncle 
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound of **Super Triv** as imperfect: notes hang for seconds. The other games have no such mark.
+
+**In this core:**
+
+- **Hanging notes:** the sound program waits for a timer. MAME gives it a bit of the last command instead. Here it gets a real timer line, and the notes end.
+
+**Still a guess or not solved:**
+
+- Which timer line the board uses was worked out from the tunes. There is no schematic of the changed board.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The speed of the music follows MAME's estimate.

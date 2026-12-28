@@ -41,6 +41,20 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound as imperfect. The rolling ball, the gutter and the pins are silent there.
+
+**In this core:**
+
+- The core plays the music. In the game for two players at a table the pins and the ball now line up with the lane.
+
+**Still a guess or not solved:**
+
+- **The sounds of the ball and the pins are missing here too.** Their circuit is not documented and no recording is known.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The rolling ball, the gutter and the pins make no sound. Those were analogue circuits and no drawing of them is known. MAME lacks them too.

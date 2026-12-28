@@ -39,6 +39,20 @@ Ran on two cabinets with 15 kHz CRTs at 15.63 kHz and 59.19 Hz. A whole game was
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the colours as imperfect. The game plays there.
+
+**In this core:**
+
+- Nothing had to be repaired. The core shows the same colours as MAME.
+
+**Still a guess or not solved:**
+
+- MAME shows one of the background colour sets as another one, without a known reason, and the core does the same. A photo of a real screen would help.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The exact picture rate of the board is not known. 59.19 Hz is an assumption.

@@ -45,6 +45,22 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. The 
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## Not working in MAME: how it was made to work
+
+**In MAME 0.289:** MAME marks this game as *not working*, with wrong colours. After the bonus round, when the second table should begin, the game crashes back to the title.
+
+**In this core:**
+
+- **The cause is a damaged ROM dump** (6.8s), the program of the second table. `Super Wing (alternate).mra` repairs 221 bytes of it while the game loads, and the second table then plays.
+- `Super Wing.mra` has the ROM as it was dumped and crashes at the same place as MAME.
+
+**Still a guess or not solved:**
+
+- The repair was worked out from the program. It is not a dump of a real chip.
+- The two colour PROMs were never read out. The colours are the ones made up in MAME.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - One program ROM of the only known dump is damaged, so the game crashes at the second table, as in MAME.

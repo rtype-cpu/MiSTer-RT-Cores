@@ -44,6 +44,22 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. The 
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the graphics and the colours as imperfect. The car is always pulled to one side there, and the pedal and gear are three buttons.
+
+**In this core:**
+
+- **Steering:** the program keeps a counter in the sound chip and reads it back for the skids. MAME always answers 0. With the counter the car is pulled left and right in turn.
+- **Pedal and gear** work as a pedal with four positions and a gear lever, as the table in the program shows.
+- **Settings:** the second row of switches is read. MAME reads the first row twice.
+
+**Still a guess or not solved:**
+
+- The colours follow MAME, whose notes ask for a check on a board.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The displays above the monitor are drawn into the picture.

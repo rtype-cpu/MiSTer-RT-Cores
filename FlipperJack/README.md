@@ -41,6 +41,21 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Noth
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the colours as imperfect. It loads one colour PROM without using it.
+
+**In this core:**
+
+- **That PROM** is used here. It gives the letters FLIPPER in the title a plain red shadow. In the game itself nothing changes.
+- **Shaking the table** moves the picture, as the program asks for. MAME leaves this out.
+
+**Still a guess or not solved:**
+
+- The use of the PROM is a conclusion from its data and has not been checked on a board.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The clocks are MAME's. Nobody has measured them on a board.

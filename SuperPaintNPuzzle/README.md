@@ -46,6 +46,21 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## Not working in MAME: how it was made to work
+
+**In MAME 0.289:** MAME marks this game as *not working*. Its clock runs at half speed and its samples play at the wrong speed.
+
+**In this core:**
+
+- **Timers:** the program gives them the usual numbers of a PC, so they were connected the way those numbers fit. A second then lasts a second, and the samples play at their own speeds.
+
+**Still a guess or not solved:**
+
+- The wiring comes from the program, not from a schematic. The processor speed and the loudness of the simple tones are guesses.
+- The ticket and card dispensers are not imitated. Leave them switched off.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The wiring of the timers and the sound was worked out from the program. The guesses are listed in the technical notes.

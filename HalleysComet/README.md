@@ -46,6 +46,22 @@ The US version ran on two cabinets with 15 kHz CRTs. The score digits and the st
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the graphics as imperfect. Its notes list wrong colours of the score, wrong places inside the comet and objects that are not wiped properly.
+
+**In this core:**
+
+- **Films of two real cabinets** showed some of what is missing, and the core was fitted to them. Parts of the ship disappear in front of the comet's inner wall.
+- **Colours** use the board's three colour PROMs, which MAME leaves out. The inside of the comet is deep blue, not grey-violet.
+
+**Still a guess or not solved:**
+
+- The exact rules of the board are not known, there is no schematic. Both changes can be switched in the menu.
+- On a real board the nebulas change the brightness of the score behind them. Here they cover it, as in MAME.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - MAME marks the graphics as imperfect. The core follows films of two real cabinets, and MAME's way is in the menu.

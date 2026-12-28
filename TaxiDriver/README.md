@@ -41,6 +41,21 @@ Ran on a cabinet with a 15 kHz CRT at 15.63 kHz and 59.19 Hz for 22 minutes: coi
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the graphics as imperfect. A whole layer is missing there: the police cars and the other traffic. The radar and the large vehicles are drawn with too few colours.
+
+**In this core:**
+
+- **Traffic:** the program fills a map for it, and two ROMs that MAME does not use hold the pictures. The core draws them.
+- **Radar, ambulance and trucks** have all their colours and lines.
+
+**Still a guess or not solved:**
+
+- This was read from the program. No photo or film of a real machine was found to check it, and which object covers which is a guess.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The traffic layer, which MAME leaves out, is worked out from the program. It was not checked against a real board.

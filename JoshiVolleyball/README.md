@@ -42,6 +42,21 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Noth
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## Not working in MAME: how it was made to work
+
+**In MAME 0.289:** MAME marks this game as *not working*. It can be played there, but too fast, and without the crowd and the sound of the ball. MAME's notes also list incomplete graphics and small processors that are only partly connected.
+
+**In this core:**
+
+- **Speed:** measured in a [video of a real board](https://www.youtube.com/watch?v=qM_YWJIHQ9o). The picture rate, the processor speed and the tempo of the music follow it.
+- **Crowd and ball:** MAME loads a ROM and leaves it silent. It holds eight short recordings. The sound program shows how they are played, and the sound of the video then showed the same pieces in the same order.
+
+**Still a guess or not solved:**
+
+- Loudness of these sounds against the music was measured only roughly. The connection between the small processors follows MAME.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The speed, the crowd and the sound of the ball follow a video of a real board.

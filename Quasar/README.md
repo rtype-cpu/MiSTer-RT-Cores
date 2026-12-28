@@ -44,6 +44,21 @@ Set 1 ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound as imperfect. The sound of the enemy's shot is missing.
+
+**In this core:**
+
+- **That sound** comes from a small timer on the sound board, which the core has from the circuit diagram in the original manual.
+- **Picture and collisions** follow the diagram too.
+
+**Still a guess or not solved:**
+
+- **Speed:** with the timing of the diagram parts of the game run faster than in MAME, whose value was chosen from a video of a board. The menu has both.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The original picture rate of 50.5 Hz is too slow for many monitors. The menu adds 55.5 Hz, which makes the game about 10% faster.

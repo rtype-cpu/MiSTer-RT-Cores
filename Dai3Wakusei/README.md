@@ -46,6 +46,22 @@ Dai 3 Wakusei ran on a cabinet with a 15 kHz CRT without a fault. With Shorter P
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the colours of **Runaway** as wrong and those of the other games as imperfect. The sound is imperfect in all of them, MAME plays recordings.
+
+**In this core:**
+
+- **Runaway's colours** were read from the photo of the screen on the original flyer. The menu can bring MAME's colours back.
+- **Sound** is calculated from the parts of the sound chips and tuned to recordings of a Dai 3 Wakusei board. No recording is in the core.
+
+**Still a guess or not solved:**
+
+- The colours of Dai 3 Wakusei and Warp-1 are MAME's. The colour borders in Runaway are good to about 8 dots.
+- Nothing is known about Runaway's own sounds, so it plays those of Dai 3 Wakusei, as in MAME.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The screen timing is worked out from sister boards.

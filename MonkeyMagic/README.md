@@ -43,6 +43,20 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound as imperfect. It plays recordings.
+
+**In this core:**
+
+- **Sound:** the core makes the eight sounds itself. Their pitches and lengths were measured on MAME's recordings. No recording is in the core.
+
+**Still a guess or not solved:**
+
+- No schematic was found, so how the board made the sounds is a guess.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The eight sounds are the core's own guess. No schematic of the sound circuit is known, and MAME only plays recordings.

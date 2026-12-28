@@ -45,6 +45,22 @@ Looping and Sky Bumper ran on a cabinet with a 15 kHz CRT at 16.0 kHz and 60.6 H
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks one version, **Looping (US, set 4)**, as *not working*, because it restarts itself about every five minutes. All versions are marked as having imperfect sound.
+
+**In this core:**
+
+- **Speech:** in MAME the speech chip's signal can stay on after a reset command, and repeated phrases are then left out. Here they are spoken as often as the program asks.
+- **Picture and processor waits** follow the schematics.
+
+**Still a guess or not solved:**
+
+- **Set 4 still restarts about every five minutes of play here too.** It keeps asking the protection chip and gives up when it gets the same answer eleven times. Whether a real board does this is not known. The other versions stop asking.
+- One resistor is missing in the drawing, so the loudness of music against speech is a guess.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - Looping (US, set 4) restarts itself about every 5 minutes. That is the original program.

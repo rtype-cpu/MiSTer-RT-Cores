@@ -42,6 +42,21 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Noth
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound and the colours as imperfect. The chip that plays the melody was never dumped, so there is no tune.
+
+**In this core:**
+
+- **Melody:** its tune, Camptown Races, is a list of notes made by ear and by measuring recordings of a board.
+- **Tones** follow the same recordings. They fit a counter of picture lines.
+
+**Still a guess or not solved:**
+
+- The size of the bricks and the places of the walls are MAME's.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The sound follows the program and recordings. No complete schematic is known.

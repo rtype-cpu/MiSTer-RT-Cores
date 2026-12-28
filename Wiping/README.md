@@ -43,6 +43,21 @@ Wiping ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fin
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks **Alone Shettle Crew** and **Fire Battle** as having a protection that is not emulated, and the colours of Fire Battle as imperfect. The other games have no such mark.
+
+**In this core:**
+
+- **Fire Battle** needs one value from an unknown chip to go on after a lost life. The game file gives it, so the program runs unchanged.
+- **Background of Fire Battle:** plain grey, as in a recording of a real board.
+
+**Still a guess or not solved:**
+
+- What else the unknown chip does is not known. MAME's notes say that the player's ship should be darker, and it is not darker here either.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - Alone Shettle Crew and Fire Battle read a chip whose contents are not known. The game file supplies the one value Fire Battle needs.

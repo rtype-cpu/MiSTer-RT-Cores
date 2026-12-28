@@ -43,6 +43,20 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. The 
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## Not working in MAME: how it was made to work
+
+**In MAME 0.289:** MAME marks this pinball game as *not working*, because the ball can go through walls and flippers. The graphics are marked as imperfect.
+
+**In this core:**
+
+- **The walls:** the program reads the dots around the ball and compares them with a ring of the ball's size. MAME hands over the four dots of each byte in the opposite order, so the ring never fits. The rings in the program only make a circle the other way round, and that is how this core gives the dots. It also shifts them by four dots, to match the picture of the ball.
+
+**Still a guess or not solved:**
+
+- This was worked out from the program and the picture data, not measured on a board.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The exact line rate of the board is not known. A note says 15.32 kHz, the core has 15.31.

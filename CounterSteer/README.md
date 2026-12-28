@@ -43,6 +43,23 @@ Ran on a cabinet with a 15 kHz CRT without a fault. The edges have not been chec
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks this game as *not working*, with imperfect graphics, sound and colours. That does not mean it won't start: the title, the demo and the races already ran in MAME. The mark stays because its authors list open faults, mainly that the game "looks too easy and fast".
+
+**In this core:**
+
+- **Speed:** MAME runs both processors at 2 MHz. This core uses 1.5 MHz, as on other Data East boards of that year with the same crystal and video circuit. The demo rides in the ROM are recordings of the steering. At 1 MHz the rider leaves the road, at 1.5 and 2 MHz the ride follows it.
+- **Flags in the title:** older notes speak of wrong graphics. Checked against the graphics in the ROMs, they are drawn correctly, in MAME 0.289 and here.
+
+**Still a guess or not solved:**
+
+- 1.5 MHz is the best estimate, not proven. MAME's 2 MHz is in the menu.
+- MAME's notes say the track should flash when time runs out. The program does nothing that would make it flash, and no video of a board was found.
+- One sound in the sound test does not stop, as in MAME. The exact timing between the two processors is unknown.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The speed of the game is not known for certain. Game Speed in the menu has two values.

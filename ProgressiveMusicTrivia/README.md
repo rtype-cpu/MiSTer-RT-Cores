@@ -46,6 +46,20 @@ Question set 1 ran on a cabinet with a 15 kHz CRT. Its settings and credits were
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks **Super Trivia Master** as having wrong colours. Both colour PROMs are bad dumps. The music trivia games have no such mark.
+
+**In this core:**
+
+- **One PROM could be identified:** the bad copy fits the one of Progressive Music Trivia exactly, if three address lines were stuck while it was read. The core uses that one.
+
+**Still a guess or not solved:**
+
+- The second PROM can't be worked out from the bad copy, so the colours of the title and message pages are a guess. A photo of a real machine would settle it.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - Both colour PROMs of Super Trivia Master are bad dumps. One is replaced by that of Progressive Music Trivia, and the colours of some title pages are not certain.

@@ -42,6 +42,20 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Noth
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the graphics as imperfect. Its source calls the way it draws lines inaccurate.
+
+**In this core:**
+
+- The picture follows MAME. Nothing better is known about how the board draws its lines.
+
+**Still a guess or not solved:**
+
+- No schematics or photos of the board were found.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The menu picks which of the four players' screens is shown.

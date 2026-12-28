@@ -39,6 +39,20 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Noth
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound as imperfect. A Nichibutsu chip that plays the music is only partly understood.
+
+**In this core:**
+
+- **That chip** is built into the core: it decodes the data, keeps the tempo and plays the samples. How it works was found by others, from the game programs.
+
+**Still a guess or not solved:**
+
+- The tempo and the speed of the samples are estimates, not measured on a board.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The picture rate is taken from the sister board Galivan.

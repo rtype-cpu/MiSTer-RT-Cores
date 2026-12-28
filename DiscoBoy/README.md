@@ -44,6 +44,21 @@ Ran on a cabinet with a 15 kHz CRT. It fitted best with Shorter Picture at 6% an
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound as imperfect. Its notes say that the samples are too loud or too quiet.
+
+**In this core:**
+
+- **Pitch of the music:** many tunes are the same as in a copy of Pang. The core uses 3.75 MHz for the music chip, measured on another board with the same crystals. MAME's guess is six semitones lower than Pang. The menu has both.
+- **Backgrounds:** one tile comes from the other ROM. In MAME a copyright sign appears in some pictures.
+
+**Still a guess or not solved:**
+
+- The balance of music and samples is still MAME's. No recording of a real board was found.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The pitch of the music is not certain. The menu has the core's and MAME's.

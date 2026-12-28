@@ -52,6 +52,22 @@ A Day In Space and War Mission ran on a cabinet with a 15 kHz CRT, with Shorter 
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the graphics and the sound as imperfect. It has to take the copy protection out of the games, and its notes doubt the speed of the samples.
+
+**In this core:**
+
+- **Copy protection:** both checks get the answer that the programs expect, so the games run unchanged.
+- **Samples:** the timer that sets their speed follows the chip's manual.
+- **Scores** are saved, as the board saved them on its disk.
+
+**Still a guess or not solved:**
+
+- No schematics are known. The clocks and the loudness were taken from the programs or assumed.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The original picture rate is 50 Hz. The menu's default is 55 Hz, for arcade monitors.

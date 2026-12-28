@@ -39,6 +39,20 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Five
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the graphics as imperfect. Its notes doubt the order of the layers in the ending.
+
+**In this core:**
+
+- **The order of the layers** comes from the board's own priority PROM. MAME has it fixed in the program. No difference was seen in play.
+
+**Still a guess or not solved:**
+
+- The ending was never reached, so it is not checked. The black holes in the ground on the right-hand road are in the prototype's own maps.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The board's protection processor is left out, because the program never talks to it.

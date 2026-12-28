@@ -43,6 +43,21 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Abou
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound as imperfect. The game plays there.
+
+**In this core:**
+
+- Nothing in the sound had to be repaired. The core plays the same music as MAME at the same tempo.
+- **Speed:** the main processor is as slow as the real chip. MAME's is faster.
+
+**Still a guess or not solved:**
+
+- MAME does not say what is imperfect about the sound, and no recording of a board was compared.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - In the busiest scenes the game slows down for a moment. The board's slow processor is modelled, MAME's is faster.

@@ -47,6 +47,22 @@ A whole race ran on a cabinet with a 15 kHz CRT. The CREDIT row was off the tube
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## Not working in MAME: how it was made to work
+
+**In MAME 0.289:** MAME marks this prototype as *not working*. It runs there, but coins give no credit, and its notes list doubts about interrupts, inputs and sound.
+
+**In this core:**
+
+- **Coins:** the program reads its coin table from an address that is off by 100h, so it gets program code instead. `Dynamic Trial 7.mra` corrects this with a change of 17 bytes that is described in MAME's source. The alternate game file leaves the ROM as it was.
+- **The rest of the board** follows MAME's description and Toaplan's related boards. Races can be played.
+
+**Still a guess or not solved:**
+
+- The program was never finished. Two of the control types in its menu stop the game, and the saved coin rates do nothing, in MAME and here.
+- Clocks, picture timing and the sound balance are guesses from other Toaplan boards. The link between cabinets is not built.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The board drives two monitors. The menu picks which player's screen is shown.

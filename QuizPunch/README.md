@@ -43,6 +43,22 @@ Quiz Punch ran on a cabinet with a 15 kHz CRT, with Shorter Picture on. Quiz Pun
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## Not working in MAME: how it was made to work
+
+**In MAME 0.289:** MAME marks both games as *not working*. Quiz Punch stops in its protection, and both show wrong characters instead of Korean text.
+
+**In this core:**
+
+- **Protection:** the core runs the protection chip's own program. The main processor and that chip talk through two memories, one for each direction. MAME has one, so messages overwrite each other and the game stops.
+- **Korean text** is put together the way the program lays it out.
+
+**Still a guess or not solved:**
+
+- **Quiz Punch 2** has one bad question ROM. A part of the questions is missing and can't be made again, so a wrong or cut question can appear.
+- How the sound processor gets its commands and some of the timing are guesses.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The very first start takes about 5 seconds, because the core restarts the board once, as a real one needs it.

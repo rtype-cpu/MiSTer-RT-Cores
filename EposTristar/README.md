@@ -57,6 +57,16 @@ All ten working versions came up on a cabinet with a 15 kHz CRT. Megadon and Eee
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks two of these games as *not working*: **Catapult** and the older version of **Revenger '84**. Both have damaged ROM dumps. The other games have no such mark.
+
+**In this core:**
+
+- Nothing could be done for these two. **They don't run here either,** until somebody finds a good set of ROMs. The newer version of Revenger '84 works.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - Catapult's ROM dump is damaged, so it doesn't run.

@@ -45,6 +45,22 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the game as having no sound. It also runs at less than half speed there and takes only about one coin in four, which MAME does not mention.
+
+**In this core:**
+
+- **Speed and coins:** MAME asks for eight very short interrupts a picture, and more than half of them get lost. The timing PROM of the board shows two, and here none is lost.
+- **Fanfare:** the program switches one output on and off in a counted loop. The notes and the tempo of the hole in one fanfare come from that.
+
+**Still a guess or not solved:**
+
+- The circuit of the other sounds is unknown. The menu can add invented ones, off by default.
+- The greys and the travel of the plunger and the dial are guesses.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - No drawing or manual was found. The sounds beyond the fanfare are not known, and invented ones can be switched on in the menu.

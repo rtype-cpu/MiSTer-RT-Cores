@@ -40,6 +40,21 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound as imperfect. The three small processors for the coins and the link were never read out, and some coins get lost.
+
+**In this core:**
+
+- **Those three processors** were written new, from what the programs expect. Both coin slots work and no coin is lost.
+- **Voice:** its loudness follows the program.
+
+**Still a guess or not solved:**
+
+- What is inside the real chips is not known. The balance of voice, music and effects is a guess.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - Three small processors on the board were never read out. The core has its own versions, written from what the programs expect.

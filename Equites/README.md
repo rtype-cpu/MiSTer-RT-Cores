@@ -53,6 +53,21 @@ Equites ran on two cabinets with 15 kHz CRTs at 15.63 kHz and 59.19 Hz: coins, b
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound of all these games as imperfect, and the graphics of **Gekisou** too. It plays recordings for the drums.
+
+**In this core:**
+
+- **Drums:** the core makes the bongos, cymbal and hi-hat itself, without recordings.
+- **Moving objects** no longer run one picture ahead of the background.
+
+**Still a guess or not solved:**
+
+- The pitches of the bongos and the length of the cymbals are guesses, because the parts of the circuit are not known. The pitch of the music was set by a trimmer on the board.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The pitch of the bongos and the length of the cymbals are guesses.

@@ -41,6 +41,20 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Noth
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the colours, the graphics and the sound as imperfect.
+
+**In this core:**
+
+- The core follows MAME, whose description comes from tests on a real board. It was not improved in these three points.
+
+**Still a guess or not solved:**
+
+- The colour resistors and the colour of the text are assumptions, and the speed of the music is MAME's estimate from a recording. Some parts that belong to the drums are missing here and in MAME.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The clocks and the speed of the music follow MAME, which took them from a recording.

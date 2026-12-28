@@ -44,6 +44,22 @@ All ten games came up on a cabinet with a 15 kHz CRT, and three of them were pla
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## Not working in MAME: how it was made to work
+
+**In MAME 0.289:** MAME marks this game as *not working*. The cabinet holds ten games and a small menu board that picks one. MAME has no menu board, picks the game with a button of its own and shows wrong pictures for some of them.
+
+**In this core:**
+
+- **Menu board:** it runs its own program here. How it is connected was worked out from that program.
+- **Pictures:** one PROM, unexplained in MAME, turns out to choose the right pictures for each of the ten games. With it all ten look right.
+
+**Still a guess or not solved:**
+
+- How the menu board notices that a game is being played is a guess.
+- How the cabinet showed the choice is not known, so the name of the game on the screen is an addition.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - How the menu board is wired to the game board was worked out from its program.

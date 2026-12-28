@@ -56,6 +56,20 @@ All 13 versions ran on a cabinet with a 15 kHz CRT with an earlier build, and no
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound of **Navarone** and **SOS** as imperfect. The other games have no such mark.
+
+**In this core:**
+
+- The sound of all games follows MAME's description. It was not improved for these two.
+
+**Still a guess or not solved:**
+
+- All tones may be an octave too low, in MAME and here. The menu can switch the pitch until a recording settles it.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The pitch of the sounds is not certain. The core follows MAME, but the real board may sound an octave higher. The Sound Pitch setting switches between the two.

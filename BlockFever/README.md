@@ -46,6 +46,20 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Noth
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound as imperfect. The game plays there.
+
+**In this core:**
+
+- **Tones** are taken from the picture counters of the board. They come within 0.1% of the pitches that MAME has as measured.
+
+**Still a guess or not solved:**
+
+- No schematic was found. The shape of the tones is taken from MAME.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The shape of the tones follows MAME and is not known from the board.

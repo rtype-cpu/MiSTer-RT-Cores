@@ -41,6 +41,21 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. With
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the graphics as imperfect. It changes the program to skip the test of the protection, and turning the picture round is not perfect.
+
+**In this core:**
+
+- **Protection:** the unchanged program reads the protection chip and goes on.
+- **Turned picture:** both layers turn. In MAME only one does.
+
+**Still a guess or not solved:**
+
+- How the protection chip is read and how long the board needs to draw are guesses.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The speed at which the board draws pictures is not known. MAME's is used, a faster one is in the menu.

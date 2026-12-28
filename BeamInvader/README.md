@@ -54,6 +54,20 @@ Beam Invader, Pacom Invader, CTA Invader, World Invader and Dora-chan ran on a m
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks all six games as having no sound. They play otherwise.
+
+**In this core:**
+
+- The games play as in MAME, with corrected names for some settings, read from the programs.
+
+**Still a guess or not solved:**
+
+- **The core is silent too.** Nobody has documented the sound circuit of these boards. A recording or a schematic would help.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The core is silent. Nobody has documented the sound circuit of these boards, so nothing was invented.

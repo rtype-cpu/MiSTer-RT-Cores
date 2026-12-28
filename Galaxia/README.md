@@ -45,6 +45,21 @@ Galaxia (set 1) ran on a cabinet with a 15 kHz CRT: coins, start, play and pause
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound and the graphics as imperfect. It has only the simple tones, not the sound board.
+
+**In this core:**
+
+- **Sound:** the sound board is calculated from the circuit diagram and parts list in the Astro Wars manual.
+
+**Still a guess or not solved:**
+
+- The source of the noise, and whether Galaxia had the same sound board, are not in the documents.
+- The width of the objects in Astro Wars is an estimate, and the pattern of the stars is MAME's guess.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The original picture rate is 50.5 Hz. The menu's default is 55.5 Hz, which makes the game about 10% faster.

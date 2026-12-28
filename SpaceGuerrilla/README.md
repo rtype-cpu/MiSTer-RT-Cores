@@ -40,6 +40,21 @@ Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the graphics and the sound as imperfect. Some dots are left behind on the screen, and the sounds are Space Invaders samples.
+
+**In this core:**
+
+- **Drawing:** the chip that mixes new dots with old ones has all its functions here. The pictures are the same as in MAME.
+- **Sound:** the core makes its own sounds, in the manner of the parts on the board. When each one starts and stops follows the program.
+
+**Still a guess or not solved:**
+
+- **How the sounds should sound is not known.** No drawing of the sound boards and no recording was found. Either would be very welcome.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The sound is an approximation.

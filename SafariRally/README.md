@@ -40,6 +40,20 @@ The World version ran on two cabinets with 15 kHz CRTs at 15.63 kHz and 61.04 Hz
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## What MAME marks as broken
+
+**In MAME 0.289:** MAME marks the sound as imperfect. It plays recordings in place of the sound chip.
+
+**In this core:**
+
+- **Sound:** the core has the sound chip itself and plays no recordings. The program shows when each sound starts and stops.
+
+**Still a guess or not solved:**
+
+- **How the chip was wired is a guess,** so all pitches and lengths are too.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - The sound is a guess. The sound chip is known, but not how the board wires it.

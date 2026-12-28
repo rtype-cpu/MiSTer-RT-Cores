@@ -44,6 +44,22 @@ Both versions ran on a cabinet with a 15 kHz CRT. 2 to 3 lines were cut at the f
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
+## Not working in MAME: how it was made to work
+
+**In MAME 0.289:** MAME marks both versions as *not working*, without sound. It draws the letters and invaders only: no cannon, no shots of the player, no shields, no collisions.
+
+**In this core:**
+
+- **Everything missing was built from the original drawings** of the board: the cannon, its shots, the shields, the collisions and the sound board.
+- **ROM order:** three ROMs of the 6845 version sit in the wrong order in MAME. Only in the order used here does the program run on from one ROM into the next.
+- **One small PROM** draws the lines, shields and cannon. MAME has its four outputs in reverse order.
+
+**Still a guess or not solved:**
+
+- No real machine or video was found to compare with. The speed of the player's shot, one part of the cannon, the volumes and a few sound parts are guesses.
+
+This core builds on the work of the MAME authors named below.
+
 ## Known issues
 
 - No real machine or video was at hand to compare with. The speed of the shots is a guess and can be set in the menu.
