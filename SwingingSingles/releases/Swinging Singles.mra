@@ -1,7 +1,7 @@
 <misterromdescription>
 	<!-- Not working in MAME: the colour PROMs of the board are not dumped, so all colours are a guess, and MAME plays no speech.
 	     Adults only. -->
-	<name>Swinging Singles (not working in MAME)</name>
+	<name>Swinging Singles</name>
 	<setname>ssingles</setname>
 	<rbf>swingingsingles</rbf>
 	<mameversion>0289</mameversion>

@@ -12,7 +12,7 @@ A MiSTer screenshot, taken during play.
 
 | Game | MAME set |
 | --- | --- |
-| Swinging Singles (not working in MAME) | `ssingles` |
+| Swinging Singles | `ssingles` |
 
 The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
 

@@ -3,7 +3,7 @@
 	     THIS FILE CHANGES 221 BYTES OF IT. They are a RECONSTRUCTION worked out from the program itself,
 	     NOT a dump of a real chip. Every byte and its reason: README of the core.
 	     The file without "reconstructed" in its name leaves the ROM as it was dumped. -->
-	<name>Super Wing (reconstructed ROM 6.8s, not working in MAME)</name>
+	<name>Super Wing (alternate)</name>
 	<setname>superwngr</setname>
 	<rbf>superwing</rbf>
 	<mameversion>0289</mameversion>

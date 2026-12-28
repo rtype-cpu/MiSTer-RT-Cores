@@ -1,7 +1,7 @@
 <misterromdescription>
 	<!-- MAME marks this game as not working. Two of its four PROMs were never read; they are RECREATED here from the figures
 	     of the manual TM-026: 003188 (check points and score windows) and 003189 (the dots of the track) -->
-	<name>Indy 800 (two PROMs recreated)</name>
+	<name>Indy 800</name>
 	<setname>indy800</setname>
 	<rbf>Indy800</rbf>
 	<mameversion>0289</mameversion>

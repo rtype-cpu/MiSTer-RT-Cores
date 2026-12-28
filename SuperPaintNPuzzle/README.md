@@ -12,7 +12,7 @@ A MiSTer screenshot, taken during play.
 
 | Game | MAME set |
 | --- | --- |
-| Super Paint 'N Puzzle (not working in MAME) | `pntnpuzls` |
+| Super Paint 'N Puzzle | `pntnpuzls` |
 
 The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
 

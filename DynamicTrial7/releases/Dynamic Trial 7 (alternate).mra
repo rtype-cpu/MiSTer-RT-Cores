@@ -1,6 +1,6 @@
 <misterromdescription>
-	<!-- Prototype. Marked as not working properly in MAME. PATCHED: 17 bytes of the program are changed so that the coin settings work. -->
-	<name>Dynamic Trial 7 (prototype, coin patch, not working in MAME)</name>
+	<!-- Prototype. Marked as not working properly in MAME. Original ROMs: its coin settings are broken. -->
+	<name>Dynamic Trial 7 (alternate)</name>
 	<setname>dt7</setname>
 	<rbf>dynamictrial7</rbf>
 	<mameversion>0289</mameversion>
@@ -27,24 +27,6 @@
 		<part name="4d.33" crc="280f97af"/>
 		<part name="7adpcm.37" crc="aefce555"/>
 		<part name="7text.115" crc="7fb47a44"/>
-		<!-- coin routine: its reads of the coin tables land 100h too low; the number per country gets the missing 100h. Every byte is explained in README.md -->
-		<patch offset="0x2abdd">01</patch>
-		<patch offset="0x2b11d">01</patch>
-		<patch offset="0x2b11f">01</patch>
-		<patch offset="0x2b121">01</patch>
-		<patch offset="0x2b123">01</patch>
-		<patch offset="0x2b125">01</patch>
-		<patch offset="0x2b127">01</patch>
-		<patch offset="0x2b129">01</patch>
-		<patch offset="0x2b12b">01</patch>
-		<patch offset="0x2b12d">01</patch>
-		<patch offset="0x2b12f">01</patch>
-		<patch offset="0x2b131">01</patch>
-		<patch offset="0x2b133">01</patch>
-		<patch offset="0x2b135">01</patch>
-		<patch offset="0x2b137">01</patch>
-		<patch offset="0x2b139">01</patch>
-		<patch offset="0x2b13b">01</patch>
 	</rom>
 	<nvram index="4" size="512"/>
 </misterromdescription>

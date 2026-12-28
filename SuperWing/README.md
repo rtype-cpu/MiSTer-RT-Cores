@@ -12,8 +12,8 @@ A MiSTer screenshot, taken during play.
 
 | Game | MAME set |
 | --- | --- |
-| Super Wing (not working in MAME) | `superwng` |
-| Super Wing (reconstructed ROM 6.8s, not working in MAME) | `superwngr` |
+| Super Wing | `superwng` |
+| Super Wing (alternate) | `superwngr` |
 
 The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
 
@@ -48,7 +48,7 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 ## Known issues
 
 - One program ROM of the only known dump is damaged, so the game crashes at the second table, as in MAME.
-- A second game file repairs 221 bytes of that ROM while it loads. The repair was worked out from the program, it is not a dump. Every byte is listed in the technical notes.
+- `Super Wing.mra` has the ROMs as they were dumped. `Super Wing (alternate).mra` repairs 221 bytes of that ROM while it loads. The repair was worked out from the program, it is not a dump. Every byte is listed in the technical notes.
 - The two colour PROMs were never read out. The colours are MAME's.
 
 ## Credits and sources

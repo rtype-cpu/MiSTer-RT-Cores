@@ -9,9 +9,9 @@ two OKI M6295, settings in a serial EEPROM. 15.625 kHz, 59.64 Hz, 320 x 240 dots
 
 ## Two .mra files
 
-* **Dynamic Trial 7 (prototype, not working in MAME)**: the ROMs as they were found. Coins give no credit, because the coin
+* **Dynamic Trial 7 (alternate)**: the ROMs as they were found. Coins give no credit, because the coin
   routine reads its table from the wrong place. Free play works.
-* **Dynamic Trial 7 (prototype, coin patch, not working in MAME)**: the same ROMs, with 17 bytes of the main program changed while loading.
+* **Dynamic Trial 7**: the same ROMs, with 17 bytes of the main program changed while loading.
   With it each coin gives one credit. No other part of the game is changed.
 
 The coin rates are in two tables at 2B13C and 2B15C. The program reads them in four places (2B09E, 2B0A8, 2B0C6, 2B0D0) with an

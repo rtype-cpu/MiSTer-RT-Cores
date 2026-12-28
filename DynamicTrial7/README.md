@@ -12,8 +12,8 @@ A MiSTer screenshot, taken during play.
 
 | Game | MAME set |
 | --- | --- |
-| Dynamic Trial 7 (prototype, coin patch, not working in MAME) | `dt7` |
-| Dynamic Trial 7 (prototype, not working in MAME) | `dt7` |
+| Dynamic Trial 7 | `dt7` |
+| Dynamic Trial 7 (alternate) | `dt7` |
 
 The game is made for an upright monitor turned counter-clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
 
@@ -50,7 +50,7 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 ## Known issues
 
 - The board drives two monitors. The menu picks which player's screen is shown.
-- The program was never finished. One of the two game files changes 17 bytes so that the coin settings work.
+- The program was never finished. `Dynamic Trial 7.mra` changes 17 bytes of the program while it loads, because without that the coins give no credit. `Dynamic Trial 7 (alternate).mra` has the ROMs as they were found, so coins do nothing there.
 
 ## Credits and sources
 

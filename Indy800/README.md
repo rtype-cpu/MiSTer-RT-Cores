@@ -12,7 +12,7 @@ A MiSTer screenshot, taken during play.
 
 | Game | MAME set |
 | --- | --- |
-| Indy 800 (two PROMs recreated) | `indy800` |
+| Indy 800 | `indy800` |
 
 The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
 

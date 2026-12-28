@@ -7,10 +7,10 @@ Copy the .rbf to `_Arcade/cores`, the .mra files to `_Arcade` and your own `supe
 
 ## Two .mra files
 
-* `Super Wing (not working in MAME).mra` is the normal one. It uses the ROMs exactly as they were dumped. The first table and the
+* `Super Wing.mra` is the normal one. It uses the ROMs exactly as they were dumped. The first table and the
   bonus round play. When the game goes on to the second table it crashes, exactly as in MAME: a screen full of rubbish, then the
   title again. ROM 6.8s holds the program of that table and its dump is bad.
-* `Super Wing (reconstructed ROM 6.8s, not working in MAME).mra` changes 221 bytes of ROM 6.8s while it is loaded. The second table then
+* `Super Wing (alternate).mra` changes 221 bytes of ROM 6.8s while it is loaded. The second table then
   plays. **This is a reconstruction worked out from the program, not a dump of a real chip.** All bytes and the reason for each are at the
   end of this file. A good dump of 6.8s would make this file unnecessary.
 
