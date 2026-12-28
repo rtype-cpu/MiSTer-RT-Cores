@@ -4,9 +4,9 @@ Game-A-Tron, 1981. An arcade core for MiSTer FPGA.
 
 Shoot bugs to the left and right from a lift in the middle. MAME lists this game as not working.
 
-<img src="screenshot.png" alt="Space Bugger" width="336">
+<img src="screenshot.png" alt="Space Bugger" width="336" height="448">
 
-A MiSTer screenshot, taken during play.
+Drawn by the core in simulation.
 
 ## Versions
 

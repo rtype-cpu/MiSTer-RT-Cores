@@ -45,17 +45,20 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 **In this core:**
 
+- **Known fault:** part of the player's car can vanish on a ramp now and then, and cars drive over the score panel instead of under it. The core follows an older MAME here, version 0.264. MAME's newer source corrects both, and a corrected build of this core is being made.
 - **Colours** are plain sums of the three colour resistors. MAME stretches them, which makes the half bright colours darker.
 
 **Still a guess or not solved:**
 
-- The resistor values are those of Popper, a related board. The order of the objects and the place of the first two letters of the title, which MAME doubts, are as in MAME. A photo of a real screen would help.
+- The colours come from the board's PROMs, with the resistor values of Popper, a related board. Whether they are right was not looked into. No picture of a real board was found, and a photo of one would help.
+- The first two letters of the title, which MAME doubts, are as in MAME. That was not looked into either.
 
 This core builds on the work of the MAME authors named below.
 
 ## Known issues
 
-- MAME's notes doubt the colours and the order of the sprites. The core follows MAME.
+- Part of the player's car can vanish on a ramp now and then, and cars drive over the score panel instead of under it. A corrected build is being made.
+- MAME's notes doubt the colours. The core follows MAME.
 
 ## Credits and sources
 

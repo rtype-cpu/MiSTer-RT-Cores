@@ -6,7 +6,7 @@ An invaders game on two versions of a character board. MAME lists it as not work
 
 <img src="screenshot.png" alt="Fast Invaders" width="336">
 
-A MiSTer screenshot, taken during play.
+Drawn by the core in simulation.
 
 ## Versions
 

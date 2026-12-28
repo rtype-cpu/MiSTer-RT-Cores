@@ -6,7 +6,7 @@ Pool, bowling and golf on one cabinet with a trackball, by Bally Midway. An SDRA
 
 <img src="screenshot.png" alt="Tri-Sports" width="336" height="448">
 
-A MiSTer screenshot, taken during play.
+Drawn by the core in simulation.
 
 ## Versions
 

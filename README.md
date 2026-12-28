@@ -30,7 +30,7 @@ The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Co
 | <a href="RocknTread"><img src="RocknTread/screenshot.png" alt="Rock'n Tread / Rock'n 2 / 3 / 4" width="130" height="173"></a> | [**Rock'n Tread / Rock'n 2 / 3 / 4**](RocknTread) | 1999 | Jaleco | On a 15 kHz CRT |
 | <a href="ChickenFarm"><img src="ChickenFarm/screenshot.png" alt="Chicken Farm" width="130" height="173"></a> | [**Chicken Farm**](ChickenFarm) | 1999 | LAI Games | On a 15 kHz CRT |
 | <a href="Gemcrush"><img src="Gemcrush/screenshot.png" alt="Gemcrush" width="130" height="173"></a> | [**Gemcrush**](Gemcrush) | 1996 | Star Fish | On a 15 kHz CRT |
-| <a href="FiveASide"><img src="FiveASide/screenshot.png" alt="Five a Side Soccer" width="130" height="173"></a> | [**Five a Side Soccer**](FiveASide) | 1995 | Konami | On a 15 kHz CRT |
+| <a href="FiveASide"><img src="FiveASide/screenshot.png" alt="Five a Side Soccer" width="130"></a> | [**Five a Side Soccer**](FiveASide) | 1995 | Konami | On a 15 kHz CRT |
 | <a href="GrandCross"><img src="GrandCross/screenshot.png" alt="Grand Cross" width="130" height="173"></a> | [**Grand Cross**](GrandCross) | 1994 | Excellent System | On a 15 kHz CRT |
 | <a href="SuperPaintNPuzzle"><img src="SuperPaintNPuzzle/screenshot.png" alt="Super Paint 'N Puzzle" width="130" height="173"></a> | [**Super Paint 'N Puzzle**](SuperPaintNPuzzle) | 1994 | Century Vending / Green Concepts International | On a 15 kHz CRT |
 | <a href="DynamicTrial7"><img src="DynamicTrial7/screenshot.png" alt="Dynamic Trial 7" width="130"></a> | [**Dynamic Trial 7**](DynamicTrial7) | 1993 | Toaplan | On a 15 kHz CRT |
@@ -75,7 +75,7 @@ The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Co
 | <a href="SpecialForces"><img src="SpecialForces/screenshot.png" alt="Special Forces 1 and 2" width="130"></a> | [**Special Forces 1 and 2**](SpecialForces) | 1985 | Senko Industries (Magic Electronics Inc. license) | On a 15 kHz CRT |
 | <a href="TankBusters"><img src="TankBusters/screenshot.png" alt="Tank Busters" width="130"></a> | [**Tank Busters**](TankBusters) | 1985 | Tehkan / Valadon Automation | On a 15 kHz CRT |
 | <a href="SuperWing"><img src="SuperWing/screenshot.png" alt="Super Wing" width="130"></a> | [**Super Wing**](SuperWing) | 1985 | Wing | On a 15 kHz CRT |
-| <a href="TriviaWhiz"><img src="TriviaWhiz/screenshot.png" alt="Trivia ? Whiz" width="130"></a> | [**Trivia ? Whiz**](TriviaWhiz) | 1985 | Merit | On a 15 kHz CRT, other versions in simulation |
+| <a href="TriviaWhiz"><img src="TriviaWhiz/screenshot.png" alt="Trivia ? Whiz" width="130" height="173"></a> | [**Trivia ? Whiz**](TriviaWhiz) | 1985 | Merit | On a 15 kHz CRT, other versions in simulation |
 | <a href="ProgressiveMusicTrivia"><img src="ProgressiveMusicTrivia/screenshot.png" alt="Progressive Music Trivia / Super Trivia Master" width="130"></a> | [**Progressive Music Trivia / Super Trivia Master**](ProgressiveMusicTrivia) | 1985 | Enerdyne Technologies Inc. | On a 15 kHz CRT, other versions in simulation |
 | <a href="Equites"><img src="Equites/screenshot.png" alt="Equites" width="130"></a> | [**Equites**](Equites) | 1984 | Alpha Denshi | Equites, Bull Fighter and Gekisou on a 15 kHz CRT, other versions in simulation |
 | <a href="TaxiDriver"><img src="TaxiDriver/screenshot.png" alt="Taxi Driver" width="130"></a> | [**Taxi Driver**](TaxiDriver) | 1984 | Graphic Techno | On a 15 kHz CRT |
@@ -115,7 +115,7 @@ The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Co
 | <a href="Ron2"><img src="Ron2/screenshot.png" alt="Futari Mahjong Ron II" width="130"></a> | [**Futari Mahjong Ron II**](Ron2) | 1981 | Sanritsu | On a 15 kHz CRT, other versions in simulation |
 | <a href="Gomoku"><img src="Gomoku/screenshot.png" alt="Gomoku Narabe Renju" width="130"></a> | [**Gomoku Narabe Renju**](Gomoku) | 1981 | Nichibutsu | On a 15 kHz CRT |
 | <a href="ElFinDelTiempo"><img src="ElFinDelTiempo/screenshot.png" alt="El Fin Del Tiempo" width="130"></a> | [**El Fin Del Tiempo**](ElFinDelTiempo) | 1981 | Niemer | On a 15 kHz CRT |
-| <a href="SpaceBugger"><img src="SpaceBugger/screenshot.png" alt="Space Bugger" width="130"></a> | [**Space Bugger**](SpaceBugger) | 1981 | Game-A-Tron | On a 15 kHz CRT |
+| <a href="SpaceBugger"><img src="SpaceBugger/screenshot.png" alt="Space Bugger" width="130" height="173"></a> | [**Space Bugger**](SpaceBugger) | 1981 | Game-A-Tron | On a 15 kHz CRT |
 | <a href="AstroFighter"><img src="AstroFighter/screenshot.png" alt="Astro Fighter" width="130"></a> | [**Astro Fighter**](AstroFighter) | 1980 | Olympia | On a 15 kHz CRT |
 | <a href="Quasar"><img src="Quasar/screenshot.png" alt="Quasar" width="130"></a> | [**Quasar**](Quasar) | 1980 | Zaccaria / Zelco | On a 15 kHz CRT, other versions in simulation |
 | <a href="SpaceForce"><img src="SpaceForce/screenshot.png" alt="Space Force / Meteoroids" width="130"></a> | [**Space Force / Meteoroids**](SpaceForce) | 1980 | Venture Line | On a 15 kHz CRT |

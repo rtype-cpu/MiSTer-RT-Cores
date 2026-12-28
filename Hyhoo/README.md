@@ -6,7 +6,7 @@ Japanese quiz games for one to four players at the same time.
 
 <img src="screenshot.png" alt="Hayaoshi Taisen Quiz Hyhoo 1 and 2" width="336" height="448">
 
-A MiSTer screenshot, taken during play.
+Drawn by the core in simulation.
 
 ## Versions
 

@@ -6,7 +6,7 @@ A vector game: shoot your way to the reactor, plant the bomb and get out. It beg
 
 <img src="screenshot.png" alt="Cosmic Chasm" width="336" height="448">
 
-A MiSTer screenshot, taken during play.
+Drawn by the core in simulation.
 
 ## Versions
 
