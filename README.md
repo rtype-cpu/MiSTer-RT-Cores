@@ -1,6 +1,6 @@
 # New arcade cores for MiSTer FPGA
 
-New cores for arcade games. Each game has its own folder with a screenshot, the controls, the settings, known issues and the full source. ROMs are not included.
+New cores for arcade games. The focus is on vertical games, made for a monitor that stands upright (TATE). Each game has its own folder with a screenshot, the controls, the settings, known issues and the full source. ROMs are not included.
 
 **These cores are work in progress and may have bugs.** Some things are guesses, because little is known about many of these boards. Each game's page lists what is known to be wrong and, for games that MAME marks as broken, how they were made to work.
 
