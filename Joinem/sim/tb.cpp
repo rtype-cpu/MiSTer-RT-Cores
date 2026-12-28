@@ -25,7 +25,7 @@ struct Ev { ll c; unsigned a, d; };
 static unsigned mcol(unsigned v, bool jack) {
 	unsigned r = v & 7, g = v >> 3 & 7, b = v >> 6;
 	if (jack) { auto p3 = [](unsigned x) { return x << 5 | x << 2 | x >> 1; }; return p3(r) << 16 | p3(g) << 8 | b * 0x55; }
-	auto w = [](unsigned x) { return (x & 1) * 0x21 + (x >> 1 & 1) * 0x47 + (x >> 2 & 1) * 0x97; }; return w(r) << 16 | w(g) << 8 | w(b << 1);
+	auto w = [](unsigned x) { return (x & 1) * 0x21 + (x >> 1 & 1) * 0x47 + (x >> 2 & 1) * 0x97; }; return w(r) << 16 | w(g) << 8 | ((b & 1) * 0x52 + (b >> 1) * 0xAD);
 }
 int main(int argc, char **argv)
 {
@@ -83,11 +83,12 @@ int main(int argc, char **argv)
 	struct Snap { long k; u8 vram[1024], cram[1024], spr[256], pal[32], control, flip; }; std::deque<Snap> snaps;
 	long ramlast = 0, palw = 0, cause[4] = {0, 0, 0, 0}, beam = 0; std::map<ll, long> hi[3];
 	// the picture our video half makes of memory that nobody touches while it is drawn
+	const bool rgbout = num("rgb", 0);     // compare the colours as they leave the core
 	auto still = [&](const Snap &s) {
 #define Q(x) q->top__DOT__board__DOT__##x
 		for (int i = 0; i < 1024; i++) { Q(charram__DOT__mem)[i] = s.vram[i]; Q(colourram__DOT__mem)[i] = s.cram[i]; } for (int i = 0; i < 256; i++) Q(sprites__DOT__mem)[i] = s.spr[i]; for (int i = 0; i < 32; i++) Q(pal)[i] = s.pal[i];
 		Q(control) = s.control; Q(flip) = s.flip; std::vector<unsigned> m; int n = 0; bool ov = t2->vblank;
-		while (n < 3) { bool ce = t2->ce_pix, hb = t2->hblank, vb = t2->vblank; unsigned c = Q(colour); tick2(); if (!ce) continue; if (n == 2 && !hb && !vb) m.push_back(mcol(c, jack)); if (vb && !ov) n++; ov = vb; }
+		while (n < 3) { bool ce = t2->ce_pix, hb = t2->hblank, vb = t2->vblank; unsigned c = Q(colour), out = t2->rgb; tick2(); if (!ce) continue; if (n == 2 && !hb && !vb) m.push_back(rgbout ? out : mcol(c, jack)); if (vb && !ov) n++; ov = vb; }
 		if (turn) std::reverse(m.begin(), m.end()); return m; };
 	unsigned long long mark = 1469598103934665603ull; auto stamp = [&](ll x) { mark = (mark ^ (unsigned long long)x) * 1099511628211ull; };     // of every write with its time and of the memory at each picture
 	long fr = 0, ramok = 0, rambad = 0, stk = 0, picok = 0, picbad = 0, worst = 0, badsize = 0, picframes = 0; ll dotsbad = 0, unexp = 0;
@@ -157,7 +158,7 @@ int main(int argc, char **argv)
 		if (hb && !phb) hbs = clk; phb = hb;
 		if (hsy && !phs) { hsp = clk - hs0; hs0 = clk; hf = clk - hbs; if (nh++ > 2) { hmin = std::min(hmin, hsp); hmax = std::max(hmax, hsp); } } if (!hsy && phs) { hsw = clk - hs0; if (nh > 2) { wmin = std::min(wmin, hsw); wmax = std::max(wmax, hsw); } }
 		if (vsy && !pvs) { vsp = clk - vs0; vs0 = clk; if (nv++ > 1) { vmin = std::min(vmin, vsp); vmax = std::max(vmax, vsp); } } if (!vsy && pvs) { vsw = clk - vs0; if (nv > 1) { xmin = std::min(xmin, vsw); xmax = std::max(xmax, vsw); } } phs = hsy; pvs = vsy;
-		if (!hb && !vbl) { img.push_back(cmp ? mcol(c8, jack) : real); dots++; }
+		if (!hb && !vbl) { img.push_back(cmp && !rgbout ? mcol(c8, jack) : real); dots++; }
 		if (hb && dots) { lines++; maxd = dots; dots = 0; }
 		if (vbl && !pvb) {
 			lastlines = lines; lines = 0;

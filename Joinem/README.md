@@ -12,6 +12,10 @@ A MiSTer screenshot, taken during play.
 
 A MiSTer screenshot, taken during play.
 
+<img src="screenshot_3.png" alt="Joinem / Uncle Poo / Super Triv / Lover Boy" width="336">
+
+A MiSTer screenshot, taken during play.
+
 ## Versions
 
 | Game | MAME set |
@@ -46,7 +50,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 ## Tested
 
-Joinem and Super Triv ran on a cabinet with a 15 kHz CRT without a fault. Uncle Poo and Lover Boy showed the right picture rate and title.
+Joinem, Uncle Poo and Super Triv ran on a cabinet with a 15 kHz CRT at 15.63 kHz and 59.19 Hz: coins, start and play were fine. Lover Boy has only been checked for its picture rate and title, with an earlier build.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
@@ -66,7 +70,7 @@ This core builds on the work of the MAME authors named below.
 
 ## Known issues
 
-- Full blue is a little too dark, so white looks slightly yellow. MAME's newer source corrects it, and a corrected build is being made.
+- The colours of Super Triv differ slightly from MAME's, because the core uses the resistor values instead of even steps.
 - The speed of the music follows MAME's estimate.
 
 ## Credits and sources

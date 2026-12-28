@@ -280,10 +280,10 @@ always @(posedge clk) begin
 	if (new_dot) colour <= jack ? ~pal[{pen[5:3], pen[1:0]}] : {prom_h[pen], prom_l[pen]};
 end
 
-// 1 kOhm, 470 and 220 ohm
+// 1 kOhm, 470 and 220 ohm. Blue has only 470 and 220 ohm, full blue is as strong as full red and green, so white is white
 wire [7:0] r = (colour[0] ? 8'h21 : 8'h00) + (colour[1] ? 8'h47 : 8'h00) + (colour[2] ? 8'h97 : 8'h00);
 wire [7:0] g = (colour[3] ? 8'h21 : 8'h00) + (colour[4] ? 8'h47 : 8'h00) + (colour[5] ? 8'h97 : 8'h00);
-wire [7:0] b = (colour[6] ? 8'h47 : 8'h00) + (colour[7] ? 8'h97 : 8'h00);
+wire [7:0] b = (colour[6] ? 8'h52 : 8'h00) + (colour[7] ? 8'hAD : 8'h00);
 assign rgb = {r, g, b};
 
 endmodule
