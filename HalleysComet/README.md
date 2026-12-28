@@ -43,7 +43,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 ## Tested
 
-The US version ran on two cabinets with 15 kHz CRTs. The score digits and the status bar were partly cut. Shorter Picture is there for that but has not been checked on an upright cabinet. The other versions have only run in simulation.
+The US version ran on two cabinets with 15 kHz CRTs. The score digits and the status bar were partly cut. On one 15 kHz tube turned clockwise, Shorter Picture fixed that, with both positions at 0. The other versions have only run in simulation.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
@@ -66,6 +66,7 @@ This core builds on the work of the MAME authors named below.
 ## Known issues
 
 - MAME marks the graphics as imperfect. The core follows films of two real cabinets, and MAME's way is in the menu.
+- At V Position 7 the picture has 239 lines, one too few.
 - Ben Bero Beh, which used the same board, is horizontal and not included.
 
 ## Credits and sources

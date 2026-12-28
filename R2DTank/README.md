@@ -37,7 +37,7 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 
 ## Tested
 
-Ran on a cabinet with a 15 kHz CRT at 15.56 kHz and 56.36 Hz without a fault. On an upright cabinet the top half of the score row was cut, H Position moves it.
+Ran on a cabinet with a 15 kHz CRT at 15.56 kHz and 56.36 Hz without a fault. On one 15 kHz tube turned clockwise, the score, credit and tank count were whole with H Position at 2.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
