@@ -51,7 +51,6 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 - A line of the picture is a little longer than many arcade tubes show, so both ends are cut. H Position uncovers one end.
 - Sprites appear one picture later than in MAME. Which is right is not known.
-- Stepping Stage Special and Stepping 3 Superior are not supported.
 
 ## Credits and sources
 

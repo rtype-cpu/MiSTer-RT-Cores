@@ -10,9 +10,6 @@ A core for Jaleco's Rock'n Tread board (VJ-98344, 1999-2000).
 | Rock'n 3 (Japan) | rockn3 |
 | Rock'n 4 (Japan, prototype) | rockn4 |
 
-Not supported: Stepping
-Stage Special and Stepping 3 Superior (they need a PC that is not dumped).
-
 From power-on through the demo and into a song (63 s, buttons pressed), all five
 sets write the same values in the same order as MAME 0.276 to the sound chip,
 palette, scroll and rotation registers. With MAME's picture counter set to the
