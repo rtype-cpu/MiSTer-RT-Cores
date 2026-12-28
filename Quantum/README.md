@@ -6,7 +6,7 @@ Atari's vector game of 1982: circle the particles with the trackball. Made by Ge
 
 <img src="screenshot.png" alt="Quantum" width="336" height="448">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

@@ -6,7 +6,7 @@ Taito's race of 1981 from above, through rain, fog, dark tunnels, towns and over
 
 <img src="screenshot.png" alt="Grand Champion" width="336" height="448">
 
-A MiSTer screenshot, taken during play with an earlier build.
+A MiSTer screenshot, taken during play.
 
 <img src="screenshot_2.png" alt="Grand Champion" width="336" height="448">
 
