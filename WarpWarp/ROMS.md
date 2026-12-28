@@ -1,31 +1,29 @@
 # ROMs needed for Warp & Warp / Gee Bee / Bomb Bee / Cutie Q
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
+Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs.
+
 - **BIOS:** none needed
 - **ROMs are not included and can't be requested here.**
 
 ## Which zip files
 
-The last three columns say which zips you need, depending on the kind of ROM set you have.
+| Game | Zip files |
+| --- | --- |
+| Bomb Bee | `bombbee.zip` |
+| Cutie Q | `cutieq.zip` |
+| Gee Bee (Europe) | `geebee.zip` |
+| Gee Bee (Japan) | `geebee.zip` |
+| Gee Bee (UK) | `geebee.zip` |
+| Gee Bee (US) | `geebee.zip` |
+| Kaitei Takara Sagashi (Namco license) | `kaitei.zip` |
+| Kaitei Takara Sagashi | `kaitei.zip` |
+| Navarone | `navarone.zip` |
+| SOS | `sos.zip` |
+| Warp & Warp | `warpwarp.zip` |
+| Warp Warp (Rock-Ola set 1) | `warpwarp.zip` |
+| Warp Warp (Rock-Ola set 2) | `warpwarp.zip` |
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| Bomb Bee | `bombbee` | `bombbee.zip` | `bombbee.zip` | `bombbee.zip` | `bombbee.zip` |
-| Cutie Q | `cutieq` | `cutieq.zip` | `cutieq.zip` | `cutieq.zip` | `cutieq.zip` |
-| Gee Bee (Europe) | `geebeeb` | `geebeeb.zip`, `geebee.zip` | `geebee.zip` | `geebeeb.zip` and `geebee.zip` | `geebeeb.zip` |
-| Gee Bee (Japan) | `geebee` | `geebee.zip` | `geebee.zip` | `geebee.zip` | `geebee.zip` |
-| Gee Bee (UK) | `geebeea` | `geebeea.zip`, `geebee.zip` | `geebee.zip` | `geebeea.zip` | `geebeea.zip` |
-| Gee Bee (US) | `geebeeg` | `geebeeg.zip`, `geebee.zip` | `geebee.zip` | `geebeeg.zip` and `geebee.zip` | `geebeeg.zip` |
-| Kaitei Takara Sagashi (Namco license) | `kaitein` | `kaitein.zip`, `kaitei.zip` | `kaitei.zip` | `kaitein.zip` | `kaitein.zip` |
-| Kaitei Takara Sagashi | `kaitei` | `kaitei.zip` | `kaitei.zip` | `kaitei.zip` | `kaitei.zip` |
-| Navarone | `navarone` | `navarone.zip` | `navarone.zip` | `navarone.zip` | `navarone.zip` |
-| SOS | `sos` | `sos.zip` | `sos.zip` | `sos.zip` | `sos.zip` |
-| Warp & Warp | `warpwarp` | `warpwarp.zip` | `warpwarp.zip` | `warpwarp.zip` | `warpwarp.zip` |
-| Warp Warp (Rock-Ola set 1) | `warpwarpr` | `warpwarpr.zip`, `warpwarp.zip` | `warpwarp.zip` | `warpwarpr.zip` | `warpwarpr.zip` |
-| Warp Warp (Rock-Ola set 2) | `warpwarpr2` | `warpwarpr2.zip`, `warpwarp.zip` | `warpwarp.zip` | `warpwarpr2.zip` | `warpwarpr2.zip` |
-
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 ## Files for Bomb Bee (`bombbee`)
 
@@ -44,13 +42,13 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for Gee Bee (Europe) (`geebeeb`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| 1.1m | 1,024 | `23252fc7` | `geebeeb.zip` |
-| 2.1p | 1,024 | `0bc4d4ca` | `geebeeb.zip` |
-| 3.1s | 1,024 | `7899b4c1` | `geebeeb.zip` |
-| 4.1t | 1,024 | `0b6e6fcb` | `geebeeb.zip` |
-| geebee.3a | 1,024 | `f257b21b` | `geebee.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| 1.1m | 1,024 | `23252fc7` |
+| 2.1p | 1,024 | `0bc4d4ca` |
+| 3.1s | 1,024 | `7899b4c1` |
+| 4.1t | 1,024 | `0b6e6fcb` |
+| geebee.3a | 1,024 | `f257b21b` |
 
 ## Files for Gee Bee (Japan) (`geebee`)
 
@@ -71,10 +69,10 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for Gee Bee (US) (`geebeeg`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| geebee.1k | 4,096 | `8a5577e0` | `geebee.zip` |
-| geebeeg.3a | 1,024 | `a45932ba` | `geebeeg.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| geebee.1k | 4,096 | `8a5577e0` |
+| geebeeg.3a | 1,024 | `a45932ba` |
 
 ## Files for Kaitei Takara Sagashi (Namco license) (`kaitein`)
 

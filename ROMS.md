@@ -1,322 +1,501 @@
 # ROMs needed for all games
 
-This page has the ROM files of all 120 cores and their 295 game files in one place. Each core's folder also has a `ROMS.md` for that core alone.
+Get a **merged MAME 0.289 ROM set** and put the 179 zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs. They cover all 120 cores and their 295 games. If you only want some of the games, look them up in the table.
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
-- **ROMs are not included and can't be requested here.**
+**ROMs are not included and can't be requested here.**
 
-## BIOS and chip files
+## All zip files in one list
 
-Only these need a zip besides that of the game:
+<details>
+<summary>Show the 179 names</summary>
 
-- [A Day In Space / War Mission](#cedarmagnet): `cedmag.zip` with `magnet-master-vid-e03.bin` (8,192 bytes, CRC `86c4a4f0`)
-- [Metal Freezer](#metalfreezer): `t5182.zip` with `t5182.rom` (8,192 bytes, CRC `d354c8fc`)
-- [Panic Road](#panicroad): `t5182.zip` with `t5182.rom` (8,192 bytes, CRC `d354c8fc`)
+```text
+alinvade.zip
+androidp.zip
+arkatour.zip
+astrof.zip
+astrowar.zip
+attckufo.zip
+bandit.zip
+beaminv.zip
+blackhol.zip
+blockch.zip
+blockfvr.zip
+bombbee.zip
+bowl3d.zip
+bullfgtr.zip
+carjmbre.zip
+catapult.zip
+catnmous.zip
+cchasm.zip
+cedmag.zip
+cfarm.zip
+champbwl.zip
+chanbara.zip
+chinhero.zip
+cntsteer.zip
+countrun.zip
+cutieq.zip
+dai3wksi.zip
+daifugo.zip
+darwin.zip
+ddayjlc.zip
+dealer.zip
+discoboy.zip
+divebomb.zip
+dorachan.zip
+dt7.zip
+dynamski.zip
+eeekk.zip
+efdt.zip
+equites.zip
+failgate.zip
+fcombat.zip
+fgoal.zip
+fi6845.zip
+firebatl.zip
+fiveside.zip
+flipjack.zip
+freekick.zip
+fspiderb.zip
+futflash.zip
+galaxia.zip
+galaxygn.zip
+galgame.zip
+gcpinbal.zip
+geebee.zip
+gekisou.zip
+gemcrush.zip
+gigas.zip
+gigasm2.zip
+gomoku.zip
+grchamp.zip
+gundealr.zip
+halleysc.zip
+himesiki.zip
+hotsmash.zip
+hyhoo.zip
+hyhoo2.zip
+igmo.zip
+imolagp.zip
+indy800.zip
+jantotsu.zip
+joinem.zip
+jollyjgr.zip
+jongbou.zip
+jongbou2.zip
+josvolly.zip
+joyfulr.zip
+kaitei.zip
+koikoi.zip
+koikoip2.zip
+kouyakyu.zip
+ladyfrog.zip
+lasso.zip
+looping.zip
+loverboy.zip
+madalien.zip
+mag_day.zip
+mag_war.zip
+marinedt.zip
+megadon.zip
+merlinmm.zip
+metlfrzr.zip
+mgolf.zip
+micon2.zip
+mightguy.zip
+mmagic.zip
+msjiken.zip
+navarone.zip
+nightmare.zip
+ohpaipee.zip
+omega.zip
+panicr.zip
+pbillrd.zip
+pinbo.zip
+pntnpuzls.zip
+popper.zip
+ppking.zip
+predtors.zip
+progolf.zip
+progress.zip
+promutrv.zip
+pturn.zip
+pwrflip.zip
+pzlestar.zip
+quantum.zip
+quasar.zip
+quizpun.zip
+quizpun2.zip
+r2dtank.zip
+redlin2p.zip
+revngr84.zip
+rockn.zip
+rockn2.zip
+rockn3.zip
+rockn4.zip
+ron2.zip
+rotaryf.zip
+runaways.zip
+safarir.zip
+satsf3d.zip
+sbowling.zip
+sbugger.zip
+sexyboom.zip
+sfkick.zip
+shettle.zip
+skybump.zip
+skyfox.zip
+smiconk.zip
+solarwar.zip
+sos.zip
+spaceg.zip
+spbactn.zip
+spcforce.zip
+spcfrcii.zip
+spclforc.zip
+spfghmk2.zip
+ssingles.zip
+sspeedr.zip
+sstrangr.zip
+striv.zip
+strvmstr.zip
+stuntair.zip
+supertnk.zip
+superwng.zip
+suprglob.zip
+suprridr.zip
+t5182.zip
+tankbust.zip
+tattack.zip
+taxidriv.zip
+telmahjn.zip
+tenspot.zip
+thedeep.zip
+timelimt.zip
+tomahawk.zip
+toucheme.zip
+trisport.zip
+trvwz.zip
+trvwz2.zip
+trvwz3.zip
+tryout.zip
+tunhunt.zip
+unclepoo.zip
+upyoural.zip
+vampire.zip
+vega.zip
+videopin.zip
+warp1.zip
+warpwarp.zip
+wiping.zip
+```
 
-## Which zip files
+</details>
 
-The last three columns say which zips you need, depending on the kind of ROM set you have. The name of a game leads to its list of files further down. To find a game, use your browser's search.
+## Which zip files a game needs
 
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+The name of a game leads to its list of files further down. To find a game, use your browser's search.
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| [18 Holes Pro Golf (set 1)](#progolf) | `progolf` | `progolf.zip` | `progolf.zip` | `progolf.zip` | `progolf.zip` |
-| [18 Holes Pro Golf (set 2)](#progolf) | `progolfa` | `progolfa.zip`, `progolf.zip` | `progolf.zip` | `progolfa.zip` and `progolf.zip` | `progolfa.zip` |
-| [3-D Bowling](#3dbowling) | `bowl3d` | `bowl3d.zip` | `bowl3d.zip` | `bowl3d.zip` | `bowl3d.zip` |
-| [4nin-uchi Mahjong Jantotsu](#jantotsu) | `jantotsu` | `jantotsu.zip` | `jantotsu.zip` | `jantotsu.zip` | `jantotsu.zip` |
-| [Alien Invaders](#alieninvaders) | `alinvade` | `alinvade.zip` | `alinvade.zip` | `alinvade.zip` | `alinvade.zip` |
-| [Asterion](#astrofighter) | `asterion` | `asterion.zip`, `astrof.zip` | `astrof.zip` | `asterion.zip` | `asterion.zip` |
-| [Astro Battle (set 1)](#astrofighter) | `abattle` | `abattle.zip`, `astrof.zip` | `astrof.zip` | `abattle.zip` | `abattle.zip` |
-| [Astro Battle (set 2)](#astrofighter) | `abattle2` | `abattle2.zip`, `astrof.zip` | `astrof.zip` | `abattle2.zip` | `abattle2.zip` |
-| [Astro Combat (encrypted)](#astrofighter) | `acombat4` | `acombat4.zip`, `astrof.zip` | `astrof.zip` | `acombat4.zip` | `acombat4.zip` |
-| [Astro Combat (newer, CB)](#astrofighter) | `acombat` | `acombat.zip`, `astrof.zip` | `astrof.zip` | `acombat.zip` and `astrof.zip` | `acombat.zip` |
-| [Astro Combat (older, PZ)](#astrofighter) | `acombato` | `acombato.zip`, `astrof.zip` | `astrof.zip` | `acombato.zip` and `astrof.zip` | `acombato.zip` |
-| [Astro Combat (unencrypted)](#astrofighter) | `acombat3` | `acombat3.zip`, `astrof.zip` | `astrof.zip` | `acombat3.zip` | `acombat3.zip` |
-| [Astro Fighter (Famaresa bootleg, set 1)](#astrofighter) | `astroff` | `astroff.zip`, `astrof.zip` | `astrof.zip` | `astroff.zip` and `astrof.zip` | `astroff.zip` |
-| [Astro Fighter (Famaresa bootleg, set 2)](#astrofighter) | `astroff2` | `astroff2.zip`, `astrof.zip` | `astrof.zip` | `astroff2.zip` and `astrof.zip` | `astroff2.zip` |
-| [Astro Fighter (Taito)](#astrofighter) | `astroft` | `astroft.zip`, `astrof.zip` | `astrof.zip` | `astroft.zip` and `astrof.zip` | `astroft.zip` |
-| [Astro Fighter (set 1)](#astrofighter) | `astrof` | `astrof.zip` | `astrof.zip` | `astrof.zip` | `astrof.zip` |
-| [Astro Fighter (set 2)](#astrofighter) | `astrof2` | `astrof2.zip`, `astrof.zip` | `astrof.zip` | `astrof2.zip` and `astrof.zip` | `astrof2.zip` |
-| [Astro Fighter (set 3)](#astrofighter) | `astrof3` | `astrof3.zip`, `astrof.zip` | `astrof.zip` | `astrof3.zip` and `astrof.zip` | `astrof3.zip` |
-| [Astro Fire](#astrofighter) | `afire` | `afire.zip`, `astrof.zip` | `astrof.zip` | `afire.zip` and `astrof.zip` | `afire.zip` |
-| [Saturn - Space Fighter 3D](#astrofighter) | `satsf3d` | `satsf3d.zip` | `satsf3d.zip` | `satsf3d.zip` | `satsf3d.zip` |
-| [Space Fighter Mark II (set 1)](#astrofighter) | `spfghmk2` | `spfghmk2.zip` | `spfghmk2.zip` | `spfghmk2.zip` | `spfghmk2.zip` |
-| [Space Fighter Mark II (set 2)](#astrofighter) | `spfghmk22` | `spfghmk22.zip`, `spfghmk2.zip` | `spfghmk2.zip` | `spfghmk22.zip` and `spfghmk2.zip` | `spfghmk22.zip` |
-| [Star Fighter (bootleg of Astro Fighter)](#astrofighter) | `strfight` | `strfight.zip`, `astrof.zip` | `astrof.zip` | `strfight.zip` | `strfight.zip` |
-| [Super Star Battle](#astrofighter) | `sstarbtl` | `sstarbtl.zip`, `astrof.zip` | `astrof.zip` | `sstarbtl.zip` and `astrof.zip` | `sstarbtl.zip` |
-| [Tomahawk 777 (rev 1)](#astrofighter) | `tomahawk1` | `tomahawk1.zip`, `tomahawk.zip` | `tomahawk.zip` | `tomahawk1.zip` and `tomahawk.zip` | `tomahawk1.zip` |
-| [Tomahawk 777 (rev 5)](#astrofighter) | `tomahawk` | `tomahawk.zip` | `tomahawk.zip` | `tomahawk.zip` | `tomahawk.zip` |
-| [Attack UFO](#attackufo) | `attckufo` | `attckufo.zip` | `attckufo.zip` | `attckufo.zip` | `attckufo.zip` |
-| [Bandit (US prototype)](#bandit) | `bandit` | `bandit.zip` | `bandit.zip` | `bandit.zip` | `bandit.zip` |
-| [Beam Invader](#beaminvader) | `beaminv` | `beaminv.zip` | `beaminv.zip` | `beaminv.zip` | `beaminv.zip` |
-| [CTA Invader](#beaminvader) | `ctainv` | `ctainv.zip`, `beaminv.zip` | `beaminv.zip` | `ctainv.zip` | `ctainv.zip` |
-| [Dora-chan (Japan)](#beaminvader) | `dorachan` | `dorachan.zip` | `dorachan.zip` | `dorachan.zip` | `dorachan.zip` |
-| [Pacom Invader (set 1)](#beaminvader) | `pacominv` | `pacominv.zip`, `beaminv.zip` | `beaminv.zip` | `pacominv.zip` | `pacominv.zip` |
-| [Pacom Invader (set 2)](#beaminvader) | `pacominva` | `pacominva.zip`, `beaminv.zip` | `beaminv.zip` | `pacominva.zip` | `pacominva.zip` |
-| [World Invader](#beaminvader) | `worldinv` | `worldinv.zip`, `beaminv.zip` | `beaminv.zip` | `worldinv.zip` and `beaminv.zip` | `worldinv.zip` |
-| [Black Hole (EFG Sanremo)](#blackholeefg) | `blackhol` | `blackhol.zip` | `blackhol.zip` | `blackhol.zip` | `blackhol.zip` |
-| [Block Fever](#blockfever) | `blockfvr` | `blockfvr.zip` | `blockfvr.zip` | `blockfvr.zip` | `blockfvr.zip` |
-| [Car Jamboree](#carjamboree) | `carjmbre` | `carjmbre.zip` | `carjmbre.zip` | `carjmbre.zip` | `carjmbre.zip` |
-| [Cat and Mouse (type 01 program)](#catandmouse) | `catnmousa` | `catnmousa.zip`, `catnmous.zip` | `catnmous.zip` | `catnmousa.zip` and `catnmous.zip` | `catnmousa.zip` |
-| [Cat and Mouse (type 02 program)](#catandmouse) | `catnmous` | `catnmous.zip` | `catnmous.zip` | `catnmous.zip` | `catnmous.zip` |
-| [Championship Bowling (location test)](#championshipbowling) | `champbwla` | `champbwla.zip`, `champbwl.zip` | `champbwl.zip` | `champbwla.zip` and `champbwl.zip` | `champbwla.zip` |
-| [Championship Bowling](#championshipbowling) | `champbwl` | `champbwl.zip` | `champbwl.zip` | `champbwl.zip` | `champbwl.zip` |
-| [Chanbara (Japan)](#chanbara) | `chanbara` | `chanbara.zip` | `chanbara.zip` | `chanbara.zip` | `chanbara.zip` |
-| [Chicken Farm](#chickenfarm) | `cfarm` | `cfarm.zip` | `cfarm.zip` | `cfarm.zip` | `cfarm.zip` |
-| [Chinese Hero (older, set 1)](#chinesehero) | `chinhero2` | `chinhero2.zip`, `chinhero.zip` | `chinhero.zip` | `chinhero2.zip` and `chinhero.zip` | `chinhero2.zip` |
-| [Chinese Hero (older, set 2)](#chinesehero) | `chinhero3` | `chinhero3.zip`, `chinhero.zip` | `chinhero.zip` | `chinhero3.zip` and `chinhero.zip` | `chinhero3.zip` |
-| [Chinese Hero](#chinesehero) | `chinhero` | `chinhero.zip` | `chinhero.zip` | `chinhero.zip` | `chinhero.zip` |
-| [Chinese Heroe (Taito)](#chinesehero) | `chinherot` | `chinherot.zip`, `chinhero.zip` | `chinhero.zip` | `chinherot.zip` and `chinhero.zip` | `chinherot.zip` |
-| [Dynamic Ski](#chinesehero) | `dynamski` | `dynamski.zip` | `dynamski.zip` | `dynamski.zip` | `dynamski.zip` |
-| [Cosmic Chasm (set 1)](#cosmicchasm) | `cchasm` | `cchasm.zip` | `cchasm.zip` | `cchasm.zip` | `cchasm.zip` |
-| [Cosmic Chasm (set 2)](#cosmicchasm) | `cchasm1` | `cchasm1.zip`, `cchasm.zip` | `cchasm.zip` | `cchasm1.zip` and `cchasm.zip` | `cchasm1.zip` |
-| [Counter Steer (Japan)](#countersteer) | `cntsteer` | `cntsteer.zip` | `cntsteer.zip` | `cntsteer.zip` | `cntsteer.zip` |
-| [Dai 3 Wakusei](#dai3wakusei) | `dai3wksi` | `dai3wksi.zip` | `dai3wksi.zip` | `dai3wksi.zip` | `dai3wksi.zip` |
-| [Runaway](#dai3wakusei) | `runaways` | `runaways.zip` | `runaways.zip` | `runaways.zip` | `runaways.zip` |
-| [Warp-1 (Taito)](#dai3wakusei) | `warp1t` | `warp1t.zip`, `warp1.zip` | `warp1.zip` | `warp1t.zip` and `warp1.zip` | `warp1t.zip` |
-| [Warp-1 (bootleg, black and white)](#dai3wakusei) | `warp1bl` | `warp1bl.zip`, `warp1.zip` | `warp1.zip` | `warp1bl.zip` | `warp1bl.zip` |
-| [Warp-1](#dai3wakusei) | `warp1` | `warp1.zip` | `warp1.zip` | `warp1.zip` | `warp1.zip` |
-| [Daifugo (Japan)](#daifugo) | `daifugo` | `daifugo.zip` | `daifugo.zip` | `daifugo.zip` | `daifugo.zip` |
-| [Darwin 4078 (Japan)](#darwin4078) | `darwin` | `darwin.zip` | `darwin.zip` | `darwin.zip` | `darwin.zip` |
-| [A Day In Space](#cedarmagnet) | `mag_day` | `mag_day.zip`, `cedmag.zip` | `mag_day.zip` and `cedmag.zip` | `mag_day.zip` and `cedmag.zip` | `mag_day.zip` and `cedmag.zip` |
-| [War Mission (WM 09-04-87)](#cedarmagnet) | `mag_wara` | `mag_wara.zip`, `mag_war.zip`, `cedmag.zip` | `mag_war.zip` and `cedmag.zip` | `mag_wara.zip` and `cedmag.zip` | `mag_wara.zip` and `cedmag.zip` |
-| [War Mission](#cedarmagnet) | `mag_war` | `mag_war.zip`, `cedmag.zip` | `mag_war.zip` and `cedmag.zip` | `mag_war.zip` and `cedmag.zip` | `mag_war.zip` and `cedmag.zip` |
-| [D-Day (Jaleco, set 1)](#dday) | `ddayjlc` | `ddayjlc.zip` | `ddayjlc.zip` | `ddayjlc.zip` | `ddayjlc.zip` |
-| [D-Day (Jaleco, set 2)](#dday) | `ddayjlca` | `ddayjlca.zip`, `ddayjlc.zip` | `ddayjlc.zip` | `ddayjlca.zip` and `ddayjlc.zip` | `ddayjlca.zip` |
-| [Run Deep](#thedeep) | `rundeep` | `rundeep.zip`, `thedeep.zip` | `thedeep.zip` | `rundeep.zip` and `thedeep.zip` | `rundeep.zip` |
-| [The Deep (Japan)](#thedeep) | `thedeep` | `thedeep.zip` | `thedeep.zip` | `thedeep.zip` | `thedeep.zip` |
-| [DJ Girl (Promat license)](#discoboy) | `djgirl` | `djgirl.zip`, `discoboy.zip` | `discoboy.zip` | `djgirl.zip` and `discoboy.zip` | `djgirl.zip` |
-| [Disco Boy (Promat license)](#discoboy) | `discoboyp` | `discoboyp.zip`, `discoboy.zip` | `discoboy.zip` | `discoboyp.zip` and `discoboy.zip` | `discoboyp.zip` |
-| [Disco Boy](#discoboy) | `discoboy` | `discoboy.zip` | `discoboy.zip` | `discoboy.zip` | `discoboy.zip` |
-| [Kyuukoukabakugekitai - Dive Bomber Squad (Japan, prototype)](#divebomber) | `divebomb` | `divebomb.zip` | `divebomb.zip` | `divebomb.zip` | `divebomb.zip` |
-| [Dynamic Trial 7 (alternate)](#dynamictrial7) | `dt7` | `dt7.zip` | `dt7.zip` | `dt7.zip` | `dt7.zip` |
-| [Dynamic Trial 7](#dynamictrial7) | `dt7` | `dt7.zip` | `dt7.zip` | `dt7.zip` | `dt7.zip` |
-| [El Fin Del Tiempo](#elfindeltiempo) | `efdt` | `efdt.zip` | `efdt.zip` | `efdt.zip` | `efdt.zip` |
-| [Bull Fighter (Sega)](#equites) | `bullfgtrs` | `bullfgtrs.zip`, `bullfgtr.zip` | `bullfgtr.zip` | `bullfgtrs.zip` and `bullfgtr.zip` | `bullfgtrs.zip` |
-| [Bull Fighter](#equites) | `bullfgtr` | `bullfgtr.zip` | `bullfgtr.zip` | `bullfgtr.zip` | `bullfgtr.zip` |
-| [Equites (Sega)](#equites) | `equitess` | `equitess.zip`, `equites.zip` | `equites.zip` | `equitess.zip` and `equites.zip` | `equitess.zip` |
-| [Equites](#equites) | `equites` | `equites.zip` | `equites.zip` | `equites.zip` | `equites.zip` |
-| [Gekisou (Japan)](#equites) | `gekisou` | `gekisou.zip` | `gekisou.zip` | `gekisou.zip` | `gekisou.zip` |
-| [The Koukou Yakyuu](#equites) | `kouyakyu` | `kouyakyu.zip` | `kouyakyu.zip` | `kouyakyu.zip` | `kouyakyu.zip` |
-| [Fail Gate](#failgate) | `failgate` | `failgate.zip` | `failgate.zip` | `failgate.zip` | `failgate.zip` |
-| [Fast Invaders (6845 version)](#fastinvaders) | `fi6845` | `fi6845.zip` | `fi6845.zip` | `fi6845.zip` | `fi6845.zip` |
-| [Fast Invaders (8275 version)](#fastinvaders) | `fi8275` | `fi8275.zip`, `fi6845.zip` | `fi6845.zip` | `fi8275.zip` and `fi6845.zip` | `fi8275.zip` |
-| [Field Combat](#fieldcombat) | `fcombat` | `fcombat.zip` | `fcombat.zip` | `fcombat.zip` | `fcombat.zip` |
-| [Field Goal (Set 2)](#fieldgoal) | `fgoala` | `fgoala.zip`, `fgoal.zip` | `fgoal.zip` | `fgoala.zip` and `fgoal.zip` | `fgoala.zip` |
-| [Field Goal](#fieldgoal) | `fgoal` | `fgoal.zip` | `fgoal.zip` | `fgoal.zip` | `fgoal.zip` |
-| [Five a Side Soccer (ver UAA)](#fiveaside) | `fiveside` | `fiveside.zip` | `fiveside.zip` | `fiveside.zip` | `fiveside.zip` |
-| [Flipper Jack](#flipperjack) | `flipjack` | `flipjack.zip` | `flipjack.zip` | `flipjack.zip` | `flipjack.zip` |
-| [Futari Mahjong Ron II (set 1)](#ron2) | `ron2` | `ron2.zip`, `ron2a.zip` | `ron2.zip` | `ron2.zip` and `ron2a.zip` | `ron2.zip` and `ron2a.zip` |
-| [Futari Mahjong Ron II (set 2)](#ron2) | `ron2a` | `ron2.zip`, `ron2a.zip` | `ron2.zip` | `ron2.zip` and `ron2a.zip` | `ron2a.zip` |
-| [Future Flash](#futureflash) | `futflash` | `futflash.zip` | `futflash.zip` | `futflash.zip` | `futflash.zip` |
-| [Future Flash (set 2)](#futureflash) | `futflasha` | `futflasha.zip`, `futflash.zip` | `futflash.zip` | `futflasha.zip` and `futflash.zip` | `futflasha.zip` |
-| [Laser Base (set 2)](#futureflash) | `laserbasa` | `laserbasa.zip`, `futflash.zip` | `futflash.zip` | `laserbasa.zip` and `futflash.zip` | `laserbasa.zip` |
-| [Laser Base](#futureflash) | `laserbas` | `laserbas.zip`, `futflash.zip` | `futflash.zip` | `laserbas.zip` and `futflash.zip` | `laserbas.zip` |
-| [Astro Wars (set 1)](#galaxia) | `astrowar` | `astrowar.zip` | `astrowar.zip` | `astrowar.zip` | `astrowar.zip` |
-| [Astro Wars (set 2)](#galaxia) | `astrowara` | `astrowara.zip`, `astrowar.zip` | `astrowar.zip` | `astrowara.zip` | `astrowara.zip` |
-| [Galaxia (set 1)](#galaxia) | `galaxia` | `galaxia.zip` | `galaxia.zip` | `galaxia.zip` | `galaxia.zip` |
-| [Galaxia (set 2)](#galaxia) | `galaxiaa` | `galaxiaa.zip`, `galaxia.zip` | `galaxia.zip` | `galaxiaa.zip` and `galaxia.zip` | `galaxiaa.zip` |
-| [Galaxia (set 3)](#galaxia) | `galaxiab` | `galaxiab.zip`, `galaxia.zip` | `galaxia.zip` | `galaxiab.zip` and `galaxia.zip` | `galaxiab.zip` |
-| [Galaxy Game](#galaxygame) | `galgame` | `galgame.zip` | `galgame.zip` | `galgame.zip` | `galgame.zip` |
-| [Galaxy Gunners (1990 year hack)](#galaxygunners) | `galaxygnh` | `galaxygnh.zip`, `galaxygn.zip` | `galaxygn.zip` | `galaxygnh.zip` and `galaxygn.zip` | `galaxygnh.zip` |
-| [Galaxy Gunners](#galaxygunners) | `galaxygn` | `galaxygn.zip` | `galaxygn.zip` | `galaxygn.zip` | `galaxygn.zip` |
-| [Gemcrush (Japan, prototype)](#gemcrush) | `gemcrush` | `gemcrush.zip` | `gemcrush.zip` | `gemcrush.zip` | `gemcrush.zip` |
-| [Counter Run (bootleg set 1)](#gigas) | `countrunb` | `countrunb.zip`, `countrun.zip` | `countrun.zip` | `countrunb.zip` and `countrun.zip` | `countrunb.zip` |
-| [Counter Run (bootleg set 3)](#gigas) | `countrunb3` | `countrunb3.zip`, `countrun.zip` | `countrun.zip` | `countrunb3.zip` and `countrun.zip` | `countrunb3.zip` |
-| [Free Kick (NS6201-A 1987.10)](#gigas) | `freekick` | `freekick.zip` | `freekick.zip` | `freekick.zip` | `freekick.zip` |
-| [Free Kick (NS6201-A 1987.9)](#gigas) | `freekicka` | `freekicka.zip`, `freekick.zip` | `freekick.zip` | `freekicka.zip` and `freekick.zip` | `freekicka.zip` |
-| [Free Kick (bootleg set 1)](#gigas) | `freekickb1` | `freekickb1.zip`, `freekick.zip` | `freekick.zip` | `freekickb1.zip` and `freekick.zip` | `freekickb1.zip` |
-| [Free Kick (bootleg set 2)](#gigas) | `freekickb2` | `freekickb2.zip`, `freekick.zip` | `freekick.zip` | `freekickb2.zip` and `freekick.zip` | `freekickb2.zip` |
-| [Free Kick (bootleg set 3)](#gigas) | `freekickb3` | `freekickb3.zip`, `freekick.zip` | `freekick.zip` | `freekickb3.zip` and `freekick.zip` | `freekickb3.zip` |
-| [Gigas (MC-8123, 317-5002)](#gigas) | `gigas` | `gigas.zip` | `gigas.zip` | `gigas.zip` | `gigas.zip` |
-| [Gigas (bootleg)](#gigas) | `gigasb` | `gigasb.zip`, `gigas.zip` | `gigas.zip` | `gigasb.zip` and `gigas.zip` | `gigasb.zip` |
-| [Gigas Mark II (MC-8123, 317-5002)](#gigas) | `gigasm2` | `gigasm2.zip` | `gigasm2.zip` | `gigasm2.zip` | `gigasm2.zip` |
-| [Gigas Mark II (bootleg)](#gigas) | `gigasm2b` | `gigasm2b.zip`, `gigasm2.zip` | `gigasm2.zip` | `gigasm2b.zip` and `gigasm2.zip` | `gigasm2b.zip` |
-| [Oigas (bootleg)](#gigas) | `oigas` | `oigas.zip`, `gigas.zip` | `gigas.zip` | `oigas.zip` and `gigas.zip` | `oigas.zip` |
-| [Omega (earlier)](#gigas) | `omegaa` | `omegaa.zip`, `omega.zip` | `omega.zip` | `omegaa.zip` and `omega.zip` | `omegaa.zip` |
-| [Omega](#gigas) | `omega` | `omega.zip` | `omega.zip` | `omega.zip` | `omega.zip` |
-| [Perfect Billiard (MC-8123, 317-0030)](#gigas) | `pbillrds` | `pbillrds.zip`, `pbillrd.zip` | `pbillrd.zip` | `pbillrds.zip` and `pbillrd.zip` | `pbillrds.zip` |
-| [Perfect Billiard (MC-8123, 317-5008)](#gigas) | `pbillrdsa` | `pbillrdsa.zip`, `pbillrd.zip` | `pbillrd.zip` | `pbillrdsa.zip` and `pbillrd.zip` | `pbillrdsa.zip` |
-| [Perfect Billiard (bootleg)](#gigas) | `pbillrdbl` | `pbillrdbl.zip`, `pbillrd.zip` | `pbillrd.zip` | `pbillrdbl.zip` and `pbillrd.zip` | `pbillrdbl.zip` |
-| [Perfect Billiard](#gigas) | `pbillrd` | `pbillrd.zip` | `pbillrd.zip` | `pbillrd.zip` | `pbillrd.zip` |
-| [Gomoku Narabe Renju](#gomoku) | `gomoku` | `gomoku.zip` | `gomoku.zip` | `gomoku.zip` | `gomoku.zip` |
-| [Grand Champion (set 1)](#grandchampion) | `grchamp` | `grchamp.zip` | `grchamp.zip` | `grchamp.zip` | `grchamp.zip` |
-| [Grand Champion (set 3)](#grandchampion) | `grchampb` | `grchampb.zip`, `grchamp.zip` | `grchamp.zip` | `grchampb.zip` and `grchamp.zip` | `grchampb.zip` |
-| [Grand Cross (v1.02F)](#grandcross) | `gcpinbal` | `gcpinbal.zip`, `pwrflip.zip` | `gcpinbal.zip` | `gcpinbal.zip` | `gcpinbal.zip` |
-| [Power Flipper Pinball Shooting (v1.33)](#grandcross) | `pwrflip` | `pwrflip.zip`, `gcpinbal.zip` | `pwrflip.zip` | `pwrflip.zip` | `pwrflip.zip` |
-| [G.T. Block Challenger](#blockchallenger) | `blockch` | `blockch.zip` | `blockch.zip` | `blockch.zip` | `blockch.zip` |
-| [TV Game 8080](#blockchallenger) | `tvgm8080` | `tvgm8080.zip`, `blockch.zip` | `blockch.zip` | `tvgm8080.zip` | `tvgm8080.zip` |
-| [Gun Dealer (Japan)](#gundealer) | `gundealrt` | `gundealrt.zip`, `gundealr.zip` | `gundealr.zip` | `gundealrt.zip` and `gundealr.zip` | `gundealrt.zip` |
-| [Gun Dealer (Yam Yam hardware, set 1)](#gundealer) | `gundealrbl` | `gundealrbl.zip`, `gundealr.zip` | `gundealr.zip` | `gundealrbl.zip` and `gundealr.zip` | `gundealrbl.zip` |
-| [Gun Dealer (Yam Yam hardware, set 2)](#gundealer) | `gundealrbl2` | `gundealrbl2.zip`, `gundealr.zip` | `gundealr.zip` | `gundealrbl2.zip` and `gundealr.zip` | `gundealrbl2.zip` |
-| [Gun Dealer (alt card set)](#gundealer) | `gundealra` | `gundealra.zip`, `gundealr.zip` | `gundealr.zip` | `gundealra.zip` | `gundealra.zip` |
-| [Gun Dealer](#gundealer) | `gundealr` | `gundealr.zip` | `gundealr.zip` | `gundealr.zip` | `gundealr.zip` |
-| [Halley's Comet '87](#halleyscomet) | `halleysc87` | `halleysc87.zip`, `halleysc.zip` | `halleysc.zip` | `halleysc87.zip` and `halleysc.zip` | `halleysc87.zip` |
-| [Halley's Comet (Japan)](#halleyscomet) | `halleyscja` | `halleyscja.zip`, `halleysc.zip` | `halleysc.zip` | `halleyscja.zip` and `halleysc.zip` | `halleyscja.zip` |
-| [Halley's Comet (Japan, prototype)](#halleyscomet) | `halleyscjp` | `halleyscjp.zip`, `halleysc.zip` | `halleysc.zip` | `halleyscjp.zip` and `halleysc.zip` | `halleyscjp.zip` |
-| [Halley's Comet (Japan, rev 1)](#halleyscomet) | `halleyscj` | `halleyscj.zip`, `halleysc.zip` | `halleysc.zip` | `halleyscj.zip` and `halleysc.zip` | `halleyscj.zip` |
-| [Halley's Comet (US)](#halleyscomet) | `halleysc` | `halleysc.zip` | `halleysc.zip` | `halleysc.zip` | `halleysc.zip` |
-| [Hayaoshi Taisen Quiz Hyhoo (Japan)](#hyhoo) | `hyhoo` | `hyhoo.zip` | `hyhoo.zip` | `hyhoo.zip` | `hyhoo.zip` |
-| [Hayaoshi Taisen Quiz Hyhoo 2 (Japan)](#hyhoo) | `hyhoo2` | `hyhoo2.zip` | `hyhoo2.zip` | `hyhoo2.zip` | `hyhoo2.zip` |
-| [Android (prototype, early build)](#himeshikibu) | `androidpo` | `androidpo.zip`, `androidp.zip` | `androidp.zip` | `androidpo.zip` | `androidpo.zip` |
-| [Android (prototype, later build)](#himeshikibu) | `androidp` | `androidp.zip` | `androidp.zip` | `androidp.zip` | `androidp.zip` |
-| [Himeshikibu (Japan)](#himeshikibu) | `himesiki` | `himesiki.zip` | `himesiki.zip` | `himesiki.zip` | `himesiki.zip` |
-| [Imola Grand Prix (set 1)](#imolagp) | `imolagp` | `imolagp.zip` | `imolagp.zip` | `imolagp.zip` | `imolagp.zip` |
-| [Imola Grand Prix (set 2)](#imolagp) | `imolagpo` | `imolagpo.zip`, `imolagp.zip` | `imolagp.zip` | `imolagpo.zip` | `imolagpo.zip` |
-| [Indy 800](#indy800) | `indy800` | `indy800.zip` | `indy800.zip` | `indy800.zip` | `indy800.zip` |
-| [Joinem](#joinem) | `joinem` | `joinem.zip` | `joinem.zip` | `joinem.zip` | `joinem.zip` |
-| [Lover Boy](#joinem) | `loverboy` | `loverboy.zip` | `loverboy.zip` | `loverboy.zip` | `loverboy.zip` |
-| [Super Triv (English Questions)](#joinem) | `striv` | `striv.zip` | `striv.zip` | `striv.zip` | `striv.zip` |
-| [Super Triv (French Questions)](#joinem) | `strivf` | `strivf.zip`, `striv.zip` | `striv.zip` | `strivf.zip` and `striv.zip` | `strivf.zip` |
-| [Uncle Poo](#joinem) | `unclepoo` | `unclepoo.zip` | `unclepoo.zip` | `unclepoo.zip` | `unclepoo.zip` |
-| [Frog & Spiders](#jollyjogger) | `fspiderb` | `fspiderb.zip` | `fspiderb.zip` | `fspiderb.zip` | `fspiderb.zip` |
-| [Jolly Jogger](#jollyjogger) | `jollyjgr` | `jollyjgr.zip` | `jollyjgr.zip` | `jollyjgr.zip` | `jollyjgr.zip` |
-| [Joshi Volleyball](#joshivolleyball) | `josvolly` | `josvolly.zip` | `josvolly.zip` | `josvolly.zip` | `josvolly.zip` |
-| [Joyful Road (Japan)](#joyfulroad) | `joyfulr` | `joyfulr.zip` | `joyfulr.zip` | `joyfulr.zip` | `joyfulr.zip` |
-| [Munch Mobile (US)](#joyfulroad) | `mnchmobl` | `mnchmobl.zip`, `joyfulr.zip` | `joyfulr.zip` | `mnchmobl.zip` and `joyfulr.zip` | `mnchmobl.zip` |
-| [Koi Koi (Japan)](#koikoi) | `koikoi` | `koikoi.zip` | `koikoi.zip` | `koikoi.zip` | `koikoi.zip` |
-| [Koi Koi Part 2 (Japan)](#koikoi) | `koikoip2` | `koikoip2.zip`, `koikoi.zip` | `koikoip2.zip` | `koikoip2.zip` | `koikoip2.zip` |
-| [Lady Frog](#ladyfrog) | `ladyfrog` | `ladyfrog.zip` | `ladyfrog.zip` | `ladyfrog.zip` | `ladyfrog.zip` |
-| [Touche Me (set 1)](#ladyfrog) | `toucheme` | `toucheme.zip` | `toucheme.zip` | `toucheme.zip` | `toucheme.zip` |
-| [Touche Me (set 2, harder)](#ladyfrog) | `touchemea` | `touchemea.zip`, `toucheme.zip` | `toucheme.zip` | `touchemea.zip` and `toucheme.zip` | `touchemea.zip` |
-| [Looping (Europe)](#looping) | `looping` | `looping.zip` | `looping.zip` | `looping.zip` | `looping.zip` |
-| [Looping (US, set 1)](#looping) | `loopingu` | `loopingu.zip`, `looping.zip` | `looping.zip` | `loopingu.zip` and `looping.zip` | `loopingu.zip` |
-| [Looping (US, set 2)](#looping) | `loopingua` | `loopingua.zip`, `looping.zip` | `looping.zip` | `loopingua.zip` and `looping.zip` | `loopingua.zip` |
-| [Looping (US, set 3)](#looping) | `loopingub` | `loopingub.zip`, `looping.zip` | `looping.zip` | `loopingub.zip` and `looping.zip` | `loopingub.zip` |
-| [Looping (US, set 4)](#looping) | `loopinguc` | `loopinguc.zip`, `looping.zip` | `looping.zip` | `loopinguc.zip` and `looping.zip` | `loopinguc.zip` |
-| [Sky Bumper](#looping) | `skybump` | `skybump.zip` | `skybump.zip` | `skybump.zip` | `skybump.zip` |
-| [Mad Alien (set 1)](#madalien) | `madalien` | `madalien.zip` | `madalien.zip` | `madalien.zip` | `madalien.zip` |
-| [Mad Alien (set 2)](#madalien) | `madaliena` | `madaliena.zip`, `madalien.zip` | `madalien.zip` | `madaliena.zip` and `madalien.zip` | `madaliena.zip` |
-| [Mad Alien (set 2, alt gfx)](#madalien) | `madalienb` | `madalienb.zip`, `madalien.zip` | `madalien.zip` | `madalienb.zip` and `madalien.zip` | `madalienb.zip` |
-| [Mahjong Block Jongbou (Japan)](#jongbou) | `jongbou` | `jongbou.zip` | `jongbou.zip` | `jongbou.zip` | `jongbou.zip` |
-| [Mahjong Block Jongbou 2 (Japan)](#jongbou) | `jongbou2` | `jongbou2.zip` | `jongbou2.zip` | `jongbou2.zip` | `jongbou2.zip` |
-| [Mahjong Satsujin Jiken (Japan 881017)](#mahjongsatsujinjiken) | `msjiken` | `msjiken.zip` | `msjiken.zip` | `msjiken.zip` | `msjiken.zip` |
-| [Telephone Mahjong (Japan 890111)](#mahjongsatsujinjiken) | `telmahjn` | `telmahjn.zip` | `telmahjn.zip` | `telmahjn.zip` | `telmahjn.zip` |
-| [Marine Date](#marinedate) | `marinedt` | `marinedt.zip` | `marinedt.zip` | `marinedt.zip` | `marinedt.zip` |
-| [Beastie Feastie](#epostristar) | `beastf` | `beastf.zip`, `suprglob.zip` | `suprglob.zip` | `beastf.zip` | `beastf.zip` |
-| [Catapult](#epostristar) | `catapult` | `catapult.zip` | `catapult.zip` | `catapult.zip` | `catapult.zip` |
-| [Eeekk!](#epostristar) | `eeekk` | `eeekk.zip` | `eeekk.zip` | `eeekk.zip` | `eeekk.zip` |
-| [IGMO](#epostristar) | `igmo` | `igmo.zip` | `igmo.zip` | `igmo.zip` | `igmo.zip` |
-| [Megadon](#epostristar) | `megadon` | `megadon.zip` | `megadon.zip` | `megadon.zip` | `megadon.zip` |
-| [Revenger '84 (newer)](#epostristar) | `revngr84` | `revngr84.zip` | `revngr84.zip` | `revngr84.zip` | `revngr84.zip` |
-| [Revenger '84 (older)](#epostristar) | `revenger` | `revenger.zip`, `revngr84.zip` | `revngr84.zip` | `revenger.zip` and `revngr84.zip` | `revenger.zip` |
-| [Super Glob](#epostristar) | `suprglob` | `suprglob.zip` | `suprglob.zip` | `suprglob.zip` | `suprglob.zip` |
-| [The Dealer](#epostristar) | `dealer` | `dealer.zip` | `dealer.zip` | `dealer.zip` | `dealer.zip` |
-| [The Glob (earlier)](#epostristar) | `theglob2` | `theglob2.zip`, `suprglob.zip` | `suprglob.zip` | `theglob2.zip` and `suprglob.zip` | `theglob2.zip` |
-| [The Glob (set 3)](#epostristar) | `theglob3` | `theglob3.zip`, `suprglob.zip` | `suprglob.zip` | `theglob3.zip` and `suprglob.zip` | `theglob3.zip` |
-| [The Glob](#epostristar) | `theglob` | `theglob.zip`, `suprglob.zip` | `suprglob.zip` | `theglob.zip` and `suprglob.zip` | `theglob.zip` |
-| [Merlin's Money Maze](#merlinsmoneymaze) | `merlinmm` | `merlinmm.zip` | `merlinmm.zip` | `merlinmm.zip` | `merlinmm.zip` |
-| [Metal Freezer (Japan)](#metalfreezer) | `metlfrzr` | `metlfrzr.zip`, `t5182.zip` | `metlfrzr.zip` and `t5182.zip` | `metlfrzr.zip` and `t5182.zip` | `metlfrzr.zip` and `t5182.zip` |
-| [Micon-Kit Part II](#miconkit) | `micon2` | `micon2.zip` | `micon2.zip` | `micon2.zip` | `micon2.zip` |
-| [Space Micon Kit](#miconkit) | `smiconk` | `smiconk.zip` | `smiconk.zip` | `smiconk.zip` | `smiconk.zip` |
-| [Mighty Guy](#mightyguy) | `mightguy` | `mightguy.zip` | `mightguy.zip` | `mightguy.zip` | `mightguy.zip` |
-| [Mini Golf (Atari, prototype)](#minigolf) | `mgolf` | `mgolf.zip` | `mgolf.zip` | `mgolf.zip` | `mgolf.zip` |
-| [Monkey Magic](#monkeymagic) | `mmagic` | `mmagic.zip` | `mmagic.zip` | `mmagic.zip` | `mmagic.zip` |
-| [Night Mare (Spain)](#nightmare) | `nightmare` | `nightmare.zip` | `nightmare.zip` | `nightmare.zip` | `nightmare.zip` |
-| [Oh! Paipee (Japan 890227)](#ohpaipee) | `ohpaipee` | `ohpaipee.zip` | `ohpaipee.zip` | `ohpaipee.zip` | `ohpaipee.zip` |
-| [Panic Road (Germany)](#panicroad) | `panicrg` | `panicrg.zip`, `panicr.zip`, `t5182.zip` | `panicr.zip` and `t5182.zip` | `panicrg.zip` and `panicr.zip` and `t5182.zip` | `panicrg.zip` and `t5182.zip` |
-| [Panic Road (Japan)](#panicroad) | `panicr` | `panicr.zip`, `t5182.zip` | `panicr.zip` and `t5182.zip` | `panicr.zip` and `t5182.zip` | `panicr.zip` and `t5182.zip` |
-| [Parallel Turn](#parallelturn) | `pturn` | `pturn.zip` | `pturn.zip` | `pturn.zip` | `pturn.zip` |
-| [Lasso](#pinbo) | `lasso` | `lasso.zip` | `lasso.zip` | `lasso.zip` | `lasso.zip` |
-| [Pinbo (bootleg)](#pinbo) | `pinbos` | `pinbos.zip`, `pinboa.zip`, `pinbo.zip` | `pinbo.zip` | `pinbos.zip` and `pinbo.zip` | `pinbos.zip` |
-| [Pinbo (set 1)](#pinbo) | `pinbo` | `pinbo.zip` | `pinbo.zip` | `pinbo.zip` | `pinbo.zip` |
-| [Pinbo (set 2)](#pinbo) | `pinboa` | `pinboa.zip`, `pinbo.zip` | `pinbo.zip` | `pinboa.zip` and `pinbo.zip` | `pinboa.zip` |
-| [Ping-Pong King](#pingpongking) | `ppking` | `ppking.zip` | `ppking.zip` | `ppking.zip` | `ppking.zip` |
-| [Popper](#popper) | `popper` | `popper.zip` | `popper.zip` | `popper.zip` | `popper.zip` |
-| [The Predators (prototype)](#thepredators) | `predtors` | `predtors.zip` | `predtors.zip` | `predtors.zip` | `predtors.zip` |
-| [Pro Baseball Skill Tryout (Japan)](#tryout) | `tryout` | `tryout.zip` | `tryout.zip` | `tryout.zip` | `tryout.zip` |
-| [Progressive Music Trivia (Question set 1)](#progressivemusictrivia) | `promutrv` | `promutrv.zip` | `promutrv.zip` | `promutrv.zip` | `promutrv.zip` |
-| [Progressive Music Trivia (Question set 2)](#progressivemusictrivia) | `promutrva` | `promutrva.zip`, `promutrv.zip` | `promutrv.zip` | `promutrva.zip` and `promutrv.zip` | `promutrva.zip` |
-| [Progressive Music Trivia (Question set 3)](#progressivemusictrivia) | `promutrvb` | `promutrvb.zip`, `promutrv.zip` | `promutrv.zip` | `promutrvb.zip` and `promutrv.zip` | `promutrvb.zip` |
-| [Progressive Music Trivia (Question set 4)](#progressivemusictrivia) | `promutrvc` | `promutrvc.zip`, `promutrv.zip` | `promutrv.zip` | `promutrvc.zip` and `promutrv.zip` | `promutrvc.zip` |
-| [Super Trivia Master](#progressivemusictrivia) | `strvmstr` | `strvmstr.zip`, `promutrv.zip` | `strvmstr.zip` and `promutrv.zip` | `strvmstr.zip` and `promutrv.zip` | `strvmstr.zip` and `promutrv.zip` |
-| [Puzzle Star (Sang Ho Soft)](#puzzlestar) | `pzlestar` | `pzlestar.zip` | `pzlestar.zip` | `pzlestar.zip` | `pzlestar.zip` |
-| [Sexy Boom](#puzzlestar) | `sexyboom` | `sexyboom.zip` | `sexyboom.zip` | `sexyboom.zip` | `sexyboom.zip` |
-| [Quantum (prototype)](#quantum) | `quantump` | `quantump.zip`, `quantum.zip` | `quantum.zip` | `quantump.zip` and `quantum.zip` | `quantump.zip` |
-| [Quantum (rev 1)](#quantum) | `quantum1` | `quantum1.zip`, `quantum.zip` | `quantum.zip` | `quantum1.zip` and `quantum.zip` | `quantum1.zip` |
-| [Quantum (rev 2)](#quantum) | `quantum` | `quantum.zip` | `quantum.zip` | `quantum.zip` | `quantum.zip` |
-| [Quasar (set 1)](#quasar) | `quasar` | `quasar.zip` | `quasar.zip` | `quasar.zip` | `quasar.zip` |
-| [Quasar (set 2)](#quasar) | `quasara` | `quasara.zip`, `quasar.zip` | `quasar.zip` | `quasara.zip` and `quasar.zip` | `quasara.zip` |
-| [Quiz Punch (Korea)](#quizpunch) | `quizpun` | `quizpun.zip` | `quizpun.zip` | `quizpun.zip` | `quizpun.zip` |
-| [Quiz Punch 2 (Korea)](#quizpunch) | `quizpun2` | `quizpun2.zip` | `quizpun2.zip` | `quizpun2.zip` | `quizpun2.zip` |
-| [R2D Tank](#r2dtank) | `r2dtank` | `r2dtank.zip` | `r2dtank.zip` | `r2dtank.zip` | `r2dtank.zip` |
-| [Redline Racer (2 players)](#redlineracer) | `redlin2p` | `redlin2p.zip` | `redlin2p.zip` | `redlin2p.zip` | `redlin2p.zip` |
-| [Rock'n 3 (Japan)](#rockntread) | `rockn3` | `rockn3.zip` | `rockn3.zip` | `rockn3.zip` | `rockn3.zip` |
-| [Rock'n 4 (Japan, prototype)](#rockntread) | `rockn4` | `rockn4.zip` | `rockn4.zip` | `rockn4.zip` | `rockn4.zip` |
-| [Rock'n Tread (Japan)](#rockntread) | `rockn` | `rockn.zip` | `rockn.zip` | `rockn.zip` | `rockn.zip` |
-| [Rock'n Tread (Japan, alternate)](#rockntread) | `rockna` | `rockna.zip`, `rockn.zip` | `rockn.zip` | `rockna.zip` and `rockn.zip` | `rockna.zip` |
-| [Rock'n Tread 2 (Japan)](#rockntread) | `rockn2` | `rockn2.zip` | `rockn2.zip` | `rockn2.zip` | `rockn2.zip` |
-| [Rotary Fighter](#rotaryfighter) | `rotaryf` | `rotaryf.zip` | `rotaryf.zip` | `rotaryf.zip` | `rotaryf.zip` |
-| [Space Stranger 2](#rotaryfighter) | `sstrangr2` | `sstrangr2.zip`, `sstrangr.zip` | `sstrangr.zip` | `sstrangr2.zip` | `sstrangr2.zip` |
-| [Space Stranger](#rotaryfighter) | `sstrangr` | `sstrangr.zip` | `sstrangr.zip` | `sstrangr.zip` | `sstrangr.zip` |
-| [Safari Rally (Japan)](#safarirally) | `safarirj` | `safarirj.zip`, `safarir.zip` | `safarir.zip` | `safarirj.zip` and `safarir.zip` | `safarirj.zip` |
-| [Safari Rally (World)](#safarirally) | `safarir` | `safarir.zip` | `safarir.zip` | `safarir.zip` | `safarir.zip` |
-| [Exerizer (Japan)](#skyfox) | `exerizer` | `exerizer.zip`, `skyfox.zip` | `skyfox.zip` | `exerizer.zip` and `skyfox.zip` | `exerizer.zip` |
-| [Exerizer (bootleg)](#skyfox) | `exerizerb` | `exerizerb.zip`, `skyfox.zip` | `skyfox.zip` | `exerizerb.zip` and `skyfox.zip` | `exerizerb.zip` |
-| [Sky Fox](#skyfox) | `skyfox` | `skyfox.zip` | `skyfox.zip` | `skyfox.zip` | `skyfox.zip` |
-| [Space Bugger (set 2)](#spacebugger) | `sbuggera` | `sbuggera.zip`, `sbugger.zip` | `sbugger.zip` | `sbuggera.zip` and `sbugger.zip` | `sbuggera.zip` |
-| [Meteoroids](#spaceforce) | `meteor` | `meteor.zip`, `spcforce.zip` | `spcforce.zip` | `meteor.zip` | `meteor.zip` |
-| [Meteors](#spaceforce) | `meteors` | `meteors.zip`, `spcforce.zip` | `spcforce.zip` | `meteors.zip` and `spcforce.zip` | `meteors.zip` |
-| [Space Force (set 2)](#spaceforce) | `spcforc2` | `spcforc2.zip`, `spcforce.zip` | `spcforce.zip` | `spcforc2.zip` and `spcforce.zip` | `spcforc2.zip` |
-| [Space Force](#spaceforce) | `spcforce` | `spcforce.zip` | `spcforce.zip` | `spcforce.zip` | `spcforce.zip` |
-| [Space Guerrilla](#spaceguerrilla) | `spaceg` | `spaceg.zip` | `spaceg.zip` | `spaceg.zip` | `spaceg.zip` |
-| [Special Forces - Kung Fu Commando](#specialforces) | `spclforc` | `spclforc.zip` | `spclforc.zip` | `spclforc.zip` | `spclforc.zip` |
-| [Special Forces II](#specialforces) | `spcfrcii` | `spcfrcii.zip` | `spcfrcii.zip` | `spcfrcii.zip` | `spcfrcii.zip` |
-| [Strike Bowling](#strikebowling) | `sbowling` | `sbowling.zip` | `sbowling.zip` | `sbowling.zip` | `sbowling.zip` |
-| [Stunt Air](#stuntair) | `stuntair` | `stuntair.zip` | `stuntair.zip` | `stuntair.zip` | `stuntair.zip` |
-| [Hec's Spinkick](#superfreekick) | `spinkick` | `spinkick.zip`, `sfkick.zip` | `sfkick.zip` | `spinkick.zip` and `sfkick.zip` | `spinkick.zip` |
-| [Super Free Kick (set 2)](#superfreekick) | `sfkicka` | `sfkicka.zip`, `sfkick.zip` | `sfkick.zip` | `sfkicka.zip` and `sfkick.zip` | `sfkicka.zip` |
-| [Super Free Kick](#superfreekick) | `sfkick` | `sfkick.zip` | `sfkick.zip` | `sfkick.zip` | `sfkick.zip` |
-| [Super Paint 'N Puzzle](#superpaintnpuzzle) | `pntnpuzls` | `pntnpuzls.zip`, `pntnpuzl.zip` | `pntnpuzls.zip` | `pntnpuzls.zip` | `pntnpuzls.zip` |
-| [Super Pinball Action (Japan)](#superpinballaction) | `spbactnj` | `spbactnj.zip`, `spbactn.zip` | `spbactn.zip` | `spbactnj.zip` and `spbactn.zip` | `spbactnj.zip` |
-| [Super Pinball Action (US)](#superpinballaction) | `spbactn` | `spbactn.zip` | `spbactn.zip` | `spbactn.zip` | `spbactn.zip` |
-| [Super Rider](#superrider) | `suprridr` | `suprridr.zip` | `suprridr.zip` | `suprridr.zip` | `suprridr.zip` |
-| [Super Speed Race](#superspeedrace) | `sspeedr` | `sspeedr.zip` | `sspeedr.zip` | `sspeedr.zip` | `sspeedr.zip` |
-| [Super Tank](#supertank) | `supertnk` | `supertnk.zip` | `supertnk.zip` | `supertnk.zip` | `supertnk.zip` |
-| [Super Wing (alternate)](#superwing) | `superwng` | `superwng.zip` | `superwng.zip` | `superwng.zip` | `superwng.zip` |
-| [Super Wing](#superwing) | `superwng` | `superwng.zip` | `superwng.zip` | `superwng.zip` | `superwng.zip` |
-| [Swinging Singles](#swingingsingles) | `ssingles` | `ssingles.zip` | `ssingles.zip` | `ssingles.zip` | `ssingles.zip` |
-| [Tank Busters](#tankbusters) | `tankbust` | `tankbust.zip` | `tankbust.zip` | `tankbust.zip` | `tankbust.zip` |
-| [Taxi Driver](#taxidriver) | `taxidriv` | `taxidriv.zip` | `taxidriv.zip` | `taxidriv.zip` | `taxidriv.zip` |
-| [Ten Spot](#tenspot) | `tenspot` | `tenspot.zip` | `tenspot.zip` | `tenspot.zip` | `tenspot.zip` |
-| [Time Attacker](#timeattacker) | `tattack` | `tattack.zip` | `tattack.zip` | `tattack.zip` | `tattack.zip` |
-| [Progress](#timelimit) | `progress` | `progress.zip` | `progress.zip` | `progress.zip` | `progress.zip` |
-| [Time Limit](#timelimit) | `timelimt` | `timelimt.zip` | `timelimt.zip` | `timelimt.zip` | `timelimt.zip` |
-| [Tournament Arkanoid](#tournamentarkanoid) | `arkatour` | `arkatour.zip` | `arkatour.zip` | `arkatour.zip` | `arkatour.zip` |
-| [Tri-Sports](#trisports) | `trisport` | `trisport.zip` | `trisport.zip` | `trisport.zip` | `trisport.zip` |
-| [Trivia Whiz (Vertical)](#triviawhiz) | `trvwzv` | `trvwzv.zip`, `trvwz.zip` | `trvwz.zip` | `trvwzv.zip` | `trvwzv.zip` |
-| [Trivia Whiz Edition 2 (Alt Sex trivia)](#triviawhiz) | `trvwz2a` | `trvwz2a.zip`, `trvwz2.zip` | `trvwz2.zip` | `trvwz2a.zip` and `trvwz2.zip` | `trvwz2a.zip` |
-| [Trivia Whiz Edition 2](#triviawhiz) | `trvwz2` | `trvwz2.zip` | `trvwz2.zip` | `trvwz2.zip` | `trvwz2.zip` |
-| [Trivia Whiz Edition 3 (Vertical)](#triviawhiz) | `trvwz3v` | `trvwz3v.zip`, `trvwz3.zip` | `trvwz3.zip` | `trvwz3v.zip` and `trvwz3.zip` | `trvwz3v.zip` |
-| [Tunnel Hunt (Centuri)](#tunnelhunt) | `tunhuntc` | `tunhuntc.zip`, `tunhunt.zip` | `tunhunt.zip` | `tunhuntc.zip` and `tunhunt.zip` | `tunhuntc.zip` |
-| [Tunnel Hunt](#tunnelhunt) | `tunhunt` | `tunhunt.zip` | `tunhunt.zip` | `tunhunt.zip` | `tunhunt.zip` |
-| [Alley Master](#upyouralley) | `alleymas` | `alleymas.zip`, `upyoural.zip` | `upyoural.zip` | `alleymas.zip` and `upyoural.zip` | `alleymas.zip` |
-| [Up Your Alley](#upyouralley) | `upyoural` | `upyoural.zip` | `upyoural.zip` | `upyoural.zip` | `upyoural.zip` |
-| [Vampire (prototype)](#vampire) | `vampire` | `vampire.zip` | `vampire.zip` | `vampire.zip` | `vampire.zip` |
-| [Vega](#vega) | `vega` | `vega.zip` | `vega.zip` | `vega.zip` | `vega.zip` |
-| [Solar War](#videopinball) | `solarwar` | `solarwar.zip` | `solarwar.zip` | `solarwar.zip` | `solarwar.zip` |
-| [Video Pinball (4 ROMs version)](#videopinball) | `videopina` | `videopina.zip`, `videopin.zip` | `videopin.zip` | `videopina.zip` and `videopin.zip` | `videopina.zip` |
-| [Video Pinball](#videopinball) | `videopin` | `videopin.zip` | `videopin.zip` | `videopin.zip` | `videopin.zip` |
-| [Vs. Hot Smash](#hotsmash) | `hotsmash` | `hotsmash.zip` | `hotsmash.zip` | `hotsmash.zip` | `hotsmash.zip` |
-| [Bomb Bee](#warpwarp) | `bombbee` | `bombbee.zip` | `bombbee.zip` | `bombbee.zip` | `bombbee.zip` |
-| [Cutie Q](#warpwarp) | `cutieq` | `cutieq.zip` | `cutieq.zip` | `cutieq.zip` | `cutieq.zip` |
-| [Gee Bee (Europe)](#warpwarp) | `geebeeb` | `geebeeb.zip`, `geebee.zip` | `geebee.zip` | `geebeeb.zip` and `geebee.zip` | `geebeeb.zip` |
-| [Gee Bee (Japan)](#warpwarp) | `geebee` | `geebee.zip` | `geebee.zip` | `geebee.zip` | `geebee.zip` |
-| [Gee Bee (UK)](#warpwarp) | `geebeea` | `geebeea.zip`, `geebee.zip` | `geebee.zip` | `geebeea.zip` | `geebeea.zip` |
-| [Gee Bee (US)](#warpwarp) | `geebeeg` | `geebeeg.zip`, `geebee.zip` | `geebee.zip` | `geebeeg.zip` and `geebee.zip` | `geebeeg.zip` |
-| [Kaitei Takara Sagashi (Namco license)](#warpwarp) | `kaitein` | `kaitein.zip`, `kaitei.zip` | `kaitei.zip` | `kaitein.zip` | `kaitein.zip` |
-| [Kaitei Takara Sagashi](#warpwarp) | `kaitei` | `kaitei.zip` | `kaitei.zip` | `kaitei.zip` | `kaitei.zip` |
-| [Navarone](#warpwarp) | `navarone` | `navarone.zip` | `navarone.zip` | `navarone.zip` | `navarone.zip` |
-| [SOS](#warpwarp) | `sos` | `sos.zip` | `sos.zip` | `sos.zip` | `sos.zip` |
-| [Warp & Warp](#warpwarp) | `warpwarp` | `warpwarp.zip` | `warpwarp.zip` | `warpwarp.zip` | `warpwarp.zip` |
-| [Warp Warp (Rock-Ola set 1)](#warpwarp) | `warpwarpr` | `warpwarpr.zip`, `warpwarp.zip` | `warpwarp.zip` | `warpwarpr.zip` | `warpwarpr.zip` |
-| [Warp Warp (Rock-Ola set 2)](#warpwarp) | `warpwarpr2` | `warpwarpr2.zip`, `warpwarp.zip` | `warpwarp.zip` | `warpwarpr2.zip` | `warpwarpr2.zip` |
-| [Alone Shettle Crew](#wiping) | `shettle` | `shettle.zip` | `shettle.zip` | `shettle.zip` | `shettle.zip` |
-| [Fire Battle](#wiping) | `firebatl` | `firebatl.zip` | `firebatl.zip` | `firebatl.zip` | `firebatl.zip` |
-| [Rug Rats](#wiping) | `rugrats` | `rugrats.zip`, `wiping.zip` | `wiping.zip` | `rugrats.zip` and `wiping.zip` | `rugrats.zip` |
-| [Wiping](#wiping) | `wiping` | `wiping.zip` | `wiping.zip` | `wiping.zip` | `wiping.zip` |
+| Game | Zip files |
+| --- | --- |
+| [18 Holes Pro Golf (set 1)](#progolf) | `progolf.zip` |
+| [18 Holes Pro Golf (set 2)](#progolf) | `progolf.zip` |
+| [3-D Bowling](#3dbowling) | `bowl3d.zip` |
+| [4nin-uchi Mahjong Jantotsu](#jantotsu) | `jantotsu.zip` |
+| [Alien Invaders](#alieninvaders) | `alinvade.zip` |
+| [Asterion](#astrofighter) | `astrof.zip` |
+| [Astro Battle (set 1)](#astrofighter) | `astrof.zip` |
+| [Astro Battle (set 2)](#astrofighter) | `astrof.zip` |
+| [Astro Combat (encrypted)](#astrofighter) | `astrof.zip` |
+| [Astro Combat (newer, CB)](#astrofighter) | `astrof.zip` |
+| [Astro Combat (older, PZ)](#astrofighter) | `astrof.zip` |
+| [Astro Combat (unencrypted)](#astrofighter) | `astrof.zip` |
+| [Astro Fighter (Famaresa bootleg, set 1)](#astrofighter) | `astrof.zip` |
+| [Astro Fighter (Famaresa bootleg, set 2)](#astrofighter) | `astrof.zip` |
+| [Astro Fighter (Taito)](#astrofighter) | `astrof.zip` |
+| [Astro Fighter (set 1)](#astrofighter) | `astrof.zip` |
+| [Astro Fighter (set 2)](#astrofighter) | `astrof.zip` |
+| [Astro Fighter (set 3)](#astrofighter) | `astrof.zip` |
+| [Astro Fire](#astrofighter) | `astrof.zip` |
+| [Saturn - Space Fighter 3D](#astrofighter) | `satsf3d.zip` |
+| [Space Fighter Mark II (set 1)](#astrofighter) | `spfghmk2.zip` |
+| [Space Fighter Mark II (set 2)](#astrofighter) | `spfghmk2.zip` |
+| [Star Fighter (bootleg of Astro Fighter)](#astrofighter) | `astrof.zip` |
+| [Super Star Battle](#astrofighter) | `astrof.zip` |
+| [Tomahawk 777 (rev 1)](#astrofighter) | `tomahawk.zip` |
+| [Tomahawk 777 (rev 5)](#astrofighter) | `tomahawk.zip` |
+| [Attack UFO](#attackufo) | `attckufo.zip` |
+| [Bandit (US prototype)](#bandit) | `bandit.zip` |
+| [Beam Invader](#beaminvader) | `beaminv.zip` |
+| [CTA Invader](#beaminvader) | `beaminv.zip` |
+| [Dora-chan (Japan)](#beaminvader) | `dorachan.zip` |
+| [Pacom Invader (set 1)](#beaminvader) | `beaminv.zip` |
+| [Pacom Invader (set 2)](#beaminvader) | `beaminv.zip` |
+| [World Invader](#beaminvader) | `beaminv.zip` |
+| [Black Hole (EFG Sanremo)](#blackholeefg) | `blackhol.zip` |
+| [Block Fever](#blockfever) | `blockfvr.zip` |
+| [Car Jamboree](#carjamboree) | `carjmbre.zip` |
+| [Cat and Mouse (type 01 program)](#catandmouse) | `catnmous.zip` |
+| [Cat and Mouse (type 02 program)](#catandmouse) | `catnmous.zip` |
+| [Championship Bowling (location test)](#championshipbowling) | `champbwl.zip` |
+| [Championship Bowling](#championshipbowling) | `champbwl.zip` |
+| [Chanbara (Japan)](#chanbara) | `chanbara.zip` |
+| [Chicken Farm](#chickenfarm) | `cfarm.zip` |
+| [Chinese Hero (older, set 1)](#chinesehero) | `chinhero.zip` |
+| [Chinese Hero (older, set 2)](#chinesehero) | `chinhero.zip` |
+| [Chinese Hero](#chinesehero) | `chinhero.zip` |
+| [Chinese Heroe (Taito)](#chinesehero) | `chinhero.zip` |
+| [Dynamic Ski](#chinesehero) | `dynamski.zip` |
+| [Cosmic Chasm (set 1)](#cosmicchasm) | `cchasm.zip` |
+| [Cosmic Chasm (set 2)](#cosmicchasm) | `cchasm.zip` |
+| [Counter Steer (Japan)](#countersteer) | `cntsteer.zip` |
+| [Dai 3 Wakusei](#dai3wakusei) | `dai3wksi.zip` |
+| [Runaway](#dai3wakusei) | `runaways.zip` |
+| [Warp-1 (Taito)](#dai3wakusei) | `warp1.zip` |
+| [Warp-1 (bootleg, black and white)](#dai3wakusei) | `warp1.zip` |
+| [Warp-1](#dai3wakusei) | `warp1.zip` |
+| [Daifugo (Japan)](#daifugo) | `daifugo.zip` |
+| [Darwin 4078 (Japan)](#darwin4078) | `darwin.zip` |
+| [A Day In Space](#cedarmagnet) | `mag_day.zip` and `cedmag.zip` |
+| [War Mission (WM 09-04-87)](#cedarmagnet) | `mag_war.zip` and `cedmag.zip` |
+| [War Mission](#cedarmagnet) | `mag_war.zip` and `cedmag.zip` |
+| [D-Day (Jaleco, set 1)](#dday) | `ddayjlc.zip` |
+| [D-Day (Jaleco, set 2)](#dday) | `ddayjlc.zip` |
+| [Run Deep](#thedeep) | `thedeep.zip` |
+| [The Deep (Japan)](#thedeep) | `thedeep.zip` |
+| [DJ Girl (Promat license)](#discoboy) | `discoboy.zip` |
+| [Disco Boy (Promat license)](#discoboy) | `discoboy.zip` |
+| [Disco Boy](#discoboy) | `discoboy.zip` |
+| [Kyuukoukabakugekitai - Dive Bomber Squad (Japan, prototype)](#divebomber) | `divebomb.zip` |
+| [Dynamic Trial 7 (alternate)](#dynamictrial7) | `dt7.zip` |
+| [Dynamic Trial 7](#dynamictrial7) | `dt7.zip` |
+| [El Fin Del Tiempo](#elfindeltiempo) | `efdt.zip` |
+| [Bull Fighter (Sega)](#equites) | `bullfgtr.zip` |
+| [Bull Fighter](#equites) | `bullfgtr.zip` |
+| [Equites (Sega)](#equites) | `equites.zip` |
+| [Equites](#equites) | `equites.zip` |
+| [Gekisou (Japan)](#equites) | `gekisou.zip` |
+| [The Koukou Yakyuu](#equites) | `kouyakyu.zip` |
+| [Fail Gate](#failgate) | `failgate.zip` |
+| [Fast Invaders (6845 version)](#fastinvaders) | `fi6845.zip` |
+| [Fast Invaders (8275 version)](#fastinvaders) | `fi6845.zip` |
+| [Field Combat](#fieldcombat) | `fcombat.zip` |
+| [Field Goal (Set 2)](#fieldgoal) | `fgoal.zip` |
+| [Field Goal](#fieldgoal) | `fgoal.zip` |
+| [Five a Side Soccer (ver UAA)](#fiveaside) | `fiveside.zip` |
+| [Flipper Jack](#flipperjack) | `flipjack.zip` |
+| [Futari Mahjong Ron II (set 1)](#ron2) | `ron2.zip` |
+| [Futari Mahjong Ron II (set 2)](#ron2) | `ron2.zip` |
+| [Future Flash](#futureflash) | `futflash.zip` |
+| [Future Flash (set 2)](#futureflash) | `futflash.zip` |
+| [Laser Base (set 2)](#futureflash) | `futflash.zip` |
+| [Laser Base](#futureflash) | `futflash.zip` |
+| [Astro Wars (set 1)](#galaxia) | `astrowar.zip` |
+| [Astro Wars (set 2)](#galaxia) | `astrowar.zip` |
+| [Galaxia (set 1)](#galaxia) | `galaxia.zip` |
+| [Galaxia (set 2)](#galaxia) | `galaxia.zip` |
+| [Galaxia (set 3)](#galaxia) | `galaxia.zip` |
+| [Galaxy Game](#galaxygame) | `galgame.zip` |
+| [Galaxy Gunners (1990 year hack)](#galaxygunners) | `galaxygn.zip` |
+| [Galaxy Gunners](#galaxygunners) | `galaxygn.zip` |
+| [Gemcrush (Japan, prototype)](#gemcrush) | `gemcrush.zip` |
+| [Counter Run (bootleg set 1)](#gigas) | `countrun.zip` |
+| [Counter Run (bootleg set 3)](#gigas) | `countrun.zip` |
+| [Free Kick (NS6201-A 1987.10)](#gigas) | `freekick.zip` |
+| [Free Kick (NS6201-A 1987.9)](#gigas) | `freekick.zip` |
+| [Free Kick (bootleg set 1)](#gigas) | `freekick.zip` |
+| [Free Kick (bootleg set 2)](#gigas) | `freekick.zip` |
+| [Free Kick (bootleg set 3)](#gigas) | `freekick.zip` |
+| [Gigas (MC-8123, 317-5002)](#gigas) | `gigas.zip` |
+| [Gigas (bootleg)](#gigas) | `gigas.zip` |
+| [Gigas Mark II (MC-8123, 317-5002)](#gigas) | `gigasm2.zip` |
+| [Gigas Mark II (bootleg)](#gigas) | `gigasm2.zip` |
+| [Oigas (bootleg)](#gigas) | `gigas.zip` |
+| [Omega (earlier)](#gigas) | `omega.zip` |
+| [Omega](#gigas) | `omega.zip` |
+| [Perfect Billiard (MC-8123, 317-0030)](#gigas) | `pbillrd.zip` |
+| [Perfect Billiard (MC-8123, 317-5008)](#gigas) | `pbillrd.zip` |
+| [Perfect Billiard (bootleg)](#gigas) | `pbillrd.zip` |
+| [Perfect Billiard](#gigas) | `pbillrd.zip` |
+| [Gomoku Narabe Renju](#gomoku) | `gomoku.zip` |
+| [Grand Champion (set 1)](#grandchampion) | `grchamp.zip` |
+| [Grand Champion (set 3)](#grandchampion) | `grchamp.zip` |
+| [Grand Cross (v1.02F)](#grandcross) | `gcpinbal.zip` |
+| [Power Flipper Pinball Shooting (v1.33)](#grandcross) | `pwrflip.zip` |
+| [G.T. Block Challenger](#blockchallenger) | `blockch.zip` |
+| [TV Game 8080](#blockchallenger) | `blockch.zip` |
+| [Gun Dealer (Japan)](#gundealer) | `gundealr.zip` |
+| [Gun Dealer (Yam Yam hardware, set 1)](#gundealer) | `gundealr.zip` |
+| [Gun Dealer (Yam Yam hardware, set 2)](#gundealer) | `gundealr.zip` |
+| [Gun Dealer (alt card set)](#gundealer) | `gundealr.zip` |
+| [Gun Dealer](#gundealer) | `gundealr.zip` |
+| [Halley's Comet '87](#halleyscomet) | `halleysc.zip` |
+| [Halley's Comet (Japan)](#halleyscomet) | `halleysc.zip` |
+| [Halley's Comet (Japan, prototype)](#halleyscomet) | `halleysc.zip` |
+| [Halley's Comet (Japan, rev 1)](#halleyscomet) | `halleysc.zip` |
+| [Halley's Comet (US)](#halleyscomet) | `halleysc.zip` |
+| [Hayaoshi Taisen Quiz Hyhoo (Japan)](#hyhoo) | `hyhoo.zip` |
+| [Hayaoshi Taisen Quiz Hyhoo 2 (Japan)](#hyhoo) | `hyhoo2.zip` |
+| [Android (prototype, early build)](#himeshikibu) | `androidp.zip` |
+| [Android (prototype, later build)](#himeshikibu) | `androidp.zip` |
+| [Himeshikibu (Japan)](#himeshikibu) | `himesiki.zip` |
+| [Imola Grand Prix (set 1)](#imolagp) | `imolagp.zip` |
+| [Imola Grand Prix (set 2)](#imolagp) | `imolagp.zip` |
+| [Indy 800](#indy800) | `indy800.zip` |
+| [Joinem](#joinem) | `joinem.zip` |
+| [Lover Boy](#joinem) | `loverboy.zip` |
+| [Super Triv (English Questions)](#joinem) | `striv.zip` |
+| [Super Triv (French Questions)](#joinem) | `striv.zip` |
+| [Uncle Poo](#joinem) | `unclepoo.zip` |
+| [Frog & Spiders](#jollyjogger) | `fspiderb.zip` |
+| [Jolly Jogger](#jollyjogger) | `jollyjgr.zip` |
+| [Joshi Volleyball](#joshivolleyball) | `josvolly.zip` |
+| [Joyful Road (Japan)](#joyfulroad) | `joyfulr.zip` |
+| [Munch Mobile (US)](#joyfulroad) | `joyfulr.zip` |
+| [Koi Koi (Japan)](#koikoi) | `koikoi.zip` |
+| [Koi Koi Part 2 (Japan)](#koikoi) | `koikoip2.zip` |
+| [Lady Frog](#ladyfrog) | `ladyfrog.zip` |
+| [Touche Me (set 1)](#ladyfrog) | `toucheme.zip` |
+| [Touche Me (set 2, harder)](#ladyfrog) | `toucheme.zip` |
+| [Looping (Europe)](#looping) | `looping.zip` |
+| [Looping (US, set 1)](#looping) | `looping.zip` |
+| [Looping (US, set 2)](#looping) | `looping.zip` |
+| [Looping (US, set 3)](#looping) | `looping.zip` |
+| [Looping (US, set 4)](#looping) | `looping.zip` |
+| [Sky Bumper](#looping) | `skybump.zip` |
+| [Mad Alien (set 1)](#madalien) | `madalien.zip` |
+| [Mad Alien (set 2)](#madalien) | `madalien.zip` |
+| [Mad Alien (set 2, alt gfx)](#madalien) | `madalien.zip` |
+| [Mahjong Block Jongbou (Japan)](#jongbou) | `jongbou.zip` |
+| [Mahjong Block Jongbou 2 (Japan)](#jongbou) | `jongbou2.zip` |
+| [Mahjong Satsujin Jiken (Japan 881017)](#mahjongsatsujinjiken) | `msjiken.zip` |
+| [Telephone Mahjong (Japan 890111)](#mahjongsatsujinjiken) | `telmahjn.zip` |
+| [Marine Date](#marinedate) | `marinedt.zip` |
+| [Beastie Feastie](#epostristar) | `suprglob.zip` |
+| [Catapult](#epostristar) | `catapult.zip` |
+| [Eeekk!](#epostristar) | `eeekk.zip` |
+| [IGMO](#epostristar) | `igmo.zip` |
+| [Megadon](#epostristar) | `megadon.zip` |
+| [Revenger '84 (newer)](#epostristar) | `revngr84.zip` |
+| [Revenger '84 (older)](#epostristar) | `revngr84.zip` |
+| [Super Glob](#epostristar) | `suprglob.zip` |
+| [The Dealer](#epostristar) | `dealer.zip` |
+| [The Glob (earlier)](#epostristar) | `suprglob.zip` |
+| [The Glob (set 3)](#epostristar) | `suprglob.zip` |
+| [The Glob](#epostristar) | `suprglob.zip` |
+| [Merlin's Money Maze](#merlinsmoneymaze) | `merlinmm.zip` |
+| [Metal Freezer (Japan)](#metalfreezer) | `metlfrzr.zip` and `t5182.zip` |
+| [Micon-Kit Part II](#miconkit) | `micon2.zip` |
+| [Space Micon Kit](#miconkit) | `smiconk.zip` |
+| [Mighty Guy](#mightyguy) | `mightguy.zip` |
+| [Mini Golf (Atari, prototype)](#minigolf) | `mgolf.zip` |
+| [Monkey Magic](#monkeymagic) | `mmagic.zip` |
+| [Night Mare (Spain)](#nightmare) | `nightmare.zip` |
+| [Oh! Paipee (Japan 890227)](#ohpaipee) | `ohpaipee.zip` |
+| [Panic Road (Germany)](#panicroad) | `panicr.zip` and `t5182.zip` |
+| [Panic Road (Japan)](#panicroad) | `panicr.zip` and `t5182.zip` |
+| [Parallel Turn](#parallelturn) | `pturn.zip` |
+| [Lasso](#pinbo) | `lasso.zip` |
+| [Pinbo (bootleg)](#pinbo) | `pinbo.zip` |
+| [Pinbo (set 1)](#pinbo) | `pinbo.zip` |
+| [Pinbo (set 2)](#pinbo) | `pinbo.zip` |
+| [Ping-Pong King](#pingpongking) | `ppking.zip` |
+| [Popper](#popper) | `popper.zip` |
+| [The Predators (prototype)](#thepredators) | `predtors.zip` |
+| [Pro Baseball Skill Tryout (Japan)](#tryout) | `tryout.zip` |
+| [Progressive Music Trivia (Question set 1)](#progressivemusictrivia) | `promutrv.zip` |
+| [Progressive Music Trivia (Question set 2)](#progressivemusictrivia) | `promutrv.zip` |
+| [Progressive Music Trivia (Question set 3)](#progressivemusictrivia) | `promutrv.zip` |
+| [Progressive Music Trivia (Question set 4)](#progressivemusictrivia) | `promutrv.zip` |
+| [Super Trivia Master](#progressivemusictrivia) | `strvmstr.zip` and `promutrv.zip` |
+| [Puzzle Star (Sang Ho Soft)](#puzzlestar) | `pzlestar.zip` |
+| [Sexy Boom](#puzzlestar) | `sexyboom.zip` |
+| [Quantum (prototype)](#quantum) | `quantum.zip` |
+| [Quantum (rev 1)](#quantum) | `quantum.zip` |
+| [Quantum (rev 2)](#quantum) | `quantum.zip` |
+| [Quasar (set 1)](#quasar) | `quasar.zip` |
+| [Quasar (set 2)](#quasar) | `quasar.zip` |
+| [Quiz Punch (Korea)](#quizpunch) | `quizpun.zip` |
+| [Quiz Punch 2 (Korea)](#quizpunch) | `quizpun2.zip` |
+| [R2D Tank](#r2dtank) | `r2dtank.zip` |
+| [Redline Racer (2 players)](#redlineracer) | `redlin2p.zip` |
+| [Rock'n 3 (Japan)](#rockntread) | `rockn3.zip` |
+| [Rock'n 4 (Japan, prototype)](#rockntread) | `rockn4.zip` |
+| [Rock'n Tread (Japan)](#rockntread) | `rockn.zip` |
+| [Rock'n Tread (Japan, alternate)](#rockntread) | `rockn.zip` |
+| [Rock'n Tread 2 (Japan)](#rockntread) | `rockn2.zip` |
+| [Rotary Fighter](#rotaryfighter) | `rotaryf.zip` |
+| [Space Stranger 2](#rotaryfighter) | `sstrangr.zip` |
+| [Space Stranger](#rotaryfighter) | `sstrangr.zip` |
+| [Safari Rally (Japan)](#safarirally) | `safarir.zip` |
+| [Safari Rally (World)](#safarirally) | `safarir.zip` |
+| [Exerizer (Japan)](#skyfox) | `skyfox.zip` |
+| [Exerizer (bootleg)](#skyfox) | `skyfox.zip` |
+| [Sky Fox](#skyfox) | `skyfox.zip` |
+| [Space Bugger (set 2)](#spacebugger) | `sbugger.zip` |
+| [Meteoroids](#spaceforce) | `spcforce.zip` |
+| [Meteors](#spaceforce) | `spcforce.zip` |
+| [Space Force (set 2)](#spaceforce) | `spcforce.zip` |
+| [Space Force](#spaceforce) | `spcforce.zip` |
+| [Space Guerrilla](#spaceguerrilla) | `spaceg.zip` |
+| [Special Forces - Kung Fu Commando](#specialforces) | `spclforc.zip` |
+| [Special Forces II](#specialforces) | `spcfrcii.zip` |
+| [Strike Bowling](#strikebowling) | `sbowling.zip` |
+| [Stunt Air](#stuntair) | `stuntair.zip` |
+| [Hec's Spinkick](#superfreekick) | `sfkick.zip` |
+| [Super Free Kick (set 2)](#superfreekick) | `sfkick.zip` |
+| [Super Free Kick](#superfreekick) | `sfkick.zip` |
+| [Super Paint 'N Puzzle](#superpaintnpuzzle) | `pntnpuzls.zip` |
+| [Super Pinball Action (Japan)](#superpinballaction) | `spbactn.zip` |
+| [Super Pinball Action (US)](#superpinballaction) | `spbactn.zip` |
+| [Super Rider](#superrider) | `suprridr.zip` |
+| [Super Speed Race](#superspeedrace) | `sspeedr.zip` |
+| [Super Tank](#supertank) | `supertnk.zip` |
+| [Super Wing (alternate)](#superwing) | `superwng.zip` |
+| [Super Wing](#superwing) | `superwng.zip` |
+| [Swinging Singles](#swingingsingles) | `ssingles.zip` |
+| [Tank Busters](#tankbusters) | `tankbust.zip` |
+| [Taxi Driver](#taxidriver) | `taxidriv.zip` |
+| [Ten Spot](#tenspot) | `tenspot.zip` |
+| [Time Attacker](#timeattacker) | `tattack.zip` |
+| [Progress](#timelimit) | `progress.zip` |
+| [Time Limit](#timelimit) | `timelimt.zip` |
+| [Tournament Arkanoid](#tournamentarkanoid) | `arkatour.zip` |
+| [Tri-Sports](#trisports) | `trisport.zip` |
+| [Trivia Whiz (Vertical)](#triviawhiz) | `trvwz.zip` |
+| [Trivia Whiz Edition 2 (Alt Sex trivia)](#triviawhiz) | `trvwz2.zip` |
+| [Trivia Whiz Edition 2](#triviawhiz) | `trvwz2.zip` |
+| [Trivia Whiz Edition 3 (Vertical)](#triviawhiz) | `trvwz3.zip` |
+| [Tunnel Hunt (Centuri)](#tunnelhunt) | `tunhunt.zip` |
+| [Tunnel Hunt](#tunnelhunt) | `tunhunt.zip` |
+| [Alley Master](#upyouralley) | `upyoural.zip` |
+| [Up Your Alley](#upyouralley) | `upyoural.zip` |
+| [Vampire (prototype)](#vampire) | `vampire.zip` |
+| [Vega](#vega) | `vega.zip` |
+| [Solar War](#videopinball) | `solarwar.zip` |
+| [Video Pinball (4 ROMs version)](#videopinball) | `videopin.zip` |
+| [Video Pinball](#videopinball) | `videopin.zip` |
+| [Vs. Hot Smash](#hotsmash) | `hotsmash.zip` |
+| [Bomb Bee](#warpwarp) | `bombbee.zip` |
+| [Cutie Q](#warpwarp) | `cutieq.zip` |
+| [Gee Bee (Europe)](#warpwarp) | `geebee.zip` |
+| [Gee Bee (Japan)](#warpwarp) | `geebee.zip` |
+| [Gee Bee (UK)](#warpwarp) | `geebee.zip` |
+| [Gee Bee (US)](#warpwarp) | `geebee.zip` |
+| [Kaitei Takara Sagashi (Namco license)](#warpwarp) | `kaitei.zip` |
+| [Kaitei Takara Sagashi](#warpwarp) | `kaitei.zip` |
+| [Navarone](#warpwarp) | `navarone.zip` |
+| [SOS](#warpwarp) | `sos.zip` |
+| [Warp & Warp](#warpwarp) | `warpwarp.zip` |
+| [Warp Warp (Rock-Ola set 1)](#warpwarp) | `warpwarp.zip` |
+| [Warp Warp (Rock-Ola set 2)](#warpwarp) | `warpwarp.zip` |
+| [Alone Shettle Crew](#wiping) | `shettle.zip` |
+| [Fire Battle](#wiping) | `firebatl.zip` |
+| [Rug Rats](#wiping) | `wiping.zip` |
+| [Wiping](#wiping) | `wiping.zip` |
+
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 # The files in each zip
 
@@ -347,19 +526,19 @@ gam.k11      32  b9665de3
 **18 Holes Pro Golf (set 2) (`progolfa`)**
 
 ```text
-File      Bytes  CRC32     Zip in a split set
-g4-m.a3   4,096  015a08d9  progolfa.zip
-g3-m.a4   4,096  c1339da5  progolfa.zip
-g2-m.a6   4,096  fafec36e  progolfa.zip
-g1-m.a8   4,096  749032eb  progolf.zip
-g0-m.a9   4,096  a03c533f  progolfa.zip
-g6-m.b1   4,096  0c6fadf5  progolf.zip
-g7-m.a8   4,096  16b42975  progolf.zip
-g8-m.a9   4,096  cf3f35da  progolf.zip
-g9-m.a10  4,096  7712e248  progolf.zip
-gcm.a14      32  8259e7db  progolf.zip
-gbm.k4       32  1ea3319f  progolf.zip
-gam.k11      32  b9665de3  progolf.zip
+File      Bytes  CRC32
+g4-m.a3   4,096  015a08d9
+g3-m.a4   4,096  c1339da5
+g2-m.a6   4,096  fafec36e
+g1-m.a8   4,096  749032eb
+g0-m.a9   4,096  a03c533f
+g6-m.b1   4,096  0c6fadf5
+g7-m.a8   4,096  16b42975
+g8-m.a9   4,096  cf3f35da
+g9-m.a10  4,096  7712e248
+gcm.a14      32  8259e7db
+gbm.k4       32  1ea3319f
+gam.k11      32  b9665de3
 ```
 
 <a name="3dbowling"></a>
@@ -520,39 +699,39 @@ File        Bytes  CRC32
 **Astro Combat (newer, CB) (`acombat`)**
 
 ```text
-File       Bytes  CRC32     Zip in a split set
-b.bin      1,024  16ad2bcc  acombat.zip
-a.bin      1,024  ce8b6e4f  acombat.zip
-9.bin      1,024  e0f45b07  acombat.zip
-8.bin      1,024  85b96728  acombat.zip
-4.bin      1,024  271f90ad  acombat.zip
-6.bin      1,024  568efbfe  acombat.zip
-5.bin      1,024  1c0b298a  acombat.zip
-3.bin      1,024  2938c641  acombat.zip
-7.bin      1,024  912c8fe1  acombat.zip
-1a         1,024  7193f999  acombat.zip
-2a         1,024  3b6ccbbe  acombat.zip
-0a         1,024  355da937  acombat.zip
-astrf.clr     32  61329fd1  astrof.zip
+File       Bytes  CRC32
+b.bin      1,024  16ad2bcc
+a.bin      1,024  ce8b6e4f
+9.bin      1,024  e0f45b07
+8.bin      1,024  85b96728
+4.bin      1,024  271f90ad
+6.bin      1,024  568efbfe
+5.bin      1,024  1c0b298a
+3.bin      1,024  2938c641
+7.bin      1,024  912c8fe1
+1a         1,024  7193f999
+2a         1,024  3b6ccbbe
+0a         1,024  355da937
+astrf.clr     32  61329fd1
 ```
 
 **Astro Combat (older, PZ) (`acombato`)**
 
 ```text
-File       Bytes  CRC32     Zip in a split set
-b.bin      1,024  16ad2bcc  acombato.zip
-a.bin      1,024  ce8b6e4f  acombato.zip
-9.bin      1,024  e0f45b07  acombato.zip
-8.bin      1,024  85b96728  acombato.zip
-4.bin      1,024  271f90ad  acombato.zip
-6.bin      1,024  568efbfe  acombato.zip
-5.bin      1,024  1c0b298a  acombato.zip
-3.bin      1,024  2938c641  acombato.zip
-7.bin      1,024  912c8fe1  acombato.zip
-1a         1,024  7193f999  acombato.zip
-2a         1,024  3b6ccbbe  acombato.zip
-0          1,024  c4f3eaad  acombato.zip
-astrf.clr     32  61329fd1  astrof.zip
+File       Bytes  CRC32
+b.bin      1,024  16ad2bcc
+a.bin      1,024  ce8b6e4f
+9.bin      1,024  e0f45b07
+8.bin      1,024  85b96728
+4.bin      1,024  271f90ad
+6.bin      1,024  568efbfe
+5.bin      1,024  1c0b298a
+3.bin      1,024  2938c641
+7.bin      1,024  912c8fe1
+1a         1,024  7193f999
+2a         1,024  3b6ccbbe
+0          1,024  c4f3eaad
+astrf.clr     32  61329fd1
 ```
 
 **Astro Combat (unencrypted) (`acombat3`)**
@@ -577,52 +756,52 @@ e.bin       1,024  2acae469
 **Astro Fighter (Famaresa bootleg, set 1) (`astroff`)**
 
 ```text
-File              Bytes  CRC32     Zip in a split set
-b.4a              1,024  18bdc2d9  astroff.zip
-a.4c              1,024  2344521c  astroff.zip
-9.5a              1,024  9bd0e10d  astroff.zip
-8.5c              1,024  c00d8f28  astroff.zip
-7.4d              1,024  6cd01b9e  astroff.zip
-6.4f              1,024  69cd2604  astroff.zip
-5.5d              1,024  14a4118f  astroff.zip
-4.5f              1,024  0513bc92  astroff.zip
-3.4h              1,024  e01713bd  astroff.zip
-2.4k              1,024  24ab94d5  astroff.zip
-1.5h              1,024  142bbc5d  astroff.zip
-0.5k              1,024  c63a9c80  astroff.zip
-im5610-82s123.2f     32  61329fd1  astrof.zip
+File              Bytes  CRC32
+b.4a              1,024  18bdc2d9
+a.4c              1,024  2344521c
+9.5a              1,024  9bd0e10d
+8.5c              1,024  c00d8f28
+7.4d              1,024  6cd01b9e
+6.4f              1,024  69cd2604
+5.5d              1,024  14a4118f
+4.5f              1,024  0513bc92
+3.4h              1,024  e01713bd
+2.4k              1,024  24ab94d5
+1.5h              1,024  142bbc5d
+0.5k              1,024  c63a9c80
+im5610-82s123.2f     32  61329fd1
 ```
 
 **Astro Fighter (Famaresa bootleg, set 2) (`astroff2`)**
 
 ```text
-File              Bytes  CRC32     Zip in a split set
-b.4a              1,024  18bdc2d9  astroff2.zip
-a.4c              1,024  2344521c  astroff2.zip
-9.5a              1,024  9bd0e10d  astroff2.zip
-8r.5c             1,024  06ff0192  astroff2.zip
-7.4d              1,024  6cd01b9e  astroff2.zip
-6.4f              1,024  69cd2604  astroff2.zip
-5.5d              1,024  14a4118f  astroff2.zip
-4.5f              1,024  0513bc92  astroff2.zip
-3.4h              1,024  e01713bd  astroff2.zip
-2.4k              1,024  24ab94d5  astroff2.zip
-1.5h              1,024  142bbc5d  astroff2.zip
-0.5k              1,024  c63a9c80  astroff2.zip
-im5610-82s123.2f     32  61329fd1  astrof.zip
+File              Bytes  CRC32
+b.4a              1,024  18bdc2d9
+a.4c              1,024  2344521c
+9.5a              1,024  9bd0e10d
+8r.5c             1,024  06ff0192
+7.4d              1,024  6cd01b9e
+6.4f              1,024  69cd2604
+5.5d              1,024  14a4118f
+4.5f              1,024  0513bc92
+3.4h              1,024  e01713bd
+2.4k              1,024  24ab94d5
+1.5h              1,024  142bbc5d
+0.5k              1,024  c63a9c80
+im5610-82s123.2f     32  61329fd1
 ```
 
 **Astro Fighter (Taito) (`astroft`)**
 
 ```text
-File        Bytes  CRC32     Zip in a split set
-as_19.bin   2,048  fa9e5607  astroft.zip
-as_18.bin   2,048  1c104d3d  astroft.zip
-as_17.bin   2,048  20dc4d50  astroft.zip
-as_16.bin   2,048  4b488aa5  astroft.zip
-as_15.bin   2,048  47fbe257  astroft.zip
-as_14.bin   2,048  91476301  astroft.zip
-74s288.bin     32  61329fd1  astrof.zip
+File        Bytes  CRC32
+as_19.bin   2,048  fa9e5607
+as_18.bin   2,048  1c104d3d
+as_17.bin   2,048  20dc4d50
+as_16.bin   2,048  4b488aa5
+as_15.bin   2,048  47fbe257
+as_14.bin   2,048  91476301
+74s288.bin     32  61329fd1
 ```
 
 **Astro Fighter (set 1) (`astrof`)**
@@ -641,58 +820,58 @@ astrf.clr     32  61329fd1
 **Astro Fighter (set 2) (`astrof2`)**
 
 ```text
-File       Bytes  CRC32     Zip in a split set
-kei2       1,024  9f0bd355  astrof2.zip
-keii       1,024  71f229f0  astrof2.zip
-kei0       1,024  88114f7c  astrof2.zip
-af579.08   1,024  9793c124  astrof2.zip
-ke8        1,024  08e44b12  astrof2.zip
-ke7        1,024  8a42d62c  astrof2.zip
-ke6        1,024  3e9aa743  astrof2.zip
-ke5        1,024  712a4557  astrof2.zip
-ke4        1,024  ad06f306  astrof2.zip
-ke3        1,024  680b91b4  astrof2.zip
-ke2        1,024  2c4cab1a  astrof2.zip
-af583.00   1,024  f699dda3  astrof2.zip
-astrf.clr     32  61329fd1  astrof.zip
+File       Bytes  CRC32
+kei2       1,024  9f0bd355
+keii       1,024  71f229f0
+kei0       1,024  88114f7c
+af579.08   1,024  9793c124
+ke8        1,024  08e44b12
+ke7        1,024  8a42d62c
+ke6        1,024  3e9aa743
+ke5        1,024  712a4557
+ke4        1,024  ad06f306
+ke3        1,024  680b91b4
+ke2        1,024  2c4cab1a
+af583.00   1,024  f699dda3
+astrf.clr     32  61329fd1
 ```
 
 **Astro Fighter (set 3) (`astrof3`)**
 
 ```text
-File       Bytes  CRC32     Zip in a split set
-kei2       1,024  9f0bd355  astrof3.zip
-keii       1,024  71f229f0  astrof3.zip
-kei0       1,024  88114f7c  astrof3.zip
-ke9        1,024  29cbaea6  astrof3.zip
-ke8        1,024  08e44b12  astrof3.zip
-ke7        1,024  8a42d62c  astrof3.zip
-ke6        1,024  3e9aa743  astrof3.zip
-ke5        1,024  712a4557  astrof3.zip
-ke4        1,024  ad06f306  astrof3.zip
-ke3        1,024  680b91b4  astrof3.zip
-ke2        1,024  2c4cab1a  astrof3.zip
-kei        1,024  fce4718d  astrof3.zip
-astrf.clr     32  61329fd1  astrof.zip
+File       Bytes  CRC32
+kei2       1,024  9f0bd355
+keii       1,024  71f229f0
+kei0       1,024  88114f7c
+ke9        1,024  29cbaea6
+ke8        1,024  08e44b12
+ke7        1,024  8a42d62c
+ke6        1,024  3e9aa743
+ke5        1,024  712a4557
+ke4        1,024  ad06f306
+ke3        1,024  680b91b4
+ke2        1,024  2c4cab1a
+kei        1,024  fce4718d
+astrf.clr     32  61329fd1
 ```
 
 **Astro Fire (`afire`)**
 
 ```text
-File       Bytes  CRC32     Zip in a split set
-b.bin      1,024  16ad2bcc  afire.zip
-a.bin      1,024  ce8b6e4f  afire.zip
-9.bin      1,024  e0f45b07  afire.zip
-8.bin      1,024  85b96728  afire.zip
-4.bin      1,024  271f90ad  afire.zip
-6.bin      1,024  568efbfe  afire.zip
-5.bin      1,024  1c0b298a  afire.zip
-3.bin      1,024  2938c641  afire.zip
-7.bin      1,024  912c8fe1  afire.zip
-1.bin      1,024  0ef045d8  afire.zip
-2.bin      1,024  d4ea2760  afire.zip
-0.bin      1,024  fe695575  afire.zip
-astrf.clr     32  61329fd1  astrof.zip
+File       Bytes  CRC32
+b.bin      1,024  16ad2bcc
+a.bin      1,024  ce8b6e4f
+9.bin      1,024  e0f45b07
+8.bin      1,024  85b96728
+4.bin      1,024  271f90ad
+6.bin      1,024  568efbfe
+5.bin      1,024  1c0b298a
+3.bin      1,024  2938c641
+7.bin      1,024  912c8fe1
+1.bin      1,024  0ef045d8
+2.bin      1,024  d4ea2760
+0.bin      1,024  fe695575
+astrf.clr     32  61329fd1
 ```
 
 **Saturn: Space Fighter 3D (`satsf3d`)**
@@ -728,15 +907,15 @@ File      Bytes  CRC32
 **Space Fighter Mark II (set 2) (`spfghmk22`)**
 
 ```text
-File         Bytes  CRC32     Zip in a split set
-2708mkii.5e  1,024  27d7060d  spfghmk22.zip
-2708mkii.5d  1,024  6ccb3b0a  spfghmk22.zip
-2708mkii.5c  1,024  68eb0ad5  spfghmk22.zip
-2708mkii.4h  1,024  ea8d1f2f  spfghmk22.zip
-2708mkii.4e  1,024  6e7f00ae  spfghmk22.zip
-2708mkii.4d  1,024  29501dba  spfghmk22.zip
-2708mkii.4c  1,024  9bd589a6  spfghmk22.zip
-709-5.1a        32  61329fd1  spfghmk2.zip
+File         Bytes  CRC32
+2708mkii.5e  1,024  27d7060d
+2708mkii.5d  1,024  6ccb3b0a
+2708mkii.5c  1,024  68eb0ad5
+2708mkii.4h  1,024  ea8d1f2f
+2708mkii.4e  1,024  6e7f00ae
+2708mkii.4d  1,024  29501dba
+2708mkii.4c  1,024  9bd589a6
+709-5.1a        32  61329fd1
 ```
 
 **Star Fighter (bootleg of Astro Fighter) (`strfight`)**
@@ -755,36 +934,36 @@ mmi6341-1j.12c    512  528034d3
 **Super Star Battle (`sstarbtl`)**
 
 ```text
-File       Bytes  CRC32     Zip in a split set
-b.bin      1,024  16ad2bcc  sstarbtl.zip
-a.rom      1,024  5a75891d  sstarbtl.zip
-9.rom      1,024  de3f8063  sstarbtl.zip
-8.bin      1,024  85b96728  sstarbtl.zip
-4.bin      1,024  271f90ad  sstarbtl.zip
-6.bin      1,024  568efbfe  sstarbtl.zip
-5.rom      1,024  4202b7f8  sstarbtl.zip
-3.bin      1,024  2938c641  sstarbtl.zip
-7.rom      1,024  76990bf1  sstarbtl.zip
-1.rom      1,024  c72dd542  sstarbtl.zip
-2a         1,024  3b6ccbbe  sstarbtl.zip
-0.rom      1,024  b31ed075  sstarbtl.zip
-astrf.clr     32  61329fd1  astrof.zip
+File       Bytes  CRC32
+b.bin      1,024  16ad2bcc
+a.rom      1,024  5a75891d
+9.rom      1,024  de3f8063
+8.bin      1,024  85b96728
+4.bin      1,024  271f90ad
+6.bin      1,024  568efbfe
+5.rom      1,024  4202b7f8
+3.bin      1,024  2938c641
+7.rom      1,024  76990bf1
+1.rom      1,024  c72dd542
+2a         1,024  3b6ccbbe
+0.rom      1,024  b31ed075
+astrf.clr     32  61329fd1
 ```
 
 **Tomahawk 777 (rev 1) (`tomahawk1`)**
 
 ```text
-File      Bytes  CRC32     Zip in a split set
-l8-1      1,024  7c911661  tomahawk1.zip
-l7-1      1,024  adeffb69  tomahawk1.zip
-l6-1      1,024  9116e59d  tomahawk1.zip
-l5-1      1,024  01e4c7c4  tomahawk1.zip
-l4-1      1,024  d9f69cb0  tomahawk1.zip
-l3-1      1,024  7ce7183f  tomahawk1.zip
-l2-1      1,024  43fea29d  tomahawk1.zip
-l1-1      1,024  f2096ba9  tomahawk1.zip
-l0-1      1,024  42edbc28  tomahawk1.zip
-t777.clr     32  d6a528fd  tomahawk.zip
+File      Bytes  CRC32
+l8-1      1,024  7c911661
+l7-1      1,024  adeffb69
+l6-1      1,024  9116e59d
+l5-1      1,024  01e4c7c4
+l4-1      1,024  d9f69cb0
+l3-1      1,024  7ce7183f
+l2-1      1,024  43fea29d
+l1-1      1,024  f2096ba9
+l0-1      1,024  42edbc28
+t777.clr     32  d6a528fd
 ```
 
 **Tomahawk 777 (rev 5) (`tomahawk`)**
@@ -949,13 +1128,13 @@ File   Bytes  CRC32
 **World Invader (`worldinv`)**
 
 ```text
-File  Bytes  CRC32     Zip in a split set
-0.e1  1,024  f42045ab  worldinv.zip
-1.e2  1,024  c0a20b43  worldinv.zip
-2.e3  1,024  f0517aa5  worldinv.zip
-3.e5  1,024  07e32db9  worldinv.zip
-4.e6  1,024  3eebf757  beaminv.zip
-5.e7  1,024  1c4f4ef6  worldinv.zip
+File  Bytes  CRC32
+0.e1  1,024  f42045ab
+1.e2  1,024  c0a20b43
+2.e3  1,024  f0517aa5
+3.e5  1,024  07e32db9
+4.e6  1,024  3eebf757
+5.e7  1,024  1c4f4ef6
 ```
 
 <a name="blackholeefg"></a>
@@ -1035,25 +1214,25 @@ c.d18     32  7b9ed1b0
 **Cat and Mouse (type 01 program) (`catnmousa`)**
 
 ```text
-File                               Bytes  CRC32     Zip in a split set
-cat_n_mouse_type_01_mem_n_1.7c     2,048  0bf9fc06  catnmousa.zip
-cat_n_mouse_type_01_mem_n_2.6c     2,048  b0e140a0  catnmousa.zip
-cat_n_mouse_type_01_mem_n_3.5c     2,048  7bbc0fe5  catnmousa.zip
-cat_n_mouse_type_01_mem_n_4.3c     2,048  0350531d  catnmousa.zip
-cat_n_mouse_type_01_mem_n_5.2c     2,048  4a26e963  catnmousa.zip
-cat_n_mouse_type_01_mem_n_6.7b     2,048  d8d6a029  catnmousa.zip
-cat_n_mouse_type_01_mem_n_7.6b     2,048  ccc871d9  catnmousa.zip
-cat_n_mouse_type_01_mem_n_8.5b     2,048  23783b84  catnmousa.zip
-cat_n_mouse_type_01_mem_n_9.3b     2,048  e99fce4b  catnmousa.zip
-cat_n_mouse_type_01_mem_n_10.2b    4,096  807b7109  catnmousa.zip
-cat_n_mouse_type_01_mem_n_8g.8g    2,048  2b180d4a  catnmous.zip
-cat_n_mouse_type_01_mem_n_10g.10g  2,048  e5259f9b  catnmous.zip
-cat_n_mouse_type_01_mem_n_11g.11g  2,048  2999f378  catnmous.zip
-cat_n_mouse_type_01_mem_n_14l.14l  4,096  83502383  catnmous.zip
-cnm_82s100.10m (bad dump)            245  6b724cdb  catnmous.zip
-cat_n_mouse_sound_01_mem_n_1f.1f   4,096  473c44de  catnmous.zip
-cat_n_mouse_sound_01_mem_n_1d.1d   4,096  f65cb9d0  catnmous.zip
-cat_n_mouse_sound_01_mem_n_1e.1e   4,096  1bd90c93  catnmous.zip
+File                               Bytes  CRC32
+cat_n_mouse_type_01_mem_n_1.7c     2,048  0bf9fc06
+cat_n_mouse_type_01_mem_n_2.6c     2,048  b0e140a0
+cat_n_mouse_type_01_mem_n_3.5c     2,048  7bbc0fe5
+cat_n_mouse_type_01_mem_n_4.3c     2,048  0350531d
+cat_n_mouse_type_01_mem_n_5.2c     2,048  4a26e963
+cat_n_mouse_type_01_mem_n_6.7b     2,048  d8d6a029
+cat_n_mouse_type_01_mem_n_7.6b     2,048  ccc871d9
+cat_n_mouse_type_01_mem_n_8.5b     2,048  23783b84
+cat_n_mouse_type_01_mem_n_9.3b     2,048  e99fce4b
+cat_n_mouse_type_01_mem_n_10.2b    4,096  807b7109
+cat_n_mouse_type_01_mem_n_8g.8g    2,048  2b180d4a
+cat_n_mouse_type_01_mem_n_10g.10g  2,048  e5259f9b
+cat_n_mouse_type_01_mem_n_11g.11g  2,048  2999f378
+cat_n_mouse_type_01_mem_n_14l.14l  4,096  83502383
+cnm_82s100.10m (bad dump)            245  6b724cdb
+cat_n_mouse_sound_01_mem_n_1f.1f   4,096  473c44de
+cat_n_mouse_sound_01_mem_n_1d.1d   4,096  f65cb9d0
+cat_n_mouse_sound_01_mem_n_1e.1e   4,096  1bd90c93
 ```
 
 **Cat and Mouse (type 02 program) (`catnmous`)**
@@ -1093,19 +1272,19 @@ cat_n_mouse_sound_01_mem_n_1e.1e    4,096  1bd90c93
 **Championship Bowling (location test) (`champbwla`)**
 
 ```text
-File            Bytes  CRC32     Zip in a split set
-ab_v1.12.u1    65,536  98db1145  champbwla.zip
-ab001007.u22  131,072  1ee9f6b1  champbwl.zip
-ab001006.u15  131,072  37baf753  champbwl.zip
-ab001005.u9   131,072  b80a9ed6  champbwl.zip
-ab001004.u7   131,072  584477b1  champbwl.zip
-ab001008.u26      512  30ac8d48  champbwl.zip
-ab001009.u27      512  3bbd4bcd  champbwl.zip
-ab002002.2-2  262,144  42ebe997  champbwl.zip
-ab003002.3-2  262,144  7ede8f28  champbwl.zip
-ab002003.2-3  262,144  3051b8c3  champbwl.zip
-ab003003.3-3  262,144  ad40ad10  champbwl.zip
-champbwla.nv    2,048  b8b1a40d  champbwla.zip
+File            Bytes  CRC32
+ab_v1.12.u1    65,536  98db1145
+ab001007.u22  131,072  1ee9f6b1
+ab001006.u15  131,072  37baf753
+ab001005.u9   131,072  b80a9ed6
+ab001004.u7   131,072  584477b1
+ab001008.u26      512  30ac8d48
+ab001009.u27      512  3bbd4bcd
+ab002002.2-2  262,144  42ebe997
+ab003002.3-2  262,144  7ede8f28
+ab002003.2-3  262,144  3051b8c3
+ab003003.3-3  262,144  ad40ad10
+champbwla.nv    2,048  b8b1a40d
 ```
 
 **Championship Bowling (`champbwl`)**
@@ -1192,57 +1371,57 @@ cf-s-u18.bin     524,288  63984658
 **Chinese Hero (older, set 1) (`chinhero2`)**
 
 ```text
-File       Bytes  CRC32     Zip in a split set
-1.128     16,384  68e247aa  chinhero2.zip
-2.128     16,384  0346d8c9  chinhero2.zip
-3.128     16,384  a78b8d78  chinhero2.zip
-4.128     16,384  6ab2e836  chinhero2.zip
-5.128     16,384  4e4f3f92  chinhero2.zip
-ic49.10    8,192  8c0e43d1  chinhero.zip
-ic21.11    8,192  3a37fb45  chinhero.zip
-ic22.12    8,192  bc21c002  chinhero.zip
-ic114.18   8,192  fc4183a8  chinhero.zip
-ic113.17   8,192  d713d7fe  chinhero.zip
-ic99.13    8,192  a8e2a3f4  chinhero.zip
-ic112.16   8,192  dd5170ca  chinhero.zip
-ic111.15   8,192  20f6052e  chinhero.zip
-ic110.14   8,192  9bc2d568  chinhero.zip
-v_ic36_r     256  16ae1692  chinhero.zip
-v_ic35_g     256  b3d0a074  chinhero.zip
-v_ic27_b     256  353a2d11  chinhero.zip
-v_ic28_m     256  7ca273c1  chinhero.zip
-v_ic69       512  410d6f86  chinhero.zip
-v_ic108      512  d33c02ae  chinhero.zip
-v_ic12       256  0de07e89  chinhero.zip
-v_ic15_p     256  7e0a0581  chinhero.zip
+File       Bytes  CRC32
+1.128     16,384  68e247aa
+2.128     16,384  0346d8c9
+3.128     16,384  a78b8d78
+4.128     16,384  6ab2e836
+5.128     16,384  4e4f3f92
+ic49.10    8,192  8c0e43d1
+ic21.11    8,192  3a37fb45
+ic22.12    8,192  bc21c002
+ic114.18   8,192  fc4183a8
+ic113.17   8,192  d713d7fe
+ic99.13    8,192  a8e2a3f4
+ic112.16   8,192  dd5170ca
+ic111.15   8,192  20f6052e
+ic110.14   8,192  9bc2d568
+v_ic36_r     256  16ae1692
+v_ic35_g     256  b3d0a074
+v_ic27_b     256  353a2d11
+v_ic28_m     256  7ca273c1
+v_ic69       512  410d6f86
+v_ic108      512  d33c02ae
+v_ic12       256  0de07e89
+v_ic15_p     256  7e0a0581
 ```
 
 **Chinese Hero (older, set 2) (`chinhero3`)**
 
 ```text
-File           Bytes  CRC32     Zip in a split set
-1-11-22.ic2   16,384  9b24f886  chinhero3.zip
-2-11-22.ic3   16,384  39c66686  chinhero3.zip
-3-11-22.ic4    8,192  2d51135e  chinhero3.zip
-4-11-22.ic31  16,384  6ab2e836  chinhero3.zip
-5.128         16,384  4e4f3f92  chinhero3.zip
-ic49.10        8,192  8c0e43d1  chinhero.zip
-ic21.11        8,192  3a37fb45  chinhero.zip
-ic22.12        8,192  bc21c002  chinhero.zip
-ic114.18       8,192  fc4183a8  chinhero.zip
-ic113.17       8,192  d713d7fe  chinhero.zip
-ic99.13        8,192  a8e2a3f4  chinhero.zip
-ic112.16       8,192  dd5170ca  chinhero.zip
-ic111.15       8,192  20f6052e  chinhero.zip
-ic110.14       8,192  9bc2d568  chinhero.zip
-v_ic36_r         256  16ae1692  chinhero.zip
-v_ic35_g         256  b3d0a074  chinhero.zip
-v_ic27_b         256  353a2d11  chinhero.zip
-v_ic28_m         256  7ca273c1  chinhero.zip
-v_ic69           512  410d6f86  chinhero.zip
-v_ic108          512  d33c02ae  chinhero.zip
-v_ic12           256  0de07e89  chinhero.zip
-v_ic15_p         256  7e0a0581  chinhero.zip
+File           Bytes  CRC32
+1-11-22.ic2   16,384  9b24f886
+2-11-22.ic3   16,384  39c66686
+3-11-22.ic4    8,192  2d51135e
+4-11-22.ic31  16,384  6ab2e836
+5.128         16,384  4e4f3f92
+ic49.10        8,192  8c0e43d1
+ic21.11        8,192  3a37fb45
+ic22.12        8,192  bc21c002
+ic114.18       8,192  fc4183a8
+ic113.17       8,192  d713d7fe
+ic99.13        8,192  a8e2a3f4
+ic112.16       8,192  dd5170ca
+ic111.15       8,192  20f6052e
+ic110.14       8,192  9bc2d568
+v_ic36_r         256  16ae1692
+v_ic35_g         256  b3d0a074
+v_ic27_b         256  353a2d11
+v_ic28_m         256  7ca273c1
+v_ic69           512  410d6f86
+v_ic108          512  d33c02ae
+v_ic12           256  0de07e89
+v_ic15_p         256  7e0a0581
 ```
 
 **Chinese Hero (`chinhero`)**
@@ -1280,29 +1459,29 @@ v_ic15_p    256  7e0a0581
 **Chinese Heroe (Taito) (`chinherot`)**
 
 ```text
-File            Bytes  CRC32     Zip in a split set
-chtaito1.bin   16,384  2bd64de0  chinherot.zip
-chtaito2.bin   16,384  8fd04da9  chinherot.zip
-chtaito3.bin    8,192  cd6908e7  chinherot.zip
-chtaito4.bin   16,384  2a012614  chinherot.zip
-chtaito5.bin   16,384  4e4f3f92  chinherot.zip
-chtaito6.bin    8,192  8c0e43d1  chinhero.zip
-chtaito11.bin   8,192  3a37fb45  chinhero.zip
-chtaito12.bin   8,192  bc21c002  chinhero.zip
-chtaito18.bin   8,192  fc4183a8  chinhero.zip
-chtaito17.bin   8,192  d713d7fe  chinhero.zip
-chtaito13.bin   8,192  a8e2a3f4  chinhero.zip
-chtaito16.bin   8,192  dd5170ca  chinhero.zip
-chtaito15.bin   8,192  20f6052e  chinhero.zip
-chtaito14.bin   8,192  9bc2d568  chinhero.zip
-v_ic36_r          256  16ae1692  chinhero.zip
-v_ic35_g          256  b3d0a074  chinhero.zip
-v_ic27_b          256  353a2d11  chinhero.zip
-v_ic28_m          256  7ca273c1  chinhero.zip
-v_ic69            512  410d6f86  chinhero.zip
-v_ic108           512  d33c02ae  chinhero.zip
-v_ic12            256  0de07e89  chinhero.zip
-v_ic15_p          256  7e0a0581  chinhero.zip
+File            Bytes  CRC32
+chtaito1.bin   16,384  2bd64de0
+chtaito2.bin   16,384  8fd04da9
+chtaito3.bin    8,192  cd6908e7
+chtaito4.bin   16,384  2a012614
+chtaito5.bin   16,384  4e4f3f92
+chtaito6.bin    8,192  8c0e43d1
+chtaito11.bin   8,192  3a37fb45
+chtaito12.bin   8,192  bc21c002
+chtaito18.bin   8,192  fc4183a8
+chtaito17.bin   8,192  d713d7fe
+chtaito13.bin   8,192  a8e2a3f4
+chtaito16.bin   8,192  dd5170ca
+chtaito15.bin   8,192  20f6052e
+chtaito14.bin   8,192  9bc2d568
+v_ic36_r          256  16ae1692
+v_ic35_g          256  b3d0a074
+v_ic27_b          256  353a2d11
+v_ic28_m          256  7ca273c1
+v_ic69            512  410d6f86
+v_ic108           512  d33c02ae
+v_ic12            256  0de07e89
+v_ic15_p          256  7e0a0581
 ```
 
 **Dynamic Ski (`dynamski`)**
@@ -1364,24 +1543,24 @@ chasm.u13  4,096  877e849c
 **Cosmic Chasm (set 2) (`cchasm1`)**
 
 ```text
-File       Bytes  CRC32     Zip in a split set
-chasm.u4   4,096  19244f25  cchasm.zip
-chasm.u12  4,096  5d702c7d  cchasm.zip
-chasm.u8   4,096  56a7ce8a  cchasm.zip
-chasm.u16  4,096  2e192db0  cchasm.zip
-chasm.u3   4,096  9c71c600  cchasm.zip
-chasm.u11  4,096  a4eb59a5  cchasm.zip
-chasm.u7   4,096  8308dd6e  cchasm.zip
-chasm.u15  4,096  9d3abf97  cchasm.zip
-chasm.u2   4,096  008b26ef  cchasm1.zip
-chasm.u10  4,096  c2c532a3  cchasm1.zip
-chasm.u6   4,096  a96525d2  cchasm.zip
-chasm.u14  4,096  8e426628  cchasm.zip
-chasm.u1   4,096  e02293f8  cchasm1.zip
-chasm.u9   4,096  d90c9773  cchasm.zip
-chasm.u5   4,096  e4a58b7d  cchasm.zip
-chasm.u13  4,096  877e849c  cchasm.zip
-2732.bin   4,096  715adc4a  cchasm.zip
+File       Bytes  CRC32
+chasm.u4   4,096  19244f25
+chasm.u12  4,096  5d702c7d
+chasm.u8   4,096  56a7ce8a
+chasm.u16  4,096  2e192db0
+chasm.u3   4,096  9c71c600
+chasm.u11  4,096  a4eb59a5
+chasm.u7   4,096  8308dd6e
+chasm.u15  4,096  9d3abf97
+chasm.u2   4,096  008b26ef
+chasm.u10  4,096  c2c532a3
+chasm.u6   4,096  a96525d2
+chasm.u14  4,096  8e426628
+chasm.u1   4,096  e02293f8
+chasm.u9   4,096  d90c9773
+chasm.u5   4,096  e4a58b7d
+chasm.u13  4,096  877e849c
+2732.bin   4,096  715adc4a
 ```
 
 **Notes**
@@ -1452,11 +1631,11 @@ gf12  2,048  10350c4c
 **Warp-1 (Japan, Taito license) (`warp1t`)**
 
 ```text
-File      Bytes  CRC32     Zip in a split set
-tvg_23.6  2,048  2025a316  warp1t.zip
-tvg_24.7  2,048  6cca323d  warp1.zip
-tvg_25.8  2,048  5aa6eb1e  warp1.zip
-tvg_26.9  1,024  6bf25327  warp1t.zip
+File      Bytes  CRC32
+tvg_23.6  2,048  2025a316
+tvg_24.7  2,048  6cca323d
+tvg_25.8  2,048  5aa6eb1e
+tvg_26.9  1,024  6bf25327
 ```
 
 **Warp-1 (Japan, bootleg) (`warp1bl`)**
@@ -1608,31 +1787,31 @@ File    Bytes  CRC32
 **D-Day (Jaleco, set 2) (`ddayjlca`)**
 
 ```text
-File    Bytes  CRC32     Zip in a split set
-1a      8,192  d8e4f3d4  ddayjlca.zip
-2       8,192  f40ea53e  ddayjlc.zip
-3       8,192  0780ef60  ddayjlc.zip
-4       8,192  75991a24  ddayjlc.zip
-11      8,192  fe4de019  ddayjlc.zip
-16      8,192  a167fe9a  ddayjlc.zip
-17      8,192  13ffe662  ddayjlc.zip
-18      8,192  debe6531  ddayjlc.zip
-19      8,192  5816f947  ddayjlc.zip
-14      4,096  2c0e9bbe  ddayjlc.zip
-15      4,096  a6eeaa50  ddayjlc.zip
-12      4,096  7f7afe80  ddayjlc.zip
-13      4,096  f169b93f  ddayjlc.zip
-5       8,192  299b05f2  ddayjlc.zip
-6       8,192  38ae2616  ddayjlc.zip
-7       8,192  4210f6ef  ddayjlc.zip
-8       8,192  91a32130  ddayjlc.zip
-9       8,192  ccb82f09  ddayjlc.zip
-10      8,192  5452aba1  ddayjlc.zip
-4l.bin    256  2c3fa534  ddayjlc.zip
-5p.bin    256  4fd96b26  ddayjlc.zip
-4m.bin    256  e0ab9a8f  ddayjlc.zip
-5n.bin    256  61d85970  ddayjlc.zip
-3l.bin    256  da6fe846  ddayjlc.zip
+File    Bytes  CRC32
+1a      8,192  d8e4f3d4
+2       8,192  f40ea53e
+3       8,192  0780ef60
+4       8,192  75991a24
+11      8,192  fe4de019
+16      8,192  a167fe9a
+17      8,192  13ffe662
+18      8,192  debe6531
+19      8,192  5816f947
+14      4,096  2c0e9bbe
+15      4,096  a6eeaa50
+12      4,096  7f7afe80
+13      4,096  f169b93f
+5       8,192  299b05f2
+6       8,192  38ae2616
+7       8,192  4210f6ef
+8       8,192  91a32130
+9       8,192  ccb82f09
+10      8,192  5452aba1
+4l.bin    256  2c3fa534
+5p.bin    256  4fd96b26
+4m.bin    256  e0ab9a8f
+5n.bin    256  61d85970
+3l.bin    256  da6fe846
 ```
 
 <a name="thedeep"></a>
@@ -1644,22 +1823,22 @@ File    Bytes  CRC32     Zip in a split set
 **Run Deep (`rundeep`)**
 
 ```text
-File        Bytes  CRC32     Zip in a split set
-3          32,768  c9c9e194  rundeep.zip
-9          65,536  931f4e67  rundeep.zip
-dp-12.rom  32,768  c4e848c4  thedeep.zip
-dp-14       4,096  0b886dad  thedeep.zip
-dp-08.rom  65,536  c5624f6b  thedeep.zip
-dp-07.rom  65,536  c76768c1  thedeep.zip
-dp-06.rom  65,536  98adea78  thedeep.zip
-dp-05.rom  65,536  76ea7dd1  thedeep.zip
-dp-03.rom  65,536  6bf5d819  thedeep.zip
-dp-01.rom  65,536  e56be2fe  thedeep.zip
-dp-04.rom  65,536  4db02c3c  thedeep.zip
-dp-02.rom  65,536  1add423b  thedeep.zip
-11         16,384  5d29e4b9  rundeep.zip
-fi-2          512  f305c8d5  thedeep.zip
-fi-3          512  f61a9686  thedeep.zip
+File        Bytes  CRC32
+3          32,768  c9c9e194
+9          65,536  931f4e67
+dp-12.rom  32,768  c4e848c4
+dp-14       4,096  0b886dad
+dp-08.rom  65,536  c5624f6b
+dp-07.rom  65,536  c76768c1
+dp-06.rom  65,536  98adea78
+dp-05.rom  65,536  76ea7dd1
+dp-03.rom  65,536  6bf5d819
+dp-01.rom  65,536  e56be2fe
+dp-04.rom  65,536  4db02c3c
+dp-02.rom  65,536  1add423b
+11         16,384  5d29e4b9
+fi-2          512  f305c8d5
+fi-3          512  f61a9686
 ```
 
 **The Deep (Japan) (`thedeep`)**
@@ -1696,45 +1875,45 @@ fi-3          512  f61a9686
 **DJ Girl (Promat license) (`djgirl`)**
 
 ```text
-File           Bytes  CRC32     Zip in a split set
-djgirl.u2     65,536  95912ee3  djgirl.zip
-djgirl.u18   131,072  05f0daaf  djgirl.zip
-djgirl.u28    65,536  7c2ed174  discoboy.zip
-djgirl.u45    65,536  c266c6df  discoboy.zip
-djgirl.u94    65,536  c436f1e5  djgirl.zip
-djgirl.u124  262,144  0b0bf653  djgirl.zip
-djgirl.u95    65,536  ddea540e  djgirl.zip
-djgirl.u125  262,144  fcac2cb8  djgirl.zip
-djgirl.u80    65,536  74f18c8b  djgirl.zip
-djgirl.u81    65,536  077ccd1c  djgirl.zip
-djgirl.u78    65,536  746bcf74  djgirl.zip
-djgirl.u79    65,536  a17e04f8  djgirl.zip
-djgirl.u50   262,144  02a52a90  djgirl.zip
-djgirl.u5    262,144  39abacac  djgirl.zip
-djgirl.u46   262,144  3853d794  djgirl.zip
-djgirl.u49   262,144  b3f580c5  djgirl.zip
+File           Bytes  CRC32
+djgirl.u2     65,536  95912ee3
+djgirl.u18   131,072  05f0daaf
+djgirl.u28    65,536  7c2ed174
+djgirl.u45    65,536  c266c6df
+djgirl.u94    65,536  c436f1e5
+djgirl.u124  262,144  0b0bf653
+djgirl.u95    65,536  ddea540e
+djgirl.u125  262,144  fcac2cb8
+djgirl.u80    65,536  74f18c8b
+djgirl.u81    65,536  077ccd1c
+djgirl.u78    65,536  746bcf74
+djgirl.u79    65,536  a17e04f8
+djgirl.u50   262,144  02a52a90
+djgirl.u5    262,144  39abacac
+djgirl.u46   262,144  3853d794
+djgirl.u49   262,144  b3f580c5
 ```
 
 **Disco Boy (Promat license) (`discoboyp`)**
 
 ```text
-File           Bytes  CRC32     Zip in a split set
-discob.u2     65,536  7f07afd1  discoboyp.zip
-discob.u18   131,072  05f0daaf  discoboyp.zip
-discob.u28    65,536  7c2ed174  discoboy.zip
-discob.u45    65,536  c266c6df  discoboy.zip
-discob.u94    65,536  c436f1e5  discoboyp.zip
-discob.u124  262,144  0b0bf653  discoboyp.zip
-discob.u95    65,536  ddea540e  discoboyp.zip
-discob.u125  262,144  fcac2cb8  discoboyp.zip
-discob.u80    65,536  48a7ebdf  discoboyp.zip
-discob.u81    65,536  9ca358e1  discoboyp.zip
-discob.u78    65,536  2b39eb08  discoboyp.zip
-discob.u79    65,536  77ffc6bf  discoboyp.zip
-discob.u50   262,144  ea7231db  discoboyp.zip
-discob.u5    262,144  afeefecc  discoboyp.zip
-discob.u46   262,144  835c513b  discoboyp.zip
-discob.u49   262,144  9f884db4  discoboyp.zip
+File           Bytes  CRC32
+discob.u2     65,536  7f07afd1
+discob.u18   131,072  05f0daaf
+discob.u28    65,536  7c2ed174
+discob.u45    65,536  c266c6df
+discob.u94    65,536  c436f1e5
+discob.u124  262,144  0b0bf653
+discob.u95    65,536  ddea540e
+discob.u125  262,144  fcac2cb8
+discob.u80    65,536  48a7ebdf
+discob.u81    65,536  9ca358e1
+discob.u78    65,536  2b39eb08
+discob.u79    65,536  77ffc6bf
+discob.u50   262,144  ea7231db
+discob.u5    262,144  afeefecc
+discob.u46   262,144  835c513b
+discob.u49   262,144  9f884db4
 ```
 
 **Disco Boy (`discoboy`)**
@@ -1880,38 +2059,38 @@ ft1-tbp28l22n.bin    256  04d7b68c
 **Bull Fighter (Sega) (`bullfgtrs`)**
 
 ```text
-File                     Bytes  CRC32     Zip in a split set
-m_d13.bin                8,192  7c35dd4b  bullfgtrs.zip
-m_b13.bin                8,192  c4adddce  bullfgtrs.zip
-m_d12.bin                8,192  5d51be2b  bullfgtrs.zip
-m_b12.bin                8,192  d98390ef  bullfgtrs.zip
-m_d10.bin                8,192  21875752  bullfgtrs.zip
-m_b10.bin                8,192  9d84f678  bullfgtrs.zip
-hv1vr.bin                8,192  2a8e6fcf  bullfgtr.zip
-hv2vr.bin                8,192  026e1533  bullfgtr.zip
-hv3vr.bin                8,192  51ee751c  bullfgtr.zip
-hv4vr.bin                8,192  62c7a25b  bullfgtr.zip
-alpha-8303_44801b42.bin  8,192  66adcb37  bullfgtr.zip
-h.bin                    4,096  c6894c9a  bullfgtr.zip
-hb5vr.bin                8,192  6d05e9f2  bullfgtr.zip
-hb6vr.bin                8,192  016340ae  bullfgtr.zip
-hb1vr.bin                8,192  4352d069  bullfgtr.zip
-hb2vr.bin                8,192  24edfd7d  bullfgtr.zip
-hb3vr.bin                8,192  4947114e  bullfgtr.zip
-hb4vr.bin                8,192  fa296cb3  bullfgtr.zip
-hs5vr.bin                8,192  48394389  bullfgtr.zip
-hs6vr.bin                8,192  141409ec  bullfgtr.zip
-hs1vr.bin                8,192  7c69b473  bullfgtr.zip
-hs2vr.bin                8,192  c3dc713f  bullfgtr.zip
-hs3vr.bin                8,192  883f93fd  bullfgtr.zip
-hs4vr.bin                8,192  578ace7b  bullfgtr.zip
-24s10n.a3                  256  e8a9d159  bullfgtr.zip
-24s10n.a1                  256  3956af86  bullfgtr.zip
-24s10n.a2                  256  f50f8ec5  bullfgtr.zip
-24s10n.b6                  256  8835a069  bullfgtr.zip
-24s10n.b7                  256  8835a069  bullfgtr.zip
-24s10n.b9                  256  8835a069  bullfgtr.zip
-24s10n.b10                 256  8835a069  bullfgtr.zip
+File                     Bytes  CRC32
+m_d13.bin                8,192  7c35dd4b
+m_b13.bin                8,192  c4adddce
+m_d12.bin                8,192  5d51be2b
+m_b12.bin                8,192  d98390ef
+m_d10.bin                8,192  21875752
+m_b10.bin                8,192  9d84f678
+hv1vr.bin                8,192  2a8e6fcf
+hv2vr.bin                8,192  026e1533
+hv3vr.bin                8,192  51ee751c
+hv4vr.bin                8,192  62c7a25b
+alpha-8303_44801b42.bin  8,192  66adcb37
+h.bin                    4,096  c6894c9a
+hb5vr.bin                8,192  6d05e9f2
+hb6vr.bin                8,192  016340ae
+hb1vr.bin                8,192  4352d069
+hb2vr.bin                8,192  24edfd7d
+hb3vr.bin                8,192  4947114e
+hb4vr.bin                8,192  fa296cb3
+hs5vr.bin                8,192  48394389
+hs6vr.bin                8,192  141409ec
+hs1vr.bin                8,192  7c69b473
+hs2vr.bin                8,192  c3dc713f
+hs3vr.bin                8,192  883f93fd
+hs4vr.bin                8,192  578ace7b
+24s10n.a3                  256  e8a9d159
+24s10n.a1                  256  3956af86
+24s10n.a2                  256  f50f8ec5
+24s10n.b6                  256  8835a069
+24s10n.b7                  256  8835a069
+24s10n.b9                  256  8835a069
+24s10n.b10                 256  8835a069
 ```
 
 **Bull Fighter (`bullfgtr`)**
@@ -1954,40 +2133,40 @@ hs4vr.bin                8,192  578ace7b
 **Equites (Sega) (`equitess`)**
 
 ```text
-File                     Bytes  CRC32     Zip in a split set
-epr-ep1.13d              8,192  c6edf1cd  equitess.zip
-epr-ep5.13b              8,192  c11f0759  equitess.zip
-epr-ep2.12d              8,192  0c1bc2e7  equites.zip
-epr-ep6.12b              8,192  bbed3dcc  equites.zip
-epr-ep3.10d              8,192  5f2d059a  equites.zip
-epr-ep7.10b              8,192  a8f6b8aa  equites.zip
-epr-ep4.9d               8,192  956a06bd  equitess.zip
-epr-ep8.9b               8,192  4c78d60d  equitess.zip
-ev1.1m                   8,192  43faaf2e  equites.zip
-ev2.1l                   8,192  09e6702d  equites.zip
-ev3.1k                   8,192  10ff140b  equites.zip
-ev4.1h                   8,192  b7917264  equites.zip
-alpha-8303_44801b42.bin  8,192  66adcb37  equites.zip
-epr-ep0.3e               4,096  3f5a81c3  equitess.zip
-eb5.7h                   8,192  cbef7da5  equites.zip
-eb6.8h                   8,192  1e5e5475  equites.zip
-eb1.7f                   8,192  9a236583  equites.zip
-eb2.8f                   8,192  f0fb6355  equites.zip
-eb3.10f                  8,192  dbd0044b  equites.zip
-eb4.11f                  8,192  f8f8e600  equites.zip
-es5.5h                   8,192  d5b82e6a  equites.zip
-es6.4h                   8,192  cb4f5da9  equites.zip
-es1.5f                   8,192  cf81a2cd  equites.zip
-es2.4f                   8,192  ae3111d8  equites.zip
-es3.2f                   8,192  3d44f815  equites.zip
-es4.1f                   8,192  16e6d18a  equites.zip
-bprom.3a                   256  2fcdf217  equites.zip
-bprom.1a                   256  d7e6cd1f  equites.zip
-bprom.2a                   256  e3d106e8  equites.zip
-bprom.6b                   256  6294cddf  equites.zip
-bprom.7b                   256  6294cddf  equites.zip
-bprom.9b                   256  6294cddf  equites.zip
-bprom.10b                  256  6294cddf  equites.zip
+File                     Bytes  CRC32
+epr-ep1.13d              8,192  c6edf1cd
+epr-ep5.13b              8,192  c11f0759
+epr-ep2.12d              8,192  0c1bc2e7
+epr-ep6.12b              8,192  bbed3dcc
+epr-ep3.10d              8,192  5f2d059a
+epr-ep7.10b              8,192  a8f6b8aa
+epr-ep4.9d               8,192  956a06bd
+epr-ep8.9b               8,192  4c78d60d
+ev1.1m                   8,192  43faaf2e
+ev2.1l                   8,192  09e6702d
+ev3.1k                   8,192  10ff140b
+ev4.1h                   8,192  b7917264
+alpha-8303_44801b42.bin  8,192  66adcb37
+epr-ep0.3e               4,096  3f5a81c3
+eb5.7h                   8,192  cbef7da5
+eb6.8h                   8,192  1e5e5475
+eb1.7f                   8,192  9a236583
+eb2.8f                   8,192  f0fb6355
+eb3.10f                  8,192  dbd0044b
+eb4.11f                  8,192  f8f8e600
+es5.5h                   8,192  d5b82e6a
+es6.4h                   8,192  cb4f5da9
+es1.5f                   8,192  cf81a2cd
+es2.4f                   8,192  ae3111d8
+es3.2f                   8,192  3d44f815
+es4.1f                   8,192  16e6d18a
+bprom.3a                   256  2fcdf217
+bprom.1a                   256  d7e6cd1f
+bprom.2a                   256  e3d106e8
+bprom.6b                   256  6294cddf
+bprom.7b                   256  6294cddf
+bprom.9b                   256  6294cddf
+bprom.10b                  256  6294cddf
 ```
 
 **Equites (`equites`)**
@@ -2166,27 +2345,27 @@ c1.3a        512  284ae4eb
 **Fast Invaders (8275 version) (`fi8275`)**
 
 ```text
-File       Bytes  CRC32     Zip in a split set
-r2.1a        512  6180d652  fi8275.zip
-r2.1b        512  f10baf3e  fi8275.zip
-r2.2a        512  f446ef0d  fi8275.zip
-r2.2b        512  b97e35a3  fi8275.zip
-r2.3a        512  988f36da  fi8275.zip
-r2.3b        512  be7dc34d  fi8275.zip
-r2.4a        512  199cb227  fi8275.zip
-r2.4b        512  ca41218a  fi8275.zip
-r2.5a        512  e8ecf0da  fi8275.zip
-r2.5b        512  cb2d8029  fi8275.zip
-r2.6a        512  e4d4cc96  fi8275.zip
-r2.6b        512  0c96ba4a  fi8275.zip
-r2.7a        512  c9207fbd  fi8275.zip
-c2.1f        512  9feca88a  fi6845.zip
-c2.1g        512  79fc3963  fi6845.zip
-c2.1h        512  936171e4  fi6845.zip
-c2.2f        512  3bb16f55  fi6845.zip
-c2.2g        512  19828c47  fi6845.zip
-c2.2h        512  284ae4eb  fi6845.zip
-93427.bin    256  f59c8573  fi6845.zip
+File       Bytes  CRC32
+r2.1a        512  6180d652
+r2.1b        512  f10baf3e
+r2.2a        512  f446ef0d
+r2.2b        512  b97e35a3
+r2.3a        512  988f36da
+r2.3b        512  be7dc34d
+r2.4a        512  199cb227
+r2.4b        512  ca41218a
+r2.5a        512  e8ecf0da
+r2.5b        512  cb2d8029
+r2.6a        512  e4d4cc96
+r2.6b        512  0c96ba4a
+r2.7a        512  c9207fbd
+c2.1f        512  9feca88a
+c2.1g        512  79fc3963
+c2.1h        512  936171e4
+c2.2f        512  3bb16f55
+c2.2g        512  19828c47
+c2.2h        512  284ae4eb
+93427.bin    256  f59c8573
 ```
 
 <a name="fieldcombat"></a>
@@ -2224,18 +2403,18 @@ fcprom_b.c4      256  ac9049f6
 **Field Goal (set 2) (`fgoala`)**
 
 ```text
-File      Bytes  CRC32     Zip in a split set
-mf04.m28  2,048  acba21bc  fgoala.zip
-mf03.m31  2,048  4ce7462d  fgoala.zip
-mf02.m38  2,048  5cd889b9  fgoala.zip
-mf01.m46  2,048  9b9f5faa  fgoala.zip
-mf05.m22  2,048  58082b8b  fgoala.zip
-tf05.m11  1,024  925b78ab  fgoal.zip
-tf06.m4   1,024  3d2f007b  fgoal.zip
-tf07.m12  1,024  0b1d01c4  fgoal.zip
-tf08.m5   1,024  5cbc7dfd  fgoal.zip
-tf09.m13    256  b0fc4b80  fgoal.zip
-tf10.m6     256  7b30b15d  fgoal.zip
+File      Bytes  CRC32
+mf04.m28  2,048  acba21bc
+mf03.m31  2,048  4ce7462d
+mf02.m38  2,048  5cd889b9
+mf01.m46  2,048  9b9f5faa
+mf05.m22  2,048  58082b8b
+tf05.m11  1,024  925b78ab
+tf06.m4   1,024  3d2f007b
+tf07.m12  1,024  0b1d01c4
+tf08.m5   1,024  5cbc7dfd
+tf09.m13    256  b0fc4b80
+tf10.m6     256  7b30b15d
 ```
 
 **Field Goal (set 1) (`fgoal`)**
@@ -2305,39 +2484,39 @@ m3-7611-5.f8    256  f0248102
 **Futari Mahjong Ron II (set 1) (`ron2`)**
 
 ```text
-File                      Bytes  CRC32     Zip in a split set
-r0__1.9h                  4,096  82a55ad4  ron2.zip
-r0__2.9k                  4,096  6b654f8b  ron2.zip
-r0__3.9l                  4,096  6a8c1ef0  ron2.zip
-r0__4.9n                  4,096  86340522  ron2.zip
-r0__5.8h                  4,096  3a28ad40  ron2.zip
-r0_mu.4a                  2,048  3491d8d5  ron2.zip
-r0__b.4k                  2,048  8a61cdde  ron2.zip
-r0_a1.4n                  2,048  2d6276f4  ron2.zip
-r0_a2.4l                  2,048  2fe4a54f  ron2.zip
-82s123_5.1n                  32  869784fa  ron2.zip
-82s129_3.2n                 256  018ab2a0  ron2.zip
-82s129_4.2m                 256  f3c05d59  ron2.zip
-rn_v0.4c, from ron2a.zip  4,096  6d6ba272  ron2a.zip
+File                      Bytes  CRC32
+r0__1.9h                  4,096  82a55ad4
+r0__2.9k                  4,096  6b654f8b
+r0__3.9l                  4,096  6a8c1ef0
+r0__4.9n                  4,096  86340522
+r0__5.8h                  4,096  3a28ad40
+r0_mu.4a                  2,048  3491d8d5
+r0__b.4k                  2,048  8a61cdde
+r0_a1.4n                  2,048  2d6276f4
+r0_a2.4l                  2,048  2fe4a54f
+82s123_5.1n                  32  869784fa
+82s129_3.2n                 256  018ab2a0
+82s129_4.2m                 256  f3c05d59
+rn_v0.4c, from ron2a.zip  4,096  6d6ba272
 ```
 
 **Futari Mahjong Ron II (set 2) (`ron2a`)**
 
 ```text
-File                    Bytes  CRC32     Zip in a split set
-rn_1.9h                 4,096  71191daf  ron2a.zip
-rn_2.9k                 4,096  e018e877  ron2a.zip
-rn_3.9l                 4,096  eff4d1ab  ron2a.zip
-rn_4.9n                 4,096  06418e2f  ron2a.zip
-rn_5.8h                 4,096  61730068  ron2a.zip
-rn_mu.4a                2,048  3491d8d5  ron2.zip
-rn_v0.4c                4,096  6d6ba272  ron2a.zip
-rn_b.4k                 2,048  8a61cdde  ron2.zip
-rn_a1.4n                2,048  2d6276f4  ron2.zip
-rn_a2.4l                2,048  2fe4a54f  ron2.zip
-82s123_5.1n (bad dump)     32  869784fa  ron2.zip
-82s129_3.2n (bad dump)    256  018ab2a0  ron2.zip
-82s129_4.2m (bad dump)    256  f3c05d59  ron2.zip
+File                    Bytes  CRC32
+rn_1.9h                 4,096  71191daf
+rn_2.9k                 4,096  e018e877
+rn_3.9l                 4,096  eff4d1ab
+rn_4.9n                 4,096  06418e2f
+rn_5.8h                 4,096  61730068
+rn_mu.4a                2,048  3491d8d5
+rn_v0.4c                4,096  6d6ba272
+rn_b.4k                 2,048  8a61cdde
+rn_a1.4n                2,048  2d6276f4
+rn_a2.4l                2,048  2fe4a54f
+82s123_5.1n (bad dump)     32  869784fa
+82s129_3.2n (bad dump)    256  018ab2a0
+82s129_4.2m (bad dump)    256  f3c05d59
 ```
 
 **Notes**
@@ -2369,43 +2548,43 @@ ff.8  2,048  623f558f
 **Future Flash (set 2) (`futflasha`)**
 
 ```text
-File   Bytes  CRC32     Zip in a split set
-1.a8   4,096  c41fcd92  futflasha.zip
-2.a9   4,096  4375ecb4  futflasha.zip
-3.a10  4,096  da415ea9  futflasha.zip
-4.a11  4,096  16c8fd53  futflasha.zip
-5.a12  4,096  6459073e  futflash.zip
-6.b8   4,096  ddf623ee  futflasha.zip
-7.b9   4,096  9d2148d7  futflash.zip
-8.b10  2,048  a539dd18  futflasha.zip
+File   Bytes  CRC32
+1.a8   4,096  c41fcd92
+2.a9   4,096  4375ecb4
+3.a10  4,096  da415ea9
+4.a11  4,096  16c8fd53
+5.a12  4,096  6459073e
+6.b8   4,096  ddf623ee
+7.b9   4,096  9d2148d7
+8.b10  2,048  a539dd18
 ```
 
 **Laser Base (set 2) (`laserbasa`)**
 
 ```text
-File        Bytes  CRC32     Zip in a split set
-2732.u1     4,096  f3ab00dc  laserbasa.zip
-2732.u2     4,096  0ba2236c  laserbasa.zip
-mb8532.u3   4,096  c58a7745  laserbasa.zip
-mbm2732.u4  4,096  00f9d909  laserbasa.zip
-2732.u5     4,096  6459073e  futflash.zip
-2732.u6     4,096  a2dc1e7e  laserbasa.zip
-2732.u7     4,096  9d2148d7  futflash.zip
-mb8516.u8   2,048  623f558f  futflash.zip
+File        Bytes  CRC32
+2732.u1     4,096  f3ab00dc
+2732.u2     4,096  0ba2236c
+mb8532.u3   4,096  c58a7745
+mbm2732.u4  4,096  00f9d909
+2732.u5     4,096  6459073e
+2732.u6     4,096  a2dc1e7e
+2732.u7     4,096  9d2148d7
+mb8516.u8   2,048  623f558f
 ```
 
 **Laser Base (set 1) (`laserbas`)**
 
 ```text
-File      Bytes  CRC32     Zip in a split set
-mb8532.1  4,096  ef85e0c5  laserbas.zip
-mb8532.2  4,096  0ba2236c  laserbas.zip
-mb8532.3  4,096  83998e0b  laserbas.zip
-mb8532.4  4,096  00f9d909  laserbas.zip
-lb2532.5  4,096  6459073e  futflash.zip
-lb2532.6  4,096  a2dc1e7e  laserbas.zip
-mb8532.7  4,096  9d2148d7  futflash.zip
-mb8516.8  2,048  623f558f  futflash.zip
+File      Bytes  CRC32
+mb8532.1  4,096  ef85e0c5
+mb8532.2  4,096  0ba2236c
+mb8532.3  4,096  83998e0b
+mb8532.4  4,096  00f9d909
+lb2532.5  4,096  6459073e
+lb2532.6  4,096  a2dc1e7e
+mb8532.7  4,096  9d2148d7
+mb8516.8  2,048  623f558f
 ```
 
 <a name="galaxia"></a>
@@ -2472,39 +2651,39 @@ prom.11o       512  ae816417
 **Galaxia (set 2) (`galaxiaa`)**
 
 ```text
-File         Bytes  CRC32     Zip in a split set
-galaxia.8h   1,024  f3b4ffde  galaxia.zip
-galaxia.10h  1,024  6d07fdd4  galaxia.zip
-galaxia.11h  1,024  1520eb3d  galaxia.zip
-galaxia.13h  1,024  1d22219b  galaxia.zip
-galaxia.8i   1,024  45b88599  galaxia.zip
-galaxia.10i  1,024  c0baa654  galaxiaa.zip
-galaxia.11i  1,024  4456808a  galaxia.zip
-galaxia.13i  1,024  cf653b9a  galaxia.zip
-galaxia.11l  1,024  50c6a645  galaxia.zip
-galaxia.13l  1,024  3a9c38c7  galaxia.zip
-galaxia.3d   1,024  1dc30185  galaxia.zip
-galaxia.1d   1,024  2dd50aab  galaxia.zip
-prom.11o       512  ae816417  galaxia.zip
+File         Bytes  CRC32
+galaxia.8h   1,024  f3b4ffde
+galaxia.10h  1,024  6d07fdd4
+galaxia.11h  1,024  1520eb3d
+galaxia.13h  1,024  1d22219b
+galaxia.8i   1,024  45b88599
+galaxia.10i  1,024  c0baa654
+galaxia.11i  1,024  4456808a
+galaxia.13i  1,024  cf653b9a
+galaxia.11l  1,024  50c6a645
+galaxia.13l  1,024  3a9c38c7
+galaxia.3d   1,024  1dc30185
+galaxia.1d   1,024  2dd50aab
+prom.11o       512  ae816417
 ```
 
 **Galaxia (set 3) (`galaxiab`)**
 
 ```text
-File         Bytes  CRC32     Zip in a split set
-galaxia.8h   1,024  f3b4ffde  galaxia.zip
-galaxia.10h  1,024  6d07fdd4  galaxia.zip
-galaxia.11h  1,024  5682d56f  galaxiab.zip
-galaxia.13h  1,024  80dafe84  galaxiab.zip
-galaxia.8i   1,024  45b88599  galaxia.zip
-galaxia.10i  1,024  76bd9fe3  galaxia.zip
-galaxia.11i  1,024  4456808a  galaxia.zip
-galaxia.13i  1,024  ffe86fdb  galaxiab.zip
-galaxia.11l  1,024  8e3f5343  galaxiab.zip
-galaxia.13l  1,024  3a9c38c7  galaxia.zip
-galaxia.3d   1,024  1dc30185  galaxia.zip
-galaxia.1d   1,024  2dd50aab  galaxia.zip
-prom.11o       512  ae816417  galaxia.zip
+File         Bytes  CRC32
+galaxia.8h   1,024  f3b4ffde
+galaxia.10h  1,024  6d07fdd4
+galaxia.11h  1,024  5682d56f
+galaxia.13h  1,024  80dafe84
+galaxia.8i   1,024  45b88599
+galaxia.10i  1,024  76bd9fe3
+galaxia.11i  1,024  4456808a
+galaxia.13i  1,024  ffe86fdb
+galaxia.11l  1,024  8e3f5343
+galaxia.13l  1,024  3a9c38c7
+galaxia.3d   1,024  1dc30185
+galaxia.1d   1,024  2dd50aab
+prom.11o       512  ae816417
 ```
 
 <a name="galaxygame"></a>
@@ -2529,38 +2708,38 @@ sw97.lst  127,074  838018a5
 **Galaxy Gunners (1990 year hack) (`galaxygnh`)**
 
 ```text
-File                      Bytes  CRC32     Zip in a split set
-3_en_a.bin               65,536  9e469189  galaxygn.zip
-2_eo_a.bin               65,536  9d893ea5  galaxygnh.zip
-1_eq_a.bin               65,536  ad0e5b29  galaxygn.zip
-31_u10_b.bin             65,536  f5c65a85  galaxygn.zip
-4_ck0_b.bin              65,536  b3621119  galaxygn.zip
-13_cj0_b.bin             65,536  52b70f3e  galaxygn.zip
-22_ci0_b.bin (bad dump)  65,536  ea49fee4  galaxygn.zip
-5_ck1_b.bin              65,536  bffe278f  galaxygn.zip
-14_cj1_b.bin             65,536  3f7df1e6  galaxygn.zip
-23_ci1_b.bin             65,536  4dcbbc99  galaxygn.zip
-6_ck2_b.bin              65,536  0306069e  galaxygn.zip
-15_cj2_b.bin             65,536  f635aa7e  galaxygn.zip
-24_ci2_b.bin             65,536  733f5dcf  galaxygn.zip
-7_ck3_b.bin              65,536  c3919bef  galaxygn.zip
-16_cj3_b.bin             65,536  ff9a3872  galaxygnh.zip
-25_ci3_b.bin             65,536  1d094f95  galaxygn.zip
-8_ck4_b.bin              65,536  4a459cb8  galaxygn.zip
-17_cj4_b.bin             65,536  ae7a8e1e  galaxygn.zip
-26_ci4_b.bin             65,536  c2f310b4  galaxygn.zip
-9_ck5_b.bin              65,536  c8d4fbc2  galaxygn.zip
-18_cj5_b.bin             65,536  74d3a0df  galaxygn.zip
-27_ci5_b.bin             65,536  c2cfd3f9  galaxygn.zip
-10_ck6_b.bin             65,536  6e32b549  galaxygn.zip
-19_cj6_b.bin             65,536  fcda6efa  galaxygn.zip
-28_ci6_b.bin             65,536  4d4fc01c  galaxygn.zip
-11_ck7_b.bin             65,536  177a767a  galaxygn.zip
-20_cj7_b.bin             65,536  2ba49d47  galaxygn.zip
-29_ci7_b.bin             65,536  c1c68148  galaxygn.zip
-12_ck8_b.bin             65,536  0fb2d41a  galaxygn.zip
-21_cj8_b.bin             65,536  5f1bf8ad  galaxygn.zip
-30_ci8_b.bin             65,536  ded7cacf  galaxygn.zip
+File                      Bytes  CRC32
+3_en_a.bin               65,536  9e469189
+2_eo_a.bin               65,536  9d893ea5
+1_eq_a.bin               65,536  ad0e5b29
+31_u10_b.bin             65,536  f5c65a85
+4_ck0_b.bin              65,536  b3621119
+13_cj0_b.bin             65,536  52b70f3e
+22_ci0_b.bin (bad dump)  65,536  ea49fee4
+5_ck1_b.bin              65,536  bffe278f
+14_cj1_b.bin             65,536  3f7df1e6
+23_ci1_b.bin             65,536  4dcbbc99
+6_ck2_b.bin              65,536  0306069e
+15_cj2_b.bin             65,536  f635aa7e
+24_ci2_b.bin             65,536  733f5dcf
+7_ck3_b.bin              65,536  c3919bef
+16_cj3_b.bin             65,536  ff9a3872
+25_ci3_b.bin             65,536  1d094f95
+8_ck4_b.bin              65,536  4a459cb8
+17_cj4_b.bin             65,536  ae7a8e1e
+26_ci4_b.bin             65,536  c2f310b4
+9_ck5_b.bin              65,536  c8d4fbc2
+18_cj5_b.bin             65,536  74d3a0df
+27_ci5_b.bin             65,536  c2cfd3f9
+10_ck6_b.bin             65,536  6e32b549
+19_cj6_b.bin             65,536  fcda6efa
+28_ci6_b.bin             65,536  4d4fc01c
+11_ck7_b.bin             65,536  177a767a
+20_cj7_b.bin             65,536  2ba49d47
+29_ci7_b.bin             65,536  c1c68148
+12_ck8_b.bin             65,536  0fb2d41a
+21_cj8_b.bin             65,536  5f1bf8ad
+30_ci8_b.bin             65,536  ded7cacf
 ```
 
 **Galaxy Gunners (`galaxygn`)**
@@ -2629,41 +2808,41 @@ gcj_01.ic10  524,288  5b9e7a6e
 **Counter Run (bootleg set 1) (`countrunb`)**
 
 ```text
-File          Bytes  CRC32     Zip in a split set
-rom_cpu.bin  65,536  f65639ae  countrunb.zip
-c-run.e1     32,768  2c3b6f8f  countrun.zip
-c-run.h1     16,384  3385b7b5  countrun.zip
-c-run.j1     16,384  58dc148d  countrun.zip
-c-run.l1     16,384  3201f1e9  countrun.zip
-c-run.m1     16,384  1efab3b4  countrun.zip
-c-run.p1     16,384  d0bf8d42  countrun.zip
-c-run.r1     16,384  4bb4a3e3  countrun.zip
-24s10n.8j       256  63c114ad  countrun.zip
-24s10n.7j       256  d16f95cc  countrun.zip
-24s10n.8k       256  217db2c1  countrun.zip
-24s10n.7k       256  8d983949  countrun.zip
-24s10n.8h       256  33e87550  countrun.zip
-24s10n.7h       256  c77d0077  countrun.zip
+File          Bytes  CRC32
+rom_cpu.bin  65,536  f65639ae
+c-run.e1     32,768  2c3b6f8f
+c-run.h1     16,384  3385b7b5
+c-run.j1     16,384  58dc148d
+c-run.l1     16,384  3201f1e9
+c-run.m1     16,384  1efab3b4
+c-run.p1     16,384  d0bf8d42
+c-run.r1     16,384  4bb4a3e3
+24s10n.8j       256  63c114ad
+24s10n.7j       256  d16f95cc
+24s10n.8k       256  217db2c1
+24s10n.7k       256  8d983949
+24s10n.8h       256  33e87550
+24s10n.7h       256  c77d0077
 ```
 
 **Counter Run (bootleg set 3) (`countrunb3`)**
 
 ```text
-File             Bytes  CRC32     Zip in a split set
-electric_16.t2  65,536  14061503  countrunb3.zip
-electric_9.o2   32,768  2c3b6f8f  countrun.zip
-electric_10.m2  32,768  41cd6adb  countrunb3.zip
-electric_11.l2  32,768  2a94c9e3  countrunb3.zip
-electric_12.g2  32,768  40492c87  countrunb3.zip
-electric_13.f2  32,768  6cb26eda  countrunb3.zip
-electric_14.d2  32,768  a2f7502c  countrunb3.zip
-electric_15.c2  32,768  39fc7e8d  countrunb3.zip
-n82s129n.9l        256  63c114ad  countrun.zip
-n82s129n.8l        256  d16f95cc  countrun.zip
-n82s129n.9h        256  217db2c1  countrun.zip
-n82s129n.8h        256  8d983949  countrun.zip
-n82s129n.9m        256  33e87550  countrun.zip
-n82s129n.8m        256  c77d0077  countrun.zip
+File             Bytes  CRC32
+electric_16.t2  65,536  14061503
+electric_9.o2   32,768  2c3b6f8f
+electric_10.m2  32,768  41cd6adb
+electric_11.l2  32,768  2a94c9e3
+electric_12.g2  32,768  40492c87
+electric_13.f2  32,768  6cb26eda
+electric_14.d2  32,768  a2f7502c
+electric_15.c2  32,768  39fc7e8d
+n82s129n.9l        256  63c114ad
+n82s129n.8l        256  d16f95cc
+n82s129n.9h        256  217db2c1
+n82s129n.8h        256  8d983949
+n82s129n.9m        256  33e87550
+n82s129n.8m        256  c77d0077
 ```
 
 **Free Kick (NS6201-A 1987.10) (`freekick`)**
@@ -2689,82 +2868,82 @@ ns6201-a_1987.10_free_kick.cpu  53,248  6d172850
 **Free Kick (NS6201-A 1987.9) (`freekicka`)**
 
 ```text
-File                            Bytes  CRC32     Zip in a split set
-ns6201-a_1987.9_free_kick.cpu  53,248  acc0a278  freekicka.zip
-11.1e                          32,768  a6030ba9  freekick.zip
-12.1h                          16,384  fb82e486  freekick.zip
-13.1j                          16,384  3ad78ee2  freekick.zip
-14.1l                          16,384  0185695f  freekick.zip
-15.1m                          16,384  0fa7c13c  freekick.zip
-16.1p                          16,384  2b996e89  freekick.zip
-17.1r                          16,384  e7894def  freekick.zip
-24s10n.8j                         256  53a6bc21  freekick.zip
-24s10n.7j                         256  38dd97d8  freekick.zip
-24s10n.8k                         256  18e66087  freekick.zip
-24s10n.7k                         256  bc21797a  freekick.zip
-24s10n.8h                         256  8aac5fd0  freekick.zip
-24s10n.7h                         256  a507f941  freekick.zip
+File                            Bytes  CRC32
+ns6201-a_1987.9_free_kick.cpu  53,248  acc0a278
+11.1e                          32,768  a6030ba9
+12.1h                          16,384  fb82e486
+13.1j                          16,384  3ad78ee2
+14.1l                          16,384  0185695f
+15.1m                          16,384  0fa7c13c
+16.1p                          16,384  2b996e89
+17.1r                          16,384  e7894def
+24s10n.8j                         256  53a6bc21
+24s10n.7j                         256  38dd97d8
+24s10n.8k                         256  18e66087
+24s10n.7k                         256  bc21797a
+24s10n.8h                         256  8aac5fd0
+24s10n.7h                         256  a507f941
 ```
 
 **Free Kick (bootleg set 1) (`freekickb1`)**
 
 ```text
-File          Bytes  CRC32     Zip in a split set
-freekbl8.q7  65,536  4208cfe5  freekickb1.zip
-11.1e        32,768  a6030ba9  freekick.zip
-12.1h        16,384  fb82e486  freekick.zip
-13.1j        16,384  3ad78ee2  freekick.zip
-14.1l        16,384  0185695f  freekick.zip
-15.1m        16,384  0fa7c13c  freekick.zip
-16.1p        16,384  2b996e89  freekick.zip
-17.1r        16,384  e7894def  freekick.zip
-24s10n.8j       256  53a6bc21  freekick.zip
-24s10n.7j       256  38dd97d8  freekick.zip
-24s10n.8k       256  18e66087  freekick.zip
-24s10n.7k       256  bc21797a  freekick.zip
-24s10n.8h       256  8aac5fd0  freekick.zip
-24s10n.7h       256  a507f941  freekick.zip
+File          Bytes  CRC32
+freekbl8.q7  65,536  4208cfe5
+11.1e        32,768  a6030ba9
+12.1h        16,384  fb82e486
+13.1j        16,384  3ad78ee2
+14.1l        16,384  0185695f
+15.1m        16,384  0fa7c13c
+16.1p        16,384  2b996e89
+17.1r        16,384  e7894def
+24s10n.8j       256  53a6bc21
+24s10n.7j       256  38dd97d8
+24s10n.8k       256  18e66087
+24s10n.7k       256  bc21797a
+24s10n.8h       256  8aac5fd0
+24s10n.7h       256  a507f941
 ```
 
 **Free Kick (bootleg set 2) (`freekickb2`)**
 
 ```text
-File        Bytes  CRC32     Zip in a split set
-15.bin     65,536  6569f2b0  freekickb2.zip
-1.bin      32,768  a6030ba9  freekick.zip
-2.bin      32,768  96aeae91  freekickb2.zip
-3.bin      32,768  489f538c  freekickb2.zip
-4.bin      32,768  73cdb431  freekickb2.zip
-5.bin      32,768  7def1c52  freekickb2.zip
-6.bin      32,768  59d1b3e7  freekickb2.zip
-7.bin      32,768  95c19081  freekickb2.zip
-24s10n.8j     256  53a6bc21  freekick.zip
-24s10n.7j     256  38dd97d8  freekick.zip
-24s10n.8k     256  18e66087  freekick.zip
-24s10n.7k     256  bc21797a  freekick.zip
-24s10n.8h     256  8aac5fd0  freekick.zip
-24s10n.7h     256  a507f941  freekick.zip
+File        Bytes  CRC32
+15.bin     65,536  6569f2b0
+1.bin      32,768  a6030ba9
+2.bin      32,768  96aeae91
+3.bin      32,768  489f538c
+4.bin      32,768  73cdb431
+5.bin      32,768  7def1c52
+6.bin      32,768  59d1b3e7
+7.bin      32,768  95c19081
+24s10n.8j     256  53a6bc21
+24s10n.7j     256  38dd97d8
+24s10n.8k     256  18e66087
+24s10n.7k     256  bc21797a
+24s10n.8h     256  8aac5fd0
+24s10n.7h     256  a507f941
 ```
 
 **Free Kick (bootleg set 3) (`freekickb3`)**
 
 ```text
-File        Bytes  CRC32     Zip in a split set
-1          32,768  214e1868  freekickb3.zip
-2          32,768  734cdfc7  freekickb3.zip
-11.1e      32,768  a6030ba9  freekick.zip
-12.1h      16,384  fb82e486  freekick.zip
-13.1j      16,384  3ad78ee2  freekick.zip
-14.1l      16,384  0185695f  freekick.zip
-15.1m      16,384  0fa7c13c  freekick.zip
-16.1p      16,384  2b996e89  freekick.zip
-17.1r      16,384  e7894def  freekick.zip
-24s10n.8j     256  53a6bc21  freekick.zip
-24s10n.7j     256  38dd97d8  freekick.zip
-24s10n.8k     256  18e66087  freekick.zip
-24s10n.7k     256  bc21797a  freekick.zip
-24s10n.8h     256  8aac5fd0  freekick.zip
-24s10n.7h     256  a507f941  freekick.zip
+File        Bytes  CRC32
+1          32,768  214e1868
+2          32,768  734cdfc7
+11.1e      32,768  a6030ba9
+12.1h      16,384  fb82e486
+13.1j      16,384  3ad78ee2
+14.1l      16,384  0185695f
+15.1m      16,384  0fa7c13c
+16.1p      16,384  2b996e89
+17.1r      16,384  e7894def
+24s10n.8j     256  53a6bc21
+24s10n.7j     256  38dd97d8
+24s10n.8k     256  18e66087
+24s10n.7k     256  bc21797a
+24s10n.8h     256  8aac5fd0
+24s10n.7h     256  a507f941
 ```
 
 **Gigas (MC-8123, 317-5002) (`gigas`)**
@@ -2791,21 +2970,21 @@ tbp24s10n.3c     256  28b5ee4c
 **Gigas (bootleg) (`gigasb`)**
 
 ```text
-File      Bytes  CRC32     Zip in a split set
-g-7.r8   32,768  daf4e88d  gigasb.zip
-g-8.t8   65,536  4ab4c1f1  gigasb.zip
-g-4.3l   16,384  8ed78981  gigas.zip
-g-5.3k   16,384  0645ec2d  gigas.zip
-g-6.3fh  16,384  99e9cb27  gigas.zip
-g-1.3t   16,384  d78fae6e  gigas.zip
-g-3.3p   16,384  37df4a4c  gigas.zip
-g-2.3r   16,384  3a46e354  gigas.zip
-1.pr        256  a784e71f  gigas.zip
-6.pr        256  376df30c  gigas.zip
-5.pr        256  4edff5bd  gigas.zip
-4.pr        256  fe201a4e  gigas.zip
-2.pr        256  5796cc4a  gigas.zip
-3.pr        256  28b5ee4c  gigas.zip
+File      Bytes  CRC32
+g-7.r8   32,768  daf4e88d
+g-8.t8   65,536  4ab4c1f1
+g-4.3l   16,384  8ed78981
+g-5.3k   16,384  0645ec2d
+g-6.3fh  16,384  99e9cb27
+g-1.3t   16,384  d78fae6e
+g-3.3p   16,384  37df4a4c
+g-2.3r   16,384  3a46e354
+1.pr        256  a784e71f
+6.pr        256  376df30c
+5.pr        256  4edff5bd
+4.pr        256  fe201a4e
+2.pr        256  5796cc4a
+3.pr        256  28b5ee4c
 ```
 
 **Gigas Mark II (MC-8123, 317-5002) (`gigasm2`)**
@@ -2832,63 +3011,63 @@ tbp24s10n.3c     256  28b5ee4c
 **Gigas Mark II (bootleg) (`gigasm2b`)**
 
 ```text
-File    Bytes  CRC32     Zip in a split set
-8.rom  32,768  c00a4a6c  gigasm2b.zip
-7.rom  32,768  92bd9045  gigasm2b.zip
-9.rom  32,768  a3ef809c  gigasm2b.zip
-4.rom  16,384  20b3405f  gigasm2.zip
-5.rom  16,384  d04ecfa8  gigasm2.zip
-6.rom  16,384  33776801  gigasm2.zip
-1.rom  16,384  f64cbd1e  gigasm2.zip
-3.rom  16,384  c228df19  gigasm2.zip
-2.rom  16,384  a6ad9ce2  gigasm2.zip
-1.pr      256  a784e71f  gigasm2.zip
-6.pr      256  376df30c  gigasm2.zip
-5.pr      256  4edff5bd  gigasm2.zip
-4.pr      256  fe201a4e  gigasm2.zip
-2.pr      256  5796cc4a  gigasm2.zip
-3.pr      256  28b5ee4c  gigasm2.zip
+File    Bytes  CRC32
+8.rom  32,768  c00a4a6c
+7.rom  32,768  92bd9045
+9.rom  32,768  a3ef809c
+4.rom  16,384  20b3405f
+5.rom  16,384  d04ecfa8
+6.rom  16,384  33776801
+1.rom  16,384  f64cbd1e
+3.rom  16,384  c228df19
+2.rom  16,384  a6ad9ce2
+1.pr      256  a784e71f
+6.pr      256  376df30c
+5.pr      256  4edff5bd
+4.pr      256  fe201a4e
+2.pr      256  5796cc4a
+3.pr      256  28b5ee4c
 ```
 
 **Oigas (bootleg) (`oigas`)**
 
 ```text
-File    Bytes  CRC32     Zip in a split set
-rom.7  32,768  e5bc04cc  oigas.zip
-rom.8  32,768  c199060d  oigas.zip
-g-4    16,384  8ed78981  gigas.zip
-g-5    16,384  0645ec2d  gigas.zip
-g-6    16,384  99e9cb27  gigas.zip
-g-1    16,384  d78fae6e  gigas.zip
-g-3    16,384  37df4a4c  gigas.zip
-g-2    16,384  3a46e354  gigas.zip
-1.pr      256  a784e71f  gigas.zip
-6.pr      256  376df30c  gigas.zip
-5.pr      256  4edff5bd  gigas.zip
-4.pr      256  fe201a4e  gigas.zip
-2.pr      256  5796cc4a  gigas.zip
-3.pr      256  28b5ee4c  gigas.zip
+File    Bytes  CRC32
+rom.7  32,768  e5bc04cc
+rom.8  32,768  c199060d
+g-4    16,384  8ed78981
+g-5    16,384  0645ec2d
+g-6    16,384  99e9cb27
+g-1    16,384  d78fae6e
+g-3    16,384  37df4a4c
+g-2    16,384  3a46e354
+1.pr      256  a784e71f
+6.pr      256  376df30c
+5.pr      256  4edff5bd
+4.pr      256  fe201a4e
+2.pr      256  5796cc4a
+3.pr      256  28b5ee4c
 ```
 
 **Omega (earlier) (`omegaa`)**
 
 ```text
-File           Bytes  CRC32     Zip in a split set
-7.m10         16,384  6e7d77e1  omegaa.zip
-8.n10         32,768  9bb61910  omega.zip
-omega.key      8,192  0a63943f  omega.zip
-4.f10         16,384  bf780a8e  omega.zip
-5.h10         16,384  b491647f  omega.zip
-6.j10         16,384  65beba5b  omega.zip
-3.d10         16,384  c678b202  omega.zip
-1.a10         16,384  e0aeada9  omega.zip
-2.c10         16,384  dbc0a47f  omega.zip
-tbp24s10n.3f     256  75ec7472  omega.zip
-tbp24s10n.4f     256  5113a114  omega.zip
-tbp24s10n.3g     256  b6b5d4a0  omega.zip
-tbp24s10n.4g     256  931bc299  omega.zip
-tbp24s10n.3e     256  899e089d  omega.zip
-tbp24s10n.4e     256  28321dd8  omega.zip
+File           Bytes  CRC32
+7.m10         16,384  6e7d77e1
+8.n10         32,768  9bb61910
+omega.key      8,192  0a63943f
+4.f10         16,384  bf780a8e
+5.h10         16,384  b491647f
+6.j10         16,384  65beba5b
+3.d10         16,384  c678b202
+1.a10         16,384  e0aeada9
+2.c10         16,384  dbc0a47f
+tbp24s10n.3f     256  75ec7472
+tbp24s10n.4f     256  5113a114
+tbp24s10n.3g     256  b6b5d4a0
+tbp24s10n.4g     256  931bc299
+tbp24s10n.3e     256  899e089d
+tbp24s10n.4e     256  28321dd8
 ```
 
 **Omega (`omega`)**
@@ -2915,66 +3094,66 @@ tbp24s10n.4e     256  28321dd8
 **Perfect Billiard (MC-8123, 317-0030) (`pbillrds`)**
 
 ```text
-File            Bytes  CRC32     Zip in a split set
-epr-10626.8n   16,384  51d725e6  pbillrds.zip
-epr-10625.8r   32,768  8977c724  pbillrds.zip
-epr-10627.10n  16,384  2335e6dd  pbillrds.zip
-317-0030.key    8,192  9223f06d  pbillrds.zip
-epr-10622.3h   16,384  23b864ac  pbillrds.zip
-epr-10623.3h   16,384  3dbfb790  pbillrds.zip
-epr-10624.3g   16,384  b80032a9  pbillrds.zip
-epr-10619.3r    8,192  3296b9d9  pbillrd.zip
-epr-10621.3m    8,192  3dca8e4b  pbillrd.zip
-epr-10620.3n    8,192  ee76b079  pbillrd.zip
-pr10628.3a        256  44802169  pbillrd.zip
-pr10633.4d        256  69ca07cc  pbillrd.zip
-pr10632.4a        256  145f950a  pbillrd.zip
-pr10631.3d        256  43d24e17  pbillrd.zip
-pr10629.3b        256  7fdc872c  pbillrd.zip
-pr10630.3c        256  cc1657e5  pbillrd.zip
+File            Bytes  CRC32
+epr-10626.8n   16,384  51d725e6
+epr-10625.8r   32,768  8977c724
+epr-10627.10n  16,384  2335e6dd
+317-0030.key    8,192  9223f06d
+epr-10622.3h   16,384  23b864ac
+epr-10623.3h   16,384  3dbfb790
+epr-10624.3g   16,384  b80032a9
+epr-10619.3r    8,192  3296b9d9
+epr-10621.3m    8,192  3dca8e4b
+epr-10620.3n    8,192  ee76b079
+pr10628.3a        256  44802169
+pr10633.4d        256  69ca07cc
+pr10632.4a        256  145f950a
+pr10631.3d        256  43d24e17
+pr10629.3b        256  7fdc872c
+pr10630.3c        256  cc1657e5
 ```
 
 **Perfect Billiard (MC-8123, 317-5008) (`pbillrdsa`)**
 
 ```text
-File           Bytes  CRC32     Zip in a split set
-20            16,384  da020258  pbillrdsa.zip
-17            32,768  9bb3d467  pbillrdsa.zip
-19            16,384  2335e6dd  pbillrdsa.zip
-317-5008.key   8,192  9223f06d  pbillrdsa.zip
-pb.4          16,384  2f4d4dd3  pbillrd.zip
-pb.5          16,384  9dfccbd3  pbillrd.zip
-pb.6          16,384  b5c3f6f6  pbillrd.zip
-1             16,384  c8ed651e  pbillrdsa.zip
-3             16,384  5282fc86  pbillrdsa.zip
-2             16,384  e9f73f5b  pbillrdsa.zip
-82s129.3a        256  44802169  pbillrd.zip
-82s129.4d        256  69ca07cc  pbillrd.zip
-82s129.4a        256  145f950a  pbillrd.zip
-82s129.3d        256  43d24e17  pbillrd.zip
-82s129.3b        256  7fdc872c  pbillrd.zip
-82s129.3c        256  cc1657e5  pbillrd.zip
+File           Bytes  CRC32
+20            16,384  da020258
+17            32,768  9bb3d467
+19            16,384  2335e6dd
+317-5008.key   8,192  9223f06d
+pb.4          16,384  2f4d4dd3
+pb.5          16,384  9dfccbd3
+pb.6          16,384  b5c3f6f6
+1             16,384  c8ed651e
+3             16,384  5282fc86
+2             16,384  e9f73f5b
+82s129.3a        256  44802169
+82s129.4d        256  69ca07cc
+82s129.4a        256  145f950a
+82s129.3d        256  43d24e17
+82s129.3b        256  7fdc872c
+82s129.3c        256  cc1657e5
 ```
 
 **Perfect Billiard (bootleg) (`pbillrdbl`)**
 
 ```text
-File            Bytes  CRC32     Zip in a split set
-7-27128.8n     32,768  f9ef8bcd  pbillrdbl.zip
-8-27256.8r     65,536  63e85ec6  pbillrdbl.zip
-9-27256.10n    32,768  7ae4866f  pbillrdbl.zip
-4-2764-128.3j  16,384  23b864ac  pbillrdbl.zip
-5-2764-128.3h  16,384  3dbfb790  pbillrdbl.zip
-6-2764-128.3f  16,384  b80032a9  pbillrdbl.zip
-1-27125-64.3r   8,192  3296b9d9  pbillrd.zip
-3-27128-64.3m   8,192  3dca8e4b  pbillrd.zip
-2-27128-64.3n   8,192  ee76b079  pbillrd.zip
-dm74s287n.3a      256  44802169  pbillrd.zip
-dm74s287n.4d      256  69ca07cc  pbillrd.zip
-dm74s287n.4a      256  145f950a  pbillrd.zip
-dm74s287n.3d      256  43d24e17  pbillrd.zip
-dm74s287n.3b      256  7fdc872c  pbillrd.zip
-dm74s287n.3c      256  cc1657e5  pbillrd.zip
+File            Bytes  CRC32
+7-27128.8n     32,768  f9ef8bcd
+8-27256.8r     65,536  63e85ec6
+9-27256.10n    32,768  7ae4866f
+4-2764-128.3j  16,384  23b864ac
+5-2764-128.3h  16,384  3dbfb790
+6-2764-128.3f  16,384  b80032a9
+1-27125-64.3r   8,192  3296b9d9
+3-27128-64.3m   8,192  3dca8e4b
+2-27128-64.3n   8,192  ee76b079
+dm74s287n.3a      256  44802169
+dm74s287n.4d      256  69ca07cc
+dm74s287n.4a      256  145f950a
+dm74s287n.3d      256  43d24e17
+dm74s287n.3b      256  7fdc872c
+dm74s287n.3c      256  cc1657e5
 ```
 
 **Perfect Billiard (`pbillrd`)**
@@ -3070,30 +3249,30 @@ gr09.bpr     32  260fb2b9
 **Grand Champion (set 3) (`grchampb`)**
 
 ```text
-File      Bytes  CRC32     Zip in a split set
-gg01-a    4,096  9a815139  grchampb.zip
-gg02-a    4,096  e35ac684  grchampb.zip
-gg03      4,096  feb0ad96  grchampb.zip
-gg04      4,096  afabfe96  grchampb.zip
-gm09      4,096  d57bd109  grchamp.zip
-gm10      4,096  41ba07f1  grchamp.zip
-gr16      4,096  885d708e  grchamp.zip
-gr15      4,096  a822430b  grchamp.zip
-gm07      4,096  65dcc572  grchamp.zip
-gm08      4,096  224d880c  grchamp.zip
-gm02      4,096  5911948d  grchamp.zip
-gm01      4,096  846f8e89  grchamp.zip
-gr20      4,096  88ba2c03  grchamp.zip
-gr19      4,096  ff34b444  grchamp.zip
-gr21      4,096  2f77a9f3  grchamp.zip
-gr22      4,096  31bb5fc7  grchamp.zip
-gr13      4,096  d5e19ebd  grchamp.zip
-gr14      4,096  d129b8e4  grchamp.zip
-gr10      2,048  b1f0a873  grchamp.zip
-gr12      2,048  f3bc599e  grchamp.zip
-gr11      4,096  54eb3ec9  grchamp.zip
-gr23.bpr     32  41c6c48d  grchamp.zip
-gr09.bpr     32  260fb2b9  grchamp.zip
+File      Bytes  CRC32
+gg01-a    4,096  9a815139
+gg02-a    4,096  e35ac684
+gg03      4,096  feb0ad96
+gg04      4,096  afabfe96
+gm09      4,096  d57bd109
+gm10      4,096  41ba07f1
+gr16      4,096  885d708e
+gr15      4,096  a822430b
+gm07      4,096  65dcc572
+gm08      4,096  224d880c
+gm02      4,096  5911948d
+gm01      4,096  846f8e89
+gr20      4,096  88ba2c03
+gr19      4,096  ff34b444
+gr21      4,096  2f77a9f3
+gr22      4,096  31bb5fc7
+gr13      4,096  d5e19ebd
+gr14      4,096  d129b8e4
+gr10      2,048  b1f0a873
+gr12      2,048  f3bc599e
+gr11      4,096  54eb3ec9
+gr23.bpr     32  41c6c48d
+gr09.bpr     32  260fb2b9
 ```
 
 <a name="grandcross"></a>
@@ -3171,28 +3350,28 @@ File  Bytes  CRC32
 **Gun Dealer (Japan) (`gundealrt`)**
 
 ```text
-File    Bytes  CRC32     Zip in a split set
-1.3j   65,536  1d951292  gundealrt.zip
-3.6p   65,536  01f99de2  gundealr.zip
-2.6b  131,072  508ed0d0  gundealrt.zip
+File    Bytes  CRC32
+1.3j   65,536  1d951292
+3.6p   65,536  01f99de2
+2.6b  131,072  508ed0d0
 ```
 
 **Gun Dealer (Yam! Yam!? hardware, set 1) (`gundealrbl`)**
 
 ```text
-File                 Bytes  CRC32     Zip in a split set
-29.2.am27c512.f10   65,536  7981751e  gundealrbl.zip
-30.3.am27c512.d16   65,536  01f99de2  gundealr.zip
-22.1.d27c010.a16   131,072  7874ec41  gundealr.zip
+File                 Bytes  CRC32
+29.2.am27c512.f10   65,536  7981751e
+30.3.am27c512.d16   65,536  01f99de2
+22.1.d27c010.a16   131,072  7874ec41
 ```
 
 **Gun Dealer (Yam! Yam!? hardware, set 2) (`gundealrbl2`)**
 
 ```text
-File       Bytes  CRC32     Zip in a split set
-gd2.512   65,536  91be1d98  gundealrbl2.zip
-gd3.512   65,536  01f99de2  gundealr.zip
-gd1.010  131,072  7cbb2b1e  gundealrbl2.zip
+File       Bytes  CRC32
+gd2.512   65,536  91be1d98
+gd3.512   65,536  01f99de2
+gd1.010  131,072  7cbb2b1e
 ```
 
 **Gun Dealer (alt card set) (`gundealra`)**
@@ -3228,81 +3407,81 @@ File    Bytes  CRC32
 **Halley's Comet '87 (`halleysc87`)**
 
 ```text
-File        Bytes  CRC32     Zip in a split set
-a62-17.30  16,384  fa2a58a6  halleysc87.zip
-a62-18.31  16,384  f3a078e6  halleysc87.zip
-a62-19.52  16,384  e8bb695c  halleysc87.zip
-a62-20.50  16,384  59ed52cd  halleysc87.zip
-a62_13.5    8,192  7ce290db  halleysc.zip
-a62_14.4    8,192  ea74b1a2  halleysc.zip
-a62_12.78  16,384  c5834a7a  halleysc.zip
-a62_10.77  16,384  3ae7231e  halleysc.zip
-a62_08.80  16,384  b9210dbe  halleysc.zip
-a62_06.79  16,384  600be9ca  halleysc87.zip
-a62_11.89  16,384  d0e9974e  halleysc.zip
-a62_09.88  16,384  e93ef281  halleysc.zip
-a62_07.91  16,384  64c95e8b  halleysc.zip
-a62_05.90  16,384  c3c877ef  halleysc.zip
+File        Bytes  CRC32
+a62-17.30  16,384  fa2a58a6
+a62-18.31  16,384  f3a078e6
+a62-19.52  16,384  e8bb695c
+a62-20.50  16,384  59ed52cd
+a62_13.5    8,192  7ce290db
+a62_14.4    8,192  ea74b1a2
+a62_12.78  16,384  c5834a7a
+a62_10.77  16,384  3ae7231e
+a62_08.80  16,384  b9210dbe
+a62_06.79  16,384  600be9ca
+a62_11.89  16,384  d0e9974e
+a62_09.88  16,384  e93ef281
+a62_07.91  16,384  64c95e8b
+a62_05.90  16,384  c3c877ef
 ```
 
 **Halley's Comet (Japan) (`halleyscja`)**
 
 ```text
-File        Bytes  CRC32     Zip in a split set
-a62_01.30  16,384  a5e82b3e  halleysc.zip
-a62_02.31  16,384  25f5bcd3  halleysc.zip
-a62_03.52  16,384  8e90a97b  halleyscja.zip
-a62_04.50  16,384  fad74dfe  halleysc.zip
-a62_13.5    8,192  7ce290db  halleysc.zip
-a62_14.4    8,192  ea74b1a2  halleysc.zip
-a62_12.78  16,384  c5834a7a  halleysc.zip
-a62_10.77  16,384  3ae7231e  halleysc.zip
-a62_08.80  16,384  b9210dbe  halleysc.zip
-a62_06.79  16,384  600be9ca  halleyscja.zip
-a62_11.89  16,384  d0e9974e  halleysc.zip
-a62_09.88  16,384  e93ef281  halleysc.zip
-a62_07.91  16,384  64c95e8b  halleysc.zip
-a62_05.90  16,384  c3c877ef  halleysc.zip
+File        Bytes  CRC32
+a62_01.30  16,384  a5e82b3e
+a62_02.31  16,384  25f5bcd3
+a62_03.52  16,384  8e90a97b
+a62_04.50  16,384  fad74dfe
+a62_13.5    8,192  7ce290db
+a62_14.4    8,192  ea74b1a2
+a62_12.78  16,384  c5834a7a
+a62_10.77  16,384  3ae7231e
+a62_08.80  16,384  b9210dbe
+a62_06.79  16,384  600be9ca
+a62_11.89  16,384  d0e9974e
+a62_09.88  16,384  e93ef281
+a62_07.91  16,384  64c95e8b
+a62_05.90  16,384  c3c877ef
 ```
 
 **Halley's Comet (Japan, prototype) (`halleyscjp`)**
 
 ```text
-File            Bytes  CRC32     Zip in a split set
-p_0_19f8.30    16,384  10acefe8  halleyscjp.zip
-p_1_87b4.31    16,384  1fe05cff  halleyscjp.zip
-p_2_aaaa.52    16,384  de4a14f0  halleyscjp.zip
-p_3_0341.50    16,384  b4b2b4f1  halleyscjp.zip
-s1_3d02.5       8,192  7ce290db  halleysc.zip
-s2_213d.4       8,192  ea74b1a2  halleysc.zip
-ic-78_3441.78  16,384  c5834a7a  halleysc.zip
-ic-77_a097.77  16,384  3ae7231e  halleysc.zip
-ic-80_7f98.80  16,384  b9210dbe  halleysc.zip
-ic-79_9383.79  16,384  600be9ca  halleyscjp.zip
-ic-89_ef2b.89  16,384  d0e9974e  halleysc.zip
-ic-88_a03d.88  16,384  e93ef281  halleysc.zip
-ic-91_8b4c.91  16,384  64c95e8b  halleysc.zip
-ic-90_057c.90  16,384  c3c877ef  halleysc.zip
+File            Bytes  CRC32
+p_0_19f8.30    16,384  10acefe8
+p_1_87b4.31    16,384  1fe05cff
+p_2_aaaa.52    16,384  de4a14f0
+p_3_0341.50    16,384  b4b2b4f1
+s1_3d02.5       8,192  7ce290db
+s2_213d.4       8,192  ea74b1a2
+ic-78_3441.78  16,384  c5834a7a
+ic-77_a097.77  16,384  3ae7231e
+ic-80_7f98.80  16,384  b9210dbe
+ic-79_9383.79  16,384  600be9ca
+ic-89_ef2b.89  16,384  d0e9974e
+ic-88_a03d.88  16,384  e93ef281
+ic-91_8b4c.91  16,384  64c95e8b
+ic-90_057c.90  16,384  c3c877ef
 ```
 
 **Halley's Comet (Japan, rev 1) (`halleyscj`)**
 
 ```text
-File          Bytes  CRC32     Zip in a split set
-a62_01.30    16,384  a5e82b3e  halleysc.zip
-a62_02.31    16,384  25f5bcd3  halleysc.zip
-a62_03-1.52  16,384  e2fffbe4  halleyscj.zip
-a62_04.50    16,384  fad74dfe  halleysc.zip
-a62_13.5      8,192  7ce290db  halleysc.zip
-a62_14.4      8,192  ea74b1a2  halleysc.zip
-a62_12.78    16,384  c5834a7a  halleysc.zip
-a62_10.77    16,384  3ae7231e  halleysc.zip
-a62_08.80    16,384  b9210dbe  halleysc.zip
-a62_06.79    16,384  600be9ca  halleyscj.zip
-a62_11.89    16,384  d0e9974e  halleysc.zip
-a62_09.88    16,384  e93ef281  halleysc.zip
-a62_07.91    16,384  64c95e8b  halleysc.zip
-a62_05.90    16,384  c3c877ef  halleysc.zip
+File          Bytes  CRC32
+a62_01.30    16,384  a5e82b3e
+a62_02.31    16,384  25f5bcd3
+a62_03-1.52  16,384  e2fffbe4
+a62_04.50    16,384  fad74dfe
+a62_13.5      8,192  7ce290db
+a62_14.4      8,192  ea74b1a2
+a62_12.78    16,384  c5834a7a
+a62_10.77    16,384  3ae7231e
+a62_08.80    16,384  b9210dbe
+a62_06.79    16,384  600be9ca
+a62_11.89    16,384  d0e9974e
+a62_09.88    16,384  e93ef281
+a62_07.91    16,384  64c95e8b
+a62_05.90    16,384  c3c877ef
 ```
 
 **Halley's Comet (US) (`halleysc`)**
@@ -3562,29 +3741,29 @@ s.triv_tg1.u15     32,768  981a2a43
 **Super Triv (French questions) (`strivf`)**
 
 ```text
-File        Bytes  CRC32     Zip in a split set
-pr1.f2      4,096  dcf5da6e  striv.zip
-pr2.4f      4,096  921610ba  striv.zip
-pr3.5f      4,096  c36f0e21  striv.zip
-pr4.6f      4,096  0dc98a97  striv.zip
-bc3.7e      4,096  83f03885  strivf.zip
-bc2.6e      4,096  75f18361  strivf.zip
-bc1.5e      4,096  0d150385  strivf.zip
-snd.5a      4,096  b7ddf84f  striv.zip
-chr3.5a     4,096  8f982a9c  striv.zip
-chr2.4a     4,096  8f982a9c  striv.zip
-chr1.2a     4,096  7ad4358e  striv.zip
-chr0.1a     4,096  8f60229b  striv.zip
-rom.u6     32,768  a32d7a28  strivf.zip
-rom.u7     32,768  bc44ae18  strivf.zip
-tbfd2.u8   32,768  9572984a  strivf.zip
-tbfd3.u9   32,768  d904a2f1  strivf.zip
-tbfl0.u10  32,768  680264a2  strivf.zip
-tbfl1.u11  32,768  33e99d00  strivf.zip
-tbfl2.u12  32,768  2e7a941f  strivf.zip
-tbft0.u13  32,768  7d2e5e89  strivf.zip
-tbft1.u14  32,768  d36246cf  strivf.zip
-tbfd1.u15  32,768  745db398  strivf.zip
+File        Bytes  CRC32
+pr1.f2      4,096  dcf5da6e
+pr2.4f      4,096  921610ba
+pr3.5f      4,096  c36f0e21
+pr4.6f      4,096  0dc98a97
+bc3.7e      4,096  83f03885
+bc2.6e      4,096  75f18361
+bc1.5e      4,096  0d150385
+snd.5a      4,096  b7ddf84f
+chr3.5a     4,096  8f982a9c
+chr2.4a     4,096  8f982a9c
+chr1.2a     4,096  7ad4358e
+chr0.1a     4,096  8f60229b
+rom.u6     32,768  a32d7a28
+rom.u7     32,768  bc44ae18
+tbfd2.u8   32,768  9572984a
+tbfd3.u9   32,768  d904a2f1
+tbfl0.u10  32,768  680264a2
+tbfl1.u11  32,768  33e99d00
+tbfl2.u12  32,768  2e7a941f
+tbft0.u13  32,768  7d2e5e89
+tbft1.u14  32,768  d36246cf
+tbfd1.u15  32,768  745db398
 ```
 
 **Uncle Poo (`unclepoo`)**
@@ -3713,19 +3892,19 @@ a2001.clr    256  1b16b907
 **Munch Mobile (US) (`mnchmobl`)**
 
 ```text
-File       Bytes  CRC32     Zip in a split set
-m1.10e     8,192  a4bebc6a  mnchmobl.zip
-m2.10d     8,192  f502d466  mnchmobl.zip
-mu.2j      8,192  420adbd4  joyfulr.zip
-s1.10a     4,096  c0bcc301  joyfulr.zip
-s2.10b     4,096  96aa11ca  joyfulr.zip
-b1.2c      4,096  8ce3a403  joyfulr.zip
-b2.2b      4,096  0df28913  joyfulr.zip
-f1.1g      8,192  b75411d4  mnchmobl.zip
-f2.3g      8,192  539a43ba  mnchmobl.zip
-f3.5g      8,192  ec996706  mnchmobl.zip
-h          8,192  332584de  joyfulr.zip
-a2001.clr    256  1b16b907  joyfulr.zip
+File       Bytes  CRC32
+m1.10e     8,192  a4bebc6a
+m2.10d     8,192  f502d466
+mu.2j      8,192  420adbd4
+s1.10a     4,096  c0bcc301
+s2.10b     4,096  96aa11ca
+b1.2c      4,096  8ce3a403
+b2.2b      4,096  0df28913
+f1.1g      8,192  b75411d4
+f2.3g      8,192  539a43ba
+f3.5g      8,192  ec996706
+h          8,192  332584de
+a2001.clr    256  1b16b907
 ```
 
 <a name="koikoi"></a>
@@ -3802,15 +3981,15 @@ File      Bytes  CRC32
 **Touche Me (set 2, harder) (`touchemea`)**
 
 ```text
-File      Bytes  CRC32     Zip in a split set
-2.ic107  65,536  4e72312d  touchemea.zip
-1.ic115  32,768  902589aa  toucheme.zip
-3.ic32   65,536  223b4435  toucheme.zip
-4.ic33   65,536  96dcc2f3  toucheme.zip
-5.ic34   65,536  b8667a6b  toucheme.zip
-6.ic8    65,536  d257382f  toucheme.zip
-7.ic9    65,536  feb1b974  toucheme.zip
-8.ic10   65,536  fc6808bf  toucheme.zip
+File      Bytes  CRC32
+2.ic107  65,536  4e72312d
+1.ic115  32,768  902589aa
+3.ic32   65,536  223b4435
+4.ic33   65,536  96dcc2f3
+5.ic34   65,536  b8667a6b
+6.ic8    65,536  d257382f
+7.ic9    65,536  feb1b974
+8.ic10   65,536  fc6808bf
 ```
 
 <a name="looping"></a>
@@ -3842,76 +4021,76 @@ loopvp1.bin      32  6a0c7d87
 **Looping (US, set 1) (`loopingu`)**
 
 ```text
-File         Bytes  CRC32     Zip in a split set
-vli3.5a      8,192  1ac3ccdf  loopingu.zip
-vli1.2a      8,192  97755fd4  loopingu.zip
-l056-6.9a    8,192  548afa52  loopingu.zip
-vli9-5.8a    8,192  5d122f86  loopingu.zip
-i-o.13c      2,048  21e9350c  loopingu.zip
-i-o.13a      4,096  1de29f25  looping.zip
-i-o.11a      4,096  61c74c79  looping.zip
-cop420       1,024  d47fecec  looping.zip
-log2.8a      2,048  ef3284ac  looping.zip
-log1-9-3.6a  2,048  c434c14c  looping.zip
-18s030.11b      32  6a0c7d87  looping.zip
+File         Bytes  CRC32
+vli3.5a      8,192  1ac3ccdf
+vli1.2a      8,192  97755fd4
+l056-6.9a    8,192  548afa52
+vli9-5.8a    8,192  5d122f86
+i-o.13c      2,048  21e9350c
+i-o.13a      4,096  1de29f25
+i-o.11a      4,096  61c74c79
+cop420       1,024  d47fecec
+log2.8a      2,048  ef3284ac
+log1-9-3.6a  2,048  c434c14c
+18s030.11b      32  6a0c7d87
 ```
 
 **Looping (US, set 2) (`loopingua`)**
 
 ```text
-File         Bytes  CRC32     Zip in a split set
-vli3.5a      8,192  1ac3ccdf  loopingua.zip
-vli-4-3      4,096  f32cae2b  loopingua.zip
-vli-8-4      4,096  611e1dbf  loopingua.zip
-l056-6.9a    8,192  548afa52  loopingua.zip
-vli9-5.8a    8,192  5d122f86  loopingua.zip
-i-o-v2.13c   2,048  09765ebe  loopingua.zip
-i-o.13a      4,096  1de29f25  looping.zip
-i-o.11a      4,096  61c74c79  looping.zip
-cop420       1,024  d47fecec  looping.zip
-log2.8a      2,048  ef3284ac  looping.zip
-log1-9-3.6a  2,048  c434c14c  looping.zip
-18s030.11b      32  6a0c7d87  looping.zip
+File         Bytes  CRC32
+vli3.5a      8,192  1ac3ccdf
+vli-4-3      4,096  f32cae2b
+vli-8-4      4,096  611e1dbf
+l056-6.9a    8,192  548afa52
+vli9-5.8a    8,192  5d122f86
+i-o-v2.13c   2,048  09765ebe
+i-o.13a      4,096  1de29f25
+i-o.11a      4,096  61c74c79
+cop420       1,024  d47fecec
+log2.8a      2,048  ef3284ac
+log1-9-3.6a  2,048  c434c14c
+18s030.11b      32  6a0c7d87
 ```
 
 **Looping (US, set 3) (`loopingub`)**
 
 ```text
-File           Bytes  CRC32     Zip in a split set
-lo12-1.2a      4,096  711873ed  loopingub.zip
-lo12-2.4a      4,096  7427edf2  loopingub.zip
-vli-4-3.5a     4,096  f32cae2b  loopingub.zip
-vli-2-4.7a     4,096  ebf41af1  loopingub.zip
-lo56-5.8a      4,096  b377386d  loopingub.zip
-lo56-6.9a      4,096  2b85355f  loopingub.zip
-vli-3-7.10a    4,096  bd7a2106  loopingub.zip
-2v-v.13c       4,096  ff9ac4ec  looping.zip
-v-2.13a        4,096  1de29f25  looping.zip
-11a            4,096  61c74c79  looping.zip
-cop420-njd_n   1,024  d47fecec  looping.zip
-8a             2,048  ef3284ac  looping.zip
-6a             2,048  c434c14c  looping.zip
-tbp18s030.11b     32  6a0c7d87  looping.zip
+File           Bytes  CRC32
+lo12-1.2a      4,096  711873ed
+lo12-2.4a      4,096  7427edf2
+vli-4-3.5a     4,096  f32cae2b
+vli-2-4.7a     4,096  ebf41af1
+lo56-5.8a      4,096  b377386d
+lo56-6.9a      4,096  2b85355f
+vli-3-7.10a    4,096  bd7a2106
+2v-v.13c       4,096  ff9ac4ec
+v-2.13a        4,096  1de29f25
+11a            4,096  61c74c79
+cop420-njd_n   1,024  d47fecec
+8a             2,048  ef3284ac
+6a             2,048  c434c14c
+tbp18s030.11b     32  6a0c7d87
 ```
 
 **Looping (US, set 4) (`loopinguc`)**
 
 ```text
-File           Bytes  CRC32     Zip in a split set
-lo401.a2       4,096  55106ad6  loopinguc.zip
-lo402.a4       4,096  f257b6da  loopinguc.zip
-lo403.a5       4,096  984cfdd7  loopinguc.zip
-lo404.a7       4,096  5c88d100  loopinguc.zip
-lo405.a8       4,096  cf091131  loopinguc.zip
-lo406.a9       4,096  601708bd  loopinguc.zip
-lo407.a10      4,096  587f2320  loopinguc.zip
-lo40a.c13      4,096  ff9ac4ec  looping.zip
-lo40a.a13      4,096  1de29f25  looping.zip
-lo40a.a11      4,096  61c74c79  looping.zip
-cop420-njd_n   1,024  d47fecec  looping.zip
-video.a8       2,048  ef3284ac  looping.zip
-video.a6       2,048  c434c14c  looping.zip
-tbp18s030.b11     32  6a0c7d87  looping.zip
+File           Bytes  CRC32
+lo401.a2       4,096  55106ad6
+lo402.a4       4,096  f257b6da
+lo403.a5       4,096  984cfdd7
+lo404.a7       4,096  5c88d100
+lo405.a8       4,096  cf091131
+lo406.a9       4,096  601708bd
+lo407.a10      4,096  587f2320
+lo40a.c13      4,096  ff9ac4ec
+lo40a.a13      4,096  1de29f25
+lo40a.a11      4,096  61c74c79
+cop420-njd_n   1,024  d47fecec
+video.a8       2,048  ef3284ac
+video.a6       2,048  c434c14c
+tbp18s030.b11     32  6a0c7d87
 ```
 
 **Sky Bumper (`skybump`)**
@@ -3967,51 +4146,51 @@ mg.7e       32  3395b31f
 **Mad Alien (set 2) (`madaliena`)**
 
 ```text
-File      Bytes  CRC32     Zip in a split set
-mk-6.c4   2,048  90be68af  madaliena.zip
-mj-6.4e   2,048  aba10cbb  madaliena.zip
-m7-6.3f   2,048  c3af484c  madaliena.zip
-m6-6.3hj  2,048  78ca5a87  madaliena.zip
-m5-6.3k   2,048  070e81ea  madaliena.zip
-m4-6.3l   2,048  98225cb0  madaliena.zip
-m3-6.4f   2,048  52fea0fc  madaliena.zip
-m2-6.4hj  2,048  dba6c4f6  madaliena.zip
-m1-6.4k   2,048  06991af6  madaliena.zip
-m0-6.4l   2,048  57752b47  madaliena.zip
-m8-1.4de  1,024  46162e7e  madaliena.zip
-m9-1.3de  1,024  4175f5c4  madaliena.zip
-ma-.2bc   1,024  aab16446  madalien.zip
-mf.4h     2,048  5c1e1602  madaliena.zip
-mc.3k     2,048  75072223  madaliena.zip
-me.3l     2,048  740f606d  madaliena.zip
-md.3m     2,048  7813dd11  madaliena.zip
-mb-.5cd   2,048  cb801e49  madalien.zip
-prom.7e      32  e622396a  madaliena.zip
+File      Bytes  CRC32
+mk-6.c4   2,048  90be68af
+mj-6.4e   2,048  aba10cbb
+m7-6.3f   2,048  c3af484c
+m6-6.3hj  2,048  78ca5a87
+m5-6.3k   2,048  070e81ea
+m4-6.3l   2,048  98225cb0
+m3-6.4f   2,048  52fea0fc
+m2-6.4hj  2,048  dba6c4f6
+m1-6.4k   2,048  06991af6
+m0-6.4l   2,048  57752b47
+m8-1.4de  1,024  46162e7e
+m9-1.3de  1,024  4175f5c4
+ma-.2bc   1,024  aab16446
+mf.4h     2,048  5c1e1602
+mc.3k     2,048  75072223
+me.3l     2,048  740f606d
+md.3m     2,048  7813dd11
+mb-.5cd   2,048  cb801e49
+prom.7e      32  e622396a
 ```
 
 **Mad Alien (set 2, alt gfx) (`madalienb`)**
 
 ```text
-File                Bytes  CRC32     Zip in a split set
-mk-6.c4             2,048  90be68af  madalienb.zip
-mj-6.4e             2,048  aba10cbb  madalienb.zip
-m7-6.3f             2,048  c3af484c  madalienb.zip
-m6-6.3hj            2,048  78ca5a87  madalienb.zip
-m5-6.3k             2,048  070e81ea  madalienb.zip
-m4-6.3l             2,048  98225cb0  madalienb.zip
-m3-6.4f             2,048  52fea0fc  madalienb.zip
-m2-6.4hj            2,048  dba6c4f6  madalienb.zip
-m1-6.4k             2,048  06991af6  madalienb.zip
-m0-6.4l             2,048  57752b47  madalienb.zip
-m8-1.4de            1,024  46162e7e  madalienb.zip
-m9-1.3de            1,024  4175f5c4  madalienb.zip
-ma-.2bc             1,024  aab16446  madalien.zip
-mf-1.4h             1,024  9b04c446  madalienb.zip
-mc-1.3k (bad dump)  1,024  2710c47e  madalienb.zip
-me-1.3l             1,024  7328a425  madalienb.zip
-md-1.3m             1,024  b5329929  madalienb.zip
-mb-.5cd             2,048  cb801e49  madalien.zip
-prom.7e                32  e622396a  madalienb.zip
+File                Bytes  CRC32
+mk-6.c4             2,048  90be68af
+mj-6.4e             2,048  aba10cbb
+m7-6.3f             2,048  c3af484c
+m6-6.3hj            2,048  78ca5a87
+m5-6.3k             2,048  070e81ea
+m4-6.3l             2,048  98225cb0
+m3-6.4f             2,048  52fea0fc
+m2-6.4hj            2,048  dba6c4f6
+m1-6.4k             2,048  06991af6
+m0-6.4l             2,048  57752b47
+m8-1.4de            1,024  46162e7e
+m9-1.3de            1,024  4175f5c4
+ma-.2bc             1,024  aab16446
+mf-1.4h             1,024  9b04c446
+mc-1.3k (bad dump)  1,024  2710c47e
+me-1.3l             1,024  7328a425
+md-1.3m             1,024  b5329929
+mb-.5cd             2,048  cb801e49
+prom.7e                32  e622396a
 ```
 
 **Notes**
@@ -4240,12 +4419,12 @@ revngr84.nv                                       4,096  a4417770
 **Revenger '84 (older) (`revenger`)**
 
 ```text
-File                  Bytes  CRC32     Zip in a split set
-r06124.u1 (bad dump)  8,192  fad1a2a5  revenger.zip
-r06124.u2 (bad dump)  8,192  a8e0ee7b  revenger.zip
-r06124.u3 (bad dump)  8,192  cca414a5  revenger.zip
-r06124.u4 (bad dump)  8,192  0b81c303  revenger.zip
-revngr84.nv           4,096  a4417770  revngr84.zip
+File                  Bytes  CRC32
+r06124.u1 (bad dump)  8,192  fad1a2a5
+r06124.u2 (bad dump)  8,192  a8e0ee7b
+r06124.u3 (bad dump)  8,192  cca414a5
+r06124.u4 (bad dump)  8,192  0b81c303
+revngr84.nv           4,096  a4417770
 ```
 
 **Super Glob (`suprglob`)**
@@ -4277,46 +4456,46 @@ dealer.nv  4,096  a6f88459
 **The Glob (earlier) (`theglob2`)**
 
 ```text
-File        Bytes  CRC32     Zip in a split set
-611293.u10  4,096  870af7ce  theglob2.zip
-611293.u9   4,096  a3679782  theglob2.zip
-611293.u8   4,096  67499d1a  theglob2.zip
-611293.u7   4,096  55e53aac  theglob2.zip
-611293.u6   4,096  c64ad743  theglob2.zip
-611293.u5   4,096  f93c3203  theglob2.zip
-611293.u4   4,096  ceea0018  theglob2.zip
-611293.u11  2,048  6ac83f9b  theglob2.zip
-82s123.u66     32  f4f6ddc5  suprglob.zip
+File        Bytes  CRC32
+611293.u10  4,096  870af7ce
+611293.u9   4,096  a3679782
+611293.u8   4,096  67499d1a
+611293.u7   4,096  55e53aac
+611293.u6   4,096  c64ad743
+611293.u5   4,096  f93c3203
+611293.u4   4,096  ceea0018
+611293.u11  2,048  6ac83f9b
+82s123.u66     32  f4f6ddc5
 ```
 
 **The Glob (set 3) (`theglob3`)**
 
 ```text
-File          Bytes  CRC32     Zip in a split set
-theglob3.u10  4,096  969cfaf6  theglob3.zip
-theglob3.u9   4,096  8e6c010a  theglob3.zip
-theglob3.u8   4,096  1c1ca5c8  theglob3.zip
-theglob3.u7   4,096  a54b9d22  theglob3.zip
-theglob3.u6   4,096  5a6f82a9  theglob3.zip
-theglob3.u5   4,096  72f935db  theglob3.zip
-theglob3.u4   4,096  81db53ad  theglob3.zip
-theglob3.u11  2,048  0e2e6359  theglob3.zip
-82s123.u66       32  f4f6ddc5  suprglob.zip
+File          Bytes  CRC32
+theglob3.u10  4,096  969cfaf6
+theglob3.u9   4,096  8e6c010a
+theglob3.u8   4,096  1c1ca5c8
+theglob3.u7   4,096  a54b9d22
+theglob3.u6   4,096  5a6f82a9
+theglob3.u5   4,096  72f935db
+theglob3.u4   4,096  81db53ad
+theglob3.u11  2,048  0e2e6359
+82s123.u66       32  f4f6ddc5
 ```
 
 **The Glob (`theglob`)**
 
 ```text
-File         Bytes  CRC32     Zip in a split set
-globu10.bin  4,096  08fdb495  theglob.zip
-globu9.bin   4,096  827cd56c  theglob.zip
-globu8.bin   4,096  d1219966  theglob.zip
-globu7.bin   4,096  b1649da7  theglob.zip
-globu6.bin   4,096  b3457e67  theglob.zip
-globu5.bin   4,096  89d582cd  theglob.zip
-globu4.bin   4,096  7ee9fdeb  theglob.zip
-globu11.bin  2,048  9e05dee3  theglob.zip
-82s123.u66      32  f4f6ddc5  suprglob.zip
+File         Bytes  CRC32
+globu10.bin  4,096  08fdb495
+globu9.bin   4,096  827cd56c
+globu8.bin   4,096  d1219966
+globu7.bin   4,096  b1649da7
+globu6.bin   4,096  b3457e67
+globu5.bin   4,096  89d582cd
+globu4.bin   4,096  7ee9fdeb
+globu11.bin  2,048  9e05dee3
+82s123.u66      32  f4f6ddc5
 ```
 
 **Notes**
@@ -4537,29 +4716,29 @@ File    Bytes  CRC32
 **Panic Road (Germany) (`panicrg`)**
 
 ```text
-File                         Bytes  CRC32     Zip in a split set
-2g.19m                      32,768  cf759403  panicrg.zip
-1g.19n                      32,768  06877f9b  panicrg.zip
-22d.bin                     32,768  eb1a46e1  panicr.zip
-13f.bin                      8,192  4e6b3c04  panicr.zip
-15f.bin                      8,192  d735b572  panicr.zip
-2a.bin                     131,072  3ac0e5b4  panicr.zip
-2b.bin                     131,072  567d327b  panicr.zip
-2c.bin                     131,072  cd77ec79  panicr.zip
-2d.bin                     131,072  218d2c3e  panicr.zip
-2j.bin                     131,072  80f05923  panicr.zip
-2k.bin                     131,072  35f07bca  panicr.zip
-5d.bin                      16,384  f3466906  panicr.zip
-7d.bin                      16,384  8032c1e9  panicr.zip
-b.14c                          256  145d1e0d  panicr.zip
-a.15c                          256  c75772bc  panicr.zip
-c.13c                          256  11c11bbd  panicr.zip
-12d.bpr                        256  0df8aa3c  panicr.zip
-8a.bpr                         256  908684a6  panicr.zip
-10j.bpr                        256  1dd80ee1  panicr.zip
-d.9b                           256  f99cac4b  panicr.zip
-10l.bpr                        256  f3f29695  panicr.zip
-t5182.rom, from t5182.zip    8,192  d354c8fc  t5182.zip
+File                         Bytes  CRC32
+2g.19m                      32,768  cf759403
+1g.19n                      32,768  06877f9b
+22d.bin                     32,768  eb1a46e1
+13f.bin                      8,192  4e6b3c04
+15f.bin                      8,192  d735b572
+2a.bin                     131,072  3ac0e5b4
+2b.bin                     131,072  567d327b
+2c.bin                     131,072  cd77ec79
+2d.bin                     131,072  218d2c3e
+2j.bin                     131,072  80f05923
+2k.bin                     131,072  35f07bca
+5d.bin                      16,384  f3466906
+7d.bin                      16,384  8032c1e9
+b.14c                          256  145d1e0d
+a.15c                          256  c75772bc
+c.13c                          256  11c11bbd
+12d.bpr                        256  0df8aa3c
+8a.bpr                         256  908684a6
+10j.bpr                        256  1dd80ee1
+d.9b                           256  f99cac4b
+10l.bpr                        256  f3f29695
+t5182.rom, from t5182.zip    8,192  d354c8fc
 ```
 
 **Panic Road (Japan) (`panicr`)**
@@ -4645,18 +4824,18 @@ wm2        8,192  9e7d0b6f
 **Pinbo (bootleg) (`pinbos`)**
 
 ```text
-File        Bytes  CRC32     Zip in a split set
-b4.bin      8,192  d9452d4f  pinbos.zip
-b5.bin      8,192  f80b204c  pinbos.zip
-b6.bin      8,192  ae967d83  pinbos.zip
-b7.bin      8,192  7a584b4e  pinbos.zip
-b8.bin      8,192  32d1df14  pinbos.zip
-rom6.a1    16,384  74fe8e98  pinbo.zip
-rom8.c1    16,384  5a800fe7  pinbo.zip
-rom7.d1    16,384  327a3c21  pinbo.zip
-red.l10       256  e6c9ba52  pinbo.zip
-green.k10     256  1bf2d335  pinbo.zip
-blue.n10      256  e41250ad  pinbo.zip
+File        Bytes  CRC32
+b4.bin      8,192  d9452d4f
+b5.bin      8,192  f80b204c
+b6.bin      8,192  ae967d83
+b7.bin      8,192  7a584b4e
+b8.bin      8,192  32d1df14
+rom6.a1    16,384  74fe8e98
+rom8.c1    16,384  5a800fe7
+rom7.d1    16,384  327a3c21
+red.l10       256  e6c9ba52
+green.k10     256  1bf2d335
+blue.n10      256  e41250ad
 ```
 
 **Pinbo (set 1) (`pinbo`)**
@@ -4679,18 +4858,18 @@ blue.n10      256  e41250ad
 **Pinbo (set 2) (`pinboa`)**
 
 ```text
-File        Bytes  CRC32     Zip in a split set
-rom2.b7     8,192  9a185338  pinbo.zip
-6.bin       8,192  f80b204c  pinboa.zip
-5.bin       8,192  c57fe503  pinboa.zip
-4.bin       8,192  d632b598  pinboa.zip
-8.bin       8,192  32d1df14  pinboa.zip
-rom6.a1    16,384  74fe8e98  pinbo.zip
-rom8.c1    16,384  5a800fe7  pinbo.zip
-2.bin      16,384  33cac92e  pinboa.zip
-red.l10       256  e6c9ba52  pinbo.zip
-green.k10     256  1bf2d335  pinbo.zip
-blue.n10      256  e41250ad  pinbo.zip
+File        Bytes  CRC32
+rom2.b7     8,192  9a185338
+6.bin       8,192  f80b204c
+5.bin       8,192  c57fe503
+4.bin       8,192  d632b598
+8.bin       8,192  32d1df14
+rom6.a1    16,384  74fe8e98
+rom8.c1    16,384  5a800fe7
+2.bin      16,384  33cac92e
+red.l10       256  e6c9ba52
+green.k10     256  1bf2d335
+blue.n10      256  e41250ad
 ```
 
 <a name="pingpongking"></a>
@@ -4867,85 +5046,85 @@ soaps.hi3     32,768  9e20614d
 **Progressive Music Trivia (Question set 2) (`promutrva`)**
 
 ```text
-File           Bytes  CRC32     Zip in a split set
-u16.u16       32,768  e37d48be  promutrv.zip
-mt44ic.44      4,096  8d543ea4  promutrv.zip
-mt46ic.46      4,096  6d6e1f68  promutrv.zip
-mt48ic.48      4,096  f2efe300  promutrv.zip
-mt50ic.50      4,096  ee89d24e  promutrv.zip
-ic64.prm         256  1cf9c914  promutrv.zip
-ic63.prm         256  749da5a8  promutrv.zip
-movie-tv.lo0  32,768  dbf03e62  promutrv.zip
-movie-tv.hi0  32,768  77f09aab  promutrv.zip
-rock-pop.lo1  32,768  4252bc23  promutrva.zip
-rock-pop.hi1  32,768  272aba66  promutrva.zip
-country.lo2   32,768  44673138  promutrva.zip
-country.hi2   32,768  3d35a612  promutrva.zip
-sex.lo3       32,768  397b9c47  promutrva.zip
-enter3.hi3    32,768  a8cf603b  promutrv.zip
+File           Bytes  CRC32
+u16.u16       32,768  e37d48be
+mt44ic.44      4,096  8d543ea4
+mt46ic.46      4,096  6d6e1f68
+mt48ic.48      4,096  f2efe300
+mt50ic.50      4,096  ee89d24e
+ic64.prm         256  1cf9c914
+ic63.prm         256  749da5a8
+movie-tv.lo0  32,768  dbf03e62
+movie-tv.hi0  32,768  77f09aab
+rock-pop.lo1  32,768  4252bc23
+rock-pop.hi1  32,768  272aba66
+country.lo2   32,768  44673138
+country.hi2   32,768  3d35a612
+sex.lo3       32,768  397b9c47
+enter3.hi3    32,768  a8cf603b
 ```
 
 **Progressive Music Trivia (Question set 3) (`promutrvb`)**
 
 ```text
-File              Bytes  CRC32     Zip in a split set
-u16.u16          32,768  e37d48be  promutrv.zip
-mt44.ic44         4,096  8d543ea4  promutrv.zip
-mt46.ic46         4,096  6d6e1f68  promutrv.zip
-mt48.ic48         4,096  f2efe300  promutrv.zip
-mt50.ic50         4,096  ee89d24e  promutrv.zip
-dm74s287n.ic64      256  1cf9c914  promutrv.zip
-dm74s287n.ic63      256  749da5a8  promutrv.zip
-movie-tv.lo0.u8  32,768  dbf03e62  promutrv.zip
-movie-tv.hi0.u7  32,768  77f09aab  promutrv.zip
-rock-pop.lo1.u6  32,768  4252bc23  promutrvb.zip
-rock-pop.hi1.u5  32,768  272aba66  promutrvb.zip
-country.lo2.u4   32,768  44673138  promutrvb.zip
-country.hi2.u3   32,768  3d35a612  promutrvb.zip
-enter3.lo3.u2    32,768  a8cf603b  promutrv.zip
-geninfo.hi3.u1   32,768  2747fd74  promutrvb.zip
+File              Bytes  CRC32
+u16.u16          32,768  e37d48be
+mt44.ic44         4,096  8d543ea4
+mt46.ic46         4,096  6d6e1f68
+mt48.ic48         4,096  f2efe300
+mt50.ic50         4,096  ee89d24e
+dm74s287n.ic64      256  1cf9c914
+dm74s287n.ic63      256  749da5a8
+movie-tv.lo0.u8  32,768  dbf03e62
+movie-tv.hi0.u7  32,768  77f09aab
+rock-pop.lo1.u6  32,768  4252bc23
+rock-pop.hi1.u5  32,768  272aba66
+country.lo2.u4   32,768  44673138
+country.hi2.u3   32,768  3d35a612
+enter3.lo3.u2    32,768  a8cf603b
+geninfo.hi3.u1   32,768  2747fd74
 ```
 
 **Progressive Music Trivia (Question set 4) (`promutrvc`)**
 
 ```text
-File              Bytes  CRC32     Zip in a split set
-u16.u16          32,768  e37d48be  promutrv.zip
-mt44.ic44         4,096  8d543ea4  promutrv.zip
-mt46.ic46         4,096  6d6e1f68  promutrv.zip
-mt48.ic48         4,096  f2efe300  promutrv.zip
-mt50.ic50         4,096  ee89d24e  promutrv.zip
-dm74s287n.ic64      256  1cf9c914  promutrv.zip
-dm74s287n.ic63      256  749da5a8  promutrv.zip
-sports.lo0.u8    32,768  bb28fa92  promutrv.zip
-sports2.hi0.u7   32,768  4d0107d7  promutrvc.zip
-expert.lo1.u6    32,768  19153d1a  promutrvc.zip
-potpouri.hi1.u5  32,768  cbfa6491  promutrvc.zip
-country.lo2.u4   32,768  44673138  promutrvc.zip
-country.hi2.u3   32,768  3d35a612  promutrvc.zip
-sex3.lo3.u2      32,768  1a2322be  promutrvc.zip
-geninfo.hi3.u1   32,768  2747fd74  promutrvc.zip
+File              Bytes  CRC32
+u16.u16          32,768  e37d48be
+mt44.ic44         4,096  8d543ea4
+mt46.ic46         4,096  6d6e1f68
+mt48.ic48         4,096  f2efe300
+mt50.ic50         4,096  ee89d24e
+dm74s287n.ic64      256  1cf9c914
+dm74s287n.ic63      256  749da5a8
+sports.lo0.u8    32,768  bb28fa92
+sports2.hi0.u7   32,768  4d0107d7
+expert.lo1.u6    32,768  19153d1a
+potpouri.hi1.u5  32,768  cbfa6491
+country.lo2.u4   32,768  44673138
+country.hi2.u3   32,768  3d35a612
+sex3.lo3.u2      32,768  1a2322be
+geninfo.hi3.u1   32,768  2747fd74
 ```
 
 **Super Trivia Master (`strvmstr`)**
 
 ```text
-File                          Bytes  CRC32     Zip in a split set
-stm16.u16                    32,768  ae734db9  strvmstr.zip
-stm44.rom                     4,096  e69da710  strvmstr.zip
-stm46.rom                     4,096  d927a1f1  strvmstr.zip
-stm48.rom                     4,096  51719714  strvmstr.zip
-stm50.rom                     4,096  cfc1a1d1  strvmstr.zip
-stm64.prm (bad dump)            256  69ebc0b8  strvmstr.zip
-sex2.lo0                     32,768  9c68b277  strvmstr.zip
-sports.hi0                   32,768  3678fb79  strvmstr.zip
-movies.lo1                   32,768  16cba1b7  strvmstr.zip
-rock-pop.hi1                 32,768  e2954db6  strvmstr.zip
-sci-fi.lo2                   32,768  b5595f81  strvmstr.zip
-cars.hi2                     32,768  50310557  strvmstr.zip
-potprri.lo3                  32,768  427eada9  strvmstr.zip
-entrtn.hi3                   32,768  a8cf603b  strvmstr.zip
-ic63.prm, from promutrv.zip     256  749da5a8  promutrv.zip
+File                          Bytes  CRC32
+stm16.u16                    32,768  ae734db9
+stm44.rom                     4,096  e69da710
+stm46.rom                     4,096  d927a1f1
+stm48.rom                     4,096  51719714
+stm50.rom                     4,096  cfc1a1d1
+stm64.prm (bad dump)            256  69ebc0b8
+sex2.lo0                     32,768  9c68b277
+sports.hi0                   32,768  3678fb79
+movies.lo1                   32,768  16cba1b7
+rock-pop.hi1                 32,768  e2954db6
+sci-fi.lo2                   32,768  b5595f81
+cars.hi2                     32,768  50310557
+potprri.lo3                  32,768  427eada9
+entrtn.hi3                   32,768  a8cf603b
+ic63.prm, from promutrv.zip     256  749da5a8
 ```
 
 **Notes**
@@ -5006,35 +5185,35 @@ rom12.bin  131,072  cd8b6b5d
 **Quantum (prototype) (`quantump`)**
 
 ```text
-File           Bytes  CRC32     Zip in a split set
-quantump.2e    8,192  176d73d3  quantump.zip
-quantump.3e    8,192  12fc631f  quantump.zip
-quantump.2f    8,192  b64fab48  quantump.zip
-quantump.3f    8,192  a52a9433  quantump.zip
-quantump.2hj   8,192  5b29cba3  quantump.zip
-quantump.3hj   8,192  c64fc03a  quantump.zip
-quantump.2k    8,192  854f9c09  quantump.zip
-quantump.3k    8,192  1aac576c  quantump.zip
-quantump.2l    8,192  1285b5e7  quantump.zip
-quantump.3l    8,192  e19de844  quantump.zip
-136002-125.6h    256  5903af03  quantum.zip
+File           Bytes  CRC32
+quantump.2e    8,192  176d73d3
+quantump.3e    8,192  12fc631f
+quantump.2f    8,192  b64fab48
+quantump.3f    8,192  a52a9433
+quantump.2hj   8,192  5b29cba3
+quantump.3hj   8,192  c64fc03a
+quantump.2k    8,192  854f9c09
+quantump.3k    8,192  1aac576c
+quantump.2l    8,192  1285b5e7
+quantump.3l    8,192  e19de844
+136002-125.6h    256  5903af03
 ```
 
 **Quantum (rev 1) (`quantum1`)**
 
 ```text
-File            Bytes  CRC32     Zip in a split set
-136016-101.2e   8,192  5af0bd5b  quantum1.zip
-136016-106.3e   8,192  f9724666  quantum1.zip
-136016-102.2f   8,192  408d34f4  quantum.zip
-136016-107.3f   8,192  63154484  quantum.zip
-136016-103.2hj  8,192  948f228b  quantum1.zip
-136016-108.3hj  8,192  e4c48e4e  quantum1.zip
-136016-104.2k   8,192  bf271e5c  quantum.zip
-136016-109.3k   8,192  d2894424  quantum.zip
-136016-105.2l   8,192  13ec512c  quantum.zip
-136016-110.3l   8,192  acb50363  quantum.zip
-136002-125.6h     256  5903af03  quantum.zip
+File            Bytes  CRC32
+136016-101.2e   8,192  5af0bd5b
+136016-106.3e   8,192  f9724666
+136016-102.2f   8,192  408d34f4
+136016-107.3f   8,192  63154484
+136016-103.2hj  8,192  948f228b
+136016-108.3hj  8,192  e4c48e4e
+136016-104.2k   8,192  bf271e5c
+136016-109.3k   8,192  d2894424
+136016-105.2l   8,192  13ec512c
+136016-110.3l   8,192  acb50363
+136002-125.6h     256  5903af03
 ```
 
 **Quantum (rev 2) (`quantum`)**
@@ -5088,22 +5267,22 @@ quasar.snd  2,048  9e489768
 **Quasar (set 2) (`quasara`)**
 
 ```text
-File        Bytes  CRC32     Zip in a split set
-7b_01.bin   2,048  20a7feaf  quasar.zip
-6b_02.bin   2,048  c14af4a1  quasar.zip
-5b_03.bin   2,048  3f051d8b  quasar.zip
-3b_04.bin   2,048  e14d04ed  quasar.zip
-2b_05.bin   2,048  f2113222  quasar.zip
-7c_06.bin   1,024  f7f1267d  quasar.zip
-6c_07.bin   1,024  772004eb  quasar.zip
-5c_08.bin   1,024  7a87b6f3  quasar.zip
-3c_09.bin   1,024  ef87c2cb  quasar.zip
-2c_10a.bin  1,024  a31c0435  quasara.zip
-quasar.snd  2,048  9e489768  quasar.zip
-6g.bin      2,048  deb2f4a9  quasar.zip
-7g.bin      2,048  76222f30  quasar.zip
-9g.bin      2,048  fd0a36e9  quasar.zip
-12m_q.bin     512  1ab8633d  quasar.zip
+File        Bytes  CRC32
+7b_01.bin   2,048  20a7feaf
+6b_02.bin   2,048  c14af4a1
+5b_03.bin   2,048  3f051d8b
+3b_04.bin   2,048  e14d04ed
+2b_05.bin   2,048  f2113222
+7c_06.bin   1,024  f7f1267d
+6c_07.bin   1,024  772004eb
+5c_08.bin   1,024  7a87b6f3
+3c_09.bin   1,024  ef87c2cb
+2c_10a.bin  1,024  a31c0435
+quasar.snd  2,048  9e489768
+6g.bin      2,048  deb2f4a9
+7g.bin      2,048  76222f30
+9g.bin      2,048  fd0a36e9
+12m_q.bin     512  1ab8633d
 ```
 
 <a name="quizpunch"></a>
@@ -5310,29 +5489,29 @@ sound14                   4,194,304  b26f9a81
 **Rock'n Tread (Japan, alternate) (`rockna`)**
 
 ```text
-File                          Bytes  CRC32     Zip in a split set
-rock_n_1_vj-98344_1         524,288  6078fa48  rockna.zip
-rock_n_1_vj-98344_4         524,288  c8310bd0  rockna.zip
-rock_n_1_vj-98344_8.bin   2,097,152  fa3f6f9c  rockn.zip
-rock_n_1_vj-98344_9.bin   2,097,152  3d12a688  rockn.zip
-rock_n_1_vj-98344_13.bin  2,097,152  261b99a0  rockn.zip
-rock_n_1_vj-98344_6.bin   1,048,576  5551717f  rockn.zip
-rock_n_1_vj-98344_10.bin    524,288  918663a8  rockn.zip
-sound00                   4,194,304  c354f753  rockn.zip
-sound01                   4,194,304  5b42999e  rockn.zip
-sound02                   4,194,304  8306f302  rockn.zip
-sound03                   4,194,304  3fda842c  rockn.zip
-sound04                   4,194,304  86d4f289  rockn.zip
-sound05                   4,194,304  f8dbf47d  rockn.zip
-sound06                   4,194,304  525aff97  rockn.zip
-sound07                   4,194,304  5bd8bb95  rockn.zip
-sound08                   4,194,304  304c1643  rockn.zip
-sound09                   4,194,304  78c22c56  rockn.zip
-sound10                   4,194,304  d5e8d8a5  rockn.zip
-sound11                   4,194,304  569ef4dd  rockn.zip
-sound12                   4,194,304  aae8d59c  rockn.zip
-sound13                   4,194,304  9ec1459b  rockn.zip
-sound14                   4,194,304  b26f9a81  rockn.zip
+File                          Bytes  CRC32
+rock_n_1_vj-98344_1         524,288  6078fa48
+rock_n_1_vj-98344_4         524,288  c8310bd0
+rock_n_1_vj-98344_8.bin   2,097,152  fa3f6f9c
+rock_n_1_vj-98344_9.bin   2,097,152  3d12a688
+rock_n_1_vj-98344_13.bin  2,097,152  261b99a0
+rock_n_1_vj-98344_6.bin   1,048,576  5551717f
+rock_n_1_vj-98344_10.bin    524,288  918663a8
+sound00                   4,194,304  c354f753
+sound01                   4,194,304  5b42999e
+sound02                   4,194,304  8306f302
+sound03                   4,194,304  3fda842c
+sound04                   4,194,304  86d4f289
+sound05                   4,194,304  f8dbf47d
+sound06                   4,194,304  525aff97
+sound07                   4,194,304  5bd8bb95
+sound08                   4,194,304  304c1643
+sound09                   4,194,304  78c22c56
+sound10                   4,194,304  d5e8d8a5
+sound11                   4,194,304  569ef4dd
+sound12                   4,194,304  aae8d59c
+sound13                   4,194,304  9ec1459b
+sound14                   4,194,304  b26f9a81
 ```
 
 **Rock'n Tread 2 (Japan) (`rockn2`)**
@@ -5420,15 +5599,15 @@ hss-08.65  1,024  bd14d0b0
 **Safari Rally (Japan) (`safarirj`)**
 
 ```text
-File      Bytes  CRC32     Zip in a split set
-rl-01.9   1,024  cf7703c9  safarir.zip
-rl-02.1   1,024  1013ecd3  safarir.zip
-rl-03.10  1,024  84545894  safarir.zip
-rl-04.2   1,024  5dd12f96  safarir.zip
-rl-05.11  1,024  935ed469  safarirj.zip
-rl-06.3   1,024  24c1cd42  safarir.zip
-rl-08.43  1,024  d6a50aac  safarirj.zip
-rl-07.40  1,024  ba525203  safarir.zip
+File      Bytes  CRC32
+rl-01.9   1,024  cf7703c9
+rl-02.1   1,024  1013ecd3
+rl-03.10  1,024  84545894
+rl-04.2   1,024  5dd12f96
+rl-05.11  1,024  935ed469
+rl-06.3   1,024  24c1cd42
+rl-08.43  1,024  d6a50aac
+rl-07.40  1,024  ba525203
 ```
 
 **Safari Rally (World) (`safarir`)**
@@ -5454,39 +5633,39 @@ rl-07.40  1,024  ba525203
 **Exerizer (Japan) (`exerizer`)**
 
 ```text
-File     Bytes  CRC32     Zip in a split set
-1.2v    32,768  5df72a5d  exerizer.zip
-2.3v    32,768  e15e0263  skyfox.zip
-9.5n    32,768  0b283bf5  skyfox.zip
-3-1.7w  65,536  3a17a929  skyfox.zip
-4.7u    65,536  358053bb  skyfox.zip
-5-1.7t  65,536  c1215a6e  skyfox.zip
-6.7s    65,536  cc37e15d  skyfox.zip
-7.7p    65,536  c9bbfe5c  exerizer.zip
-8.7n    65,536  0e3edc49  skyfox.zip
-10.5e   32,768  19f58f9c  skyfox.zip
-r.1c       256  79913c7f  skyfox.zip
-g.1b       256  fb73d434  skyfox.zip
-b.1d       256  60d2ab41  skyfox.zip
+File     Bytes  CRC32
+1.2v    32,768  5df72a5d
+2.3v    32,768  e15e0263
+9.5n    32,768  0b283bf5
+3-1.7w  65,536  3a17a929
+4.7u    65,536  358053bb
+5-1.7t  65,536  c1215a6e
+6.7s    65,536  cc37e15d
+7.7p    65,536  c9bbfe5c
+8.7n    65,536  0e3edc49
+10.5e   32,768  19f58f9c
+r.1c       256  79913c7f
+g.1b       256  fb73d434
+b.1d       256  60d2ab41
 ```
 
 **Exerizer (bootleg) (`exerizerb`)**
 
 ```text
-File           Bytes  CRC32     Zip in a split set
-1-a           32,768  5df72a5d  exerizerb.zip
-skyfox2.bin   32,768  e15e0263  skyfox.zip
-skyfox9.bin   32,768  0b283bf5  skyfox.zip
-1-c           65,536  450e9381  exerizerb.zip
-skyfox4.bin   65,536  358053bb  skyfox.zip
-1-e           65,536  50a38c60  exerizerb.zip
-skyfox6.bin   65,536  cc37e15d  skyfox.zip
-1-g           65,536  c9bbfe5c  exerizerb.zip
-skyfox8.bin   65,536  0e3edc49  skyfox.zip
-skyfox10.bin  32,768  19f58f9c  skyfox.zip
-sfoxrprm.bin     256  79913c7f  skyfox.zip
-sfoxgprm.bin     256  fb73d434  skyfox.zip
-sfoxbprm.bin     256  60d2ab41  skyfox.zip
+File           Bytes  CRC32
+1-a           32,768  5df72a5d
+skyfox2.bin   32,768  e15e0263
+skyfox9.bin   32,768  0b283bf5
+1-c           65,536  450e9381
+skyfox4.bin   65,536  358053bb
+1-e           65,536  50a38c60
+skyfox6.bin   65,536  cc37e15d
+1-g           65,536  c9bbfe5c
+skyfox8.bin   65,536  0e3edc49
+skyfox10.bin  32,768  19f58f9c
+sfoxrprm.bin     256  79913c7f
+sfoxgprm.bin     256  fb73d434
+sfoxbprm.bin     256  60d2ab41
 ```
 
 **Sky Fox (`skyfox`)**
@@ -5517,15 +5696,15 @@ sfoxbprm.bin     256  60d2ab41
 **Space Bugger (set 2) (`sbuggera`)**
 
 ```text
-File                    Bytes  CRC32     Zip in a split set
-bug_g10.u35             2,048  60a3044d  sbuggera.zip
-bug_c10.u22             2,048  34a829f7  sbuggera.zip
-bug_f10.u34             2,048  e2f7a51c  sbuggera.zip
-bug_b10.u21             2,048  3c9a467a  sbuggera.zip
-bug_a10.u20             2,048  f6f58aba  sbuggera.zip
-bug_e10.u33             2,048  fefd9c5e  sbuggera.zip
-bug_d10.u32 (bad dump)  2,048  c807742f  sbuggera.zip
-spbugger.gfx            4,096  d3f345b5  sbugger.zip
+File                    Bytes  CRC32
+bug_g10.u35             2,048  60a3044d
+bug_c10.u22             2,048  34a829f7
+bug_f10.u34             2,048  e2f7a51c
+bug_b10.u21             2,048  3c9a467a
+bug_a10.u20             2,048  f6f58aba
+bug_e10.u33             2,048  fefd9c5e
+bug_d10.u32 (bad dump)  2,048  c807742f
+spbugger.gfx            4,096  d3f345b5
 ```
 
 **Notes**
@@ -5561,41 +5740,41 @@ bm2v  2,048  2858cf5c
 **Meteors (`meteors`)**
 
 ```text
-File         Bytes  CRC32     Zip in a split set
-1hz1_2.1ab   2,048  86de2a63  meteors.zip
-2hz1_2.1cd   2,048  7ef2c421  meteors.zip
-3hz1_2.2ab   2,048  6d631f33  meteors.zip
-4hz1_2.2cd   2,048  48cb5acc  meteors.zip
-6hz1_2.3cd   2,048  39541265  meteors.zip
-7hz1_2.4ab   2,048  e718e807  meteors.zip
-mbv21_2.4cd  2,048  f805c3cd  spcforce.zip
-vms.10l      2,048  b14ccd57  meteors.zip
-rm1h1_2.6st  2,048  409fef31  meteors.zip
-rm2h1_2.7st  2,048  b3981251  meteors.zip
-gm1h1_2.6pr  2,048  0b85c282  meteors.zip
-gm2h1_2.7pr  2,048  0997d945  meteors.zip
-bm1h1_2.6nm  2,048  f9501c8e  meteors.zip
-bm2h1_2.7nm  2,048  2858cf5c  meteors.zip
+File         Bytes  CRC32
+1hz1_2.1ab   2,048  86de2a63
+2hz1_2.1cd   2,048  7ef2c421
+3hz1_2.2ab   2,048  6d631f33
+4hz1_2.2cd   2,048  48cb5acc
+6hz1_2.3cd   2,048  39541265
+7hz1_2.4ab   2,048  e718e807
+mbv21_2.4cd  2,048  f805c3cd
+vms.10l      2,048  b14ccd57
+rm1h1_2.6st  2,048  409fef31
+rm2h1_2.7st  2,048  b3981251
+gm1h1_2.6pr  2,048  0b85c282
+gm2h1_2.7pr  2,048  0997d945
+bm1h1_2.6nm  2,048  f9501c8e
+bm2h1_2.7nm  2,048  2858cf5c
 ```
 
 **Space Force (set 2) (`spcforc2`)**
 
 ```text
-File         Bytes  CRC32     Zip in a split set
-spacefor.1a  2,048  ef6fdccb  spcforc2.zip
-spacefor.1c  2,048  44bd1cdd  spcforc2.zip
-spacefor.2a  2,048  fcbc7df7  spcforc2.zip
-vm4          2,048  c5b073b9  spcforc2.zip
-spacefor.3c  2,048  9fd52301  spcforc2.zip
-spacefor.4a  2,048  89aefc0a  spcforc2.zip
-m8v4f.4c     2,048  f805c3cd  spcforce.zip
-vm5.k10      2,048  8820913c  spcforce.zip
-spacefor.6s  2,048  848ae522  spcforc2.zip
-rm2v1.7s     2,048  fbbfa05a  spcforce.zip
-spacefor.6p  2,048  95446911  spcforc2.zip
-gm2v1.7p     2,048  0cd89ce2  spcforce.zip
-bm1v2.6m     2,048  130869ce  spcforce.zip
-bm2v1.7m     2,048  472f0a9b  spcforce.zip
+File         Bytes  CRC32
+spacefor.1a  2,048  ef6fdccb
+spacefor.1c  2,048  44bd1cdd
+spacefor.2a  2,048  fcbc7df7
+vm4          2,048  c5b073b9
+spacefor.3c  2,048  9fd52301
+spacefor.4a  2,048  89aefc0a
+m8v4f.4c     2,048  f805c3cd
+vm5.k10      2,048  8820913c
+spacefor.6s  2,048  848ae522
+rm2v1.7s     2,048  fbbfa05a
+spacefor.6p  2,048  95446911
+gm2v1.7p     2,048  0cd89ce2
+bm1v2.6m     2,048  130869ce
+bm2v1.7m     2,048  472f0a9b
 ```
 
 **Space Force (set 1) (`spcforce`)**
@@ -5743,27 +5922,27 @@ dm74s288n.7a      32  5779e751
 **Hec's Spinkick (`spinkick`)**
 
 ```text
-File          Bytes  CRC32     Zip in a split set
-spinkick.r2  32,768  1dcaec5e  sfkick.zip
-spinkick.r3  32,768  e86a194a  spinkick.zip
-spinkick.r4  32,768  ee1b344e  sfkick.zip
-spinkick.r5  32,768  8e8bd9cf  sfkick.zip
-spinkick.r6  32,768  7a91ac4b  sfkick.zip
-spinkick.r7  32,768  8cd94c63  sfkick.zip
-spinkick.r1  32,768  2f5e3b7a  sfkick.zip
+File          Bytes  CRC32
+spinkick.r2  32,768  1dcaec5e
+spinkick.r3  32,768  e86a194a
+spinkick.r4  32,768  ee1b344e
+spinkick.r5  32,768  8e8bd9cf
+spinkick.r6  32,768  7a91ac4b
+spinkick.r7  32,768  8cd94c63
+spinkick.r1  32,768  2f5e3b7a
 ```
 
 **Super Free Kick (set 2) (`sfkicka`)**
 
 ```text
-File       Bytes  CRC32     Zip in a split set
-c145.bin  32,768  1dcaec5e  sfkick.zip
-c146.bin  32,768  57afc4c6  sfkicka.zip
-c147.bin  32,768  ee1b344e  sfkick.zip
-c149.bin  32,768  2edbf61f  sfkicka.zip
-c150.bin  32,768  20412918  sfkicka.zip
-c151.bin  32,768  8cd94c63  sfkick.zip
-c130.bin  32,768  2f5e3b7a  sfkick.zip
+File       Bytes  CRC32
+c145.bin  32,768  1dcaec5e
+c146.bin  32,768  57afc4c6
+c147.bin  32,768  ee1b344e
+c149.bin  32,768  2edbf61f
+c150.bin  32,768  20412918
+c151.bin  32,768  8cd94c63
+c130.bin  32,768  2f5e3b7a
 ```
 
 **Super Free Kick (set 1) (`sfkick`)**
@@ -5804,17 +5983,17 @@ pnp_1.1d_font_odd.u5   262,144  6c0aa161
 **Super Pinball Action (Japan) (`spbactnj`)**
 
 ```text
-File       Bytes  CRC32     Zip in a split set
-a-u68.1  131,072  b5b2d824  spbactnj.zip
-a-u67.2  131,072  9577b48b  spbactnj.zip
-a-u14.3   65,536  57f4c503  spbactn.zip
-a-u19    131,072  87427d7d  spbactn.zip
-b-u98    262,144  315eab4d  spbactn.zip
-b-u99    262,144  7b76efd9  spbactn.zip
-b-u104   262,144  b648a40a  spbactn.zip
-b-u105   262,144  0172d79a  spbactn.zip
-b-u110   262,144  862ebacd  spbactn.zip
-b-u111   262,144  1cc1379a  spbactn.zip
+File       Bytes  CRC32
+a-u68.1  131,072  b5b2d824
+a-u67.2  131,072  9577b48b
+a-u14.3   65,536  57f4c503
+a-u19    131,072  87427d7d
+b-u98    262,144  315eab4d
+b-u99    262,144  7b76efd9
+b-u104   262,144  b648a40a
+b-u105   262,144  0172d79a
+b-u110   262,144  862ebacd
+b-u111   262,144  1cc1379a
 ```
 
 **Super Pinball Action (US) (`spbactn`)**
@@ -6239,23 +6418,23 @@ spo-001_03     32,768  a6af8e41
 **Trivia ? Whiz Edition 2 (6221-05, Original rev Sex trivia ROMs) (`trvwz2a`)**
 
 ```text
-File               Bytes  CRC32     Zip in a split set
-6221-05_u5-0e.u5   8,192  97b8d320  trvwz2.zip
-6221-05_u6-0e.u6   8,192  2e86288d  trvwz2.zip
-trvs_u39.u39       8,192  b9d9a80e  trvwz2.zip
-trvs_u38.u38       8,192  8348083e  trvwz2.zip
-trvs_u37.u37       8,192  b4d3c9f4  trvwz2.zip
-trvs_u40a.u40      8,192  fbfae092  trvwz2.zip
-ent-101.01a       32,768  3825ac47  trvwz2.zip
-ent-101.02a       32,768  a0153407  trvwz2.zip
-ent-101.03a       32,768  755b16ab  trvwz2.zip
-gen-101.01a       32,768  74d14039  trvwz2.zip
-gen-101.02a       32,768  b1b930d8  trvwz2.zip
-spo-101.01a       32,768  9dc4ba98  trvwz2.zip
-spo-101.02a       32,768  9c106ad9  trvwz2.zip
-spo-101.03a       32,768  3d69c3a3  trvwz2.zip
-sex-101.01        32,768  069b59a3  trvwz2a.zip
-sex-101.02        32,768  938d319f  trvwz2a.zip
+File               Bytes  CRC32
+6221-05_u5-0e.u5   8,192  97b8d320
+6221-05_u6-0e.u6   8,192  2e86288d
+trvs_u39.u39       8,192  b9d9a80e
+trvs_u38.u38       8,192  8348083e
+trvs_u37.u37       8,192  b4d3c9f4
+trvs_u40a.u40      8,192  fbfae092
+ent-101.01a       32,768  3825ac47
+ent-101.02a       32,768  a0153407
+ent-101.03a       32,768  755b16ab
+gen-101.01a       32,768  74d14039
+gen-101.02a       32,768  b1b930d8
+spo-101.01a       32,768  9dc4ba98
+spo-101.02a       32,768  9c106ad9
+spo-101.03a       32,768  3d69c3a3
+sex-101.01        32,768  069b59a3
+sex-101.02        32,768  938d319f
 ```
 
 **Trivia ? Whiz Edition 2 (6221-05, Rev A question ROMs) (`trvwz2`)**
@@ -6283,23 +6462,23 @@ sex-101.02a       32,768  2596091b
 **Trivia ? Whiz Edition 3 (6221-04, U5-0E, vertical) (`trvwz3v`)**
 
 ```text
-File               Bytes  CRC32     Zip in a split set
-6221-05_u5-0e.u5   8,192  97b8d320  trvwz3v.zip
-6221-05_u6-0e.u6   8,192  2e86288d  trvwz3v.zip
-trvs_u39.u39       8,192  b9d9a80e  trvwz3v.zip
-trvs_u38.u38       8,192  8348083e  trvwz3v.zip
-trvs_u37.u37       8,192  b4d3c9f4  trvwz3v.zip
-trvs_u40a.u40      8,192  fbfae092  trvwz3v.zip
-spo-002_01        32,768  974dca96  trvwz3.zip
-spo-002_02        32,768  e15ef8d0  trvwz3.zip
-spo-002_03        32,768  503115a1  trvwz3.zip
-ent-002_01        32,768  0e4fe73d  trvwz3.zip
-ent-002_02        32,768  f56c0935  trvwz3.zip
-ent-002_03        32,768  057f6676  trvwz3.zip
-gen-002_01        32,768  1fa46b86  trvwz3.zip
-gen-002_02        32,768  b395cd97  trvwz3.zip
-sex-002_01        32,768  15d16703  trvwz3v.zip
-sex-002_02        32,768  647f3394  trvwz3v.zip
+File               Bytes  CRC32
+6221-05_u5-0e.u5   8,192  97b8d320
+6221-05_u6-0e.u6   8,192  2e86288d
+trvs_u39.u39       8,192  b9d9a80e
+trvs_u38.u38       8,192  8348083e
+trvs_u37.u37       8,192  b4d3c9f4
+trvs_u40a.u40      8,192  fbfae092
+spo-002_01        32,768  974dca96
+spo-002_02        32,768  e15ef8d0
+spo-002_03        32,768  503115a1
+ent-002_01        32,768  0e4fe73d
+ent-002_02        32,768  f56c0935
+ent-002_03        32,768  057f6676
+gen-002_01        32,768  1fa46b86
+gen-002_02        32,768  b395cd97
+sex-002_01        32,768  15d16703
+sex-002_02        32,768  647f3394
 ```
 
 **Notes**
@@ -6316,20 +6495,20 @@ sex-002_02        32,768  647f3394  trvwz3v.zip
 **Tunnel Hunt (Centuri) (`tunhuntc`)**
 
 ```text
-File     Bytes  CRC32     Zip in a split set
-001.lm1  2,048  2601a3a4  tunhunt.zip
-002.k1   2,048  29bbf3df  tunhunt.zip
-003.j1   2,048  360c0f47  tunhuntc.zip
-004.fh1  2,048  4d6c920e  tunhunt.zip
-005.ef1  2,048  e17badf0  tunhunt.zip
-006.d1   2,048  c3ae8519  tunhunt.zip
-019.c10  1,024  d6fd45a9  tunhunt.zip
-016.a8     512  830e6c34  tunhunt.zip
-017.b8     512  5bef8b5a  tunhunt.zip
-013.d11     32  66f1f5eb  tunhunt.zip
-014.c11     32  662444b2  tunhunt.zip
-015.n4     256  00e224a0  tunhunt.zip
-018.h9   1,024  6547c208  tunhunt.zip
+File     Bytes  CRC32
+001.lm1  2,048  2601a3a4
+002.k1   2,048  29bbf3df
+003.j1   2,048  360c0f47
+004.fh1  2,048  4d6c920e
+005.ef1  2,048  e17badf0
+006.d1   2,048  c3ae8519
+019.c10  1,024  d6fd45a9
+016.a8     512  830e6c34
+017.b8     512  5bef8b5a
+013.d11     32  66f1f5eb
+014.c11     32  662444b2
+015.n4     256  00e224a0
+018.h9   1,024  6547c208
 ```
 
 **Tunnel Hunt (`tunhunt`)**
@@ -6360,29 +6539,29 @@ File        Bytes  CRC32
 **Alley Master (`alleymas`)**
 
 ```text
-File                  Bytes  CRC32     Zip in a split set
-02-13509-00.u101      8,192  4273e260  alleymas.zip
-02-13510-00.u102     16,384  eb6575aa  alleymas.zip
-02-13511-00.u103     16,384  cc9d778c  alleymas.zip
-02-13512-00.u104     16,384  8edb129b  alleymas.zip
-02-13513-00.u105     16,384  a342dc8e  alleymas.zip
-02-13514-00.u106     16,384  b396c254  alleymas.zip
-02-13515-00.u107     16,384  3ca13e8c  alleymas.zip
-02-13516-00.u003      8,192  3fee63ae  upyoural.zip
-02-13517-00.u004     16,384  d302b5d1  upyoural.zip
-02-13518-00.u005     16,384  79bdb24d  upyoural.zip
-02-13519-00.u006     16,384  f0b15d68  upyoural.zip
-02-13520-00.u007     16,384  6974036c  upyoural.zip
-02-13521-00.u008     16,384  a4357b5a  upyoural.zip
-02-13522-00.u009     16,384  6d74274e  upyoural.zip
-02-13501-00.u093      8,192  54456e6f  alleymas.zip
-02-13502-00.u094      8,192  edc240da  alleymas.zip
-02-13503-00.u095      8,192  19793ed0  alleymas.zip
-02-13504-00.u092      8,192  a020eab5  upyoural.zip
-02-13505-00.u069      8,192  79abb979  upyoural.zip
-02-13506-00.u068      8,192  0c583385  upyoural.zip
-02-13507-00.u090      8,192  0e1769e3  upyoural.zip
-eeprom-alleymas.bin     128  8c622ba1  upyoural.zip
+File                  Bytes  CRC32
+02-13509-00.u101      8,192  4273e260
+02-13510-00.u102     16,384  eb6575aa
+02-13511-00.u103     16,384  cc9d778c
+02-13512-00.u104     16,384  8edb129b
+02-13513-00.u105     16,384  a342dc8e
+02-13514-00.u106     16,384  b396c254
+02-13515-00.u107     16,384  3ca13e8c
+02-13516-00.u003      8,192  3fee63ae
+02-13517-00.u004     16,384  d302b5d1
+02-13518-00.u005     16,384  79bdb24d
+02-13519-00.u006     16,384  f0b15d68
+02-13520-00.u007     16,384  6974036c
+02-13521-00.u008     16,384  a4357b5a
+02-13522-00.u009     16,384  6d74274e
+02-13501-00.u093      8,192  54456e6f
+02-13502-00.u094      8,192  edc240da
+02-13503-00.u095      8,192  19793ed0
+02-13504-00.u092      8,192  a020eab5
+02-13505-00.u069      8,192  79abb979
+02-13506-00.u068      8,192  0c583385
+02-13507-00.u090      8,192  0e1769e3
+eeprom-alleymas.bin     128  8c622ba1
 ```
 
 **Up Your Alley (`upyoural`)**
@@ -6502,14 +6681,14 @@ File         Bytes  CRC32
 **Video Pinball (4 ROMs version) (`videopina`)**
 
 ```text
-File          Bytes  CRC32     Zip in a split set
-034253-01.m0  2,048  981b5986  videopina.zip
-034254-01.h2  2,048  c3eebf23  videopina.zip
-034255-01.j2  2,048  5565ae42  videopina.zip
-034256-01.k2  2,048  9f24428c  videopina.zip
-34259-01.d5     512  6cd98c06  videopin.zip
-34258-01.c5     512  91a5f117  videopin.zip
-34257-01.m1      32  50245866  videopin.zip
+File          Bytes  CRC32
+034253-01.m0  2,048  981b5986
+034254-01.h2  2,048  c3eebf23
+034255-01.j2  2,048  5565ae42
+034256-01.k2  2,048  9f24428c
+34259-01.d5     512  6cd98c06
+34258-01.c5     512  91a5f117
+34257-01.m1      32  50245866
 ```
 
 **Video Pinball (16 PROMs version) (`videopin`)**
@@ -6585,12 +6764,12 @@ cutieq.4c  2,048  0e1618c9
 **Gee Bee (Europe) (`geebeeb`)**
 
 ```text
-File       Bytes  CRC32     Zip in a split set
-1.1m       1,024  23252fc7  geebeeb.zip
-2.1p       1,024  0bc4d4ca  geebeeb.zip
-3.1s       1,024  7899b4c1  geebeeb.zip
-4.1t       1,024  0b6e6fcb  geebeeb.zip
-geebee.3a  1,024  f257b21b  geebee.zip
+File       Bytes  CRC32
+1.1m       1,024  23252fc7
+2.1p       1,024  0bc4d4ca
+3.1s       1,024  7899b4c1
+4.1t       1,024  0b6e6fcb
+geebee.3a  1,024  f257b21b
 ```
 
 **Gee Bee (Japan) (`geebee`)**
@@ -6615,9 +6794,9 @@ a_136  1,024  bd01437d
 **Gee Bee (US) (`geebeeg`)**
 
 ```text
-File        Bytes  CRC32     Zip in a split set
-geebee.1k   4,096  8a5577e0  geebee.zip
-geebeeg.3a  1,024  a45932ba  geebeeg.zip
+File        Bytes  CRC32
+geebee.1k   4,096  8a5577e0
+geebeeg.3a  1,024  a45932ba
 ```
 
 **Kaitei Takara Sagashi (Namco license) (`kaitein`)**
@@ -6751,20 +6930,20 @@ prom2.k2     256  4017a2a6
 **Rug Rats (`rugrats`)**
 
 ```text
-File       Bytes  CRC32     Zip in a split set
-1.1d       8,192  e7e1bd6d  rugrats.zip
-2.2d       8,192  5f47b9ad  rugrats.zip
-3.3d       8,192  3d748d1a  rugrats.zip
-4.3b       8,192  d4a92c38  rugrats.zip
-8.2d       4,096  a3dcaca5  rugrats.zip
-7.13c      8,192  fe1191dd  rugrats.zip
-g13.13g       32  f21238f0  rugrats.zip
-eiif4.4f     256  cfc90f3d  rugrats.zip
-eiif4.11e    256  cfc90f3d  rugrats.zip
-5.8c       8,192  67bafbbf  wiping.zip
-6.9c       8,192  cac84a87  wiping.zip
-e8.8e        256  bd2c080b  wiping.zip
-e9.9e        256  4017a2a6  wiping.zip
+File       Bytes  CRC32
+1.1d       8,192  e7e1bd6d
+2.2d       8,192  5f47b9ad
+3.3d       8,192  3d748d1a
+4.3b       8,192  d4a92c38
+8.2d       4,096  a3dcaca5
+7.13c      8,192  fe1191dd
+g13.13g       32  f21238f0
+eiif4.4f     256  cfc90f3d
+eiif4.11e    256  cfc90f3d
+5.8c       8,192  67bafbbf
+6.9c       8,192  cac84a87
+e8.8e        256  bd2c080b
+e9.9e        256  4017a2a6
 ```
 
 **Wiping (`wiping`)**

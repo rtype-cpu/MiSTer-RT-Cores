@@ -1,21 +1,19 @@
 # ROMs needed for A Day In Space / War Mission
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
+Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs.
+
 - **BIOS and chip files:** `cedmag.zip` with `magnet-master-vid-e03.bin` (8,192 bytes, CRC `86c4a4f0`)
 - **ROMs are not included and can't be requested here.**
 
 ## Which zip files
 
-The last three columns say which zips you need, depending on the kind of ROM set you have.
+| Game | Zip files |
+| --- | --- |
+| A Day In Space | `mag_day.zip` and `cedmag.zip` |
+| War Mission (WM 09-04-87) | `mag_war.zip` and `cedmag.zip` |
+| War Mission | `mag_war.zip` and `cedmag.zip` |
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| A Day In Space | `mag_day` | `mag_day.zip`, `cedmag.zip` | `mag_day.zip` and `cedmag.zip` | `mag_day.zip` and `cedmag.zip` | `mag_day.zip` and `cedmag.zip` |
-| War Mission (WM 09-04-87) | `mag_wara` | `mag_wara.zip`, `mag_war.zip`, `cedmag.zip` | `mag_war.zip` and `cedmag.zip` | `mag_wara.zip` and `cedmag.zip` | `mag_wara.zip` and `cedmag.zip` |
-| War Mission | `mag_war` | `mag_war.zip`, `cedmag.zip` | `mag_war.zip` and `cedmag.zip` | `mag_war.zip` and `cedmag.zip` | `mag_war.zip` and `cedmag.zip` |
-
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 ## Files for A Day In Space (31/03/87) (`mag_day`)
 

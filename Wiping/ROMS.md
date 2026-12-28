@@ -1,22 +1,20 @@
 # ROMs needed for Wiping / Rug Rats / Fire Battle
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
+Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs.
+
 - **BIOS:** none needed
 - **ROMs are not included and can't be requested here.**
 
 ## Which zip files
 
-The last three columns say which zips you need, depending on the kind of ROM set you have.
+| Game | Zip files |
+| --- | --- |
+| Alone Shettle Crew | `shettle.zip` |
+| Fire Battle | `firebatl.zip` |
+| Rug Rats | `wiping.zip` |
+| Wiping | `wiping.zip` |
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| Alone Shettle Crew | `shettle` | `shettle.zip` | `shettle.zip` | `shettle.zip` | `shettle.zip` |
-| Fire Battle | `firebatl` | `firebatl.zip` | `firebatl.zip` | `firebatl.zip` | `firebatl.zip` |
-| Rug Rats | `rugrats` | `rugrats.zip`, `wiping.zip` | `wiping.zip` | `rugrats.zip` and `wiping.zip` | `rugrats.zip` |
-| Wiping | `wiping` | `wiping.zip` | `wiping.zip` | `wiping.zip` | `wiping.zip` |
-
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 ## Files for Alone Shettle Crew (`shettle`)
 
@@ -68,21 +66,21 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for Rug Rats (`rugrats`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| 1.1d | 8,192 | `e7e1bd6d` | `rugrats.zip` |
-| 2.2d | 8,192 | `5f47b9ad` | `rugrats.zip` |
-| 3.3d | 8,192 | `3d748d1a` | `rugrats.zip` |
-| 4.3b | 8,192 | `d4a92c38` | `rugrats.zip` |
-| 8.2d | 4,096 | `a3dcaca5` | `rugrats.zip` |
-| 7.13c | 8,192 | `fe1191dd` | `rugrats.zip` |
-| g13.13g | 32 | `f21238f0` | `rugrats.zip` |
-| eiif4.4f | 256 | `cfc90f3d` | `rugrats.zip` |
-| eiif4.11e | 256 | `cfc90f3d` | `rugrats.zip` |
-| 5.8c | 8,192 | `67bafbbf` | `wiping.zip` |
-| 6.9c | 8,192 | `cac84a87` | `wiping.zip` |
-| e8.8e | 256 | `bd2c080b` | `wiping.zip` |
-| e9.9e | 256 | `4017a2a6` | `wiping.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| 1.1d | 8,192 | `e7e1bd6d` |
+| 2.2d | 8,192 | `5f47b9ad` |
+| 3.3d | 8,192 | `3d748d1a` |
+| 4.3b | 8,192 | `d4a92c38` |
+| 8.2d | 4,096 | `a3dcaca5` |
+| 7.13c | 8,192 | `fe1191dd` |
+| g13.13g | 32 | `f21238f0` |
+| eiif4.4f | 256 | `cfc90f3d` |
+| eiif4.11e | 256 | `cfc90f3d` |
+| 5.8c | 8,192 | `67bafbbf` |
+| 6.9c | 8,192 | `cac84a87` |
+| e8.8e | 256 | `bd2c080b` |
+| e9.9e | 256 | `4017a2a6` |
 
 ## Files for Wiping (`wiping`)
 

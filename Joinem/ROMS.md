@@ -1,23 +1,21 @@
 # ROMs needed for Joinem / Uncle Poo / Super Triv / Lover Boy
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
+Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs.
+
 - **BIOS:** none needed
 - **ROMs are not included and can't be requested here.**
 
 ## Which zip files
 
-The last three columns say which zips you need, depending on the kind of ROM set you have.
+| Game | Zip files |
+| --- | --- |
+| Joinem | `joinem.zip` |
+| Lover Boy | `loverboy.zip` |
+| Super Triv (English Questions) | `striv.zip` |
+| Super Triv (French Questions) | `striv.zip` |
+| Uncle Poo | `unclepoo.zip` |
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| Joinem | `joinem` | `joinem.zip` | `joinem.zip` | `joinem.zip` | `joinem.zip` |
-| Lover Boy | `loverboy` | `loverboy.zip` | `loverboy.zip` | `loverboy.zip` | `loverboy.zip` |
-| Super Triv (English Questions) | `striv` | `striv.zip` | `striv.zip` | `striv.zip` | `striv.zip` |
-| Super Triv (French Questions) | `strivf` | `strivf.zip`, `striv.zip` | `striv.zip` | `strivf.zip` and `striv.zip` | `strivf.zip` |
-| Uncle Poo | `unclepoo` | `unclepoo.zip` | `unclepoo.zip` | `unclepoo.zip` | `unclepoo.zip` |
-
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 ## Files for Joinem (`joinem`)
 
@@ -77,30 +75,30 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for Super Triv (French questions) (`strivf`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| pr1.f2 | 4,096 | `dcf5da6e` | `striv.zip` |
-| pr2.4f | 4,096 | `921610ba` | `striv.zip` |
-| pr3.5f | 4,096 | `c36f0e21` | `striv.zip` |
-| pr4.6f | 4,096 | `0dc98a97` | `striv.zip` |
-| bc3.7e | 4,096 | `83f03885` | `strivf.zip` |
-| bc2.6e | 4,096 | `75f18361` | `strivf.zip` |
-| bc1.5e | 4,096 | `0d150385` | `strivf.zip` |
-| snd.5a | 4,096 | `b7ddf84f` | `striv.zip` |
-| chr3.5a | 4,096 | `8f982a9c` | `striv.zip` |
-| chr2.4a | 4,096 | `8f982a9c` | `striv.zip` |
-| chr1.2a | 4,096 | `7ad4358e` | `striv.zip` |
-| chr0.1a | 4,096 | `8f60229b` | `striv.zip` |
-| rom.u6 | 32,768 | `a32d7a28` | `strivf.zip` |
-| rom.u7 | 32,768 | `bc44ae18` | `strivf.zip` |
-| tbfd2.u8 | 32,768 | `9572984a` | `strivf.zip` |
-| tbfd3.u9 | 32,768 | `d904a2f1` | `strivf.zip` |
-| tbfl0.u10 | 32,768 | `680264a2` | `strivf.zip` |
-| tbfl1.u11 | 32,768 | `33e99d00` | `strivf.zip` |
-| tbfl2.u12 | 32,768 | `2e7a941f` | `strivf.zip` |
-| tbft0.u13 | 32,768 | `7d2e5e89` | `strivf.zip` |
-| tbft1.u14 | 32,768 | `d36246cf` | `strivf.zip` |
-| tbfd1.u15 | 32,768 | `745db398` | `strivf.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| pr1.f2 | 4,096 | `dcf5da6e` |
+| pr2.4f | 4,096 | `921610ba` |
+| pr3.5f | 4,096 | `c36f0e21` |
+| pr4.6f | 4,096 | `0dc98a97` |
+| bc3.7e | 4,096 | `83f03885` |
+| bc2.6e | 4,096 | `75f18361` |
+| bc1.5e | 4,096 | `0d150385` |
+| snd.5a | 4,096 | `b7ddf84f` |
+| chr3.5a | 4,096 | `8f982a9c` |
+| chr2.4a | 4,096 | `8f982a9c` |
+| chr1.2a | 4,096 | `7ad4358e` |
+| chr0.1a | 4,096 | `8f60229b` |
+| rom.u6 | 32,768 | `a32d7a28` |
+| rom.u7 | 32,768 | `bc44ae18` |
+| tbfd2.u8 | 32,768 | `9572984a` |
+| tbfd3.u9 | 32,768 | `d904a2f1` |
+| tbfl0.u10 | 32,768 | `680264a2` |
+| tbfl1.u11 | 32,768 | `33e99d00` |
+| tbfl2.u12 | 32,768 | `2e7a941f` |
+| tbft0.u13 | 32,768 | `7d2e5e89` |
+| tbft1.u14 | 32,768 | `d36246cf` |
+| tbfd1.u15 | 32,768 | `745db398` |
 
 ## Files for Uncle Poo (`unclepoo`)
 

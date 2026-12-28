@@ -1,21 +1,19 @@
 # ROMs needed for Video Pinball / Solar War
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
+Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs.
+
 - **BIOS:** none needed
 - **ROMs are not included and can't be requested here.**
 
 ## Which zip files
 
-The last three columns say which zips you need, depending on the kind of ROM set you have.
+| Game | Zip files |
+| --- | --- |
+| Solar War | `solarwar.zip` |
+| Video Pinball (4 ROMs version) | `videopin.zip` |
+| Video Pinball | `videopin.zip` |
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| Solar War | `solarwar` | `solarwar.zip` | `solarwar.zip` | `solarwar.zip` | `solarwar.zip` |
-| Video Pinball (4 ROMs version) | `videopina` | `videopina.zip`, `videopin.zip` | `videopin.zip` | `videopina.zip` and `videopin.zip` | `videopina.zip` |
-| Video Pinball | `videopin` | `videopin.zip` | `videopin.zip` | `videopin.zip` | `videopin.zip` |
-
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 ## Files for Solar War (`solarwar`)
 
@@ -43,15 +41,15 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for Video Pinball (4 ROMs version) (`videopina`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| 034253-01.m0 | 2,048 | `981b5986` | `videopina.zip` |
-| 034254-01.h2 | 2,048 | `c3eebf23` | `videopina.zip` |
-| 034255-01.j2 | 2,048 | `5565ae42` | `videopina.zip` |
-| 034256-01.k2 | 2,048 | `9f24428c` | `videopina.zip` |
-| 34259-01.d5 | 512 | `6cd98c06` | `videopin.zip` |
-| 34258-01.c5 | 512 | `91a5f117` | `videopin.zip` |
-| 34257-01.m1 | 32 | `50245866` | `videopin.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| 034253-01.m0 | 2,048 | `981b5986` |
+| 034254-01.h2 | 2,048 | `c3eebf23` |
+| 034255-01.j2 | 2,048 | `5565ae42` |
+| 034256-01.k2 | 2,048 | `9f24428c` |
+| 34259-01.d5 | 512 | `6cd98c06` |
+| 34258-01.c5 | 512 | `91a5f117` |
+| 34257-01.m1 | 32 | `50245866` |
 
 ## Files for Video Pinball (16 PROMs version) (`videopin`)
 

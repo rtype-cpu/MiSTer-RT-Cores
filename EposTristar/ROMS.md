@@ -1,30 +1,28 @@
 # ROMs needed for Megadon / Eeekk! and other Epos games
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
+Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs.
+
 - **BIOS:** none needed
 - **ROMs are not included and can't be requested here.**
 
 ## Which zip files
 
-The last three columns say which zips you need, depending on the kind of ROM set you have.
+| Game | Zip files |
+| --- | --- |
+| Beastie Feastie | `suprglob.zip` |
+| Catapult | `catapult.zip` |
+| Eeekk! | `eeekk.zip` |
+| IGMO | `igmo.zip` |
+| Megadon | `megadon.zip` |
+| Revenger '84 (newer) | `revngr84.zip` |
+| Revenger '84 (older) | `revngr84.zip` |
+| Super Glob | `suprglob.zip` |
+| The Dealer | `dealer.zip` |
+| The Glob (earlier) | `suprglob.zip` |
+| The Glob (set 3) | `suprglob.zip` |
+| The Glob | `suprglob.zip` |
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| Beastie Feastie | `beastf` | `beastf.zip`, `suprglob.zip` | `suprglob.zip` | `beastf.zip` | `beastf.zip` |
-| Catapult | `catapult` | `catapult.zip` | `catapult.zip` | `catapult.zip` | `catapult.zip` |
-| Eeekk! | `eeekk` | `eeekk.zip` | `eeekk.zip` | `eeekk.zip` | `eeekk.zip` |
-| IGMO | `igmo` | `igmo.zip` | `igmo.zip` | `igmo.zip` | `igmo.zip` |
-| Megadon | `megadon` | `megadon.zip` | `megadon.zip` | `megadon.zip` | `megadon.zip` |
-| Revenger '84 (newer) | `revngr84` | `revngr84.zip` | `revngr84.zip` | `revngr84.zip` | `revngr84.zip` |
-| Revenger '84 (older) | `revenger` | `revenger.zip`, `revngr84.zip` | `revngr84.zip` | `revenger.zip` and `revngr84.zip` | `revenger.zip` |
-| Super Glob | `suprglob` | `suprglob.zip` | `suprglob.zip` | `suprglob.zip` | `suprglob.zip` |
-| The Dealer | `dealer` | `dealer.zip` | `dealer.zip` | `dealer.zip` | `dealer.zip` |
-| The Glob (earlier) | `theglob2` | `theglob2.zip`, `suprglob.zip` | `suprglob.zip` | `theglob2.zip` and `suprglob.zip` | `theglob2.zip` |
-| The Glob (set 3) | `theglob3` | `theglob3.zip`, `suprglob.zip` | `suprglob.zip` | `theglob3.zip` and `suprglob.zip` | `theglob3.zip` |
-| The Glob | `theglob` | `theglob.zip`, `suprglob.zip` | `suprglob.zip` | `theglob.zip` and `suprglob.zip` | `theglob.zip` |
-
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 ## Files for Beastie Feastie (`beastf`)
 
@@ -104,13 +102,13 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for Revenger '84 (older) (`revenger`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| r06124.u1 (bad dump) | 8,192 | `fad1a2a5` | `revenger.zip` |
-| r06124.u2 (bad dump) | 8,192 | `a8e0ee7b` | `revenger.zip` |
-| r06124.u3 (bad dump) | 8,192 | `cca414a5` | `revenger.zip` |
-| r06124.u4 (bad dump) | 8,192 | `0b81c303` | `revenger.zip` |
-| revngr84.nv | 4,096 | `a4417770` | `revngr84.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| r06124.u1 (bad dump) | 8,192 | `fad1a2a5` |
+| r06124.u2 (bad dump) | 8,192 | `a8e0ee7b` |
+| r06124.u3 (bad dump) | 8,192 | `cca414a5` |
+| r06124.u4 (bad dump) | 8,192 | `0b81c303` |
+| revngr84.nv | 4,096 | `a4417770` |
 
 ## Files for Super Glob (`suprglob`)
 
@@ -138,45 +136,45 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for The Glob (earlier) (`theglob2`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| 611293.u10 | 4,096 | `870af7ce` | `theglob2.zip` |
-| 611293.u9 | 4,096 | `a3679782` | `theglob2.zip` |
-| 611293.u8 | 4,096 | `67499d1a` | `theglob2.zip` |
-| 611293.u7 | 4,096 | `55e53aac` | `theglob2.zip` |
-| 611293.u6 | 4,096 | `c64ad743` | `theglob2.zip` |
-| 611293.u5 | 4,096 | `f93c3203` | `theglob2.zip` |
-| 611293.u4 | 4,096 | `ceea0018` | `theglob2.zip` |
-| 611293.u11 | 2,048 | `6ac83f9b` | `theglob2.zip` |
-| 82s123.u66 | 32 | `f4f6ddc5` | `suprglob.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| 611293.u10 | 4,096 | `870af7ce` |
+| 611293.u9 | 4,096 | `a3679782` |
+| 611293.u8 | 4,096 | `67499d1a` |
+| 611293.u7 | 4,096 | `55e53aac` |
+| 611293.u6 | 4,096 | `c64ad743` |
+| 611293.u5 | 4,096 | `f93c3203` |
+| 611293.u4 | 4,096 | `ceea0018` |
+| 611293.u11 | 2,048 | `6ac83f9b` |
+| 82s123.u66 | 32 | `f4f6ddc5` |
 
 ## Files for The Glob (set 3) (`theglob3`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| theglob3.u10 | 4,096 | `969cfaf6` | `theglob3.zip` |
-| theglob3.u9 | 4,096 | `8e6c010a` | `theglob3.zip` |
-| theglob3.u8 | 4,096 | `1c1ca5c8` | `theglob3.zip` |
-| theglob3.u7 | 4,096 | `a54b9d22` | `theglob3.zip` |
-| theglob3.u6 | 4,096 | `5a6f82a9` | `theglob3.zip` |
-| theglob3.u5 | 4,096 | `72f935db` | `theglob3.zip` |
-| theglob3.u4 | 4,096 | `81db53ad` | `theglob3.zip` |
-| theglob3.u11 | 2,048 | `0e2e6359` | `theglob3.zip` |
-| 82s123.u66 | 32 | `f4f6ddc5` | `suprglob.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| theglob3.u10 | 4,096 | `969cfaf6` |
+| theglob3.u9 | 4,096 | `8e6c010a` |
+| theglob3.u8 | 4,096 | `1c1ca5c8` |
+| theglob3.u7 | 4,096 | `a54b9d22` |
+| theglob3.u6 | 4,096 | `5a6f82a9` |
+| theglob3.u5 | 4,096 | `72f935db` |
+| theglob3.u4 | 4,096 | `81db53ad` |
+| theglob3.u11 | 2,048 | `0e2e6359` |
+| 82s123.u66 | 32 | `f4f6ddc5` |
 
 ## Files for The Glob (`theglob`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| globu10.bin | 4,096 | `08fdb495` | `theglob.zip` |
-| globu9.bin | 4,096 | `827cd56c` | `theglob.zip` |
-| globu8.bin | 4,096 | `d1219966` | `theglob.zip` |
-| globu7.bin | 4,096 | `b1649da7` | `theglob.zip` |
-| globu6.bin | 4,096 | `b3457e67` | `theglob.zip` |
-| globu5.bin | 4,096 | `89d582cd` | `theglob.zip` |
-| globu4.bin | 4,096 | `7ee9fdeb` | `theglob.zip` |
-| globu11.bin | 2,048 | `9e05dee3` | `theglob.zip` |
-| 82s123.u66 | 32 | `f4f6ddc5` | `suprglob.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| globu10.bin | 4,096 | `08fdb495` |
+| globu9.bin | 4,096 | `827cd56c` |
+| globu8.bin | 4,096 | `d1219966` |
+| globu7.bin | 4,096 | `b1649da7` |
+| globu6.bin | 4,096 | `b3457e67` |
+| globu5.bin | 4,096 | `89d582cd` |
+| globu4.bin | 4,096 | `7ee9fdeb` |
+| globu11.bin | 2,048 | `9e05dee3` |
+| 82s123.u66 | 32 | `f4f6ddc5` |
 
 ## Notes
 

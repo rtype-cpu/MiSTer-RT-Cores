@@ -1,56 +1,54 @@
 # ROMs needed for Galaxy Gunners
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
+Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs.
+
 - **BIOS:** none needed
 - **ROMs are not included and can't be requested here.**
 
 ## Which zip files
 
-The last three columns say which zips you need, depending on the kind of ROM set you have.
+| Game | Zip files |
+| --- | --- |
+| Galaxy Gunners (1990 year hack) | `galaxygn.zip` |
+| Galaxy Gunners | `galaxygn.zip` |
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| Galaxy Gunners (1990 year hack) | `galaxygnh` | `galaxygnh.zip`, `galaxygn.zip` | `galaxygn.zip` | `galaxygnh.zip` and `galaxygn.zip` | `galaxygnh.zip` |
-| Galaxy Gunners | `galaxygn` | `galaxygn.zip` | `galaxygn.zip` | `galaxygn.zip` | `galaxygn.zip` |
-
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 ## Files for Galaxy Gunners (1990 year hack) (`galaxygnh`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| 3_en_a.bin | 65,536 | `9e469189` | `galaxygn.zip` |
-| 2_eo_a.bin | 65,536 | `9d893ea5` | `galaxygnh.zip` |
-| 1_eq_a.bin | 65,536 | `ad0e5b29` | `galaxygn.zip` |
-| 31_u10_b.bin | 65,536 | `f5c65a85` | `galaxygn.zip` |
-| 4_ck0_b.bin | 65,536 | `b3621119` | `galaxygn.zip` |
-| 13_cj0_b.bin | 65,536 | `52b70f3e` | `galaxygn.zip` |
-| 22_ci0_b.bin (bad dump) | 65,536 | `ea49fee4` | `galaxygn.zip` |
-| 5_ck1_b.bin | 65,536 | `bffe278f` | `galaxygn.zip` |
-| 14_cj1_b.bin | 65,536 | `3f7df1e6` | `galaxygn.zip` |
-| 23_ci1_b.bin | 65,536 | `4dcbbc99` | `galaxygn.zip` |
-| 6_ck2_b.bin | 65,536 | `0306069e` | `galaxygn.zip` |
-| 15_cj2_b.bin | 65,536 | `f635aa7e` | `galaxygn.zip` |
-| 24_ci2_b.bin | 65,536 | `733f5dcf` | `galaxygn.zip` |
-| 7_ck3_b.bin | 65,536 | `c3919bef` | `galaxygn.zip` |
-| 16_cj3_b.bin | 65,536 | `ff9a3872` | `galaxygnh.zip` |
-| 25_ci3_b.bin | 65,536 | `1d094f95` | `galaxygn.zip` |
-| 8_ck4_b.bin | 65,536 | `4a459cb8` | `galaxygn.zip` |
-| 17_cj4_b.bin | 65,536 | `ae7a8e1e` | `galaxygn.zip` |
-| 26_ci4_b.bin | 65,536 | `c2f310b4` | `galaxygn.zip` |
-| 9_ck5_b.bin | 65,536 | `c8d4fbc2` | `galaxygn.zip` |
-| 18_cj5_b.bin | 65,536 | `74d3a0df` | `galaxygn.zip` |
-| 27_ci5_b.bin | 65,536 | `c2cfd3f9` | `galaxygn.zip` |
-| 10_ck6_b.bin | 65,536 | `6e32b549` | `galaxygn.zip` |
-| 19_cj6_b.bin | 65,536 | `fcda6efa` | `galaxygn.zip` |
-| 28_ci6_b.bin | 65,536 | `4d4fc01c` | `galaxygn.zip` |
-| 11_ck7_b.bin | 65,536 | `177a767a` | `galaxygn.zip` |
-| 20_cj7_b.bin | 65,536 | `2ba49d47` | `galaxygn.zip` |
-| 29_ci7_b.bin | 65,536 | `c1c68148` | `galaxygn.zip` |
-| 12_ck8_b.bin | 65,536 | `0fb2d41a` | `galaxygn.zip` |
-| 21_cj8_b.bin | 65,536 | `5f1bf8ad` | `galaxygn.zip` |
-| 30_ci8_b.bin | 65,536 | `ded7cacf` | `galaxygn.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| 3_en_a.bin | 65,536 | `9e469189` |
+| 2_eo_a.bin | 65,536 | `9d893ea5` |
+| 1_eq_a.bin | 65,536 | `ad0e5b29` |
+| 31_u10_b.bin | 65,536 | `f5c65a85` |
+| 4_ck0_b.bin | 65,536 | `b3621119` |
+| 13_cj0_b.bin | 65,536 | `52b70f3e` |
+| 22_ci0_b.bin (bad dump) | 65,536 | `ea49fee4` |
+| 5_ck1_b.bin | 65,536 | `bffe278f` |
+| 14_cj1_b.bin | 65,536 | `3f7df1e6` |
+| 23_ci1_b.bin | 65,536 | `4dcbbc99` |
+| 6_ck2_b.bin | 65,536 | `0306069e` |
+| 15_cj2_b.bin | 65,536 | `f635aa7e` |
+| 24_ci2_b.bin | 65,536 | `733f5dcf` |
+| 7_ck3_b.bin | 65,536 | `c3919bef` |
+| 16_cj3_b.bin | 65,536 | `ff9a3872` |
+| 25_ci3_b.bin | 65,536 | `1d094f95` |
+| 8_ck4_b.bin | 65,536 | `4a459cb8` |
+| 17_cj4_b.bin | 65,536 | `ae7a8e1e` |
+| 26_ci4_b.bin | 65,536 | `c2f310b4` |
+| 9_ck5_b.bin | 65,536 | `c8d4fbc2` |
+| 18_cj5_b.bin | 65,536 | `74d3a0df` |
+| 27_ci5_b.bin | 65,536 | `c2cfd3f9` |
+| 10_ck6_b.bin | 65,536 | `6e32b549` |
+| 19_cj6_b.bin | 65,536 | `fcda6efa` |
+| 28_ci6_b.bin | 65,536 | `4d4fc01c` |
+| 11_ck7_b.bin | 65,536 | `177a767a` |
+| 20_cj7_b.bin | 65,536 | `2ba49d47` |
+| 29_ci7_b.bin | 65,536 | `c1c68148` |
+| 12_ck8_b.bin | 65,536 | `0fb2d41a` |
+| 21_cj8_b.bin | 65,536 | `5f1bf8ad` |
+| 30_ci8_b.bin | 65,536 | `ded7cacf` |
 
 ## Files for Galaxy Gunners (`galaxygn`)
 

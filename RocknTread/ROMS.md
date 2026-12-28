@@ -1,23 +1,21 @@
 # ROMs needed for Rock'n Tread / Rock'n 2 / 3 / 4
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
+Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs.
+
 - **BIOS:** none needed
 - **ROMs are not included and can't be requested here.**
 
 ## Which zip files
 
-The last three columns say which zips you need, depending on the kind of ROM set you have.
+| Game | Zip files |
+| --- | --- |
+| Rock'n 3 (Japan) | `rockn3.zip` |
+| Rock'n 4 (Japan, prototype) | `rockn4.zip` |
+| Rock'n Tread (Japan) | `rockn.zip` |
+| Rock'n Tread (Japan, alternate) | `rockn.zip` |
+| Rock'n Tread 2 (Japan) | `rockn2.zip` |
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| Rock'n 3 (Japan) | `rockn3` | `rockn3.zip` | `rockn3.zip` | `rockn3.zip` | `rockn3.zip` |
-| Rock'n 4 (Japan, prototype) | `rockn4` | `rockn4.zip` | `rockn4.zip` | `rockn4.zip` | `rockn4.zip` |
-| Rock'n Tread (Japan) | `rockn` | `rockn.zip` | `rockn.zip` | `rockn.zip` | `rockn.zip` |
-| Rock'n Tread (Japan, alternate) | `rockna` | `rockna.zip`, `rockn.zip` | `rockn.zip` | `rockna.zip` and `rockn.zip` | `rockna.zip` |
-| Rock'n Tread 2 (Japan) | `rockn2` | `rockn2.zip` | `rockn2.zip` | `rockn2.zip` | `rockn2.zip` |
-
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 ## Files for Rock'n 3 (Japan) (`rockn3`)
 
@@ -103,30 +101,30 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for Rock'n Tread (Japan, alternate) (`rockna`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| rock_n_1_vj-98344_1 | 524,288 | `6078fa48` | `rockna.zip` |
-| rock_n_1_vj-98344_4 | 524,288 | `c8310bd0` | `rockna.zip` |
-| rock_n_1_vj-98344_8.bin | 2,097,152 | `fa3f6f9c` | `rockn.zip` |
-| rock_n_1_vj-98344_9.bin | 2,097,152 | `3d12a688` | `rockn.zip` |
-| rock_n_1_vj-98344_13.bin | 2,097,152 | `261b99a0` | `rockn.zip` |
-| rock_n_1_vj-98344_6.bin | 1,048,576 | `5551717f` | `rockn.zip` |
-| rock_n_1_vj-98344_10.bin | 524,288 | `918663a8` | `rockn.zip` |
-| sound00 | 4,194,304 | `c354f753` | `rockn.zip` |
-| sound01 | 4,194,304 | `5b42999e` | `rockn.zip` |
-| sound02 | 4,194,304 | `8306f302` | `rockn.zip` |
-| sound03 | 4,194,304 | `3fda842c` | `rockn.zip` |
-| sound04 | 4,194,304 | `86d4f289` | `rockn.zip` |
-| sound05 | 4,194,304 | `f8dbf47d` | `rockn.zip` |
-| sound06 | 4,194,304 | `525aff97` | `rockn.zip` |
-| sound07 | 4,194,304 | `5bd8bb95` | `rockn.zip` |
-| sound08 | 4,194,304 | `304c1643` | `rockn.zip` |
-| sound09 | 4,194,304 | `78c22c56` | `rockn.zip` |
-| sound10 | 4,194,304 | `d5e8d8a5` | `rockn.zip` |
-| sound11 | 4,194,304 | `569ef4dd` | `rockn.zip` |
-| sound12 | 4,194,304 | `aae8d59c` | `rockn.zip` |
-| sound13 | 4,194,304 | `9ec1459b` | `rockn.zip` |
-| sound14 | 4,194,304 | `b26f9a81` | `rockn.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| rock_n_1_vj-98344_1 | 524,288 | `6078fa48` |
+| rock_n_1_vj-98344_4 | 524,288 | `c8310bd0` |
+| rock_n_1_vj-98344_8.bin | 2,097,152 | `fa3f6f9c` |
+| rock_n_1_vj-98344_9.bin | 2,097,152 | `3d12a688` |
+| rock_n_1_vj-98344_13.bin | 2,097,152 | `261b99a0` |
+| rock_n_1_vj-98344_6.bin | 1,048,576 | `5551717f` |
+| rock_n_1_vj-98344_10.bin | 524,288 | `918663a8` |
+| sound00 | 4,194,304 | `c354f753` |
+| sound01 | 4,194,304 | `5b42999e` |
+| sound02 | 4,194,304 | `8306f302` |
+| sound03 | 4,194,304 | `3fda842c` |
+| sound04 | 4,194,304 | `86d4f289` |
+| sound05 | 4,194,304 | `f8dbf47d` |
+| sound06 | 4,194,304 | `525aff97` |
+| sound07 | 4,194,304 | `5bd8bb95` |
+| sound08 | 4,194,304 | `304c1643` |
+| sound09 | 4,194,304 | `78c22c56` |
+| sound10 | 4,194,304 | `d5e8d8a5` |
+| sound11 | 4,194,304 | `569ef4dd` |
+| sound12 | 4,194,304 | `aae8d59c` |
+| sound13 | 4,194,304 | `9ec1459b` |
+| sound14 | 4,194,304 | `b26f9a81` |
 
 ## Files for Rock'n Tread 2 (Japan) (`rockn2`)
 

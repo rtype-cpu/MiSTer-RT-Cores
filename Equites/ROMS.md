@@ -1,60 +1,58 @@
 # ROMs needed for Equites
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
+Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs.
+
 - **BIOS:** none needed
 - **ROMs are not included and can't be requested here.**
 
 ## Which zip files
 
-The last three columns say which zips you need, depending on the kind of ROM set you have.
+| Game | Zip files |
+| --- | --- |
+| Bull Fighter (Sega) | `bullfgtr.zip` |
+| Bull Fighter | `bullfgtr.zip` |
+| Equites (Sega) | `equites.zip` |
+| Equites | `equites.zip` |
+| Gekisou (Japan) | `gekisou.zip` |
+| The Koukou Yakyuu | `kouyakyu.zip` |
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| Bull Fighter (Sega) | `bullfgtrs` | `bullfgtrs.zip`, `bullfgtr.zip` | `bullfgtr.zip` | `bullfgtrs.zip` and `bullfgtr.zip` | `bullfgtrs.zip` |
-| Bull Fighter | `bullfgtr` | `bullfgtr.zip` | `bullfgtr.zip` | `bullfgtr.zip` | `bullfgtr.zip` |
-| Equites (Sega) | `equitess` | `equitess.zip`, `equites.zip` | `equites.zip` | `equitess.zip` and `equites.zip` | `equitess.zip` |
-| Equites | `equites` | `equites.zip` | `equites.zip` | `equites.zip` | `equites.zip` |
-| Gekisou (Japan) | `gekisou` | `gekisou.zip` | `gekisou.zip` | `gekisou.zip` | `gekisou.zip` |
-| The Koukou Yakyuu | `kouyakyu` | `kouyakyu.zip` | `kouyakyu.zip` | `kouyakyu.zip` | `kouyakyu.zip` |
-
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 ## Files for Bull Fighter (Sega) (`bullfgtrs`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| m_d13.bin | 8,192 | `7c35dd4b` | `bullfgtrs.zip` |
-| m_b13.bin | 8,192 | `c4adddce` | `bullfgtrs.zip` |
-| m_d12.bin | 8,192 | `5d51be2b` | `bullfgtrs.zip` |
-| m_b12.bin | 8,192 | `d98390ef` | `bullfgtrs.zip` |
-| m_d10.bin | 8,192 | `21875752` | `bullfgtrs.zip` |
-| m_b10.bin | 8,192 | `9d84f678` | `bullfgtrs.zip` |
-| hv1vr.bin | 8,192 | `2a8e6fcf` | `bullfgtr.zip` |
-| hv2vr.bin | 8,192 | `026e1533` | `bullfgtr.zip` |
-| hv3vr.bin | 8,192 | `51ee751c` | `bullfgtr.zip` |
-| hv4vr.bin | 8,192 | `62c7a25b` | `bullfgtr.zip` |
-| alpha-8303_44801b42.bin | 8,192 | `66adcb37` | `bullfgtr.zip` |
-| h.bin | 4,096 | `c6894c9a` | `bullfgtr.zip` |
-| hb5vr.bin | 8,192 | `6d05e9f2` | `bullfgtr.zip` |
-| hb6vr.bin | 8,192 | `016340ae` | `bullfgtr.zip` |
-| hb1vr.bin | 8,192 | `4352d069` | `bullfgtr.zip` |
-| hb2vr.bin | 8,192 | `24edfd7d` | `bullfgtr.zip` |
-| hb3vr.bin | 8,192 | `4947114e` | `bullfgtr.zip` |
-| hb4vr.bin | 8,192 | `fa296cb3` | `bullfgtr.zip` |
-| hs5vr.bin | 8,192 | `48394389` | `bullfgtr.zip` |
-| hs6vr.bin | 8,192 | `141409ec` | `bullfgtr.zip` |
-| hs1vr.bin | 8,192 | `7c69b473` | `bullfgtr.zip` |
-| hs2vr.bin | 8,192 | `c3dc713f` | `bullfgtr.zip` |
-| hs3vr.bin | 8,192 | `883f93fd` | `bullfgtr.zip` |
-| hs4vr.bin | 8,192 | `578ace7b` | `bullfgtr.zip` |
-| 24s10n.a3 | 256 | `e8a9d159` | `bullfgtr.zip` |
-| 24s10n.a1 | 256 | `3956af86` | `bullfgtr.zip` |
-| 24s10n.a2 | 256 | `f50f8ec5` | `bullfgtr.zip` |
-| 24s10n.b6 | 256 | `8835a069` | `bullfgtr.zip` |
-| 24s10n.b7 | 256 | `8835a069` | `bullfgtr.zip` |
-| 24s10n.b9 | 256 | `8835a069` | `bullfgtr.zip` |
-| 24s10n.b10 | 256 | `8835a069` | `bullfgtr.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| m_d13.bin | 8,192 | `7c35dd4b` |
+| m_b13.bin | 8,192 | `c4adddce` |
+| m_d12.bin | 8,192 | `5d51be2b` |
+| m_b12.bin | 8,192 | `d98390ef` |
+| m_d10.bin | 8,192 | `21875752` |
+| m_b10.bin | 8,192 | `9d84f678` |
+| hv1vr.bin | 8,192 | `2a8e6fcf` |
+| hv2vr.bin | 8,192 | `026e1533` |
+| hv3vr.bin | 8,192 | `51ee751c` |
+| hv4vr.bin | 8,192 | `62c7a25b` |
+| alpha-8303_44801b42.bin | 8,192 | `66adcb37` |
+| h.bin | 4,096 | `c6894c9a` |
+| hb5vr.bin | 8,192 | `6d05e9f2` |
+| hb6vr.bin | 8,192 | `016340ae` |
+| hb1vr.bin | 8,192 | `4352d069` |
+| hb2vr.bin | 8,192 | `24edfd7d` |
+| hb3vr.bin | 8,192 | `4947114e` |
+| hb4vr.bin | 8,192 | `fa296cb3` |
+| hs5vr.bin | 8,192 | `48394389` |
+| hs6vr.bin | 8,192 | `141409ec` |
+| hs1vr.bin | 8,192 | `7c69b473` |
+| hs2vr.bin | 8,192 | `c3dc713f` |
+| hs3vr.bin | 8,192 | `883f93fd` |
+| hs4vr.bin | 8,192 | `578ace7b` |
+| 24s10n.a3 | 256 | `e8a9d159` |
+| 24s10n.a1 | 256 | `3956af86` |
+| 24s10n.a2 | 256 | `f50f8ec5` |
+| 24s10n.b6 | 256 | `8835a069` |
+| 24s10n.b7 | 256 | `8835a069` |
+| 24s10n.b9 | 256 | `8835a069` |
+| 24s10n.b10 | 256 | `8835a069` |
 
 ## Files for Bull Fighter (`bullfgtr`)
 
@@ -94,41 +92,41 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for Equites (Sega) (`equitess`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| epr-ep1.13d | 8,192 | `c6edf1cd` | `equitess.zip` |
-| epr-ep5.13b | 8,192 | `c11f0759` | `equitess.zip` |
-| epr-ep2.12d | 8,192 | `0c1bc2e7` | `equites.zip` |
-| epr-ep6.12b | 8,192 | `bbed3dcc` | `equites.zip` |
-| epr-ep3.10d | 8,192 | `5f2d059a` | `equites.zip` |
-| epr-ep7.10b | 8,192 | `a8f6b8aa` | `equites.zip` |
-| epr-ep4.9d | 8,192 | `956a06bd` | `equitess.zip` |
-| epr-ep8.9b | 8,192 | `4c78d60d` | `equitess.zip` |
-| ev1.1m | 8,192 | `43faaf2e` | `equites.zip` |
-| ev2.1l | 8,192 | `09e6702d` | `equites.zip` |
-| ev3.1k | 8,192 | `10ff140b` | `equites.zip` |
-| ev4.1h | 8,192 | `b7917264` | `equites.zip` |
-| alpha-8303_44801b42.bin | 8,192 | `66adcb37` | `equites.zip` |
-| epr-ep0.3e | 4,096 | `3f5a81c3` | `equitess.zip` |
-| eb5.7h | 8,192 | `cbef7da5` | `equites.zip` |
-| eb6.8h | 8,192 | `1e5e5475` | `equites.zip` |
-| eb1.7f | 8,192 | `9a236583` | `equites.zip` |
-| eb2.8f | 8,192 | `f0fb6355` | `equites.zip` |
-| eb3.10f | 8,192 | `dbd0044b` | `equites.zip` |
-| eb4.11f | 8,192 | `f8f8e600` | `equites.zip` |
-| es5.5h | 8,192 | `d5b82e6a` | `equites.zip` |
-| es6.4h | 8,192 | `cb4f5da9` | `equites.zip` |
-| es1.5f | 8,192 | `cf81a2cd` | `equites.zip` |
-| es2.4f | 8,192 | `ae3111d8` | `equites.zip` |
-| es3.2f | 8,192 | `3d44f815` | `equites.zip` |
-| es4.1f | 8,192 | `16e6d18a` | `equites.zip` |
-| bprom.3a | 256 | `2fcdf217` | `equites.zip` |
-| bprom.1a | 256 | `d7e6cd1f` | `equites.zip` |
-| bprom.2a | 256 | `e3d106e8` | `equites.zip` |
-| bprom.6b | 256 | `6294cddf` | `equites.zip` |
-| bprom.7b | 256 | `6294cddf` | `equites.zip` |
-| bprom.9b | 256 | `6294cddf` | `equites.zip` |
-| bprom.10b | 256 | `6294cddf` | `equites.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| epr-ep1.13d | 8,192 | `c6edf1cd` |
+| epr-ep5.13b | 8,192 | `c11f0759` |
+| epr-ep2.12d | 8,192 | `0c1bc2e7` |
+| epr-ep6.12b | 8,192 | `bbed3dcc` |
+| epr-ep3.10d | 8,192 | `5f2d059a` |
+| epr-ep7.10b | 8,192 | `a8f6b8aa` |
+| epr-ep4.9d | 8,192 | `956a06bd` |
+| epr-ep8.9b | 8,192 | `4c78d60d` |
+| ev1.1m | 8,192 | `43faaf2e` |
+| ev2.1l | 8,192 | `09e6702d` |
+| ev3.1k | 8,192 | `10ff140b` |
+| ev4.1h | 8,192 | `b7917264` |
+| alpha-8303_44801b42.bin | 8,192 | `66adcb37` |
+| epr-ep0.3e | 4,096 | `3f5a81c3` |
+| eb5.7h | 8,192 | `cbef7da5` |
+| eb6.8h | 8,192 | `1e5e5475` |
+| eb1.7f | 8,192 | `9a236583` |
+| eb2.8f | 8,192 | `f0fb6355` |
+| eb3.10f | 8,192 | `dbd0044b` |
+| eb4.11f | 8,192 | `f8f8e600` |
+| es5.5h | 8,192 | `d5b82e6a` |
+| es6.4h | 8,192 | `cb4f5da9` |
+| es1.5f | 8,192 | `cf81a2cd` |
+| es2.4f | 8,192 | `ae3111d8` |
+| es3.2f | 8,192 | `3d44f815` |
+| es4.1f | 8,192 | `16e6d18a` |
+| bprom.3a | 256 | `2fcdf217` |
+| bprom.1a | 256 | `d7e6cd1f` |
+| bprom.2a | 256 | `e3d106e8` |
+| bprom.6b | 256 | `6294cddf` |
+| bprom.7b | 256 | `6294cddf` |
+| bprom.9b | 256 | `6294cddf` |
+| bprom.10b | 256 | `6294cddf` |
 
 ## Files for Equites (`equites`)
 

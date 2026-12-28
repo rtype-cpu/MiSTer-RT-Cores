@@ -1,39 +1,37 @@
 # ROMs needed for Astro Fighter
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
+Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs.
+
 - **BIOS:** none needed
 - **ROMs are not included and can't be requested here.**
 
 ## Which zip files
 
-The last three columns say which zips you need, depending on the kind of ROM set you have.
+| Game | Zip files |
+| --- | --- |
+| Asterion | `astrof.zip` |
+| Astro Battle (set 1) | `astrof.zip` |
+| Astro Battle (set 2) | `astrof.zip` |
+| Astro Combat (encrypted) | `astrof.zip` |
+| Astro Combat (newer, CB) | `astrof.zip` |
+| Astro Combat (older, PZ) | `astrof.zip` |
+| Astro Combat (unencrypted) | `astrof.zip` |
+| Astro Fighter (Famaresa bootleg, set 1) | `astrof.zip` |
+| Astro Fighter (Famaresa bootleg, set 2) | `astrof.zip` |
+| Astro Fighter (Taito) | `astrof.zip` |
+| Astro Fighter (set 1) | `astrof.zip` |
+| Astro Fighter (set 2) | `astrof.zip` |
+| Astro Fighter (set 3) | `astrof.zip` |
+| Astro Fire | `astrof.zip` |
+| Saturn - Space Fighter 3D | `satsf3d.zip` |
+| Space Fighter Mark II (set 1) | `spfghmk2.zip` |
+| Space Fighter Mark II (set 2) | `spfghmk2.zip` |
+| Star Fighter (bootleg of Astro Fighter) | `astrof.zip` |
+| Super Star Battle | `astrof.zip` |
+| Tomahawk 777 (rev 1) | `tomahawk.zip` |
+| Tomahawk 777 (rev 5) | `tomahawk.zip` |
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| Asterion | `asterion` | `asterion.zip`, `astrof.zip` | `astrof.zip` | `asterion.zip` | `asterion.zip` |
-| Astro Battle (set 1) | `abattle` | `abattle.zip`, `astrof.zip` | `astrof.zip` | `abattle.zip` | `abattle.zip` |
-| Astro Battle (set 2) | `abattle2` | `abattle2.zip`, `astrof.zip` | `astrof.zip` | `abattle2.zip` | `abattle2.zip` |
-| Astro Combat (encrypted) | `acombat4` | `acombat4.zip`, `astrof.zip` | `astrof.zip` | `acombat4.zip` | `acombat4.zip` |
-| Astro Combat (newer, CB) | `acombat` | `acombat.zip`, `astrof.zip` | `astrof.zip` | `acombat.zip` and `astrof.zip` | `acombat.zip` |
-| Astro Combat (older, PZ) | `acombato` | `acombato.zip`, `astrof.zip` | `astrof.zip` | `acombato.zip` and `astrof.zip` | `acombato.zip` |
-| Astro Combat (unencrypted) | `acombat3` | `acombat3.zip`, `astrof.zip` | `astrof.zip` | `acombat3.zip` | `acombat3.zip` |
-| Astro Fighter (Famaresa bootleg, set 1) | `astroff` | `astroff.zip`, `astrof.zip` | `astrof.zip` | `astroff.zip` and `astrof.zip` | `astroff.zip` |
-| Astro Fighter (Famaresa bootleg, set 2) | `astroff2` | `astroff2.zip`, `astrof.zip` | `astrof.zip` | `astroff2.zip` and `astrof.zip` | `astroff2.zip` |
-| Astro Fighter (Taito) | `astroft` | `astroft.zip`, `astrof.zip` | `astrof.zip` | `astroft.zip` and `astrof.zip` | `astroft.zip` |
-| Astro Fighter (set 1) | `astrof` | `astrof.zip` | `astrof.zip` | `astrof.zip` | `astrof.zip` |
-| Astro Fighter (set 2) | `astrof2` | `astrof2.zip`, `astrof.zip` | `astrof.zip` | `astrof2.zip` and `astrof.zip` | `astrof2.zip` |
-| Astro Fighter (set 3) | `astrof3` | `astrof3.zip`, `astrof.zip` | `astrof.zip` | `astrof3.zip` and `astrof.zip` | `astrof3.zip` |
-| Astro Fire | `afire` | `afire.zip`, `astrof.zip` | `astrof.zip` | `afire.zip` and `astrof.zip` | `afire.zip` |
-| Saturn - Space Fighter 3D | `satsf3d` | `satsf3d.zip` | `satsf3d.zip` | `satsf3d.zip` | `satsf3d.zip` |
-| Space Fighter Mark II (set 1) | `spfghmk2` | `spfghmk2.zip` | `spfghmk2.zip` | `spfghmk2.zip` | `spfghmk2.zip` |
-| Space Fighter Mark II (set 2) | `spfghmk22` | `spfghmk22.zip`, `spfghmk2.zip` | `spfghmk2.zip` | `spfghmk22.zip` and `spfghmk2.zip` | `spfghmk22.zip` |
-| Star Fighter (bootleg of Astro Fighter) | `strfight` | `strfight.zip`, `astrof.zip` | `astrof.zip` | `strfight.zip` | `strfight.zip` |
-| Super Star Battle | `sstarbtl` | `sstarbtl.zip`, `astrof.zip` | `astrof.zip` | `sstarbtl.zip` and `astrof.zip` | `sstarbtl.zip` |
-| Tomahawk 777 (rev 1) | `tomahawk1` | `tomahawk1.zip`, `tomahawk.zip` | `tomahawk.zip` | `tomahawk1.zip` and `tomahawk.zip` | `tomahawk1.zip` |
-| Tomahawk 777 (rev 5) | `tomahawk` | `tomahawk.zip` | `tomahawk.zip` | `tomahawk.zip` | `tomahawk.zip` |
-
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 ## Files for Asterion (`asterion`)
 
@@ -113,39 +111,39 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for Astro Combat (newer, CB) (`acombat`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| b.bin | 1,024 | `16ad2bcc` | `acombat.zip` |
-| a.bin | 1,024 | `ce8b6e4f` | `acombat.zip` |
-| 9.bin | 1,024 | `e0f45b07` | `acombat.zip` |
-| 8.bin | 1,024 | `85b96728` | `acombat.zip` |
-| 4.bin | 1,024 | `271f90ad` | `acombat.zip` |
-| 6.bin | 1,024 | `568efbfe` | `acombat.zip` |
-| 5.bin | 1,024 | `1c0b298a` | `acombat.zip` |
-| 3.bin | 1,024 | `2938c641` | `acombat.zip` |
-| 7.bin | 1,024 | `912c8fe1` | `acombat.zip` |
-| 1a | 1,024 | `7193f999` | `acombat.zip` |
-| 2a | 1,024 | `3b6ccbbe` | `acombat.zip` |
-| 0a | 1,024 | `355da937` | `acombat.zip` |
-| astrf.clr | 32 | `61329fd1` | `astrof.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| b.bin | 1,024 | `16ad2bcc` |
+| a.bin | 1,024 | `ce8b6e4f` |
+| 9.bin | 1,024 | `e0f45b07` |
+| 8.bin | 1,024 | `85b96728` |
+| 4.bin | 1,024 | `271f90ad` |
+| 6.bin | 1,024 | `568efbfe` |
+| 5.bin | 1,024 | `1c0b298a` |
+| 3.bin | 1,024 | `2938c641` |
+| 7.bin | 1,024 | `912c8fe1` |
+| 1a | 1,024 | `7193f999` |
+| 2a | 1,024 | `3b6ccbbe` |
+| 0a | 1,024 | `355da937` |
+| astrf.clr | 32 | `61329fd1` |
 
 ## Files for Astro Combat (older, PZ) (`acombato`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| b.bin | 1,024 | `16ad2bcc` | `acombato.zip` |
-| a.bin | 1,024 | `ce8b6e4f` | `acombato.zip` |
-| 9.bin | 1,024 | `e0f45b07` | `acombato.zip` |
-| 8.bin | 1,024 | `85b96728` | `acombato.zip` |
-| 4.bin | 1,024 | `271f90ad` | `acombato.zip` |
-| 6.bin | 1,024 | `568efbfe` | `acombato.zip` |
-| 5.bin | 1,024 | `1c0b298a` | `acombato.zip` |
-| 3.bin | 1,024 | `2938c641` | `acombato.zip` |
-| 7.bin | 1,024 | `912c8fe1` | `acombato.zip` |
-| 1a | 1,024 | `7193f999` | `acombato.zip` |
-| 2a | 1,024 | `3b6ccbbe` | `acombato.zip` |
-| 0 | 1,024 | `c4f3eaad` | `acombato.zip` |
-| astrf.clr | 32 | `61329fd1` | `astrof.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| b.bin | 1,024 | `16ad2bcc` |
+| a.bin | 1,024 | `ce8b6e4f` |
+| 9.bin | 1,024 | `e0f45b07` |
+| 8.bin | 1,024 | `85b96728` |
+| 4.bin | 1,024 | `271f90ad` |
+| 6.bin | 1,024 | `568efbfe` |
+| 5.bin | 1,024 | `1c0b298a` |
+| 3.bin | 1,024 | `2938c641` |
+| 7.bin | 1,024 | `912c8fe1` |
+| 1a | 1,024 | `7193f999` |
+| 2a | 1,024 | `3b6ccbbe` |
+| 0 | 1,024 | `c4f3eaad` |
+| astrf.clr | 32 | `61329fd1` |
 
 ## Files for Astro Combat (unencrypted) (`acombat3`)
 
@@ -167,51 +165,51 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for Astro Fighter (Famaresa bootleg, set 1) (`astroff`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| b.4a | 1,024 | `18bdc2d9` | `astroff.zip` |
-| a.4c | 1,024 | `2344521c` | `astroff.zip` |
-| 9.5a | 1,024 | `9bd0e10d` | `astroff.zip` |
-| 8.5c | 1,024 | `c00d8f28` | `astroff.zip` |
-| 7.4d | 1,024 | `6cd01b9e` | `astroff.zip` |
-| 6.4f | 1,024 | `69cd2604` | `astroff.zip` |
-| 5.5d | 1,024 | `14a4118f` | `astroff.zip` |
-| 4.5f | 1,024 | `0513bc92` | `astroff.zip` |
-| 3.4h | 1,024 | `e01713bd` | `astroff.zip` |
-| 2.4k | 1,024 | `24ab94d5` | `astroff.zip` |
-| 1.5h | 1,024 | `142bbc5d` | `astroff.zip` |
-| 0.5k | 1,024 | `c63a9c80` | `astroff.zip` |
-| im5610-82s123.2f | 32 | `61329fd1` | `astrof.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| b.4a | 1,024 | `18bdc2d9` |
+| a.4c | 1,024 | `2344521c` |
+| 9.5a | 1,024 | `9bd0e10d` |
+| 8.5c | 1,024 | `c00d8f28` |
+| 7.4d | 1,024 | `6cd01b9e` |
+| 6.4f | 1,024 | `69cd2604` |
+| 5.5d | 1,024 | `14a4118f` |
+| 4.5f | 1,024 | `0513bc92` |
+| 3.4h | 1,024 | `e01713bd` |
+| 2.4k | 1,024 | `24ab94d5` |
+| 1.5h | 1,024 | `142bbc5d` |
+| 0.5k | 1,024 | `c63a9c80` |
+| im5610-82s123.2f | 32 | `61329fd1` |
 
 ## Files for Astro Fighter (Famaresa bootleg, set 2) (`astroff2`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| b.4a | 1,024 | `18bdc2d9` | `astroff2.zip` |
-| a.4c | 1,024 | `2344521c` | `astroff2.zip` |
-| 9.5a | 1,024 | `9bd0e10d` | `astroff2.zip` |
-| 8r.5c | 1,024 | `06ff0192` | `astroff2.zip` |
-| 7.4d | 1,024 | `6cd01b9e` | `astroff2.zip` |
-| 6.4f | 1,024 | `69cd2604` | `astroff2.zip` |
-| 5.5d | 1,024 | `14a4118f` | `astroff2.zip` |
-| 4.5f | 1,024 | `0513bc92` | `astroff2.zip` |
-| 3.4h | 1,024 | `e01713bd` | `astroff2.zip` |
-| 2.4k | 1,024 | `24ab94d5` | `astroff2.zip` |
-| 1.5h | 1,024 | `142bbc5d` | `astroff2.zip` |
-| 0.5k | 1,024 | `c63a9c80` | `astroff2.zip` |
-| im5610-82s123.2f | 32 | `61329fd1` | `astrof.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| b.4a | 1,024 | `18bdc2d9` |
+| a.4c | 1,024 | `2344521c` |
+| 9.5a | 1,024 | `9bd0e10d` |
+| 8r.5c | 1,024 | `06ff0192` |
+| 7.4d | 1,024 | `6cd01b9e` |
+| 6.4f | 1,024 | `69cd2604` |
+| 5.5d | 1,024 | `14a4118f` |
+| 4.5f | 1,024 | `0513bc92` |
+| 3.4h | 1,024 | `e01713bd` |
+| 2.4k | 1,024 | `24ab94d5` |
+| 1.5h | 1,024 | `142bbc5d` |
+| 0.5k | 1,024 | `c63a9c80` |
+| im5610-82s123.2f | 32 | `61329fd1` |
 
 ## Files for Astro Fighter (Taito) (`astroft`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| as_19.bin | 2,048 | `fa9e5607` | `astroft.zip` |
-| as_18.bin | 2,048 | `1c104d3d` | `astroft.zip` |
-| as_17.bin | 2,048 | `20dc4d50` | `astroft.zip` |
-| as_16.bin | 2,048 | `4b488aa5` | `astroft.zip` |
-| as_15.bin | 2,048 | `47fbe257` | `astroft.zip` |
-| as_14.bin | 2,048 | `91476301` | `astroft.zip` |
-| 74s288.bin | 32 | `61329fd1` | `astrof.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| as_19.bin | 2,048 | `fa9e5607` |
+| as_18.bin | 2,048 | `1c104d3d` |
+| as_17.bin | 2,048 | `20dc4d50` |
+| as_16.bin | 2,048 | `4b488aa5` |
+| as_15.bin | 2,048 | `47fbe257` |
+| as_14.bin | 2,048 | `91476301` |
+| 74s288.bin | 32 | `61329fd1` |
 
 ## Files for Astro Fighter (set 1) (`astrof`)
 
@@ -227,57 +225,57 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for Astro Fighter (set 2) (`astrof2`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| kei2 | 1,024 | `9f0bd355` | `astrof2.zip` |
-| keii | 1,024 | `71f229f0` | `astrof2.zip` |
-| kei0 | 1,024 | `88114f7c` | `astrof2.zip` |
-| af579.08 | 1,024 | `9793c124` | `astrof2.zip` |
-| ke8 | 1,024 | `08e44b12` | `astrof2.zip` |
-| ke7 | 1,024 | `8a42d62c` | `astrof2.zip` |
-| ke6 | 1,024 | `3e9aa743` | `astrof2.zip` |
-| ke5 | 1,024 | `712a4557` | `astrof2.zip` |
-| ke4 | 1,024 | `ad06f306` | `astrof2.zip` |
-| ke3 | 1,024 | `680b91b4` | `astrof2.zip` |
-| ke2 | 1,024 | `2c4cab1a` | `astrof2.zip` |
-| af583.00 | 1,024 | `f699dda3` | `astrof2.zip` |
-| astrf.clr | 32 | `61329fd1` | `astrof.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| kei2 | 1,024 | `9f0bd355` |
+| keii | 1,024 | `71f229f0` |
+| kei0 | 1,024 | `88114f7c` |
+| af579.08 | 1,024 | `9793c124` |
+| ke8 | 1,024 | `08e44b12` |
+| ke7 | 1,024 | `8a42d62c` |
+| ke6 | 1,024 | `3e9aa743` |
+| ke5 | 1,024 | `712a4557` |
+| ke4 | 1,024 | `ad06f306` |
+| ke3 | 1,024 | `680b91b4` |
+| ke2 | 1,024 | `2c4cab1a` |
+| af583.00 | 1,024 | `f699dda3` |
+| astrf.clr | 32 | `61329fd1` |
 
 ## Files for Astro Fighter (set 3) (`astrof3`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| kei2 | 1,024 | `9f0bd355` | `astrof3.zip` |
-| keii | 1,024 | `71f229f0` | `astrof3.zip` |
-| kei0 | 1,024 | `88114f7c` | `astrof3.zip` |
-| ke9 | 1,024 | `29cbaea6` | `astrof3.zip` |
-| ke8 | 1,024 | `08e44b12` | `astrof3.zip` |
-| ke7 | 1,024 | `8a42d62c` | `astrof3.zip` |
-| ke6 | 1,024 | `3e9aa743` | `astrof3.zip` |
-| ke5 | 1,024 | `712a4557` | `astrof3.zip` |
-| ke4 | 1,024 | `ad06f306` | `astrof3.zip` |
-| ke3 | 1,024 | `680b91b4` | `astrof3.zip` |
-| ke2 | 1,024 | `2c4cab1a` | `astrof3.zip` |
-| kei | 1,024 | `fce4718d` | `astrof3.zip` |
-| astrf.clr | 32 | `61329fd1` | `astrof.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| kei2 | 1,024 | `9f0bd355` |
+| keii | 1,024 | `71f229f0` |
+| kei0 | 1,024 | `88114f7c` |
+| ke9 | 1,024 | `29cbaea6` |
+| ke8 | 1,024 | `08e44b12` |
+| ke7 | 1,024 | `8a42d62c` |
+| ke6 | 1,024 | `3e9aa743` |
+| ke5 | 1,024 | `712a4557` |
+| ke4 | 1,024 | `ad06f306` |
+| ke3 | 1,024 | `680b91b4` |
+| ke2 | 1,024 | `2c4cab1a` |
+| kei | 1,024 | `fce4718d` |
+| astrf.clr | 32 | `61329fd1` |
 
 ## Files for Astro Fire (`afire`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| b.bin | 1,024 | `16ad2bcc` | `afire.zip` |
-| a.bin | 1,024 | `ce8b6e4f` | `afire.zip` |
-| 9.bin | 1,024 | `e0f45b07` | `afire.zip` |
-| 8.bin | 1,024 | `85b96728` | `afire.zip` |
-| 4.bin | 1,024 | `271f90ad` | `afire.zip` |
-| 6.bin | 1,024 | `568efbfe` | `afire.zip` |
-| 5.bin | 1,024 | `1c0b298a` | `afire.zip` |
-| 3.bin | 1,024 | `2938c641` | `afire.zip` |
-| 7.bin | 1,024 | `912c8fe1` | `afire.zip` |
-| 1.bin | 1,024 | `0ef045d8` | `afire.zip` |
-| 2.bin | 1,024 | `d4ea2760` | `afire.zip` |
-| 0.bin | 1,024 | `fe695575` | `afire.zip` |
-| astrf.clr | 32 | `61329fd1` | `astrof.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| b.bin | 1,024 | `16ad2bcc` |
+| a.bin | 1,024 | `ce8b6e4f` |
+| 9.bin | 1,024 | `e0f45b07` |
+| 8.bin | 1,024 | `85b96728` |
+| 4.bin | 1,024 | `271f90ad` |
+| 6.bin | 1,024 | `568efbfe` |
+| 5.bin | 1,024 | `1c0b298a` |
+| 3.bin | 1,024 | `2938c641` |
+| 7.bin | 1,024 | `912c8fe1` |
+| 1.bin | 1,024 | `0ef045d8` |
+| 2.bin | 1,024 | `d4ea2760` |
+| 0.bin | 1,024 | `fe695575` |
+| astrf.clr | 32 | `61329fd1` |
 
 ## Files for Saturn: Space Fighter 3D (`satsf3d`)
 
@@ -309,16 +307,16 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for Space Fighter Mark II (set 2) (`spfghmk22`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| 2708mkii.5e | 1,024 | `27d7060d` | `spfghmk22.zip` |
-| 2708mkii.5d | 1,024 | `6ccb3b0a` | `spfghmk22.zip` |
-| 2708mkii.5c | 1,024 | `68eb0ad5` | `spfghmk22.zip` |
-| 2708mkii.4h | 1,024 | `ea8d1f2f` | `spfghmk22.zip` |
-| 2708mkii.4e | 1,024 | `6e7f00ae` | `spfghmk22.zip` |
-| 2708mkii.4d | 1,024 | `29501dba` | `spfghmk22.zip` |
-| 2708mkii.4c | 1,024 | `9bd589a6` | `spfghmk22.zip` |
-| 709-5.1a | 32 | `61329fd1` | `spfghmk2.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| 2708mkii.5e | 1,024 | `27d7060d` |
+| 2708mkii.5d | 1,024 | `6ccb3b0a` |
+| 2708mkii.5c | 1,024 | `68eb0ad5` |
+| 2708mkii.4h | 1,024 | `ea8d1f2f` |
+| 2708mkii.4e | 1,024 | `6e7f00ae` |
+| 2708mkii.4d | 1,024 | `29501dba` |
+| 2708mkii.4c | 1,024 | `9bd589a6` |
+| 709-5.1a | 32 | `61329fd1` |
 
 ## Files for Star Fighter (bootleg of Astro Fighter) (`strfight`)
 
@@ -334,36 +332,36 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for Super Star Battle (`sstarbtl`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| b.bin | 1,024 | `16ad2bcc` | `sstarbtl.zip` |
-| a.rom | 1,024 | `5a75891d` | `sstarbtl.zip` |
-| 9.rom | 1,024 | `de3f8063` | `sstarbtl.zip` |
-| 8.bin | 1,024 | `85b96728` | `sstarbtl.zip` |
-| 4.bin | 1,024 | `271f90ad` | `sstarbtl.zip` |
-| 6.bin | 1,024 | `568efbfe` | `sstarbtl.zip` |
-| 5.rom | 1,024 | `4202b7f8` | `sstarbtl.zip` |
-| 3.bin | 1,024 | `2938c641` | `sstarbtl.zip` |
-| 7.rom | 1,024 | `76990bf1` | `sstarbtl.zip` |
-| 1.rom | 1,024 | `c72dd542` | `sstarbtl.zip` |
-| 2a | 1,024 | `3b6ccbbe` | `sstarbtl.zip` |
-| 0.rom | 1,024 | `b31ed075` | `sstarbtl.zip` |
-| astrf.clr | 32 | `61329fd1` | `astrof.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| b.bin | 1,024 | `16ad2bcc` |
+| a.rom | 1,024 | `5a75891d` |
+| 9.rom | 1,024 | `de3f8063` |
+| 8.bin | 1,024 | `85b96728` |
+| 4.bin | 1,024 | `271f90ad` |
+| 6.bin | 1,024 | `568efbfe` |
+| 5.rom | 1,024 | `4202b7f8` |
+| 3.bin | 1,024 | `2938c641` |
+| 7.rom | 1,024 | `76990bf1` |
+| 1.rom | 1,024 | `c72dd542` |
+| 2a | 1,024 | `3b6ccbbe` |
+| 0.rom | 1,024 | `b31ed075` |
+| astrf.clr | 32 | `61329fd1` |
 
 ## Files for Tomahawk 777 (rev 1) (`tomahawk1`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| l8-1 | 1,024 | `7c911661` | `tomahawk1.zip` |
-| l7-1 | 1,024 | `adeffb69` | `tomahawk1.zip` |
-| l6-1 | 1,024 | `9116e59d` | `tomahawk1.zip` |
-| l5-1 | 1,024 | `01e4c7c4` | `tomahawk1.zip` |
-| l4-1 | 1,024 | `d9f69cb0` | `tomahawk1.zip` |
-| l3-1 | 1,024 | `7ce7183f` | `tomahawk1.zip` |
-| l2-1 | 1,024 | `43fea29d` | `tomahawk1.zip` |
-| l1-1 | 1,024 | `f2096ba9` | `tomahawk1.zip` |
-| l0-1 | 1,024 | `42edbc28` | `tomahawk1.zip` |
-| t777.clr | 32 | `d6a528fd` | `tomahawk.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| l8-1 | 1,024 | `7c911661` |
+| l7-1 | 1,024 | `adeffb69` |
+| l6-1 | 1,024 | `9116e59d` |
+| l5-1 | 1,024 | `01e4c7c4` |
+| l4-1 | 1,024 | `d9f69cb0` |
+| l3-1 | 1,024 | `7ce7183f` |
+| l2-1 | 1,024 | `43fea29d` |
+| l1-1 | 1,024 | `f2096ba9` |
+| l0-1 | 1,024 | `42edbc28` |
+| t777.clr | 32 | `d6a528fd` |
 
 ## Files for Tomahawk 777 (rev 5) (`tomahawk`)
 

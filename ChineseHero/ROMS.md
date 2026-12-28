@@ -1,77 +1,75 @@
 # ROMs needed for Chinese Hero / Dynamic Ski
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
+Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs.
+
 - **BIOS:** none needed
 - **ROMs are not included and can't be requested here.**
 
 ## Which zip files
 
-The last three columns say which zips you need, depending on the kind of ROM set you have.
+| Game | Zip files |
+| --- | --- |
+| Chinese Hero (older, set 1) | `chinhero.zip` |
+| Chinese Hero (older, set 2) | `chinhero.zip` |
+| Chinese Hero | `chinhero.zip` |
+| Chinese Heroe (Taito) | `chinhero.zip` |
+| Dynamic Ski | `dynamski.zip` |
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| Chinese Hero (older, set 1) | `chinhero2` | `chinhero2.zip`, `chinhero.zip` | `chinhero.zip` | `chinhero2.zip` and `chinhero.zip` | `chinhero2.zip` |
-| Chinese Hero (older, set 2) | `chinhero3` | `chinhero3.zip`, `chinhero.zip` | `chinhero.zip` | `chinhero3.zip` and `chinhero.zip` | `chinhero3.zip` |
-| Chinese Hero | `chinhero` | `chinhero.zip` | `chinhero.zip` | `chinhero.zip` | `chinhero.zip` |
-| Chinese Heroe (Taito) | `chinherot` | `chinherot.zip`, `chinhero.zip` | `chinhero.zip` | `chinherot.zip` and `chinhero.zip` | `chinherot.zip` |
-| Dynamic Ski | `dynamski` | `dynamski.zip` | `dynamski.zip` | `dynamski.zip` | `dynamski.zip` |
-
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 ## Files for Chinese Hero (older, set 1) (`chinhero2`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| 1.128 | 16,384 | `68e247aa` | `chinhero2.zip` |
-| 2.128 | 16,384 | `0346d8c9` | `chinhero2.zip` |
-| 3.128 | 16,384 | `a78b8d78` | `chinhero2.zip` |
-| 4.128 | 16,384 | `6ab2e836` | `chinhero2.zip` |
-| 5.128 | 16,384 | `4e4f3f92` | `chinhero2.zip` |
-| ic49.10 | 8,192 | `8c0e43d1` | `chinhero.zip` |
-| ic21.11 | 8,192 | `3a37fb45` | `chinhero.zip` |
-| ic22.12 | 8,192 | `bc21c002` | `chinhero.zip` |
-| ic114.18 | 8,192 | `fc4183a8` | `chinhero.zip` |
-| ic113.17 | 8,192 | `d713d7fe` | `chinhero.zip` |
-| ic99.13 | 8,192 | `a8e2a3f4` | `chinhero.zip` |
-| ic112.16 | 8,192 | `dd5170ca` | `chinhero.zip` |
-| ic111.15 | 8,192 | `20f6052e` | `chinhero.zip` |
-| ic110.14 | 8,192 | `9bc2d568` | `chinhero.zip` |
-| v_ic36_r | 256 | `16ae1692` | `chinhero.zip` |
-| v_ic35_g | 256 | `b3d0a074` | `chinhero.zip` |
-| v_ic27_b | 256 | `353a2d11` | `chinhero.zip` |
-| v_ic28_m | 256 | `7ca273c1` | `chinhero.zip` |
-| v_ic69 | 512 | `410d6f86` | `chinhero.zip` |
-| v_ic108 | 512 | `d33c02ae` | `chinhero.zip` |
-| v_ic12 | 256 | `0de07e89` | `chinhero.zip` |
-| v_ic15_p | 256 | `7e0a0581` | `chinhero.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| 1.128 | 16,384 | `68e247aa` |
+| 2.128 | 16,384 | `0346d8c9` |
+| 3.128 | 16,384 | `a78b8d78` |
+| 4.128 | 16,384 | `6ab2e836` |
+| 5.128 | 16,384 | `4e4f3f92` |
+| ic49.10 | 8,192 | `8c0e43d1` |
+| ic21.11 | 8,192 | `3a37fb45` |
+| ic22.12 | 8,192 | `bc21c002` |
+| ic114.18 | 8,192 | `fc4183a8` |
+| ic113.17 | 8,192 | `d713d7fe` |
+| ic99.13 | 8,192 | `a8e2a3f4` |
+| ic112.16 | 8,192 | `dd5170ca` |
+| ic111.15 | 8,192 | `20f6052e` |
+| ic110.14 | 8,192 | `9bc2d568` |
+| v_ic36_r | 256 | `16ae1692` |
+| v_ic35_g | 256 | `b3d0a074` |
+| v_ic27_b | 256 | `353a2d11` |
+| v_ic28_m | 256 | `7ca273c1` |
+| v_ic69 | 512 | `410d6f86` |
+| v_ic108 | 512 | `d33c02ae` |
+| v_ic12 | 256 | `0de07e89` |
+| v_ic15_p | 256 | `7e0a0581` |
 
 ## Files for Chinese Hero (older, set 2) (`chinhero3`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| 1-11-22.ic2 | 16,384 | `9b24f886` | `chinhero3.zip` |
-| 2-11-22.ic3 | 16,384 | `39c66686` | `chinhero3.zip` |
-| 3-11-22.ic4 | 8,192 | `2d51135e` | `chinhero3.zip` |
-| 4-11-22.ic31 | 16,384 | `6ab2e836` | `chinhero3.zip` |
-| 5.128 | 16,384 | `4e4f3f92` | `chinhero3.zip` |
-| ic49.10 | 8,192 | `8c0e43d1` | `chinhero.zip` |
-| ic21.11 | 8,192 | `3a37fb45` | `chinhero.zip` |
-| ic22.12 | 8,192 | `bc21c002` | `chinhero.zip` |
-| ic114.18 | 8,192 | `fc4183a8` | `chinhero.zip` |
-| ic113.17 | 8,192 | `d713d7fe` | `chinhero.zip` |
-| ic99.13 | 8,192 | `a8e2a3f4` | `chinhero.zip` |
-| ic112.16 | 8,192 | `dd5170ca` | `chinhero.zip` |
-| ic111.15 | 8,192 | `20f6052e` | `chinhero.zip` |
-| ic110.14 | 8,192 | `9bc2d568` | `chinhero.zip` |
-| v_ic36_r | 256 | `16ae1692` | `chinhero.zip` |
-| v_ic35_g | 256 | `b3d0a074` | `chinhero.zip` |
-| v_ic27_b | 256 | `353a2d11` | `chinhero.zip` |
-| v_ic28_m | 256 | `7ca273c1` | `chinhero.zip` |
-| v_ic69 | 512 | `410d6f86` | `chinhero.zip` |
-| v_ic108 | 512 | `d33c02ae` | `chinhero.zip` |
-| v_ic12 | 256 | `0de07e89` | `chinhero.zip` |
-| v_ic15_p | 256 | `7e0a0581` | `chinhero.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| 1-11-22.ic2 | 16,384 | `9b24f886` |
+| 2-11-22.ic3 | 16,384 | `39c66686` |
+| 3-11-22.ic4 | 8,192 | `2d51135e` |
+| 4-11-22.ic31 | 16,384 | `6ab2e836` |
+| 5.128 | 16,384 | `4e4f3f92` |
+| ic49.10 | 8,192 | `8c0e43d1` |
+| ic21.11 | 8,192 | `3a37fb45` |
+| ic22.12 | 8,192 | `bc21c002` |
+| ic114.18 | 8,192 | `fc4183a8` |
+| ic113.17 | 8,192 | `d713d7fe` |
+| ic99.13 | 8,192 | `a8e2a3f4` |
+| ic112.16 | 8,192 | `dd5170ca` |
+| ic111.15 | 8,192 | `20f6052e` |
+| ic110.14 | 8,192 | `9bc2d568` |
+| v_ic36_r | 256 | `16ae1692` |
+| v_ic35_g | 256 | `b3d0a074` |
+| v_ic27_b | 256 | `353a2d11` |
+| v_ic28_m | 256 | `7ca273c1` |
+| v_ic69 | 512 | `410d6f86` |
+| v_ic108 | 512 | `d33c02ae` |
+| v_ic12 | 256 | `0de07e89` |
+| v_ic15_p | 256 | `7e0a0581` |
 
 ## Files for Chinese Hero (`chinhero`)
 
@@ -106,30 +104,30 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for Chinese Heroe (Taito) (`chinherot`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| chtaito1.bin | 16,384 | `2bd64de0` | `chinherot.zip` |
-| chtaito2.bin | 16,384 | `8fd04da9` | `chinherot.zip` |
-| chtaito3.bin | 8,192 | `cd6908e7` | `chinherot.zip` |
-| chtaito4.bin | 16,384 | `2a012614` | `chinherot.zip` |
-| chtaito5.bin | 16,384 | `4e4f3f92` | `chinherot.zip` |
-| chtaito6.bin | 8,192 | `8c0e43d1` | `chinhero.zip` |
-| chtaito11.bin | 8,192 | `3a37fb45` | `chinhero.zip` |
-| chtaito12.bin | 8,192 | `bc21c002` | `chinhero.zip` |
-| chtaito18.bin | 8,192 | `fc4183a8` | `chinhero.zip` |
-| chtaito17.bin | 8,192 | `d713d7fe` | `chinhero.zip` |
-| chtaito13.bin | 8,192 | `a8e2a3f4` | `chinhero.zip` |
-| chtaito16.bin | 8,192 | `dd5170ca` | `chinhero.zip` |
-| chtaito15.bin | 8,192 | `20f6052e` | `chinhero.zip` |
-| chtaito14.bin | 8,192 | `9bc2d568` | `chinhero.zip` |
-| v_ic36_r | 256 | `16ae1692` | `chinhero.zip` |
-| v_ic35_g | 256 | `b3d0a074` | `chinhero.zip` |
-| v_ic27_b | 256 | `353a2d11` | `chinhero.zip` |
-| v_ic28_m | 256 | `7ca273c1` | `chinhero.zip` |
-| v_ic69 | 512 | `410d6f86` | `chinhero.zip` |
-| v_ic108 | 512 | `d33c02ae` | `chinhero.zip` |
-| v_ic12 | 256 | `0de07e89` | `chinhero.zip` |
-| v_ic15_p | 256 | `7e0a0581` | `chinhero.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| chtaito1.bin | 16,384 | `2bd64de0` |
+| chtaito2.bin | 16,384 | `8fd04da9` |
+| chtaito3.bin | 8,192 | `cd6908e7` |
+| chtaito4.bin | 16,384 | `2a012614` |
+| chtaito5.bin | 16,384 | `4e4f3f92` |
+| chtaito6.bin | 8,192 | `8c0e43d1` |
+| chtaito11.bin | 8,192 | `3a37fb45` |
+| chtaito12.bin | 8,192 | `bc21c002` |
+| chtaito18.bin | 8,192 | `fc4183a8` |
+| chtaito17.bin | 8,192 | `d713d7fe` |
+| chtaito13.bin | 8,192 | `a8e2a3f4` |
+| chtaito16.bin | 8,192 | `dd5170ca` |
+| chtaito15.bin | 8,192 | `20f6052e` |
+| chtaito14.bin | 8,192 | `9bc2d568` |
+| v_ic36_r | 256 | `16ae1692` |
+| v_ic35_g | 256 | `b3d0a074` |
+| v_ic27_b | 256 | `353a2d11` |
+| v_ic28_m | 256 | `7ca273c1` |
+| v_ic69 | 512 | `410d6f86` |
+| v_ic108 | 512 | `d33c02ae` |
+| v_ic12 | 256 | `0de07e89` |
+| v_ic15_p | 256 | `7e0a0581` |
 
 ## Files for Dynamic Ski (`dynamski`)
 

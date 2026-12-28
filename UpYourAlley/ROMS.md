@@ -1,47 +1,45 @@
 # ROMs needed for Up Your Alley / Alley Master
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
+Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs.
+
 - **BIOS:** none needed
 - **ROMs are not included and can't be requested here.**
 
 ## Which zip files
 
-The last three columns say which zips you need, depending on the kind of ROM set you have.
+| Game | Zip files |
+| --- | --- |
+| Alley Master | `upyoural.zip` |
+| Up Your Alley | `upyoural.zip` |
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| Alley Master | `alleymas` | `alleymas.zip`, `upyoural.zip` | `upyoural.zip` | `alleymas.zip` and `upyoural.zip` | `alleymas.zip` |
-| Up Your Alley | `upyoural` | `upyoural.zip` | `upyoural.zip` | `upyoural.zip` | `upyoural.zip` |
-
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 ## Files for Alley Master (`alleymas`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| 02-13509-00.u101 | 8,192 | `4273e260` | `alleymas.zip` |
-| 02-13510-00.u102 | 16,384 | `eb6575aa` | `alleymas.zip` |
-| 02-13511-00.u103 | 16,384 | `cc9d778c` | `alleymas.zip` |
-| 02-13512-00.u104 | 16,384 | `8edb129b` | `alleymas.zip` |
-| 02-13513-00.u105 | 16,384 | `a342dc8e` | `alleymas.zip` |
-| 02-13514-00.u106 | 16,384 | `b396c254` | `alleymas.zip` |
-| 02-13515-00.u107 | 16,384 | `3ca13e8c` | `alleymas.zip` |
-| 02-13516-00.u003 | 8,192 | `3fee63ae` | `upyoural.zip` |
-| 02-13517-00.u004 | 16,384 | `d302b5d1` | `upyoural.zip` |
-| 02-13518-00.u005 | 16,384 | `79bdb24d` | `upyoural.zip` |
-| 02-13519-00.u006 | 16,384 | `f0b15d68` | `upyoural.zip` |
-| 02-13520-00.u007 | 16,384 | `6974036c` | `upyoural.zip` |
-| 02-13521-00.u008 | 16,384 | `a4357b5a` | `upyoural.zip` |
-| 02-13522-00.u009 | 16,384 | `6d74274e` | `upyoural.zip` |
-| 02-13501-00.u093 | 8,192 | `54456e6f` | `alleymas.zip` |
-| 02-13502-00.u094 | 8,192 | `edc240da` | `alleymas.zip` |
-| 02-13503-00.u095 | 8,192 | `19793ed0` | `alleymas.zip` |
-| 02-13504-00.u092 | 8,192 | `a020eab5` | `upyoural.zip` |
-| 02-13505-00.u069 | 8,192 | `79abb979` | `upyoural.zip` |
-| 02-13506-00.u068 | 8,192 | `0c583385` | `upyoural.zip` |
-| 02-13507-00.u090 | 8,192 | `0e1769e3` | `upyoural.zip` |
-| eeprom-alleymas.bin | 128 | `8c622ba1` | `upyoural.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| 02-13509-00.u101 | 8,192 | `4273e260` |
+| 02-13510-00.u102 | 16,384 | `eb6575aa` |
+| 02-13511-00.u103 | 16,384 | `cc9d778c` |
+| 02-13512-00.u104 | 16,384 | `8edb129b` |
+| 02-13513-00.u105 | 16,384 | `a342dc8e` |
+| 02-13514-00.u106 | 16,384 | `b396c254` |
+| 02-13515-00.u107 | 16,384 | `3ca13e8c` |
+| 02-13516-00.u003 | 8,192 | `3fee63ae` |
+| 02-13517-00.u004 | 16,384 | `d302b5d1` |
+| 02-13518-00.u005 | 16,384 | `79bdb24d` |
+| 02-13519-00.u006 | 16,384 | `f0b15d68` |
+| 02-13520-00.u007 | 16,384 | `6974036c` |
+| 02-13521-00.u008 | 16,384 | `a4357b5a` |
+| 02-13522-00.u009 | 16,384 | `6d74274e` |
+| 02-13501-00.u093 | 8,192 | `54456e6f` |
+| 02-13502-00.u094 | 8,192 | `edc240da` |
+| 02-13503-00.u095 | 8,192 | `19793ed0` |
+| 02-13504-00.u092 | 8,192 | `a020eab5` |
+| 02-13505-00.u069 | 8,192 | `79abb979` |
+| 02-13506-00.u068 | 8,192 | `0c583385` |
+| 02-13507-00.u090 | 8,192 | `0e1769e3` |
+| eeprom-alleymas.bin | 128 | `8c622ba1` |
 
 ## Files for Up Your Alley (`upyoural`)
 

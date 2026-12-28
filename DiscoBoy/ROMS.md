@@ -1,63 +1,61 @@
 # ROMs needed for Disco Boy / DJ Girl
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
+Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs.
+
 - **BIOS:** none needed
 - **ROMs are not included and can't be requested here.**
 
 ## Which zip files
 
-The last three columns say which zips you need, depending on the kind of ROM set you have.
+| Game | Zip files |
+| --- | --- |
+| DJ Girl (Promat license) | `discoboy.zip` |
+| Disco Boy (Promat license) | `discoboy.zip` |
+| Disco Boy | `discoboy.zip` |
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| DJ Girl (Promat license) | `djgirl` | `djgirl.zip`, `discoboy.zip` | `discoboy.zip` | `djgirl.zip` and `discoboy.zip` | `djgirl.zip` |
-| Disco Boy (Promat license) | `discoboyp` | `discoboyp.zip`, `discoboy.zip` | `discoboy.zip` | `discoboyp.zip` and `discoboy.zip` | `discoboyp.zip` |
-| Disco Boy | `discoboy` | `discoboy.zip` | `discoboy.zip` | `discoboy.zip` | `discoboy.zip` |
-
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 ## Files for DJ Girl (Promat license) (`djgirl`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| djgirl.u2 | 65,536 | `95912ee3` | `djgirl.zip` |
-| djgirl.u18 | 131,072 | `05f0daaf` | `djgirl.zip` |
-| djgirl.u28 | 65,536 | `7c2ed174` | `discoboy.zip` |
-| djgirl.u45 | 65,536 | `c266c6df` | `discoboy.zip` |
-| djgirl.u94 | 65,536 | `c436f1e5` | `djgirl.zip` |
-| djgirl.u124 | 262,144 | `0b0bf653` | `djgirl.zip` |
-| djgirl.u95 | 65,536 | `ddea540e` | `djgirl.zip` |
-| djgirl.u125 | 262,144 | `fcac2cb8` | `djgirl.zip` |
-| djgirl.u80 | 65,536 | `74f18c8b` | `djgirl.zip` |
-| djgirl.u81 | 65,536 | `077ccd1c` | `djgirl.zip` |
-| djgirl.u78 | 65,536 | `746bcf74` | `djgirl.zip` |
-| djgirl.u79 | 65,536 | `a17e04f8` | `djgirl.zip` |
-| djgirl.u50 | 262,144 | `02a52a90` | `djgirl.zip` |
-| djgirl.u5 | 262,144 | `39abacac` | `djgirl.zip` |
-| djgirl.u46 | 262,144 | `3853d794` | `djgirl.zip` |
-| djgirl.u49 | 262,144 | `b3f580c5` | `djgirl.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| djgirl.u2 | 65,536 | `95912ee3` |
+| djgirl.u18 | 131,072 | `05f0daaf` |
+| djgirl.u28 | 65,536 | `7c2ed174` |
+| djgirl.u45 | 65,536 | `c266c6df` |
+| djgirl.u94 | 65,536 | `c436f1e5` |
+| djgirl.u124 | 262,144 | `0b0bf653` |
+| djgirl.u95 | 65,536 | `ddea540e` |
+| djgirl.u125 | 262,144 | `fcac2cb8` |
+| djgirl.u80 | 65,536 | `74f18c8b` |
+| djgirl.u81 | 65,536 | `077ccd1c` |
+| djgirl.u78 | 65,536 | `746bcf74` |
+| djgirl.u79 | 65,536 | `a17e04f8` |
+| djgirl.u50 | 262,144 | `02a52a90` |
+| djgirl.u5 | 262,144 | `39abacac` |
+| djgirl.u46 | 262,144 | `3853d794` |
+| djgirl.u49 | 262,144 | `b3f580c5` |
 
 ## Files for Disco Boy (Promat license) (`discoboyp`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| discob.u2 | 65,536 | `7f07afd1` | `discoboyp.zip` |
-| discob.u18 | 131,072 | `05f0daaf` | `discoboyp.zip` |
-| discob.u28 | 65,536 | `7c2ed174` | `discoboy.zip` |
-| discob.u45 | 65,536 | `c266c6df` | `discoboy.zip` |
-| discob.u94 | 65,536 | `c436f1e5` | `discoboyp.zip` |
-| discob.u124 | 262,144 | `0b0bf653` | `discoboyp.zip` |
-| discob.u95 | 65,536 | `ddea540e` | `discoboyp.zip` |
-| discob.u125 | 262,144 | `fcac2cb8` | `discoboyp.zip` |
-| discob.u80 | 65,536 | `48a7ebdf` | `discoboyp.zip` |
-| discob.u81 | 65,536 | `9ca358e1` | `discoboyp.zip` |
-| discob.u78 | 65,536 | `2b39eb08` | `discoboyp.zip` |
-| discob.u79 | 65,536 | `77ffc6bf` | `discoboyp.zip` |
-| discob.u50 | 262,144 | `ea7231db` | `discoboyp.zip` |
-| discob.u5 | 262,144 | `afeefecc` | `discoboyp.zip` |
-| discob.u46 | 262,144 | `835c513b` | `discoboyp.zip` |
-| discob.u49 | 262,144 | `9f884db4` | `discoboyp.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| discob.u2 | 65,536 | `7f07afd1` |
+| discob.u18 | 131,072 | `05f0daaf` |
+| discob.u28 | 65,536 | `7c2ed174` |
+| discob.u45 | 65,536 | `c266c6df` |
+| discob.u94 | 65,536 | `c436f1e5` |
+| discob.u124 | 262,144 | `0b0bf653` |
+| discob.u95 | 65,536 | `ddea540e` |
+| discob.u125 | 262,144 | `fcac2cb8` |
+| discob.u80 | 65,536 | `48a7ebdf` |
+| discob.u81 | 65,536 | `9ca358e1` |
+| discob.u78 | 65,536 | `2b39eb08` |
+| discob.u79 | 65,536 | `77ffc6bf` |
+| discob.u50 | 262,144 | `ea7231db` |
+| discob.u5 | 262,144 | `afeefecc` |
+| discob.u46 | 262,144 | `835c513b` |
+| discob.u49 | 262,144 | `9f884db4` |
 
 ## Files for Disco Boy (`discoboy`)
 

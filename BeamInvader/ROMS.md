@@ -1,24 +1,22 @@
 # ROMs needed for Beam Invader / Dora-chan
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
+Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs.
+
 - **BIOS:** none needed
 - **ROMs are not included and can't be requested here.**
 
 ## Which zip files
 
-The last three columns say which zips you need, depending on the kind of ROM set you have.
+| Game | Zip files |
+| --- | --- |
+| Beam Invader | `beaminv.zip` |
+| CTA Invader | `beaminv.zip` |
+| Dora-chan (Japan) | `dorachan.zip` |
+| Pacom Invader (set 1) | `beaminv.zip` |
+| Pacom Invader (set 2) | `beaminv.zip` |
+| World Invader | `beaminv.zip` |
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| Beam Invader | `beaminv` | `beaminv.zip` | `beaminv.zip` | `beaminv.zip` | `beaminv.zip` |
-| CTA Invader | `ctainv` | `ctainv.zip`, `beaminv.zip` | `beaminv.zip` | `ctainv.zip` | `ctainv.zip` |
-| Dora-chan (Japan) | `dorachan` | `dorachan.zip` | `dorachan.zip` | `dorachan.zip` | `dorachan.zip` |
-| Pacom Invader (set 1) | `pacominv` | `pacominv.zip`, `beaminv.zip` | `beaminv.zip` | `pacominv.zip` | `pacominv.zip` |
-| Pacom Invader (set 2) | `pacominva` | `pacominva.zip`, `beaminv.zip` | `beaminv.zip` | `pacominva.zip` | `pacominva.zip` |
-| World Invader | `worldinv` | `worldinv.zip`, `beaminv.zip` | `beaminv.zip` | `worldinv.zip` and `beaminv.zip` | `worldinv.zip` |
-
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 ## Files for Beam Invader (`beaminv`)
 
@@ -86,11 +84,11 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for World Invader (`worldinv`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| 0.e1 | 1,024 | `f42045ab` | `worldinv.zip` |
-| 1.e2 | 1,024 | `c0a20b43` | `worldinv.zip` |
-| 2.e3 | 1,024 | `f0517aa5` | `worldinv.zip` |
-| 3.e5 | 1,024 | `07e32db9` | `worldinv.zip` |
-| 4.e6 | 1,024 | `3eebf757` | `beaminv.zip` |
-| 5.e7 | 1,024 | `1c4f4ef6` | `worldinv.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| 0.e1 | 1,024 | `f42045ab` |
+| 1.e2 | 1,024 | `c0a20b43` |
+| 2.e3 | 1,024 | `f0517aa5` |
+| 3.e5 | 1,024 | `07e32db9` |
+| 4.e6 | 1,024 | `3eebf757` |
+| 5.e7 | 1,024 | `1c4f4ef6` |

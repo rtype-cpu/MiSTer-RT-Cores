@@ -19,7 +19,7 @@ If you would rather not add a file, put these two lines at the end of `downloade
 db_url = https://raw.githubusercontent.com/rtype-cpu/MiSTer-RT-Cores-DB/db/db.json.zip
 ```
 
-After the update every game is listed in the Arcade menu, also those whose ROMs you don't have. A game without its ROMs won't start. ROMs are not included: put the MAME zips of the games in `games/mame`. [ROMS.md](ROMS.md) names the zip files of all games for merged, split and non-merged sets, with every file, its size and its CRC (MAME 0.289). Each core's folder has a `ROMS.md` for that core alone.
+After the update every game is listed in the Arcade menu, also those whose ROMs you don't have. A game without its ROMs won't start. ROMs are not included: put the MAME zips of the games in `games/mame`. The easiest way is a merged MAME 0.289 ROM set: [ROMS.md](ROMS.md) lists the zips that all games need. Each core's folder has a `ROMS.md` for that core alone.
 
 **On a rotated screen:** each game's page says which way the monitor has to be turned. If yours is turned the other way, the picture is upside down until you switch on the flip setting of that game. update_all doesn't do that for you. It is called *Flip Screen* (*Screen: Reverse* in Championship Bowling) and is in the core's menu, for some games under *DIP Switches*. If the picture stays as it was, use Reset in the same menu.
 

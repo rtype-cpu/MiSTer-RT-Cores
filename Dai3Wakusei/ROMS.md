@@ -1,23 +1,21 @@
 # ROMs needed for Dai 3 Wakusei / Warp-1 / Runaway
 
-- **ROM set version:** MAME 0.289. Another version works too if the CRCs are the same, because MiSTer finds each file by its CRC.
-- **Folder on the SD card:** `games/mame`
+Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs.
+
 - **BIOS:** none needed
 - **ROMs are not included and can't be requested here.**
 
 ## Which zip files
 
-The last three columns say which zips you need, depending on the kind of ROM set you have.
+| Game | Zip files |
+| --- | --- |
+| Dai 3 Wakusei | `dai3wksi.zip` |
+| Runaway | `runaways.zip` |
+| Warp-1 (Taito) | `warp1.zip` |
+| Warp-1 (bootleg, black and white) | `warp1.zip` |
+| Warp-1 | `warp1.zip` |
 
-| Game file (`.mra`) | MAME set | The game file looks in | Merged set | Split set | Non-merged set |
-| --- | --- | --- | --- | --- | --- |
-| Dai 3 Wakusei | `dai3wksi` | `dai3wksi.zip` | `dai3wksi.zip` | `dai3wksi.zip` | `dai3wksi.zip` |
-| Runaway | `runaways` | `runaways.zip` | `runaways.zip` | `runaways.zip` | `runaways.zip` |
-| Warp-1 (Taito) | `warp1t` | `warp1t.zip`, `warp1.zip` | `warp1.zip` | `warp1t.zip` and `warp1.zip` | `warp1t.zip` |
-| Warp-1 (bootleg, black and white) | `warp1bl` | `warp1bl.zip`, `warp1.zip` | `warp1.zip` | `warp1bl.zip` | `warp1bl.zip` |
-| Warp-1 | `warp1` | `warp1.zip` | `warp1.zip` | `warp1.zip` | `warp1.zip` |
-
-*Merged*: the versions of a game share one zip, named after the main version. *Split*: each version has its own zip with only the files that differ, so the main version's zip is needed as well. *Non-merged*: each zip is complete.
+*Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
 
 ## Files for Dai 3 Wakusei (Japan) (`dai3wksi`)
 
@@ -38,12 +36,12 @@ The last three columns say which zips you need, depending on the kind of ROM set
 
 ## Files for Warp-1 (Japan, Taito license) (`warp1t`)
 
-| File | Size in bytes | CRC32 | Zip in a split set |
-| --- | ---: | --- | --- |
-| tvg_23.6 | 2,048 | `2025a316` | `warp1t.zip` |
-| tvg_24.7 | 2,048 | `6cca323d` | `warp1.zip` |
-| tvg_25.8 | 2,048 | `5aa6eb1e` | `warp1.zip` |
-| tvg_26.9 | 1,024 | `6bf25327` | `warp1t.zip` |
+| File | Size in bytes | CRC32 |
+| --- | ---: | --- |
+| tvg_23.6 | 2,048 | `2025a316` |
+| tvg_24.7 | 2,048 | `6cca323d` |
+| tvg_25.8 | 2,048 | `5aa6eb1e` |
+| tvg_26.9 | 1,024 | `6bf25327` |
 
 ## Files for Warp-1 (Japan, bootleg) (`warp1bl`)
 
