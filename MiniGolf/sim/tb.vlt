@@ -1,0 +1,15 @@
+`verilator_config
+public_flat_rd -module "minigolf_board" -var "a"
+public_flat_rd -module "minigolf_board" -var "cpu_do"
+public_flat_rd -module "minigolf_board" -var "cpu_we"
+public_flat_rd -module "minigolf_board" -var "cpu_di"
+public_flat_rd -module "minigolf_board" -var "cpu_sync"
+public_flat_rd -module "minigolf_board" -var "ce_cpu"
+public_flat_rd -module "minigolf_board" -var "latch"
+public_flat_rw -module "minigolf_board" -var "sub"
+public_flat_rw -module "minigolf_board" -var "h"
+public_flat_rw -module "minigolf_board" -var "v"
+public_flat_rw -module "dpram" -var "mem"
+lint_off
+public_flat_rd -module "minigolf_game" -var "hold_all"
+public_flat_rd -module "minigolf_game" -var "coin"

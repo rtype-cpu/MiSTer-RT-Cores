@@ -1,0 +1,12 @@
+`verilator_config
+public_flat_rd -module "music_board" -var "a"
+public_flat_rd -module "music_board" -var "cpu_do"
+public_flat_rd -module "music_board" -var "mwr"
+public_flat_rd -module "music_board" -var "mreq_n"
+public_flat_rd -module "music_board" -var "m1_n"
+public_flat_rw -module "music_video" -var "h"
+public_flat_rw -module "music_video" -var "v"
+public_flat_rd -module "dpram" -var "mem"
+public_flat_rw -module "dpram2" -var "mem"
+public_flat_rd -module "t80_0_1_0_1_2_3_4_5_6_7" -var "r"
+lint_off

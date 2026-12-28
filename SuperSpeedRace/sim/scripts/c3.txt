@@ -1,0 +1,10 @@
+0 dsw 63
+20 coin 1
+139 coin 0
+159 coin 1
+278 coin 0
+303 pedal 22
+358 gear 1
+388 steer 2
+418 steer 61
+498 steer 0

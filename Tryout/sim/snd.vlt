@@ -1,0 +1,5 @@
+`verilator_config
+public_flat_rd -module "sound" -var "a"
+public_flat_rd -module "sound" -var "dout"
+public_flat_rd -module "sound" -var "rw"
+lint_off

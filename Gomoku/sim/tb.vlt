@@ -1,0 +1,10 @@
+`verilator_config
+public_flat_rd -module "board" -var "a"
+public_flat_rd -module "board" -var "dout"
+public_flat_rd -module "board" -var "wr"
+public_flat_rd -module "board" -var "rst_n"
+public_flat_rd -module "board" -var "vbl_start"
+public_flat_rd -module "board" -var "latch"
+public_flat_rd -module "board" -var "run"
+public_flat_rw -module "dpram" -var "mem"
+lint_off

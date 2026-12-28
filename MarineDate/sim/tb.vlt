@@ -1,0 +1,14 @@
+`verilator_config
+public_flat_rd -module "marinedt_board" -var "a"
+public_flat_rd -module "marinedt_board" -var "dout"
+public_flat_rd -module "marinedt_board" -var "io_wr"
+public_flat_rd -module "marinedt_board" -var "io_rd"
+public_flat_rd -module "marinedt_board" -var "din"
+public_flat_rd -module "marinedt_board" -var "frame"
+public_flat_rd -module "marinedt_board" -var "ce"
+public_flat_rd -module "marinedt_board" -var "o_rgb"
+public_flat_rd -module "marinedt_board" -var "o_hb"
+public_flat_rd -module "marinedt_board" -var "o_vb"
+public_flat_rd -module "dpram" -var "mem"
+public_flat_rd -module "top" -var "paused"
+lint_off

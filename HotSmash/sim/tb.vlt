@@ -1,0 +1,5 @@
+`verilator_config
+public_flat_rw -module "hotsmash_board" -var "nmi"
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rw -module "rom" -var "mem"
+lint_off

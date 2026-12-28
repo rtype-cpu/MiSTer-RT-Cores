@@ -1,0 +1,10 @@
+sim/obj*/
+sim/obj/
+output_files/
+db/
+incremental_db/
+build_id.v
+*.bin
+*.img
+*.zip
+__pycache__/

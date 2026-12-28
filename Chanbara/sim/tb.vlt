@@ -1,0 +1,16 @@
+`verilator_config
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rw -module "rom" -var "mem"
+public_flat_rd -module "board" -var "ma"
+public_flat_rd -module "board" -var "md"
+public_flat_rd -module "board" -var "we"
+public_flat_rd -module "board" -var "count"
+public_flat_rd -module "board" -var "cpu_rnw"
+public_flat_rd -module "board" -var "cpu_di"
+public_flat_rd -module "board" -var "ym_irq_n"
+public_flat_rw -module "board" -var "port_a"
+public_flat_rw -module "board" -var "port_b"
+public_flat_rd -module "video" -var "state"
+public_flat_rw -module "jt49" -var "regarray"
+public_flat_rw -module "board" -var "rst_cnt"
+lint_off

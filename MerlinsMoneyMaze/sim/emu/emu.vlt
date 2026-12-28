@@ -1,0 +1,10 @@
+`verilator_config
+public_flat_rw -module "tdpram" -var "mem"
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rd -module "merlin_board" -var "run"
+public_flat_rd -module "merlin_board" -var "picture_end"
+public_flat_rd -module "emu" -var "changed"
+public_flat_rd -module "emu" -var "reset"
+public_flat_rd -module "emu" -var "ioctl_upload"
+public_flat_rd -module "emu" -var "ioctl_download"
+lint_off

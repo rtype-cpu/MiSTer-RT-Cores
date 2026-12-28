@@ -1,0 +1,7 @@
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ram.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ay8910.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/tms9980.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/supertank.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/coin_pulse.sv
+set_global_assignment -name SDC_FILE           SuperTank.sdc
+set_global_assignment -name SYSTEMVERILOG_FILE SuperTank.sv

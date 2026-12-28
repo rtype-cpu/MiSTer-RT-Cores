@@ -1,0 +1,6 @@
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/blockfever.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/i8085.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/paddle.sv
+set_global_assignment -name QIP_FILE rtl/pll.qip
+set_global_assignment -name SDC_FILE Arcade-BlockFever.sdc
+set_global_assignment -name SYSTEMVERILOG_FILE Arcade-BlockFever.sv

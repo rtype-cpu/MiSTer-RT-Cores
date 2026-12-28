@@ -1,0 +1,11 @@
+`verilator_config
+public_flat_rd -module "redline" -var "ma"
+public_flat_rd -module "redline" -var "mo"
+public_flat_rd -module "redline" -var "sa"
+public_flat_rd -module "redline" -var "so"
+public_flat_rd -module "redline" -var "mcont"
+public_flat_rd -module "redline" -var "vblank"
+public_flat_rd -module "redline" -var "m_nmi"
+public_flat_rw -module "eeprom93c46" -var "mem"
+public_flat_rd -module "redline" -var "pa"
+lint_off

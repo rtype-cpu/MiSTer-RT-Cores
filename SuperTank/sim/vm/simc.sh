@@ -1,0 +1,3 @@
+#!/bin/sh
+# sim.sh script out frames key=val...
+cd ~/supertank/sim; s=$1; o=$2; n=$3; shift 3; docker run --rm --init -u $(id -u) -v $HOME/supertank:/work -w /work/sim jtsim-flip2 objc/tb ../roms $s $n out/$o "$@"

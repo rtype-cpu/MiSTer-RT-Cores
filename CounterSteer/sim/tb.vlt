@@ -1,0 +1,12 @@
+`verilator_config
+public_flat_rw -module "cntsteer_board" -var "scroll_x"
+public_flat_rw -module "cntsteer_board" -var "scroll_y"
+public_flat_rw -module "cntsteer_board" -var "bg_color"
+public_flat_rw -module "cntsteer_board" -var "turn"
+public_flat_rw -module "cntsteer_board" -var "slope"
+public_flat_rw -module "sound" -var "psg"
+public_flat_rw -module "sound" -var "port_a"
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rw -module "ram2" -var "mem"
+public_flat_rw -module "rom" -var "mem"
+lint_off

@@ -1,0 +1,81 @@
+# A Day In Space / War Mission
+
+EFO SA / Cedar, 1987. An arcade core for MiSTer FPGA.
+
+Two shooters from Spain that the board loads from a floppy disk. An SDRAM module of 32 MB or more is needed.
+
+<img src="screenshot.png" alt="A Day In Space / War Mission" width="336">
+
+A MiSTer screenshot, taken during play.
+
+<img src="screenshot_2.png" alt="A Day In Space / War Mission" width="336">
+
+War Mission, drawn by the core in simulation.
+
+## Versions
+
+| Game | MAME set |
+| --- | --- |
+| A Day In Space | `mag_day` |
+| War Mission | `mag_war` |
+| War Mission (WM 09-04-87) | `mag_wara` |
+
+The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
+
+## Controls
+
+| Control | Default on a MiSTer pad |
+| --- | --- |
+| Move | 8-way stick |
+| Fire | A |
+| Fire 2 | B |
+| Fire 3 | X |
+| Start, 1 player | Start |
+| Start, 2 players | Y |
+| Coin 1 | Select |
+| Coin 2 | R |
+| Pause (added) | L |
+| Test | not set, choose your own buttons |
+
+## Settings
+
+- **Picture rate**: 55 Hz, 50 Hz (original).
+- **Game speed**: 55 Hz (smooth), 50 Hz (original).
+- **Flip screen** (added): Off, On.
+- **Shorter Picture** (added) sends the same picture in less time per line, for tubes that hide its edges.
+- **Test button (next page)**
+- **H Position and V Position** (added) move the picture on a CRT.
+
+## Tested
+
+A Day In Space and War Mission ran on a cabinet with a 15 kHz CRT, with Shorter Picture on.
+
+Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
+
+## Known issues
+
+- The original picture rate is 50 Hz. The menu's default is 55 Hz, for arcade monitors.
+
+## Credits and sources
+
+### MAME
+
+This core was written with [MAME](https://github.com/mamedev/mame) as a reference. Thank you to the authors of these files:
+
+| File | Used for | Authors | Licence |
+| --- | --- | --- | --- |
+| `src/mame/efo/cedar_magnet.cpp` | board description | David Haywood | BSD-3-Clause |
+
+### Documents
+
+* Wiring manual of the machine
+
+### Parts by others
+
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `rtl/T80`: Z80 by Daniel Wallner and others, BSD style licence in the files
+* `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0. Changes, if any, are marked in the files.
+
+### Licence
+
+The core is GPL-3.0-or-later, see [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).

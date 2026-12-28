@@ -1,0 +1,10 @@
+obj*/
+*.log
+*.wav
+*.pgm
+output_files/
+db/
+incremental_db/
+*.rom
+*.zip
+build_id.v

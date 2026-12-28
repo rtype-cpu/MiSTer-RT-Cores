@@ -1,0 +1,7 @@
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/dpram.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/s2650.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/bowl3d_board.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/bowl3d_sound.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/bowl3d_game.sv
+set_global_assignment -name SDC_FILE Arcade-3DBowling.sdc
+set_global_assignment -name SYSTEMVERILOG_FILE Arcade-3DBowling.sv

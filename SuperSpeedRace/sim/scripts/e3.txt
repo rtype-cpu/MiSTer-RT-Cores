@@ -1,0 +1,14 @@
+0 dsw 0x28
+1 snd1 32
+1 snd2 2
+60 snd2 6
+180 snd2 2
+240 snd2 10
+420 snd2 2
+480 snd2 3
+600 snd2 2
+660 snd2 11
+840 snd2 2
+900 snd2 16
+960 snd2 0
+1020 snd2 4

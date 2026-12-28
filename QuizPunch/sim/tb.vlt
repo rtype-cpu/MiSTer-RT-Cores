@@ -1,0 +1,15 @@
+`verilator_config
+public_flat_rw -module "quizpun_board" -var "cpu" @(posedge clk)
+public_flat_rw -module "quizpun_board" -var "chin_rq" @(posedge clk)
+public_flat_rw -module "quizpun_board" -var "tile_rq" @(posedge clk)
+public_flat_rw -module "quizpun_board" -var "ref_rq" @(posedge clk)
+public_flat_rd -module "quizpun_board" -var "cpu_rq"
+public_flat_rd -module "quizpun_board" -var "own"
+public_flat_rd -module "quizpun_board" -var "q0_ok"
+public_flat_rd -module "quizpun_board" -var "rst_n"
+public_flat_rd -module "quizpun_board" -var "irq"
+public_flat_rd -module "quizpun_board" -var "bank"
+public_flat_rd -module "quizpun_board" -var "picture_end"
+public_flat_rd -module "quizpun_board" -var "cen_p"
+public_flat_rd -module "quizpun_sound" -var "ce_ym"
+lint_off

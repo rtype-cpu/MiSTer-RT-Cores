@@ -1,0 +1,7 @@
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/board.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/i808x.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/sound.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/shorter.sv
+set_global_assignment -name QIP_FILE rtl/pll.qip
+set_global_assignment -name SDC_FILE Arcade-RotaryFighter.sdc
+set_global_assignment -name SYSTEMVERILOG_FILE Arcade-RotaryFighter.sv

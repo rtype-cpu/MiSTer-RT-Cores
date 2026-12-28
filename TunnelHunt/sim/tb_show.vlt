@@ -1,0 +1,4 @@
+`verilator_config
+public_flat_rw -module "cpu6502" -var "p_addr"
+public_flat_rw -module "cpu6502" -var "p_data"
+public_flat_rw -module "cpu6502" -var "p_we"

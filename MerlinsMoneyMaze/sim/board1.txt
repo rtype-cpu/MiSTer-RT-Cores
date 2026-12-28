@@ -1,0 +1,9 @@
+b_coins_a|1150|board_short|usejoy=1 in0=0xff in2=0x0f in3=0xff in4=0xf0 nopic=1 script=play/b_coins_a.txt nvout=out/b_coins_a/nv
+b_coins_b|1150|board_short|usejoy=1 in0=0xff in2=0x0f in3=0xff in4=0xf0 nopic=1 script=play/b_coins_b.txt nvout=out/b_coins_b/nv
+b_coins_c|1150|board_short|usejoy=1 in0=0xff in2=0x0f in3=0xff in4=0xf0 nopic=1 script=play/b_coins_c.txt nvout=out/b_coins_c/nv
+b_coins_d|1150|board_short|usejoy=1 in0=0xff in2=0x0f in3=0xff in4=0xf0 nopic=1 script=play/b_coins_d.txt nvout=out/b_coins_d/nv
+b_coins_e|1150|board_short|usejoy=1 in0=0xff in2=0x0f in3=0xff in4=0xf0 nopic=1 script=play/b_coins_e.txt nvout=out/b_coins_e/nv
+b_coins_f|1150|board_short|usejoy=1 in0=0xff in2=0x0f in3=0xff in4=0xf0 nopic=1 script=play/b_coins_f.txt nvout=out/b_coins_f/nv
+b_coins_g|1150|board_short|usejoy=1 in0=0xff in2=0x0f in3=0xff in4=0xf0 nopic=1 script=play/b_coins_g.txt nvout=out/b_coins_g/nv
+b_long|11500|board_short|usejoy=1 in0=0xff in2=0x0f in3=0xff in4=0xf0 nopic=1 script=play/b_long.txt nvout=out/b_long/nv
+b_attract|7300|board_short|usejoy=1 in0=0xff in2=0x0f in3=0xff in4=0xf0 nopic=1

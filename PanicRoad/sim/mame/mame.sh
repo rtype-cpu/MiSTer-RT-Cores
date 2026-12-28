@@ -1,0 +1,4 @@
+#!/bin/bash
+# on the build VM: sim/mame.sh name frames [script|-] [dsw1] [dsw2] : MAME recording in out/<name>/m.*  (COL, EVERY, SET as in mame.lua)
+cd ~/panicr; n=$1; mkdir -p out/$n; Y=(); [ "${3:--}" != - ] && Y=(-e SCRIPT=/w/play/$3); for v in COL EVERY LAG LAGE SLAG SLAGF WK0 WK1; do [ -n "${!v}" ] && Y+=(-e $v=${!v}); done
+docker run --rm --label panicr --network none -u $(id -u):$(id -g) -e HOME=/tmp -v $PWD:/w -w /tmp --cpus 1 -e FRAMES=$2 -e OUT=/w/out/$n/m -e DSW1=${4:-0xbf} -e DSW2=${5:-0xbe} "${Y[@]}" --entrypoint /usr/games/mame mame-trixie ${SET:-panicr} -rompath /w/roms -cfg_directory /tmp/c -nvram_directory /tmp/n -video none -sound none -nothrottle -skip_gameinfo -autoboot_delay 0 -autoboot_script /w/sim/mame.lua -samplerate 48000 -wavwrite /w/out/$n/m.wav > out/$n/m.txt 2>&1

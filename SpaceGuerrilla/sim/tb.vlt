@@ -1,0 +1,9 @@
+`verilator_config
+public_flat_rd -module "board" -var "a"
+public_flat_rd -module "board" -var "wr_level"
+public_flat_rd -module "board" -var "rd_level"
+public_flat_rd -module "board" -var "cpu_do"
+public_flat_rw -module "video_timing" -var "h"
+public_flat_rw -module "video_timing" -var "v"
+public_flat_rw -module "dpram" -var "mem"
+lint_off

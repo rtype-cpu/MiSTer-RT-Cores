@@ -1,0 +1,16 @@
+`verilator_config
+public_flat_rd -module "tunhunt_board" -var "a"
+public_flat_rd -module "tunhunt_board" -var "cpu_do"
+public_flat_rd -module "tunhunt_board" -var "wr"
+public_flat_rd -module "tunhunt_board" -var "cpu_reset"
+public_flat_rd -module "tunhunt_board" -var "cpu_ce"
+public_flat_rd -module "tunhunt_board" -var "wdog"
+public_flat_rd -module "tunhunt_board" -var "vbl"
+public_flat_rd -module "tunhunt_board" -var "color_q"
+public_flat_rd -module "tunhunt_board" -var "spark"
+public_flat_rd -module "dpram" -var "mem"
+public_flat_rd -module "spram" -var "mem"
+public_flat_rd -module "cpu6502" -var "we"
+public_flat_rw -module "pokey" -var "p17"
+public_flat_rw -module "pokey" -var "p9"
+lint_off

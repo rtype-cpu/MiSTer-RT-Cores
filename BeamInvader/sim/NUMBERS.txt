@@ -1,0 +1,391 @@
+BEAM INVADER FAMILY AND DORA-CHAN: COMPARISON WITH MAME 0.276
+All of these games are marked "not working in MAME". What is compared is the program, the memory and
+the picture; sound does not exist in MAME or in this core.
+World Invader is not in 0.276: its ROMs were run there in the machine of Beam Invader (same hardware).
+
+HOW TO READ
+  Simulation of the core's own source with MAME's interrupt timing. "equal but for bytes written
+  meanwhile": MAME draws a picture at one moment, the core line by line, so bytes that the program
+  writes during the picture can differ. "neither the old nor the new one" are moments in between
+  (the ship moves in two steps per picture). "wrong" would be any other different pixel: there is none.
+  Work memory differs only on the stack and a few counters, because the two are read some clocks apart.
+  d_beam4 has one picture (1388) where the video memory was read in the middle of a change; it is equal again after it.
+  Runs: g_ and l_ 100 s of play (1 = one player, 2 = two), d_ switches, c_ coins of 0.1, 0.5 and 2 s, a_ 50 s of the demo from power-on.
+  The boards have one coin slot and no coin lockout.
+
+== a_beam beaminv frames=3000 script=- dsw=0x04 
+pictures 2998, offset 0: equal 565, equal but for bytes written meanwhile 2433 (in 2433 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2998, first different [] at ; video memory equal in 2998, first different []; distinct pictures 2525
+  outputs: first 10565 of 10565 equal (tb 10565, mame 10565), time difference 3 to 3 clocks
+== a_cta ctainv frames=3000 script=- dsw=0x04 
+pictures 2998, offset 0: equal 1430, equal but for bytes written meanwhile 1568 (in 1568 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2998, first different [] at ; video memory equal in 2998, first different []; distinct pictures 1514
+  outputs: first 8712 of 8712 equal (tb 8712, mame 8712), time difference 3 to 3 clocks
+== a_dora dorachan frames=3000 script=- dsw=0xff 
+pictures 2998, offset 0: equal 1735, equal but for bytes written meanwhile 1263 (in 1263 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2996, first different [170, 2484] at 1bfa; video memory equal in 2998, first different []; distinct pictures 1130
+  outputs: first 23062 of 23062 equal (tb 23062, mame 23062), time difference 3 to 3 clocks
+== a_pac pacominv frames=3000 script=- dsw=0x04 
+pictures 2998, offset 0: equal 1257, equal but for bytes written meanwhile 1741 (in 1741 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2998, first different [] at ; video memory equal in 2998, first different []; distinct pictures 1682
+  outputs: first 8938 of 8938 equal (tb 8938, mame 8938), time difference 3 to 3 clocks
+== a_paca pacominva frames=3000 script=- dsw=0x04 
+pictures 2998, offset 0: equal 1257, equal but for bytes written meanwhile 1741 (in 1741 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2998, first different [] at ; video memory equal in 2998, first different []; distinct pictures 1682
+  outputs: first 8938 of 8938 equal (tb 8938, mame 8938), time difference 3 to 3 clocks
+== a_world worldinv frames=3000 script=- dsw=0x04 
+pictures 2998, offset 0: equal 1230, equal but for bytes written meanwhile 1768 (in 1768 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2998, first different [] at ; video memory equal in 2998, first different []; distinct pictures 1658
+  outputs: first 8841 of 8841 equal (tb 8841, mame 8841), time difference 3 to 3 clocks
+== g_beam1 beaminv frames=6000 script=full_1p1.txt dsw=0x03 
+pictures 5998, offset 0: equal 2008, equal but for bytes written meanwhile 3990, wrong 0 []
+  work memory equal in 5913, first different [480, 481, 482]; video memory equal in 5998, first different []; distinct pictures 4168
+  outputs: first 20068 of 20068 equal (tb 20068, mame 20068), time difference 3 to 3 clocks
+== g_beam2 beaminv frames=6000 script=full_2p1.txt dsw=0x03 
+pictures 5998, offset 0: equal 1820, equal but for bytes written meanwhile 4178, wrong 0 []
+  work memory equal in 5913, first different [480, 481, 482]; video memory equal in 5998, first different []; distinct pictures 4395
+  outputs: first 19862 of 19862 equal (tb 19862, mame 19862), time difference 3 to 3 clocks
+== g_cta1 ctainv frames=6000 script=lim_1p1.txt dsw=0x03 
+pictures 5998, offset 0: equal 1593, equal but for bytes written meanwhile 4405 (in 4403 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 5914, first different [480, 481, 482] at 1822 1823; video memory equal in 5998, first different []; distinct pictures 4610
+  outputs: first 20172 of 20172 equal (tb 20172, mame 20172), time difference 3 to 3 clocks
+== g_cta2 ctainv frames=6000 script=lim_2p1.txt dsw=0x03 
+pictures 5998, offset 0: equal 1335, equal but for bytes written meanwhile 4663 (in 4660 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 5914, first different [480, 481, 482] at 1822 1823; video memory equal in 5998, first different []; distinct pictures 4999
+  outputs: first 20907 of 20907 equal (tb 20907, mame 20907), time difference 3 to 3 clocks
+== g_dora1 dorachan frames=6000 script=dora_1p1.txt dsw=0xff 
+pictures 5998, offset 0: equal 5366, equal but for bytes written meanwhile 632, wrong 0 []
+  work memory equal in 5995, first different [170, 659, 1889]; video memory equal in 5998, first different []; distinct pictures 616
+  outputs: first 81792 of 81792 equal (tb 81792, mame 81792), time difference 3 to 3 clocks
+== g_dora2 dorachan frames=6000 script=dora_2p1.txt dsw=0xff 
+pictures 5998, offset 0: equal 4185, equal but for bytes written meanwhile 1813, wrong 0 []
+  work memory equal in 5995, first different [170, 659, 3827]; video memory equal in 5998, first different []; distinct pictures 1802
+  outputs: first 76132 of 76132 equal (tb 76132, mame 76132), time difference 3 to 3 clocks
+== g_pac1 pacominv frames=6000 script=lim_1p1.txt dsw=0x03 
+pictures 5998, offset 0: equal 1774, equal but for bytes written meanwhile 4224 (in 4223 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 5914, first different [480, 481, 482] at 1822 1823; video memory equal in 5998, first different []; distinct pictures 4399
+  outputs: first 19992 of 19992 equal (tb 19992, mame 19992), time difference 3 to 3 clocks
+== g_pac2 pacominv frames=6000 script=lim_2p1.txt dsw=0x03 
+pictures 5998, offset 0: equal 1173, equal but for bytes written meanwhile 4825 (in 4824 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 5913, first different [480, 481, 482] at 1822 1823 1826; video memory equal in 5998, first different []; distinct pictures 5070
+  outputs: first 20797 of 20797 equal (tb 20797, mame 20797), time difference 3 to 3 clocks
+== g_paca2 pacominva frames=6000 script=lim_2p2.txt dsw=0x03 
+pictures 5998, offset 0: equal 1417, equal but for bytes written meanwhile 4581 (in 4580 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 5914, first different [480, 481, 482] at 1822 1823; video memory equal in 5998, first different []; distinct pictures 4877
+  outputs: first 20253 of 20253 equal (tb 20253, mame 20253), time difference 3 to 3 clocks
+== g_world1 worldinv frames=6000 script=lim_1p2.txt dsw=0x03 
+pictures 5998, offset 0: equal 2203, equal but for bytes written meanwhile 3795 (in 3794 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 5914, first different [480, 481, 482] at 1824 1825; video memory equal in 5998, first different []; distinct pictures 4016
+  outputs: first 19920 of 19920 equal (tb 19920, mame 19920), time difference 3 to 3 clocks
+== g_world2 worldinv frames=6000 script=lim_2p2.txt dsw=0x03 
+pictures 5998, offset 0: equal 1875, equal but for bytes written meanwhile 4123 (in 4123 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 5913, first different [480, 481, 482] at 1824 1825 1b45; video memory equal in 5998, first different []; distinct pictures 4391
+  outputs: first 20208 of 20208 equal (tb 20208, mame 20208), time difference 3 to 3 clocks
+== l_dora1 dorachan frames=6000 script=dora_long1.txt dsw=0xff 
+pictures 5998, offset 0: equal 4090, equal but for bytes written meanwhile 1908 (in 1856 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 5995, first different [170, 659, 3641] at 1bf8 1bfa; video memory equal in 5998, first different []; distinct pictures 1936
+  outputs: first 75461 of 75461 equal (tb 75461, mame 75461), time difference 3 to 3 clocks
+== l_dora2 dorachan frames=6000 script=dora_long2.txt dsw=0xff 
+pictures 5998, offset 0: equal 3744, equal but for bytes written meanwhile 2254 (in 2241 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 5994, first different [170, 659, 2230] at 1bf8 1bfa 1f77; video memory equal in 5998, first different []; distinct pictures 2261
+  outputs: first 73786 of 73786 equal (tb 73786, mame 73786), time difference 3 to 3 clocks
+== d_beam1 beaminv frames=2400 script=full_1p2.txt dsw=0x25 
+pictures 2398, offset 0: equal 708, equal but for bytes written meanwhile 1690 (in 1690 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1824 1825; video memory equal in 2398, first different []; distinct pictures 1773
+  outputs: first 7751 of 7751 equal (tb 7751, mame 7751), time difference 3 to 3 clocks
+== d_beam2 beaminv frames=2400 script=full_1p2.txt dsw=0x4a 
+pictures 2398, offset 0: equal 806, equal but for bytes written meanwhile 1592 (in 1592 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1824 1825; video memory equal in 2398, first different []; distinct pictures 1718
+  outputs: first 7455 of 7455 equal (tb 7455, mame 7455), time difference 3 to 3 clocks
+== d_beam3 beaminv frames=2400 script=full_1p2.txt dsw=0x6f 
+pictures 2398, offset 0: equal 854, equal but for bytes written meanwhile 1544 (in 1544 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1824 1825; video memory equal in 2398, first different []; distinct pictures 1684
+  outputs: first 7638 of 7638 equal (tb 7638, mame 7638), time difference 3 to 3 clocks
+== d_beam4 beaminv frames=2400 script=full_1p2.txt dsw=0x90 
+pictures 2398, offset 0: equal 814, equal but for bytes written meanwhile 1584 (in 1584 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1824 1825; video memory equal in 2397, first different [1388]; distinct pictures 1699
+  outputs: first 7494 of 7494 equal (tb 7494, mame 7494), time difference 3 to 3 clocks
+== d_cta1 ctainv frames=2400 script=lim_1p2.txt dsw=0x25 
+pictures 2398, offset 0: equal 710, equal but for bytes written meanwhile 1688 (in 1687 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1822 1823; video memory equal in 2398, first different []; distinct pictures 1787
+  outputs: first 7860 of 7860 equal (tb 7860, mame 7860), time difference 3 to 3 clocks
+== d_cta2 ctainv frames=2400 script=lim_1p2.txt dsw=0x4a 
+pictures 2398, offset 0: equal 725, equal but for bytes written meanwhile 1673 (in 1672 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1822 1823; video memory equal in 2398, first different []; distinct pictures 1771
+  outputs: first 7827 of 7827 equal (tb 7827, mame 7827), time difference 3 to 3 clocks
+== d_cta3 ctainv frames=2400 script=lim_1p2.txt dsw=0x6f 
+pictures 2398, offset 0: equal 827, equal but for bytes written meanwhile 1571 (in 1571 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1822 1823; video memory equal in 2398, first different []; distinct pictures 1770
+  outputs: first 7813 of 7813 equal (tb 7813, mame 7813), time difference 3 to 3 clocks
+== d_cta4 ctainv frames=2400 script=lim_1p2.txt dsw=0x90 
+pictures 2398, offset 0: equal 1360, equal but for bytes written meanwhile 1038 (in 1038 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1822 1823; video memory equal in 2398, first different []; distinct pictures 1153
+  outputs: first 6313 of 6313 equal (tb 6313, mame 6313), time difference 3 to 3 clocks
+== d_dora1 dorachan frames=2400 script=dora_2p2.txt dsw=0xdf 
+pictures 2398, offset 0: equal 1340, equal but for bytes written meanwhile 1058 (in 1052 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2396, first different [170, 659] at 1bf8 1bfa; video memory equal in 2398, first different []; distinct pictures 1148
+  outputs: first 28883 of 28883 equal (tb 28883, mame 28883), time difference 3 to 3 clocks
+== d_dora2 dorachan frames=2400 script=dora_2p2.txt dsw=0xbf 
+pictures 2398, offset 0: equal 1340, equal but for bytes written meanwhile 1058 (in 1052 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2396, first different [170, 659] at 1bf8 1bfa; video memory equal in 2398, first different []; distinct pictures 1148
+  outputs: first 28883 of 28883 equal (tb 28883, mame 28883), time difference 3 to 3 clocks
+== d_dora3 dorachan frames=2400 script=dora_2p2.txt dsw=0x7f 
+pictures 2398, offset 0: equal 1345, equal but for bytes written meanwhile 1053 (in 1046 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2396, first different [170, 659] at 1bf8 1bfa; video memory equal in 2398, first different []; distinct pictures 1143
+  outputs: first 28719 of 28719 equal (tb 28719, mame 28719), time difference 3 to 3 clocks
+== d_pac1 pacominv frames=2400 script=lim_1p2.txt dsw=0x25 
+pictures 2398, offset 0: equal 636, equal but for bytes written meanwhile 1762 (in 1762 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1822 1823; video memory equal in 2398, first different []; distinct pictures 1861
+  outputs: first 7689 of 7689 equal (tb 7689, mame 7689), time difference 3 to 3 clocks
+== d_pac2 pacominv frames=2400 script=lim_1p2.txt dsw=0x4a 
+pictures 2398, offset 0: equal 647, equal but for bytes written meanwhile 1751 (in 1751 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1822 1823; video memory equal in 2398, first different []; distinct pictures 1860
+  outputs: first 7685 of 7685 equal (tb 7685, mame 7685), time difference 3 to 3 clocks
+== d_pac3 pacominv frames=2400 script=lim_1p2.txt dsw=0x6f 
+pictures 2398, offset 0: equal 862, equal but for bytes written meanwhile 1536 (in 1536 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1822 1823; video memory equal in 2398, first different []; distinct pictures 1669
+  outputs: first 7365 of 7365 equal (tb 7365, mame 7365), time difference 3 to 3 clocks
+== d_pac4 pacominv frames=2400 script=lim_1p2.txt dsw=0x90 
+pictures 2398, offset 0: equal 628, equal but for bytes written meanwhile 1770 (in 1770 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1822 1823; video memory equal in 2398, first different []; distinct pictures 1861
+  outputs: first 7674 of 7674 equal (tb 7674, mame 7674), time difference 3 to 3 clocks
+== d_paca1 pacominva frames=2400 script=lim_1p2.txt dsw=0x25 
+pictures 2398, offset 0: equal 636, equal but for bytes written meanwhile 1762 (in 1762 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1822 1823; video memory equal in 2398, first different []; distinct pictures 1861
+  outputs: first 7689 of 7689 equal (tb 7689, mame 7689), time difference 3 to 3 clocks
+== d_paca2 pacominva frames=2400 script=lim_1p2.txt dsw=0x4a 
+pictures 2398, offset 0: equal 647, equal but for bytes written meanwhile 1751 (in 1751 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1822 1823; video memory equal in 2398, first different []; distinct pictures 1860
+  outputs: first 7685 of 7685 equal (tb 7685, mame 7685), time difference 3 to 3 clocks
+== d_paca3 pacominva frames=2400 script=lim_1p2.txt dsw=0x6f 
+pictures 2398, offset 0: equal 862, equal but for bytes written meanwhile 1536 (in 1536 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1822 1823; video memory equal in 2398, first different []; distinct pictures 1669
+  outputs: first 7365 of 7365 equal (tb 7365, mame 7365), time difference 3 to 3 clocks
+== d_world1 worldinv frames=2400 script=lim_1p2.txt dsw=0x25 
+pictures 2398, offset 0: equal 717, equal but for bytes written meanwhile 1681 (in 1680 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1824 1825; video memory equal in 2398, first different []; distinct pictures 1795
+  outputs: first 7725 of 7725 equal (tb 7725, mame 7725), time difference 3 to 3 clocks
+== d_world2 worldinv frames=2400 script=lim_1p2.txt dsw=0x4a 
+pictures 2398, offset 0: equal 835, equal but for bytes written meanwhile 1563 (in 1563 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1824 1825; video memory equal in 2398, first different []; distinct pictures 1772
+  outputs: first 7487 of 7487 equal (tb 7487, mame 7487), time difference 3 to 3 clocks
+== d_world3 worldinv frames=2400 script=lim_1p2.txt dsw=0x6f 
+pictures 2398, offset 0: equal 736, equal but for bytes written meanwhile 1662 (in 1662 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1824 1825; video memory equal in 2398, first different []; distinct pictures 1781
+  outputs: first 7811 of 7811 equal (tb 7811, mame 7811), time difference 3 to 3 clocks
+== d_world4 worldinv frames=2400 script=lim_1p2.txt dsw=0x90 
+pictures 2398, offset 0: equal 802, equal but for bytes written meanwhile 1596 (in 1596 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1824 1825; video memory equal in 2398, first different []; distinct pictures 1710
+  outputs: first 7677 of 7677 equal (tb 7677, mame 7677), time difference 3 to 3 clocks
+== c_beam beaminv frames=1100 script=coins.txt dsw=0x00 
+pictures 1098, offset 0: equal 733, equal but for bytes written meanwhile 365 (in 365 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 998, first different [480, 481, 482] at 181e 181f 1824 1825 194b 1b4d; video memory equal in 1098, first different []; distinct pictures 434
+  outputs: first 1988 of 1988 equal (tb 1988, mame 1988), time difference 3 to 3 clocks
+== c_cta ctainv frames=1100 script=coins.txt dsw=0x00 
+pictures 1098, offset 0: equal 663, equal but for bytes written meanwhile 435 (in 435 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 1000, first different [480, 481, 482] at 181c 181d 1822 1823; video memory equal in 1098, first different []; distinct pictures 490
+  outputs: first 3145 of 3145 equal (tb 3145, mame 3145), time difference 3 to 3 clocks
+== c_dora dorachan frames=1000 script=coins.txt dsw=0xff 
+pictures 998, offset 0: equal 876, equal but for bytes written meanwhile 122 (in 122 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 996, first different [170, 659] at 1bf8 1bfa; video memory equal in 998, first different []; distinct pictures 121
+  outputs: first 13989 of 13989 equal (tb 13989, mame 13989), time difference 3 to 3 clocks
+== c_pac pacominv frames=1100 script=coins.txt dsw=0x00 
+pictures 1098, offset 0: equal 587, equal but for bytes written meanwhile 511 (in 511 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 999, first different [480, 481, 482] at 181c 181d 1822 1823 194a; video memory equal in 1098, first different []; distinct pictures 568
+  outputs: first 2105 of 2105 equal (tb 2105, mame 2105), time difference 3 to 3 clocks
+== c_paca pacominva frames=1100 script=coins.txt dsw=0x00 
+pictures 1098, offset 0: equal 587, equal but for bytes written meanwhile 511 (in 511 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 999, first different [480, 481, 482] at 181c 181d 1822 1823 194a; video memory equal in 1098, first different []; distinct pictures 568
+  outputs: first 2105 of 2105 equal (tb 2105, mame 2105), time difference 3 to 3 clocks
+== c_world worldinv frames=1100 script=coins.txt dsw=0x00 
+pictures 1098, offset 0: equal 572, equal but for bytes written meanwhile 526 (in 526 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 1000, first different [480, 481, 482] at 181e 181f 1824 1825; video memory equal in 1098, first different []; distinct pictures 567
+  outputs: first 2101 of 2101 equal (tb 2101, mame 2101), time difference 3 to 3 clocks
+
+THE SAME AGAINST MAME 0.289 (own build of its unchanged source; knows World Invader as a set)
+== t_beam2 beaminv frames=3000 script=full_2p1.txt dsw=0x03 
+pictures 2998, offset 0: equal 1019, equal but for bytes written meanwhile 1979 (in 1978 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2914, first different [480, 481, 482] at 1824 1825; video memory equal in 2998, first different []; distinct pictures 2091
+  outputs: first 9343 of 9343 equal (tb 9343, mame 9343), time difference 3 to 3 clocks
+== t_dora2 dorachan frames=4000 script=dora_2p1.txt dsw=0xff 
+pictures 3998, offset 0: equal 2185, equal but for bytes written meanwhile 1813 (in 1803 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 3995, first different [170, 659, 3827] at 1bf8 1bfa; video memory equal in 3998, first different []; distinct pictures 1802
+  outputs: first 48132 of 48132 equal (tb 48132, mame 48132), time difference 3 to 3 clocks
+== t_world worldinv frames=3000 script=- dsw=0x04 
+pictures 2998, offset 0: equal 1230, equal but for bytes written meanwhile 1768 (in 1768 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2998, first different [] at ; video memory equal in 2998, first different []; distinct pictures 1658
+  outputs: first 8841 of 8841 equal (tb 8841, mame 8841), time difference 3 to 3 clocks
+== t_world1 worldinv frames=6000 script=lim_1p2.txt dsw=0x03 
+pictures 5998, offset 0: equal 2203, equal but for bytes written meanwhile 3795 (in 3794 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 5914, first different [480, 481, 482] at 1824 1825; video memory equal in 5998, first different []; distinct pictures 4016
+  outputs: first 19920 of 19920 equal (tb 19920, mame 19920), time difference 3 to 3 clocks
+== t_world2 worldinv frames=6000 script=lim_2p2.txt dsw=0x03 
+pictures 5998, offset 0: equal 1875, equal but for bytes written meanwhile 4123 (in 4123 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 5913, first different [480, 481, 482] at 1824 1825 1b45; video memory equal in 5998, first different []; distinct pictures 4391
+  outputs: first 20208 of 20208 equal (tb 20208, mame 20208), time difference 3 to 3 clocks
+== t_worldd worldinv frames=2400 script=lim_1p2.txt dsw=0x25 
+pictures 2398, offset 0: equal 717, equal but for bytes written meanwhile 1681 (in 1680 of these a pixel is neither the old nor the new one), wrong 0 []
+  work memory equal in 2314, first different [480, 481, 482] at 1824 1825; video memory equal in 2398, first different []; distinct pictures 1795
+  outputs: first 7725 of 7725 equal (tb 7725, mame 7725), time difference 3 to 3 clocks
+
+NOTHING LEFT OUT: EVERY DOT AGAINST THE BYTE AS IT WAS WHEN THE BEAM PASSED (source of the released core, commit e3316f9)
+  All 53 runs again. Every write to the picture memory was logged with its time in MAME and in the core. From MAME's
+  list alone each dot was worked out as the byte was when the core's beam read it (sim/beam.cpp), Dora-chan with the colour half
+  that was on. Two things come from the core: the place of the beam, which is a guess (see README), and one constant time difference.
+  Invader family: 140,414 pictures, 7,764,332,544 dots, wrong 0. The 94,479 pictures with dots left out above: all right, 4,055,497 dots
+  Dora-chan:       39,180 pictures, 2,407,219,200 dots, wrong 0. The 12,974 pictures with dots left out above: all right, 1,211,234 dots
+  Writes to the picture memory: 14,045,960 and 2,022,892, all equal in order, address and value, core always 3.5 clocks after MAME
+  (outputs 3 clocks). MAME's memory rebuilt from its list is its memory in every picture, also in picture 1388 of d_beam4.
+  Would it see an error? With the beam moved by one line (156 clocks) 11,576 and 3,230 pictures are wrong, by 2 clocks 322 and 145.
+  Each run: pictures, dots, wrong pictures, wrong dots, pictures and dots unlike MAME's one-moment picture, how many of those are right
+  t_world worldinv 2998 165777408 0 0 1768 65043 1768 65043 | writes 247000 247000
+  t_world1 worldinv 5998 331665408 0 0 3795 162873 3795 162873 | writes 622548 622548
+  t_world2 worldinv 5998 331665408 0 0 4123 205311 4123 205311 | writes 679293 679293
+  t_worldd worldinv 2398 132599808 0 0 1681 63849 1681 63849 | writes 252741 252741
+  t_beam2 beaminv 2998 165777408 0 0 1979 93910 1979 93910 | writes 275078 275078
+  t_dora2 dorachan 3998 245637120 0 0 1813 184785 1813 184785 | writes 231977 231977
+  d_dora2 dorachan 2398 147333120 0 0 1058 97255 1058 97255 | writes 142754 142754
+  d_beam3 beaminv 2398 132599808 0 0 1544 65899 1544 65899 | writes 237360 237360
+  d_pac3 pacominv 2398 132599808 0 0 1536 65125 1536 65125 | writes 206514 206514
+  d_paca3 pacominva 2398 132599808 0 0 1536 65125 1536 65125 | writes 206514 206514
+  d_world2 worldinv 2398 132599808 0 0 1563 61531 1563 61531 | writes 233122 233122
+  c_pac pacominv 1098 60715008 0 0 511 22661 511 22661 | writes 72097 72097
+  c_cta ctainv 1098 60715008 0 0 435 19524 435 19524 | writes 70902 70902
+  g_dora2 dorachan 5998 368517120 0 0 1813 184785 1813 184785 | writes 251077 251077
+  g_world1 worldinv 5998 331665408 0 0 3795 162873 3795 162873 | writes 622548 622548
+  g_paca2 pacominva 5998 331665408 0 0 4581 206199 4581 206199 | writes 651512 651512
+  a_beam beaminv 2998 165777408 0 0 2433 91541 2433 91541 | writes 353464 353464
+  a_dora dorachan 2998 184197120 0 0 1263 113145 1263 113145 | writes 120480 120480
+  d_dora1 dorachan 2398 147333120 0 0 1058 97255 1058 97255 | writes 142754 142754
+  d_beam2 beaminv 2398 132599808 0 0 1592 64575 1592 64575 | writes 245521 245521
+  d_pac2 pacominv 2398 132599808 0 0 1751 73064 1751 73064 | writes 245798 245798
+  d_paca2 pacominva 2398 132599808 0 0 1751 73064 1751 73064 | writes 245798 245798
+  d_world1 worldinv 2398 132599808 0 0 1681 63849 1681 63849 | writes 252741 252741
+  c_beam beaminv 1098 60715008 0 0 365 16715 365 16715 | writes 64538 64538
+  c_paca pacominva 1098 60715008 0 0 511 22661 511 22661 | writes 72097 72097
+  g_beam1 beaminv 5998 331665408 0 0 3990 180917 3990 180917 | writes 603351 603351
+  g_beam2 beaminv 5998 331665408 0 0 4178 203682 4178 203682 | writes 666081 666081
+  g_pac1 pacominv 5998 331665408 0 0 4224 186208 4224 186208 | writes 594930 594930
+  g_world2 worldinv 5998 331665408 0 0 4123 205311 4123 205311 | writes 679293 679293
+  l_dora1 dorachan 5998 368517120 0 0 1908 160467 1908 160467 | writes 351832 351832
+  a_pac pacominv 2998 165777408 0 0 1741 72344 1741 72344 | writes 239646 239646
+  a_world worldinv 2998 165777408 0 0 1768 65043 1768 65043 | writes 247000 247000
+  d_dora3 dorachan 2398 147333120 0 0 1053 98057 1053 98057 | writes 144884 144884
+  d_beam4 beaminv 2398 132599808 0 0 1584 66430 1584 66430 | writes 253230 253230
+  d_pac4 pacominv 2398 132599808 0 0 1770 73208 1770 73208 | writes 270498 270498
+  d_cta1 ctainv 2398 132599808 0 0 1688 66411 1688 66411 | writes 257284 257284
+  d_cta3 ctainv 2398 132599808 0 0 1571 63116 1571 63116 | writes 223052 223052
+  d_world3 worldinv 2398 132599808 0 0 1662 61646 1662 61646 | writes 235723 235723
+  c_world worldinv 1098 60715008 0 0 526 20858 526 20858 | writes 75440 75440
+  g_dora1 dorachan 5998 368517120 0 0 632 78609 632 78609 | writes 312323 312323
+  g_pac2 pacominv 5998 331665408 0 0 4825 198758 4825 198758 | writes 671635 671635
+  a_paca pacominva 2998 165777408 0 0 1741 72344 1741 72344 | writes 239646 239646
+  d_paca1 pacominva 2398 132599808 0 0 1762 73013 1762 73013 | writes 250104 250104
+  d_cta4 ctainv 2398 132599808 0 0 1038 38502 1038 38502 | writes 166177 166177
+  g_cta1 ctainv 5998 331665408 0 0 4405 183373 4405 183373 | writes 603666 603666
+  l_dora2 dorachan 5998 368517120 0 0 2254 190941 2254 190941 | writes 282361 282361
+  d_cta2 ctainv 2398 132599808 0 0 1673 67225 1673 67225 | writes 244459 244459
+  c_dora dorachan 998 61317120 0 0 122 5935 122 5935 | writes 42450 42450
+  g_cta2 ctainv 5998 331665408 0 0 4663 211628 4663 211628 | writes 674253 674253
+  a_cta ctainv 2998 165777408 0 0 1568 69299 1568 69299 | writes 222585 222585
+  d_beam1 beaminv 2398 132599808 0 0 1690 77119 1690 77119 | writes 267654 267654
+  d_pac1 pacominv 2398 132599808 0 0 1762 73013 1762 73013 | writes 250104 250104
+  d_world4 worldinv 2398 132599808 0 0 1596 60657 1596 60657 | writes 252963 252963
+
+SWITCHES, what the program does with each value (raised score, lives at the start read from memory)
+  Lives 0-3: 3, 4, 5, 6 in all five Invader games
+  Bonus life 0-3: beaminv and worldinv 1000, 2000, 3000, 4000; pacominv and ctainv 1000, 1500, 2000, 2500
+  Faster bombs 0-3 (the entry the game reads was watched with every value; it compares with one more: 50, 40, 30, 1 and so on): beaminv and worldinv 49, 39, 29, never;
+    pacominv(a) 44, 39, 34, 29; ctainv 29, 24, 19, 14
+  Bits 4 and 7 of the Invader games: not read by the programs
+  Dora-chan: switches 6 and 7 arrive in memory (18e3) and change nothing on the screen in 100 s; switch 8 changes the animals
+
+PICTURE, core timing: every H and V Position value (-8 to 7), beaminv and dorachan, 5 pictures each
+  line 2496 clocks of 38.928 MHz = 15.596 kHz, picture 648960 clocks = 59.985 Hz, hsync 4.73 us, vsync 3 lines; never inside the picture
+
+5 MINUTES WITH THE CORE'S OWN TIMING (18000 pictures, original ROMs, a coin and a start every 15 s)
+  "restarts 0": the program never went back to its start. The longest gap between interrupts is the title page
+  at the start, which works without them (the same in MAME).
+  ==> beaminv/out/five/beaminv.txt <==
+  clocks per line: 2496 (4679970 times)
+  clocks per picture: 648960 (17998 times)
+  hsync width: 184 (4679971 times)
+  vsync width: 7488 (17999 times)
+  sync inside the picture 0, writes outside RAM 2324, interrupts taken 26418 in 18000 pictures, longest gap 430.98 pictures, restarts 0, longest still picture 157 frames
+  ==> beaminv/out/five/ctainv.txt <==
+  clocks per line: 2496 (4679970 times)
+  clocks per picture: 648960 (17998 times)
+  hsync width: 184 (4679971 times)
+  vsync width: 7488 (17999 times)
+  sync inside the picture 0, writes outside RAM 1424, interrupts taken 29517 in 18000 pictures, longest gap 384.00 pictures, restarts 0, longest still picture 131 frames
+  ==> beaminv/out/five/dorachan.txt <==
+  clocks per line: 2496 (4679986 times)
+  clocks per picture: 648960 (17998 times)
+  hsync width: 184 (4679987 times)
+  vsync width: 7488 (17999 times)
+  sync inside the picture 0, writes outside RAM 208, interrupts taken 35996 in 18000 pictures, longest gap 2.16 pictures, restarts 0, longest still picture 606 frames
+  ==> beaminv/out/five/pacominv.txt <==
+  clocks per line: 2496 (4679970 times)
+  clocks per picture: 648960 (17998 times)
+  hsync width: 184 (4679971 times)
+  vsync width: 7488 (17999 times)
+  sync inside the picture 0, writes outside RAM 1644, interrupts taken 28274 in 18000 pictures, longest gap 384.00 pictures, restarts 0, longest still picture 131 frames
+  ==> beaminv/out/five/pacominva.txt <==
+  ==> beaminv/out/five/worldinv.txt <==
+  ==> beaminv/out/five/pacominva.txt <==
+  clocks per line: 2496 (4679970 times)
+  clocks per picture: 648960 (17998 times)
+  hsync width: 184 (4679971 times)
+  vsync width: 7488 (17999 times)
+  sync inside the picture 0, writes outside RAM 1644, interrupts taken 28274 in 18000 pictures, longest gap 384.00 pictures, restarts 0, longest still picture 131 frames
+  ==> beaminv/out/five/worldinv.txt <==
+  clocks per line: 2496 (4679970 times)
+  clocks per picture: 648960 (17998 times)
+  hsync width: 184 (4679971 times)
+  vsync width: 7488 (17999 times)
+  sync inside the picture 0, writes outside RAM 1764, interrupts taken 26725 in 18000 pictures, longest gap 390.00 pictures, restarts 0, longest still picture 157 frames
+
+PAUSE at random moments, the core's own timing, 30 s of play (1800 pictures), 55 pauses, 570 pictures stood still
+  Beam Invader (1 player) and Dora-chan (2 players): every output with its time, all memory and all pictures are the same
+  as in the run without pauses, to the last byte. Pause starts and ends with a picture.
+
+FLIP SCREEN (added), the core's own timing, 40 s with two players (2398 pictures)
+  Beam Invader: exact half turn in 1081, equal but for bytes written meanwhile in 1317, wrong 0
+  Dora-chan:    exact half turn in 1884, equal but for bytes written meanwhile in  514, wrong 0
+P2 PICTURE UPRIGHT (added), same runs, against the option off
+  Beam Invader: player 1 the same in 1874, player 2 exactly turned in 168, turned but for bytes written meanwhile in 353,
+                3 pictures are part one way and part the other: the picture in which the program changes the player
+  Dora-chan:    1658 the same, 609 exactly turned, 131 turned but for bytes written meanwhile, wrong 0
+
+The long runs were made before the Pause change (commit e3316f9). Without Pause the source before and after it gives the same
+outputs, memory and pictures to the last byte (Beam Invader and Dora-chan, 30 s each, own timing).
+
+CHECKS OF 2026-12-27 (source of BeamInvader_20261227.rbf, commit d60c3c9, own timing)
+  Position: 1145 changes of H and V Position at random moments, Beam Invader and Dora-chan, 340 pictures each: every hsync
+    184 clocks (88,371 and 88,387), every vsync 3 lines (339 each), none inside the picture. Values are taken over in line 128.
+    The file before (20261226) failed: hsync 8 to 328 clocks, vsync 1 to 6 lines.
+  Pause: 2000 pictures of coins, starts, moves and fire through the MiSTer controls, 192 pauses at random moments, 65 to 70 of
+    them began while Coin was held: outputs, memory and pictures the same to the last byte as without pauses, all six games.
+  Pixel edge: the picture read just before the ce_pix edge is the picture read after it in every picture of all these runs, and
+    the colour never changes between two edges.
+  Coin: 40 presses in each game (28 of 0.02 s, 6 of 0.1 s, 3 of 0.5 s, 3 of 2 s, at any moment within a picture): 40 credits, one after each press, all six.
+    The Invader programs ignore a coin that comes within about 0.35 s (21 pictures) of the end of the one before, also in play.
+  The source before these changes gives the same outputs, memory and pictures over 2000 pictures without Pause (Beam Invader and
+    Dora-chan), so the comparisons above and the 5-minute runs hold for this file too.
+
+SHORTER PICTURE (added, commit 1ae0ed2, sha256 e1d9d0ea...), all with the core's own timing
+  6% sends the 256 dots of a line in 15/16 of the time, 12% in 7/8, in the middle of their old place. A line stays 2496 clocks.
+  Off: outputs, memory and pictures of 2000 pictures are those of the file before, to the last byte (Beam Invader, Dora-chan).
+  6% and 12% against Off, 1998 pictures of play: outputs and memory the same. Beam Invader 1995 and 1993 pictures the same, Dora-chan 1988 and
+    1981; the others differ in 1 to a few dots of bytes that were written during that picture, because the beam comes a little earlier or later.
+  Changes of H Position, V Position and size at random moments: 1349 (Beam Invader) and 1337 (Dora-chan) in 400 pictures each: every
+    hsync 184 clocks, every vsync 3 lines, 256 dots in every line, 216 and 240 lines in every picture, no sync inside the picture.
+    New values are taken over at the end of line 128, after the last dot and before hsync.
+  Pause: 192 random pauses (65 to 70 began while Coin was held), 2000 pictures, all six games (Pacom sets with 12%, the others with 6%):
+    the same to the last byte as without pauses.
+  Pixel edge: the picture just before the ce_pix edge is the one after it, in all these runs.
+  Coin: 40 presses of 0.02 to 2 s give 40 credits in all six (beaminv, pacominva, worldinv with 6%, pacominv, ctainv, dorachan with 12%).
+  Flip Screen with 6%: Beam Invader 828 exact half turns, 1170 equal but for bytes written meanwhile, wrong 0; Dora-chan 1407, 591, 0.
+
+QUARTUS 17.0.2 (1ae0ed2): 9,788 of 41,910 ALMs, 123 of 553 RAM blocks, all timing met (smallest slack 0.212 ns)
+QUARTUS 17.0.2 (d60c3c9): 9,776 of 41,910 ALMs, 123 of 553 RAM blocks, all timing met (smallest slack 0.246 ns)

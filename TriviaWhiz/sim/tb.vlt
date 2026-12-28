@@ -1,0 +1,19 @@
+`verilator_config
+public_flat_rd -module "trivia_board" -var "a"
+public_flat_rd -module "trivia_board" -var "cpu_do"
+public_flat_rd -module "trivia_board" -var "mwr"
+public_flat_rd -module "trivia_board" -var "iow"
+public_flat_rd -module "trivia_board" -var "irq"
+public_flat_rd -module "trivia_board" -var "still"
+public_flat_rd -module "trivia_board" -var "poll"
+public_flat_rd -module "trivia_board" -var "pc"
+public_flat_rw -module "crtc" -var "hcc"
+public_flat_rw -module "crtc" -var "line"
+public_flat_rd -module "dpram" -var "mem"
+public_flat_rw -module "dpram2" -var "mem"
+public_flat_rd -module "questions" -var "addr"
+public_flat_rd -module "questions" -var "socket"
+lint_off
+
+public_flat_rd -module "coin_slot" -var "busy"
+public_flat_rd -module "coin_slot" -var "more"

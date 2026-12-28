@@ -1,0 +1,3 @@
+cd /w/core/sim; R=../rtl; O=obj/prof; rm -rf $O; mkdir -p $O
+verilator --cc --exe --build -j 2 -O3 --prof-cfuncs -MAKEFLAGS "OPT_FAST=-O2 OPT_SLOW=-O1 OPT_GLOBAL=-O2" -Wno-fatal -Wno-lint -Wno-style --x-assign fast --x-initial 0 --no-assert --no-timing --top-module top -GAS_MAME=1 -GSHORT=1 -Mdir $O -o tb -CFLAGS "-O2 -pg -DAS_MAME=1 -DSHORT=1" -LDFLAGS "-pg" tb.vlt top.sv $R/arkanoid_board.sv $R/controls.sv $R/dial.sv $R/video.sv $R/ym2149.sv $R/m68705p.sv $R/dpram.sv $R/rom.sv fast.sv obj/cpu/T80pa.v tb.cpp > $O/b.log 2>&1
+cd $O; time ./tb /w/roms/arkatour.bin 30 r > /dev/null; gprof ./tb gmon.out 2>/dev/null | head -30 | cut -c1-200

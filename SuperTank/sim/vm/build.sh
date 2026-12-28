@@ -1,0 +1,1 @@
+docker run --rm -e CCACHE_DISABLE=1 -e HOME=/tmp -u $(id -u) -v $PWD:/work -w /work/sim jtsim-flip2 verilator --cc --exe --build -j 7 -O3 -CFLAGS "-O3 -march=native" --top-module supertank -Wno-fatal -Wno-WIDTH -Wno-UNUSED -Wno-PINCONNECTEMPTY --Mdir obj ../core/rtl/supertank.sv ../core/rtl/tms9980.sv ../core/rtl/ay8910.sv ../core/rtl/ram.sv tb.cpp -o tb

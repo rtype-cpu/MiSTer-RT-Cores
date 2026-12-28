@@ -1,0 +1,69 @@
+--- a/src/mame/atari/mgolf.cpp
++++ b/src/mame/atari/mgolf.cpp
+@@ -41,6 +41,8 @@
+ 	uint8_t dial_r();
+ 	uint8_t misc_r();
+ 	void wram_w(offs_t offset, uint8_t data);
++	void ack_w(uint8_t data) { m_maincpu->set_input_line(0, CLEAR_LINE); }
++	void latch_w(offs_t offset, uint8_t data) { if (!(offset & 14)) m_mask = !(offset & 1); }
+ 
+ 	TILE_GET_INFO_MEMBER(get_tile_info);
+ 
+@@ -150,7 +152,8 @@
+ 
+ 	update_plunger();
+ 
+-	m_maincpu->pulse_input_line(0, m_maincpu->minimum_quantum_time());
++	if (scanline == 112 || scanline == 240)
++		m_maincpu->set_input_line(0, ASSERT_LINE);
+ 
+ 	scanline = scanline + 32;
+ 
+@@ -228,12 +231,10 @@
+ 	map(0x0041, 0x0041).r(FUNC(mgolf_state::dial_r));
+ 	map(0x0042, 0x0042).nopw();
+ 	map(0x0044, 0x0044).nopw(); /* watchdog? */
+-	map(0x0046, 0x0046).nopw();
+-	map(0x0060, 0x0060).portr("60").nopw();
+-	map(0x0061, 0x0061).r(FUNC(mgolf_state::misc_r)).nopw();
+-	map(0x006a, 0x006a).nopw();
+-	map(0x006c, 0x006c).nopw();
+-	map(0x006d, 0x006d).nopw();
++	map(0x0046, 0x0046).w(FUNC(mgolf_state::ack_w));
++	map(0x0060, 0x006f).w(FUNC(mgolf_state::latch_w));
++	map(0x0060, 0x0060).portr("60");
++	map(0x0061, 0x0061).r(FUNC(mgolf_state::misc_r));
+ 	map(0x0080, 0x00ff).rw(FUNC(mgolf_state::wram_r), FUNC(mgolf_state::wram_w)).mirror(0x100);
+ 	map(0x0800, 0x0bff).ram().w(FUNC(mgolf_state::vram_w)).share("video_ram");
+ 
+@@ -264,8 +265,8 @@
+ 	PORT_START("60")
+ 	PORT_SERVICE( 0x10, IP_ACTIVE_LOW )
+ 	PORT_BIT ( 0x20, IP_ACTIVE_LOW, IPT_TILT )
+-	PORT_BIT( 0x40, IP_ACTIVE_HIGH, IPT_COIN1 ) PORT_IMPULSE(1)
+-	PORT_BIT( 0x80, IP_ACTIVE_HIGH, IPT_COIN2 ) PORT_IMPULSE(1)
++	PORT_BIT( 0x40, IP_ACTIVE_HIGH, IPT_COIN1 )
++	PORT_BIT( 0x80, IP_ACTIVE_HIGH, IPT_COIN2 )
+ 
+ 	PORT_START("61")
+ 	PORT_BIT( 0x10, IP_ACTIVE_LOW, IPT_BUTTON2 ) PORT_NAME("Course Select") PORT_CODE(KEYCODE_SPACE)
+@@ -343,7 +344,7 @@
+ {
+ 	m_interrupt_timer->adjust(m_screen->time_until_pos(16), 16);
+ 
+-	m_mask = 0;
++	m_mask = 1;
+ 	m_prev = 0;
+ }
+ 
+@@ -357,9 +358,7 @@
+ 
+ 	/* video hardware */
+ 	SCREEN(config, m_screen, SCREEN_TYPE_RASTER);
+-	m_screen->set_refresh_hz(60);
+-	m_screen->set_size(256, 262);
+-	m_screen->set_visarea(0, 255, 0, 223);
++	m_screen->set_raw(12096000 / 2, 384, 0, 256, 262, 0, 224);
+ 	m_screen->set_screen_update(FUNC(mgolf_state::screen_update));
+ 	m_screen->set_palette(m_palette);
+ 

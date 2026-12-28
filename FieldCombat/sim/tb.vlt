@@ -1,0 +1,16 @@
+`verilator_config
+public_flat_rd -module "fcombat_board" -var "sdout"
+public_flat_rd -module "fcombat_board" -var "smem_wr"
+public_flat_rd -module "fcombat_board" -var "a"
+public_flat_rd -module "fcombat_board" -var "dout"
+public_flat_rd -module "fcombat_board" -var "mem_wr"
+public_flat_rd -module "fcombat_board" -var "mreq_n"
+public_flat_rd -module "fcombat_board" -var "rd_n"
+public_flat_rd -module "fcombat_board" -var "vbl_tick"
+public_flat_rw -module "fcombat_board" -var "video_reg"
+public_flat_rw -module "fcombat_board" -var "scroll_x"
+public_flat_rw -module "fcombat_board" -var "scroll_y"
+public_flat_rd -module "fcombat_board" -var "sa"
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rw -module "rom" -var "mem"
+lint_off

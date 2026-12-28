@@ -1,0 +1,7 @@
+0 dswa 192
+200 coin1 1
+206 coin1 0
+260 steer 250
+300 coin2 1
+306 coin2 0
+330 steer 128

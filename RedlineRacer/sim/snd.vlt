@@ -1,0 +1,5 @@
+`verilator_config
+public_flat_rd -module "snd186" -var "dout"
+public_flat_rd -module "snd186" -var "be"
+public_flat_rd -module "snd186" -var "io"
+lint_off

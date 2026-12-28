@@ -1,0 +1,2 @@
+bflip 950 play5.txt 0xff 0xff board flip=1
+bhold 860 hold.txt 0xff 0xff board usejoy=1

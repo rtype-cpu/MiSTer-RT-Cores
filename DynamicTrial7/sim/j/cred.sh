@@ -1,0 +1,1 @@
+. sim/j/lib.sh; mkdir -p out/nv_cr; TAIL=2000000 LUA=tap.lua sim/mame.sh cr 5600 ROMS=romsp SCRIPT=/m/play/one_mame.txt POKE=0xe801 BLINK=1840 DUMP=0 TF=0 TT=5600 ADR="10037c" RD=1 | awk '{k=$2$3$4$5$6$7$8; if(k!=p)print; p=k}' | grep -E "^[0-9]|DONE" | cut -c1-80 | head -200

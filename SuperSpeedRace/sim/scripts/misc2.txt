@@ -1,0 +1,7 @@
+0 dsw 0x28
+6 pause 1
+10 flip 1
+14 panel 0
+18 flip 0
+22 hadj 7
+26 vadj 9

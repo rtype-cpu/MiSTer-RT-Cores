@@ -1,0 +1,137 @@
+--- a/src/mame/meadows/meadows.cpp
++++ b/src/mame/meadows/meadows.cpp
+@@ -217,6 +217,17 @@
+ 	void minferno_vblank_irq(int state);
+ 	INTERRUPT_GEN_MEMBER(audio_interrupt);
+ 	void draw_sprites(bitmap_ind16 &bitmap, const rectangle &clip);
++	void draw_board_sprites(bitmap_ind16 &bitmap, const rectangle &clip);
++	uint32_t screen_update_board(screen_device &screen, bitmap_ind16 &bitmap, const rectangle &cliprect);
++	TIMER_CALLBACK_MEMBER(board_sense);
++	virtual void machine_reset() override ATTR_COLD;
++	int vram_wait();
++	void board_vram_w(offs_t offset, uint8_t data);
++	uint8_t board_vram_r(offs_t offset);
++	uint8_t board_hchain_r();
++	void board_w(offs_t offset, uint8_t data);
++	emu_timer *m_sense_timer = nullptr;
++	bool m_board = false;
+ 	void sh_update();
+ 	SAMPLES_START_CB_MEMBER(sh_start);
+ 	void audio_map(address_map &map) ATTR_COLD;
+@@ -405,8 +416,78 @@
+ 	return 0;
+ }
+ 
++// 3-D Bowling as on the drawing of game board 025-0068
++void meadows_state::machine_reset()
++{
++	if (m_board) { m_sense_timer->adjust(m_screen->time_until_pos(256, 296), 1); m_maincpu->set_input_line(0, CLEAR_LINE); }
++}
++
++TIMER_CALLBACK_MEMBER(meadows_state::board_sense)
++{
++	// flip-flop A8: high from line 257 to the end of line 0, once a picture
++	m_maincpu->set_input_line(S2650_SENSE_LINE, param ? ASSERT_LINE : CLEAR_LINE);
++	m_sense_timer->adjust(param ? m_screen->time_until_pos(0, 296) : m_screen->time_until_pos(256, 296), param ^ 1);
++}
++
++int meadows_state::vram_wait()
++{
++	// flip-flops A9: the picture memory answers after a rising edge of G & /H & BLANK, dots 32, 160 (only in
++	// vertical blanking) and 288 of the board's line. Here time is that of the end of the instruction.
++	int x = m_screen->hpos() - 16, y = m_screen->vpos();
++	if (x < 0) { x += 320; y = y ? y - 1 : 261; }
++	for (int n = 0; ; n += 320)
++	{
++		static const int at[3] = { 20, 148, 276 };
++		for (int e = 0; e < 3; e++)
++			if (at[e] + n > x && (e == 2 || y >= 240 || y < 16))
++				return (at[e] + n - x - 4) / 8;
++		if (++y == 262) y = 0;
++	}
++}
++
++void meadows_state::board_vram_w(offs_t offset, uint8_t data)
++{
++	m_maincpu->adjust_icount(-vram_wait());
++	videoram_w(offset, data);
++}
++
++uint8_t meadows_state::board_vram_r(offs_t offset)
++{
++	if (!machine().side_effects_disabled()) m_maincpu->adjust_icount(-vram_wait());
++	return m_videoram[offset];
++}
++
++uint8_t meadows_state::board_hchain_r()
++{
++	uint8_t const val = (m_screen->hpos() + 8) % 320;
++	return bitswap<8>(val, 0, 1, 2, 3, 4, 5, 6, 7);
++}
++
++void meadows_state::board_w(offs_t offset, uint8_t data)
++{
++	if (offset == 3) m_maincpu->set_input_line(0, CLEAR_LINE);
++	audio_w(offset, data);
++}
++
++void meadows_state::draw_board_sprites(bitmap_ind16 &bitmap, const rectangle &clip)
++{
++	for (int i = 0; i < 2; i++)
++	{
++		uint8_t const c = m_spriteram[i + 8];
++		m_gfxdecode->gfx(i + 1)->transpen(bitmap, clip, c & 15, 0, BIT(c, 5), !BIT(c, 4), m_spriteram[i] - 18, m_spriteram[i + 4] - 14, 0);
++	}
++}
++
++uint32_t meadows_state::screen_update_board(screen_device &screen, bitmap_ind16 &bitmap, const rectangle &cliprect)
++{
++	m_bg_tilemap->draw(screen, bitmap, cliprect, 0, 0);
++	draw_board_sprites(bitmap, cliprect);
++	return 0;
++}
++
+ void meadows_state::machine_start()
+ {
++	m_sense_timer = timer_alloc(FUNC(meadows_state::board_sense), this);
+ 	m_main_sense_state = 0;
+ 
+ 	// save_item(NAME(m_channel)); // commented out as it's always 0 right now
+@@ -494,7 +575,7 @@
+ 
+ INPUT_CHANGED_MEMBER(meadows_state::coin_inserted)
+ {
+-	m_maincpu->set_input_line(0, (newval ? ASSERT_LINE : CLEAR_LINE));
++	if (newval || !m_board) m_maincpu->set_input_line(0, (newval ? ASSERT_LINE : CLEAR_LINE));
+ }
+ 
+ 
+@@ -641,13 +722,13 @@
+ 	map(0x0000, 0x0bff).rom();
+ 	map(0x0c00, 0x0c00).portr("INPUTS1");
+ 	map(0x0c01, 0x0c01).portr("INPUTS2");
+-	map(0x0c02, 0x0c02).r(FUNC(meadows_state::hsync_chain_r));
++	map(0x0c02, 0x0c02).r(FUNC(meadows_state::board_hchain_r));
+ 	map(0x0c03, 0x0c03).portr("DSW");
+-	map(0x0c00, 0x0c03).w(FUNC(meadows_state::audio_w));
++	map(0x0c00, 0x0c03).w(FUNC(meadows_state::board_w));
+ 	map(0x0d00, 0x0d0f).w(FUNC(meadows_state::spriteram_w)).share(m_spriteram);
+ 	map(0x0e00, 0x0eff).ram();
+ 	map(0x1000, 0x1bff).rom();
+-	map(0x1c00, 0x1fff).ram().w(FUNC(meadows_state::videoram_w)).share(m_videoram);
++	map(0x1c00, 0x1fff).rw(FUNC(meadows_state::board_vram_r), FUNC(meadows_state::board_vram_w)).share(m_videoram);
+ }
+ 
+ void meadows_state::minferno_main_map(address_map &map)
+@@ -974,7 +1055,11 @@
+ {
+ 	meadows(config);
+ 
++	m_board = true;
+ 	m_maincpu->set_addrmap(AS_PROGRAM, &meadows_state::bowl3d_main_map);
++	m_screen->set_raw(5_MHz_XTAL, 320, 0, 256, 262, 16, 240);
++	m_screen->set_screen_update(FUNC(meadows_state::screen_update_board));
++	m_screen->screen_vblank().set_nop();
+ 
+ 	samples_device &samples2(SAMPLES(config, "samples2"));
+ 	samples2.set_channels(1);

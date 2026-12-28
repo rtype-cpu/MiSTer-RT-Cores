@@ -1,0 +1,8 @@
+150 joy 0x400
+260 joy 0
+275 joy1 0x400
+281 joy1 0
+300 pause 1
+330 pause 0
+335 joy 0x40
+341 joy 0

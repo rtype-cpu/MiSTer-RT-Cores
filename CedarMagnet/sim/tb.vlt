@@ -1,0 +1,11 @@
+`verilator_config
+public_flat_rd -module "top" -var "*_w"
+public_flat_rd -module "top" -var "*_a"
+public_flat_rd -module "top" -var "*_d"
+public_flat_rd -module "top" -var "sp_wait"
+public_flat_rd -module "top" -var "late"
+public_flat_rd -module "sprite" -var "pa0"
+public_flat_rd -module "cedarmagnet" -var "a"
+public_flat_rd -module "sdram" -var "mem"
+public_flat_rd -module "dpram" -var "mem"
+lint_off

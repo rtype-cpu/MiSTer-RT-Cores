@@ -1,0 +1,10 @@
+sim/obj*/
+sim/*.mem
+__pycache__/
+output_files/
+db/
+incremental_db/
+build_id.v
+*.rom
+*.zip
+*.rbf

@@ -1,0 +1,74 @@
+# 3-D Bowling
+
+Meadows Games, 1978. An arcade core for MiSTer FPGA.
+
+Bowling in perspective, on a Meadows Games board of 1978. MAME lists this game as not working.
+
+<img src="screenshot.png" alt="3-D Bowling" width="336">
+
+A MiSTer screenshot, taken during play.
+
+## Versions
+
+| Game | MAME set |
+| --- | --- |
+| 3-D Bowling | `bowl3d` |
+
+The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
+
+## Controls
+
+| Control | Default on a MiSTer pad |
+| --- | --- |
+| Move | 2-way horizontal stick |
+| Bowl Fast | A |
+| Bowl Slow | B |
+| Hook Left | Y |
+| Hook Right | X |
+| Start | Start |
+| Start 2 Players | R |
+| Coin | Select |
+| Pause (added) | L |
+
+## Settings
+
+- **Flip Screen** (additional functionality over original hardware) turns the picture by 180 degrees, for monitors mounted the other way round.
+- **Player 2 Plays With**: Own Pad, Both Pads.
+- **Player 2 Picture**: Upright, Turned (cocktail).
+- **Overlapping Parts**: White, Brighter as on Board.
+- **Sound**: Off, INVENTED Sounds.
+- **Pause in this menu** (added): On, Off.
+- **H Position and V Position** (added) move the picture on a CRT.
+
+## Tested
+
+Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. A two-player game was played to the end.
+
+Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
+
+## Known issues
+
+- The original sound is not known. The core is silent, and invented sounds can be switched on in the menu.
+
+## Credits and sources
+
+### MAME
+
+This core was written with [MAME](https://github.com/mamedev/mame) as a reference. Thank you to the authors of these files:
+
+| File | Used for | Authors | Licence |
+| --- | --- | --- | --- |
+| `src/mame/meadows/meadows.cpp` | board description | Juergen Buchmueller | GPL-2.0-or-later |
+
+### Documents
+
+* Meadows Games drawing 025-0068 "Game Board", in the manual of Gypsy Juggler
+* Meadows Games drawings 025-0060 and 025-0061 (parts of 3-D Bowling's own, incomplete drawings)
+
+### Parts by others
+
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+
+### Licence
+
+The core is GPL-3.0-or-later, see [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).

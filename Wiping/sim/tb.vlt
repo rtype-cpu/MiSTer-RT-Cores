@@ -1,0 +1,18 @@
+`verilator_config
+public_flat_rd -module "wiping_board" -var "ma"
+public_flat_rd -module "wiping_board" -var "sa"
+public_flat_rd -module "wiping_board" -var "mdo"
+public_flat_rd -module "wiping_board" -var "sdo"
+public_flat_rd -module "wiping_board" -var "mwr_new"
+public_flat_rd -module "wiping_board" -var "swr_new"
+public_flat_rd -module "wiping_board" -var "m_m1_n"
+public_flat_rd -module "wiping_board" -var "s_m1_n"
+public_flat_rd -module "wiping_board" -var "m_iorq_n"
+public_flat_rd -module "wiping_board" -var "rst_n"
+public_flat_rd -module "wiping_board" -var "s_rst_n"
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rw -module "dpram2" -var "mem"
+public_flat_rw -module "wiping_board" -var "latch"
+public_flat_rw -module "wiping_board" -var "scroll"
+public_flat_rw -module "wiping_board" -var "bank"
+lint_off

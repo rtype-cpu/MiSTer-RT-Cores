@@ -1,0 +1,6 @@
+`verilator_config
+public_flat_rw -module "board" -var "*"
+public_flat_rw -module "avg" -var "*"
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rw -module "spram" -var "mem"
+public_flat_rw -module "fx68k" -var "eCntr"

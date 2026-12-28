@@ -1,0 +1,72 @@
+# Bandit
+
+Data East USA, 1989. An arcade core for MiSTer FPGA.
+
+An armed car race seen from above. A Data East USA prototype that was never sold.
+
+<img src="screenshot.png" alt="Bandit" width="336">
+
+A MiSTer screenshot, taken during play.
+
+## Versions
+
+| Game | MAME set |
+| --- | --- |
+| Bandit (US prototype) | `bandit` |
+
+The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
+
+## Controls
+
+| Control | Default on a MiSTer pad |
+| --- | --- |
+| Move | 8-way stick |
+| Fire | A |
+| Bomb | B |
+| Start, 1 player | Start |
+| Coin 1 | Select |
+| Service | R |
+| Pause (added) | L |
+| Start, 2 players, Coin 2 | not set, choose your own buttons |
+
+## Settings
+
+- **H Position and V Position** (added) move the picture on a CRT.
+
+## Tested
+
+Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. Five loads of five started.
+
+Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
+
+## Known issues
+
+- The board's protection processor is left out, because the program never talks to it.
+
+## Credits and sources
+
+### MAME
+
+This core was written with [MAME](https://github.com/mamedev/mame) as a reference. Thank you to the authors of these files:
+
+| File | Used for | Authors | Licence |
+| --- | --- | --- | --- |
+| `src/mame/dataeast/dec0.cpp` | board description | Bryan McPhail | BSD-3-Clause |
+| `src/mame/dataeast/decbac06.cpp` | board description | Bryan McPhail, David Haywood | BSD-3-Clause |
+| `src/mame/dataeast/decmxc06.cpp` | board description | Bryan McPhail, David Haywood | BSD-3-Clause |
+
+### Documents
+
+No schematics or manual of the board are named in the core's records.
+
+### Parts by others
+
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `rtl/fx68k`: 68000 by Jorge Cwik, GPL-3.0
+* `rtl/jt49`: AY-3-8910 by Jose Tejada, GPL-3.0. Changes, if any, are marked in the files.
+* `rtl/jt12`: YM2203 by Jose Tejada, GPL-3.0
+* `rtl/jtopl`: YM3526 and YM3812 by Jose Tejada, GPL-3.0
+
+### Licence
+
+The core is GPL-3.0-or-later, see [LICENSE](LICENSE).

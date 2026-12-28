@@ -1,0 +1,16 @@
+470 in4 0xe0
+478 in4 0xf0
+500 in4 0xd0
+508 in4 0xf0
+560 in1 0xef
+568 in1 0xff
+700 in1 0xef
+708 in1 0xff
+715 solve 1
+1700 solve 0
+2500 in1 0xef
+2508 in1 0xff
+2650 in1 0xef
+2658 in1 0xff
+2670 solve 1
+3900 solve 0

@@ -1,0 +1,2 @@
+#!/bin/sh
+cd "$(dirname "$0")" && verilator --cc --exe --build -j 1 -O3 -MAKEFLAGS OPT_FAST=-O2 -Wno-fatal -Wno-lint -Wno-style --x-initial 0 --noassert --top-module top -I../rtl $X -Mdir obj_final -o tb tb.vlt top.sv ../rtl/controls.sv ../rtl/jantotsu_board.sv ../rtl/jantotsu_timing.sv ../rtl/sn76489a.sv ../rtl/msm5205.sv ../rtl/dpram.sv obj/cpu/T80pa.v tb_final.cpp > obj_final.log 2>&1 || { tail -5 obj_final.log; exit 1; }

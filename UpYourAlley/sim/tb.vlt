@@ -1,0 +1,11 @@
+`verilator_config
+public_flat_rd -module "upyoural" -var "ma"
+public_flat_rd -module "upyoural" -var "mo"
+public_flat_rd -module "upyoural" -var "sa"
+public_flat_rd -module "upyoural" -var "so"
+public_flat_rd -module "upyoural" -var "mcont"
+public_flat_rd -module "upyoural" -var "vblank"
+public_flat_rd -module "upyoural" -var "m_nmi"
+public_flat_rw -module "eeprom93c46" -var "mem"
+public_flat_rd -module "upyoural" -var "pa"
+lint_off

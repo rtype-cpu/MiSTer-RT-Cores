@@ -1,0 +1,17 @@
+`verilator_config
+public_flat_rd -module "board" -var "ma"
+public_flat_rd -module "board" -var "mdo"
+public_flat_rd -module "board" -var "mwr"
+public_flat_rd -module "board" -var "p1"
+public_flat_rd -module "board" -var "p2"
+public_flat_rd -module "board" -var "pause"
+public_flat_rd -module "board" -var "hold"
+public_flat_rd -module "board" -var "ce_pix"
+public_flat_rd -module "board" -var "rgb"
+public_flat_rd -module "board" -var "hblank"
+public_flat_rd -module "board" -var "vblank"
+public_flat_rd -module "board" -var "hsync"
+public_flat_rd -module "board" -var "vsync"
+public_flat_rd -module "board" -var "audio"
+public_flat_rw -module "hps_io" -var "s_*"
+lint_off

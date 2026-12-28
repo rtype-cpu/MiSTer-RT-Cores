@@ -1,0 +1,102 @@
+# Super Wing for MiSTer
+
+Super Wing (Wing, 1985), a vertical video pinball game. MAME set `superwng`. **The game is marked "not working" in MAME**, and this
+core does not change that: one program ROM of the only known dump is damaged and the two colour PROMs have never been read.
+
+Copy the .rbf to `_Arcade/cores`, the .mra files to `_Arcade` and your own `superwng.zip` to `games/mame`. No ROM is part of this core.
+
+## Two .mra files
+
+* `Super Wing (not working in MAME).mra` is the normal one. It uses the ROMs exactly as they were dumped. The first table and the
+  bonus round play. When the game goes on to the second table it crashes, exactly as in MAME: a screen full of rubbish, then the
+  title again. ROM 6.8s holds the program of that table and its dump is bad.
+* `Super Wing (reconstructed ROM 6.8s, not working in MAME).mra` changes 221 bytes of ROM 6.8s while it is loaded. The second table then
+  plays. **This is a reconstruction worked out from the program, not a dump of a real chip.** All bytes and the reason for each are at the
+  end of this file. A good dump of 6.8s would make this file unnecessary.
+
+## Controls
+
+| Button | |
+|---|---|
+| Left Flipper, Right Flipper | also stick left and right (added) |
+| Shoot | hold it to pull the plunger, let go to shoot; also stick down (added) |
+| Tilt | nudges the table |
+| Start 1P, Start 2P, Coin 1, Coin 2 | |
+| Pause | added; L3 on the pad unless set otherwise |
+| Payout | button inside the cabinet, only used with Payout Mode "Credits on Button" |
+
+With Cabinet on Cocktail the second player uses the second controller and the picture turns for them.
+
+A coin button gives the game one pulse of 0.1 s however long it is held (added). The program takes away all credits when coin switch 1
+stays closed for 0.4 s, a guard against cheating.
+
+## Added, not on the board
+
+* Flip Screen: turns the whole picture by 180 degrees. The board turns it only for player 2 of a cocktail cabinet.
+* CRT Position, and Pause. Coins put in during a pause are given to the game after it.
+* Coin Hopper: an imitation of a hopper that is never empty. Without it the payout settings stop the game with "HOPPER EMPTY", as in
+  MAME. Set it to None for MAME's behaviour. It does nothing in the default setting of the switches.
+
+## Switches
+
+MAME calls most of them "Unknown". Their meaning was read from the program.
+
+| Switch | Meaning |
+|---|---|
+| 1, bit 0 | which level the coin sensor of the hopper gives |
+| 1, bit 1 | Tilt: with "Yes" the third of three quick nudges ends the ball, with "Never" they do not |
+| 1, bit 2 | lamps and targets go back with each new ball, or stay |
+| 1, bit 3 | Cabinet |
+| 1, bits 4, 5 | scores that win a credit: the first one, then again each time so much is added. Only with a Payout Mode |
+| 1, bit 6 | payout by plain pulses or by a hopper with sensor |
+| 1, bit 7 | 3 or 5 balls |
+| 2, bits 0 to 3 | coins and plays of both slots |
+| 2, bits 4, 5 | what a win pays |
+| 2, bits 6, 7 | scores for an extra ball, the first and then each |
+
+## What is guessed
+
+No drawing of the board is known.
+
+| | this core | source |
+|---|---|---|
+| Processors | Z80 at 3.072 MHz (game) and 1.536 MHz (sound) | MAME, from the crystal of 18.432 MHz; the dividers are a guess |
+| Sound chips | two AY-3-8910 at 1.536 MHz, equally loud | MAME, dividers and levels are a guess |
+| Dot clock and picture | 6.144 MHz, 384 dots x 264 lines, 16.000 kHz, 60.61 Hz, sync 32 dots and 8 lines | guess, as on Crazy Climber, whose crystal and picture size are the same. MAME: 60 Hz |
+| Sound tempo | 4 ticks in each picture, from the line counter (242.4 Hz) | 240 Hz in MAME, a guess there too |
+| Colours | the 64 values MAME made up | both PROMs (82s123.11j and 11m) are not dumped |
+| Weights of the colour outputs | 1k, 470 and 220 ohm | MAME, a guess |
+| PROM tbp24s10.11c | not used | its purpose is not known, MAME does not use it either |
+| Coin hopper | a coin every 0.3 s | made up, the program accepts anything from about 0.13 s to 4 s |
+| A185, bit 4 of the colour memory | no effect | purpose not known |
+| ROM 6.8s | second .mra: 221 bytes | see below |
+
+The colours are data in the .mra files (last part of the ROM image). Once somebody reads the two PROMs they can replace it without a new core.
+
+## Differences from MAME
+
+* Picture rate 60.61 Hz instead of 60 Hz. The sound tempo follows it. The speed of the ball does not: the program moves it in a loop
+  that runs freely.
+* The picture is drawn line by line while the program runs. MAME draws all of it at the end.
+
+## Tests
+
+`sim/` holds the test bench. It runs the core next to a log of MAME 0.289 and compares every write to the ports and to the sound chips,
+all memory at the end of each picture, and the picture itself. `sim/tb.cpp` and `sim/mame_log.lua` say how to use it. `sim/pause.sh` plays
+with random pauses and coins, `sim/controls.sh`, `sim/timing.sh` and `sim/chips.sh` test the buttons, the sync and the general chips alone.
+
+## Licences
+
+GPL 3 or later. `rtl/T80` is by Daniel Wallner and others, `rtl/jt49` by Jose Tejada (GPL 3), see the files. The table of colours comes from MAME's
+`superwng.cpp` (BSD-3-Clause, by its authors). `sys` is the MiSTer framework.
+
+## The reconstructed bytes of ROM 6.8s
+
+The dump has weak cells: where the low six bits of the address are 39, bits 1 and 4 nearly always read 0; at 19 bit 0, at the start of the ROM
+also bit 4; at 0A and 3E bit 1, in the first part only. 467 bytes have such a cell. Each was checked against the same
+routine in the good ROMs of the first table, against the picture of the table, or by what the instruction must be. 246 were right as dumped,
+221 had lost a bit. Weakest decision: 2539, a colour, by likeness with the first table.
+
+| Address | Dump | Here | Reason |
+|---|---|---|---|
+@TABLE@

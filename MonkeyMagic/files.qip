@@ -1,0 +1,7 @@
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/mmagic.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/i8085.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/sound.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/paddle.sv
+set_global_assignment -name QIP_FILE rtl/pll.qip
+set_global_assignment -name SDC_FILE Arcade-MonkeyMagic.sdc
+set_global_assignment -name SYSTEMVERILOG_FILE Arcade-MonkeyMagic.sv

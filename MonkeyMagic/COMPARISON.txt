@@ -1,0 +1,75 @@
+Monkey Magic: core against MAME 0.276, in simulation (2026-12-26)
+
+Every picture: both RAMs, the ports for colour/flip, sound and ball, and the count and hash of all sound writes.
+Every 5th to 50th picture: all 49152 dots in colour. "differ" = pictures with a difference.
+
+run      pictures  RAM  video RAM  ports  sound writes  dots differ/compared   what it covers
+demo         1200    0      0        0         0           0 / 239    title and moving ball
+coins         900    0      0        0         0           1 / 179    presses of 0.1, 0.5 and 2 s twice over, start: all counted
+p1           2400    0      0        0         0           1 / 479    one player
+p2           4800    0      0        0         0           2 / 479    two players taking turns, game over, both scores
+d_serv       4800    0      0        0         0           0 / 479    service mode: character test, game that plays itself
+d_b15       13500    0      0        0         0           1 / 269    bonus life at 15000 (given at 15080)
+d_b20       14400    0      0        0         0           0 / 359    bonus life at 20000 (given at 20130)
+d_b30       26000    0      0        0         0           2 / 519    bonus life at 30000 (given at 30020), 38020 points, third round
+Earlier version of the core, only the sound part differs (RAM, video RAM, ports, dots):
+demo         2400    0      0        0         -           0 / 479
+d_l4 l5 l6   3600    0      0        0         -           0 / 179    4, 5 and 6 lives, each run
+long        14400    *      0        0         -           0 / 359    bonus life at 10000 (given at 10110)
+long2       14400    *      0        0         -           1 / 359    bonus life at 10000 (given at 10090)
+All switches the program reads have been run in every position. It never reads switches 6, 7 and 8.
+
+The pictures with different dots: the program rewrites part of the screen while the beam passes. MAME draws the whole
+picture at one moment, the core shows what the beam meets. 4 of them were taken apart into 8-dot pieces: in p1, p2 and coins
+all are old, new or cleared (one piece caught half way). In d_b30 (picture 3550) 42 pieces are a yellow bar that is neither:
+a log of MAME's own run shows the program drawing and erasing that bar within one picture. The others were not taken apart.
+
+* only byte 21DE, a saved flag register on the stack: the 8085's V flag, which MAME always sets on subtraction and the
+core sets as the chip does. The program never uses it. It is left out in the later runs, and so is 21E0-21FF, the busy part
+of the stack, where the snapshot falls in the middle of a call.
+
+Rates: 16.000 kHz / 60.606 Hz (measured on a board: 15.998 kHz / 60.599 Hz); with Line Rate 15.7: 15.673 kHz / 59.369 Hz.
+Flip Screen and P2 Picture = Upright: every dot equals the normal picture turned by 180 degrees.
+Knob (spinner, mouse, paddle, stick, pad): 23 of 23 checks right.
+Sound: no circuit is known, so it follows MAME's 8 recordings by measured numbers. Steady tones within 0.6 %, the long
+fall within 0.2 % in pitch; the other sweeps were compared by eye in spectrograms. All 8 sounds start in these runs.
+
+Build of 2026-12-26: Quartus 17.0.2, seed 1, worst setup slack +0.189 ns, no negative slack, 9527 ALMs (23 %).
+
+Without MAME: 17900 pictures (302 s) at the added 15.7 kHz line rate in service mode, where the game moves the racket itself:
+23070 points, second round, no access outside the memory map, sound throughout, loudest sample 0.65 of full scale.
+Not simulated: the MiSTer top level (menu, button wiring, video scaler), only the board and the knob. Not run on hardware.
+
+Flip Screen and pauses (own simulation, build of 2026-12-26)
+- Flip Screen off and on with the same inputs, 1867 pictures in a row (30.8 s of a one-player game): 1865 are exact
+  half turns of each other. The other two (981 and 416 dots) are redraws: the program writes picture memory while
+  the beam passes, so the turned picture shows old and new parts in other places. Both runs made the same 349,315 writes.
+- 100 pauses at random moments of play, 152.5 pictures long in total: the program made the same 1,050,451 writes
+  in the same order as without pauses, checked for each of 1500 game frames, with the same 103 sound writes and score.
+  The board has no interrupts; the program waits for the picture itself.
+- The core has no H Position or V Position option, so there is no such sync check.
+Programs: sim/tb_flip.cpp, sim/mkflip.sh, sim/flip.py
+
+Second build, 2026-12-27: coin presses are kept until the program has read them; nothing else changed.
+Before, a coin pressed and let go during a pause was lost. Checked in simulation on the released source:
+- MAME comparison again, demo, coins, p1 and p2 (9300 pictures): RAM, video RAM, ports and sound writes 0 different.
+  The dots were not compared again; the picture part has not changed.
+- 60 presses of 0.026 to 1.83 s at random moments, 54 in play and 6 on the title or credit screen: 60 credits.
+- 100 pauses at random moments in 1500 game frames, 899.7 pictures long in total, the last one 10.2 s: all 1,077,460
+  writes, checked for each game frame, the same as without pauses. 34 coins pressed and let go during a pause gave 34
+  credits. Again with the button pressed before the pause and let go in it, or the other way round: 34 credits.
+  The board has no watchdog, so a long pause cannot restart it.
+- No H or V Position option. Instead 991 changes of Line Rate, Flip Screen and P2 Picture at random moments: all 39,600
+  H sync pulses 29 dots, all 150 V sync pulses 3 lines, every picture 264 lines, lines of 384 to 392 dots.
+- 15,354,060 dots (full speed model): picture, blanking and sync the same just before and just after the clock edge
+  that takes the dot.
+- No SDRAM: program and graphics are in the chip's own memory.
+Quartus 17.0.2, seed 1, worst setup slack +0.246 ns, 9513 ALMs (23 %).
+Programs: sim/tb_input.cpp, sim/mkin.sh, sim/inrun.sh
+
+First cab run, 2026-12-27, build of 2026-12-27 (sha256 2501f0b1...): passed, no fault found (as reported from the cab)
+- 16.0 kHz / 60.61 Hz in all loads, steady, upright with Flip Screen (added) Off, .CFG all zero, all four edges whole.
+- Title the same as MAME's (0.2 % different, the moving parts), colours right.
+- Demo, coin, start, serve, racket to both walls, points, ball count, GAME OVER, TOP score, next games, and pauses of
+  2.7 s and 266 s work. No restart.
+- Not tried: P2 Picture Upright and player 2's turn, breaking the jaw and teeth, the 15.7 kHz option, a spinner, sound.

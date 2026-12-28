@@ -1,0 +1,12 @@
+`verilator_config
+public_flat_rw -module "gundealr_board" -var "irq"
+public_flat_rw -module "gundealr_board" -var "flip"
+public_flat_rw -module "gundealr_board" -var "scroll_x"
+public_flat_rw -module "gundealr_board" -var "scroll_y"
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rw -module "rom" -var "mem"
+public_flat_rw -module "T80pa" -var "hold"
+public_flat_rw -module "*" -var "r_refresh"
+public_flat_rw -module "video_timing" -var "h"
+public_flat_rw -module "gundealr_board" -var "stop"
+lint_off

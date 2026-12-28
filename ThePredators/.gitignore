@@ -1,0 +1,6 @@
+obj*/
+*.rom
+__pycache__/
+db/
+incremental_db/
+output_files/

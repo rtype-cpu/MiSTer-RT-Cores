@@ -1,0 +1,376 @@
+R2D Tank core compared with MAME 0.276, in simulation
+=====================================================
+memory    dumps of the whole memory that are equal / dumps taken
+pictures  core pictures equal to one drawn from MAME's memory at the same moment
+sound     commands from the game to the sound processor, and the largest time difference
+
+What the differences are:
+- single bytes that the game is drawing at that very moment (memory), and objects that move
+  while the picture is shown line by line (pictures)
+- runs with a coin in the title (coin, short): one byte, 2D02, in the picture half that is not
+  shown, left over when the coin stops the drawing. It stays, so many dumps count as different.
+The lists in the full output show the first 8 differences.
+
+Every value of every switch was run: banks A and C in dip1-dip7, bank B in pos0-posF (both
+position switches, all 8 steps each).
+Turned pictures: 30 of the 212 are not an exact half turn of MAME's memory. The cause is the same as for
+the upright ones, something moved while the picture was shown. In a run with every picture saved (dip4,
+pictures 1046-1420, all turned) 38 of 375 changed while shown, and every dot is what the memory
+held before or after, except 20 dots in one picture, where the memory can have changed twice.
+
+Writes to the two sound chips (ay0, ay1 below). Two things make the order differ from MAME's:
+1. MAME holds a sound command that arrives during a tune, the board's program discards it (README). The
+   runs in the table have MAME as it is. With the interrupt taken back as on the board (cap.lua, BOARD=1),
+   the number of writes agrees, core / MAME:
+     play  chip 1 114015 / 114052 (was 120351)   chip 2 173074 / 173116 (was 172703)
+     two   chip 1 104568 / 104569 (was 122473)   chip 2 165511 / 165549 (was 161703)
+2. The sound program runs in a loop that isn't tied to the commands, so a shift of microseconds changes
+   the order. MAME against itself, sound program 9 to 45 us later (SNDLATE), run two: chip 1 parts
+   at 31.96 s and chip 2 at 11.21 s, the same writes where the core parts. In play chip 2 parts at 11.21 s
+   too. Chip 1 parts at 53.73 s in the core, and in MAME between 51.00 and 90.29 s when it is shifted by 26 to
+   208 us after the first tune in the game (DROPLATE).
+     registers equal for this share of the time    core against MAME    MAME against itself, shifted
+     two                                           75.27%               75.59 to 99.71%
+     play                                          80.91%               62.23 to 99.99%
+
+Checks of what the core adds (tb.cpp: moves, pauses; compare_pause.py):
+- Picture position changed at 250 random moments: every hsync stays 24 dots and every vsync 8 lines wide.
+  A new position is taken over in line 100. (Before, a change could cut hsync to 2 dots.) Also run with
+  the core's real clock, 8 per dot, 37 changes.
+- 110 pauses at random moments of play, each a whole number of pictures long, two runs: all 362 memory dumps
+  equal to the run without pauses, and the sync never changes. 110 more pauses of any length: sync
+  unchanged and the game goes on.
+- Picture read just before the clock edge of ce_pix or after it: the same in all pictures.
+- Coin buttons held 0.02, 0.04, 0.1, 0.5, 1 and 2 s, each slot: one credit per press, 6 of 6 in both.
+- After these changes 15 comparisons with MAME were repeated (play, two, demo, coin, short, service, dip1-dip7,
+  pos7, posC): exactly the same numbers.
+
+Loudness (compare_sound.py): 100 ms blocks of the core's sound against MAME's recording (interrupt as on the
+board), sorted by MAME's loudness. Median difference in dB for each sixth, from soft to loud:
+     play  before  -3.4 -3.0 -1.9 -2.0 -0.7  0.0     loudness over time correlates 0.991
+     play  now      0.0 +0.2 +0.5 +0.4 +0.5 -0.1     0.996
+     two   before  -3.3 -3.2 -1.9 -1.8 -1.3  0.0     0.992
+     two   now      0.0 -0.5 +0.4 +0.4 +0.3 -0.1     0.997
+"now" has the measured volume levels of the AY-3-8910 at 1 kOhm, as MAME does. The writes to the chips are the
+same before and after. How the original board loads and mixes its two chips is not known.
+
+Coins: slot 1, slot 2 and both together, 0.1, 0.5 and 2 s. MAME and core give one credit per
+press (both slots at once: one). Only short and held use the core's 0.1 s pulse; the other runs have the coin switch wired
+straight, as on the board.
+Tilt: this game has no tilt input, in MAME or in its program, so there is nothing to compare.
+Coin lockout: the game has none.
+Run on a MiSTer (build5, 27 December 2026, clockwise monitor): 15.56 kHz, 56.36 Hz, steady. Coin, Start, stick, fire and
+Pause work, a pause of 74 s goes on with the same score, 7 of 7 colours as in MAME, no column or row missing with
+Flip Screen on or off, no roll when H or V Position is changed. Sound not listened to. Not measured on an
+original board.
+
+Saving the coin counters (sim/save, build6 source, 27 December 2026, MAME 0.276)
+The whole core with MiSTer's own hps_io; the test sends what MiSTer's Main sends. File: 8 bytes, index 4.
+  13 coins in slot 1, 4 in slot 2   saved 0000000000010300   the same 8 bytes as MAME's file
+  loaded again, 3 coins             saved 0000000000010600   the same 8 bytes as MAME's file
+  loaded again, no coin             saved 0000000000010600   nothing asked for by the menu
+  loaded again, 84 coins            saved 0000000001000000   100: the carry over two digits
+  The Service screen with 13 and with 16: 0 of 7168 bytes of the shown picture differ from MAME.
+  Saved once per change, unchanged after loading, kept by Reset. A second coin afterwards asks again.
+  Menu opened 0 to 11 clocks after a counter was written, menu pause on and off: 24 of 24 saved and equal.
+  Menu pause off and the counters read over 20 pictures while a coin comes in: 12 of 12 reads are of one
+  moment, and the coin is counted afterwards and asks to be saved again.
+  The same with the core's real clock, 8 per dot: 3 coins, load, 1 coin, and the 24 + 12 openings.
+MAME's own memory for this has the bus wrong (README); it was compared with the bus corrected in cap.lua.
+Build5 and older stored what MAME stores. A file saved by them is read without a problem, but its number is
+wrong. The program sets it to zero at the next coin if it finds a digit above 9.
+Timing of build6: met, smallest setup slack 0.744 ns (HDMI clock), 7.387 ns in the core's clock. Build6 differs from
+build5 only in the coin counters and their saving. On a MiSTer (28 December 2026) it kept the counter over three
+loads: 3 coins, then 1, then 1, saved as 3, 4 and 5. 15.56 kHz, 56.36 Hz. On a second
+monitor, horizontal, the same day: coin, start and play work, steady, 0 dots changed in 3 s of pause (on the page
+between two lives). Upright on a clockwise monitor with Flip Screen On. Sound and flicker not judged.
+
+All 29 comparisons below were repeated with the build6 source.
+
+run      memory    pictures  sound commands (equal, apart)      what
+coin     69/150    148/150   21 of 21/21, 0.02 ms               coin slots 1 and 2 held 0.1, 0.5 and 2 s, switch wired straight
+demo     115/120   110/120   67 of 67/67, 0.02 ms               power-on, title and demo, no input
+play     207/208   183/208   165 of 165/165, 0.02 ms            one player, random stick and fire
+service  160/160   150/160   141 of 141/141, 0.02 ms            Service in the title and held during the game
+short    69/145    143/145   21 of 21/21, 0.02 ms               slots 1, 2 and both, core with its 0.1 s pulse, MAME pressed 0.1 s
+two      208/208   190/208   118 of 118/118, 0.02 ms            two players, cocktail table
+dip1     85/85     75/85     54 of 54/54, 0.02 ms               switch values, see scripts/dip1.txt
+dip2     83/85     73/85     43 of 43/43, 0.02 ms               switch values, see scripts/dip2.txt
+dip3     85/85     77/85     40 of 40/40, 0.02 ms               switch values, see scripts/dip3.txt
+dip4     130/130   114/130   63 of 63/63, 0.02 ms               switch values, see scripts/dip4.txt
+dip5     85/85     79/85     33 of 33/33, 0.02 ms               switch values, see scripts/dip5.txt
+dip6     85/85     77/85     44 of 44/44, 0.02 ms               switch values, see scripts/dip6.txt
+dip7     85/85     77/85     36 of 36/36, 0.02 ms               switch values, see scripts/dip7.txt
+pos0     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = 00 (picture position)
+pos1     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = 11 (picture position)
+pos2     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = 22 (picture position)
+pos3     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = 33 (picture position)
+pos4     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = 44 (picture position)
+pos5     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = 55 (picture position)
+pos6     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = 66 (picture position)
+pos7     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = 77 (picture position)
+pos8     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = 88 (picture position)
+pos9     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = 99 (picture position)
+posA     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = AA (picture position)
+posB     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = BB (picture position)
+posC     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = CC (picture position)
+posD     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = DD (picture position)
+posE     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = EE (picture position)
+posF     35/35     35/35     13 of 13/13, 0.02 ms               switch bank B = FF (picture position)
+
+total    2026/2191  2056/2191
+
+Full output of compare_run.py
+
+== coin: 69 of 150 memory dumps equal, 148 pictures equal; MAME picture = bank 0 of its memory in 150
+  memory that differs (number, bytes, first): 81 [(691, 1, '0x48'), (701, 1, '0x2d02'), (711, 1, '0x2d02'), (721, 1, '0x2d02'), (731, 1, '0x2d02'), (741, 1, '0x2d02'), (751, 1, '0x2d02'), (761, 1, '0x2d02')]
+  pictures that differ (number, dots): 2 [(701, 44), (721, 189)]
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 41587 of 41616/41587 writes equal, at most 0.19 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 36 of 36/36 writes equal, at most 0.03 ms apart
+  pia: first 8 of 8/8 writes equal, at most 0.02 ms apart
+  snd: first 21 of 21/21 writes equal, at most 0.02 ms apart
+== demo: 115 of 120 memory dumps equal, 110 pictures equal; MAME picture = bank 0 of its memory in 120
+  memory that differs (number, bytes, first): 5 [(726, 1, '0x48'), (751, 1, '0xda2'), (951, 1, '0x48'), (976, 1, '0x48'), (1001, 1, '0xdb0')]
+  pictures that differ (number, dots): 10 [(1401, 252), (1526, 113), (1576, 200), (2076, 5), (2276, 8), (2326, 16), (2351, 25), (2476, 8)]
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 23834 of 86264/86234 writes equal, at most 0.22 ms apart then at (15.983421, 'ay1_8 00') / (15.98347, 'ay1_0 00')
+  bank: first 64 of 64/70 writes equal, at most 9062.47 ms apart
+  crt: first 36 of 36/36 writes equal, at most 0.03 ms apart
+  pia: first 8 of 8/8 writes equal, at most 0.02 ms apart
+  snd: first 67 of 67/67 writes equal, at most 0.02 ms apart
+== play: 207 of 208 memory dumps equal, 183 pictures equal; MAME picture = bank 0 of its memory in 208
+  memory that differs (number, bytes, first): 1 [(4651, 1, '0xf32')]
+  pictures that differ (number, dots): 25 [(701, 123), (951, 122), (1001, 252), (1326, 7), (1726, 11), (1876, 30), (2151, 2), (2401, 161)]
+  ans: first 6 of 6/6 writes equal, at most 0.04 ms apart
+  ay0: first 53890 of 114052/114015 writes equal, at most 0.75 ms apart then at (53.734521, 'ay0_A 07') / (53.736332, 'ay0_4 D6')
+  ay1: first 53262 of 173116/173074 writes equal, at most 0.58 ms apart then at (32.211057, 'ay1_8 0C') / (32.211079, 'ay1_8 00')
+  bank: first 2 of 4/2 writes equal, at most 9062.47 ms apart
+  crt: first 39 of 39/39 writes equal, at most 0.03 ms apart
+  dropped: first 0 of 2/0 writes equal, at most 0.00 ms apart
+  pia: first 11 of 11/11 writes equal, at most 0.02 ms apart
+  snd: first 165 of 165/165 writes equal, at most 0.02 ms apart
+== service: 160 of 160 memory dumps equal, 150 pictures equal; MAME picture = bank 0 of its memory in 160
+  pictures that differ (number, dots): 10 [(621, 91), (641, 63), (701, 123), (721, 114), (951, 122), (961, 4), (991, 3), (1001, 252)]
+  ans: first 4 of 4/4 writes equal, at most 0.04 ms apart
+  ay0: first 1416 of 23295/23251 writes equal, at most 0.11 ms apart then at (17.867938, 'ay0_1 00') / (17.867832, 'ay0_1 04')
+  ay1: first 20365 of 34516/34493 writes equal, at most 0.05 ms apart then at (17.867598, 'ay1_9 00') / (17.86939, 'ay1_8 00')
+  bank: first 2 of 4/2 writes equal, at most 9062.47 ms apart
+  crt: first 37 of 37/37 writes equal, at most 0.03 ms apart
+  pia: first 9 of 9/9 writes equal, at most 0.02 ms apart
+  snd: first 141 of 141/141 writes equal, at most 0.02 ms apart
+== short: 69 of 145 memory dumps equal, 143 pictures equal; MAME picture = bank 0 of its memory in 145
+  memory that differs (number, bytes, first): 76 [(691, 1, '0x48'), (701, 1, '0x2d02'), (711, 1, '0x2d02'), (721, 1, '0x2d02'), (731, 1, '0x2d02'), (741, 1, '0x2d02'), (751, 1, '0x2d02'), (761, 1, '0x2d02')]
+  pictures that differ (number, dots): 2 [(701, 44), (721, 189)]
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 40100 of 40130/40100 writes equal, at most 0.19 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 36 of 36/36 writes equal, at most 0.03 ms apart
+  pia: first 8 of 8/8 writes equal, at most 0.02 ms apart
+  snd: first 21 of 21/21 writes equal, at most 0.02 ms apart
+== two: 208 of 208 memory dumps equal, 190 pictures equal; MAME picture = bank 0 of its memory in 208
+  pictures that differ (number, dots): 18 [(751, 22), (1001, 75), (1601, 8), (2026, 10), (2076, 19), (2101, 8), (2426, 102), (2476, 159)]
+  ans: first 6 of 6/6 writes equal, at most 0.04 ms apart
+  ay0: first 90091 of 104569/104568 writes equal, at most 0.94 ms apart then at (85.87921, 'ay0_A 00') / (86.327375, 'ay0_0 00')
+  ay1: first 19796 of 165549/165512 writes equal, at most 0.19 ms apart then at (13.580011, 'ay1_8 00') / (13.580349, 'ay1_7 1C')
+  bank: first 2 of 4/2 writes equal, at most 9062.47 ms apart
+  crt: first 39 of 39/39 writes equal, at most 0.03 ms apart
+  dropped: first 0 of 2/0 writes equal, at most 0.00 ms apart
+  pia: first 11 of 11/11 writes equal, at most 0.02 ms apart
+  snd: first 118 of 118/118 writes equal, at most 0.02 ms apart
+== dip1: 85 of 85 memory dumps equal, 75 pictures equal; MAME picture = bank 0 of its memory in 85
+  pictures that differ (number, dots): 10 [(621, 91), (641, 63), (741, 63), (761, 79), (1001, 48), (1501, 10), (1581, 8), (1621, 8)]
+  ans: first 4 of 4/4 writes equal, at most 0.04 ms apart
+  ay0: first 23519 of 23554/23519 writes equal, at most 0.64 ms apart
+  ay1: first 48812 of 51049/50993 writes equal, at most 0.42 ms apart then at (29.346842, 'ay1_0 1E') / (29.347192, 'ay1_A 0F')
+  bank: first 2 of 4/2 writes equal, at most 9062.47 ms apart
+  crt: first 37 of 37/37 writes equal, at most 0.03 ms apart
+  pia: first 9 of 9/9 writes equal, at most 0.02 ms apart
+  snd: first 54 of 54/54 writes equal, at most 0.02 ms apart
+== dip2: 83 of 85 memory dumps equal, 73 pictures equal; MAME picture = bank 0 of its memory in 85
+  memory that differs (number, bytes, first): 2 [(981, 1, '0x1f59'), (1481, 1, '0x49')]
+  pictures that differ (number, dots): 12 [(621, 93), (641, 63), (701, 30), (981, 52), (1001, 96), (1221, 61), (1361, 107), (1441, 7)]
+  ans: first 4 of 4/4 writes equal, at most 0.04 ms apart
+  ay0: first 26336 of 26381/26336 writes equal, at most 0.05 ms apart
+  ay1: first 33275 of 50371/50348 writes equal, at most 0.61 ms apart then at (22.914037, 'ay1_0 1F') / (22.914238, 'ay1_8 00')
+  bank: first 2 of 4/2 writes equal, at most 9062.47 ms apart
+  crt: first 37 of 37/37 writes equal, at most 0.03 ms apart
+  pia: first 9 of 9/9 writes equal, at most 0.02 ms apart
+  snd: first 43 of 43/43 writes equal, at most 0.02 ms apart
+== dip3: 85 of 85 memory dumps equal, 77 pictures equal; MAME picture = bank 0 of its memory in 85
+  pictures that differ (number, dots): 8 [(581, 194), (661, 30), (901, 53), (941, 62), (1341, 5), (1361, 8), (1381, 10), (1541, 11)]
+  ans: first 4 of 4/4 writes equal, at most 0.04 ms apart
+  ay0: first 14389 of 29019/28973 writes equal, at most 0.03 ms apart then at (23.379703, 'ay0_A 07') / (23.380478, 'ay0_4 D6')
+  ay1: first 37715 of 48825/48802 writes equal, at most 0.72 ms apart then at (24.670794, 'ay1_8 00') / (24.670075, 'ay1_8 0C')
+  bank: first 0 of 2/0 writes equal, at most 0.00 ms apart
+  crt: first 37 of 37/37 writes equal, at most 0.03 ms apart
+  pia: first 9 of 9/9 writes equal, at most 0.02 ms apart
+  snd: first 40 of 40/40 writes equal, at most 0.02 ms apart
+== dip4: 130 of 130 memory dumps equal, 114 pictures equal; MAME picture = bank 0 of its memory in 130
+  pictures that differ (number, dots): 16 [(621, 91), (641, 39), (681, 70), (741, 17), (761, 113), (1001, 123), (1101, 55), (1241, 17)]
+  ans: first 4 of 4/4 writes equal, at most 0.04 ms apart
+  ay0: first 51905 of 51905/51905 writes equal, at most 0.03 ms apart
+  ay1: first 19796 of 79622/79575 writes equal, at most 0.19 ms apart then at (13.580011, 'ay1_8 00') / (13.580349, 'ay1_7 1C')
+  bank: first 2 of 4/2 writes equal, at most 9062.47 ms apart
+  crt: first 37 of 37/37 writes equal, at most 0.03 ms apart
+  pia: first 9 of 9/9 writes equal, at most 0.02 ms apart
+  snd: first 63 of 63/63 writes equal, at most 0.02 ms apart
+== dip5: 85 of 85 memory dumps equal, 79 pictures equal; MAME picture = bank 0 of its memory in 85
+  pictures that differ (number, dots): 6 [(621, 91), (641, 63), (701, 123), (721, 114), (961, 4), (1001, 252)]
+  ans: first 4 of 4/4 writes equal, at most 0.04 ms apart
+  ay0: first 28369 of 28412/28369 writes equal, at most 0.03 ms apart
+  ay1: first 26529 of 43764/43720 writes equal, at most 0.05 ms apart then at (21.334586, 'ay1_8 00') / (21.334596, 'ay1_8 0C')
+  bank: first 2 of 4/2 writes equal, at most 9062.47 ms apart
+  crt: first 37 of 37/37 writes equal, at most 0.03 ms apart
+  pia: first 9 of 9/9 writes equal, at most 0.02 ms apart
+  snd: first 33 of 33/33 writes equal, at most 0.02 ms apart
+== dip6: 85 of 85 memory dumps equal, 77 pictures equal; MAME picture = bank 0 of its memory in 85
+  pictures that differ (number, dots): 8 [(621, 91), (641, 63), (701, 123), (721, 114), (961, 4), (1001, 252), (1181, 11), (1561, 6)]
+  ans: first 4 of 4/4 writes equal, at most 0.04 ms apart
+  ay0: first 26755 of 26793/26755 writes equal, at most 0.82 ms apart
+  ay1: first 37078 of 49217/49166 writes equal, at most 0.05 ms apart then at (25.14914, 'ay1_8 00') / (25.14894, 'ay1_6 07')
+  bank: first 2 of 4/2 writes equal, at most 9062.47 ms apart
+  crt: first 37 of 37/37 writes equal, at most 0.03 ms apart
+  pia: first 9 of 9/9 writes equal, at most 0.02 ms apart
+  snd: first 44 of 44/44 writes equal, at most 0.02 ms apart
+== dip7: 85 of 85 memory dumps equal, 77 pictures equal; MAME picture = bank 0 of its memory in 85
+  pictures that differ (number, dots): 8 [(621, 91), (641, 39), (701, 95), (961, 51), (1001, 188), (1181, 41), (1461, 8), (1661, 209)]
+  ans: first 4 of 4/4 writes equal, at most 0.04 ms apart
+  ay0: first 20905 of 20905/20905 writes equal, at most 0.03 ms apart
+  ay1: first 49540 of 49587/49540 writes equal, at most 0.05 ms apart
+  bank: first 2 of 4/2 writes equal, at most 9062.48 ms apart
+  crt: first 37 of 37/37 writes equal, at most 0.03 ms apart
+  pia: first 9 of 9/9 writes equal, at most 0.02 ms apart
+  snd: first 36 of 36/36 writes equal, at most 0.02 ms apart
+== pos0: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart
+== pos1: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart
+== pos2: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart
+== pos3: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart
+== pos4: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart
+== pos5: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart
+== pos6: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart
+== pos7: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart
+== pos8: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart
+== pos9: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart
+== posA: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart
+== posB: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart
+== posC: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart
+== posD: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart
+== posE: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart
+== posF: 35 of 35 memory dumps equal, 35 pictures equal; MAME picture = bank 0 of its memory in 35
+  ans: first 3 of 3/3 writes equal, at most 0.04 ms apart
+  ay0: first 8 of 8/8 writes equal, at most 0.03 ms apart
+  ay1: first 17861 of 17891/17861 writes equal, at most 0.05 ms apart
+  bank: first 8 of 10/8 writes equal, at most 9062.47 ms apart
+  crt: first 35 of 35/35 writes equal, at most 0.03 ms apart
+  pia: first 7 of 7/7 writes equal, at most 0.02 ms apart
+  snd: first 13 of 13/13 writes equal, at most 0.02 ms apart

@@ -1,0 +1,11 @@
+`verilator_config
+public_flat_rw -module "ppking_board" -var "hold"
+public_flat_rw -module "ppking_board" -var "irq"
+public_flat_rw -module "ppking_board" -var "sirq"
+public_flat_rw -module "ppking_board" -var "lat"
+public_flat_rw -module "video" -var "scroll"
+public_flat_rw -module "video" -var "fg_scroll"
+public_flat_rw -module "video" -var "fg_bank"
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rw -module "rom" -var "mem"
+lint_off

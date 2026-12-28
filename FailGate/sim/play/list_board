@@ -1,0 +1,6 @@
+bplay3 1900 play3.txt 0xff 0xff board
+btwo 1900 two.txt 0xff 0xff board
+bdemo 2700 - 0xff 0xff board
+bflip 950 play5.txt 0xff 0xff board flip=1
+bload 330 - 0xff 0xff board load=1
+bhold 860 hold.txt 0xff 0xff board usejoy=1

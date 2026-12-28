@@ -1,0 +1,10 @@
+200 joy 0x100
+206 joy 0
+250 joy 0x100
+280 joy 0
+330 joy 0x200
+450 joy 0
+500 joy1 0x100
+620 joy1 0
+660 joy 0x400
+780 joy 0

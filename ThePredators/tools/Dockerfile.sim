@@ -1,0 +1,4 @@
+FROM jtsim-flip2:latest
+USER root
+RUN echo force-unsafe-io > /etc/dpkg/dpkg.cfg.d/u; apt-get update && apt-get install -y --no-install-recommends g++ make python3 pkg-config libsdl2-dev libsdl2-ttf-dev libfontconfig-dev libpulse-dev libxinerama-dev libxi-dev libasound2-dev libgl-dev zlib1g-dev && rm -rf /var/lib/apt/lists/*
+ENTRYPOINT []

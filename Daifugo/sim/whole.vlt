@@ -1,0 +1,13 @@
+`verilator_config
+public_flat_rd -module "daifugo_board" -var "bite"
+public_flat_rd -module "daifugo_board" -var "pause"
+public_flat_rd -module "daifugo_board" -var "mcu_q"
+public_flat_rd -module "daifugo_board" -var "ma"
+public_flat_rd -module "daifugo_board" -var "rd_n"
+public_flat_rd -module "daifugo_board" -var "mreq_n"
+public_flat_rd -module "daifugo_timing" -var "h"
+public_flat_rd -module "daifugo_timing" -var "v"
+public_flat_rd -module "dpram" -var "mem"
+public_flat_rd -module "slot" -var "todo"
+public_flat_rd -module "slot" -var "add"
+lint_off

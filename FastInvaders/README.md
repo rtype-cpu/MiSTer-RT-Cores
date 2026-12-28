@@ -1,0 +1,73 @@
+# Fast Invaders
+
+Fiberglass, 1979. An arcade core for MiSTer FPGA.
+
+An invaders game on two versions of a character board. MAME lists it as not working and draws only the characters. The rest is rebuilt from the original drawings.
+
+<img src="screenshot.png" alt="Fast Invaders" width="336">
+
+A MiSTer screenshot, taken during play.
+
+## Versions
+
+| Game | MAME set |
+| --- | --- |
+| Fast Invaders (6845 version) | `fi6845` |
+| Fast Invaders (8275 version) | `fi8275` |
+
+The game is made for an upright monitor turned counter-clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
+
+## Controls
+
+| Control | Default on a MiSTer pad |
+| --- | --- |
+| Move | 2-way horizontal stick |
+| Fire | A |
+| Start, 1 player | Start |
+| Start, 2 players | X |
+| Coin | Select |
+| Tilt | Y |
+| Pause (added) | L |
+
+## Settings
+
+- **Flip Screen** (additional functionality over original hardware) turns the picture by 180 degrees, for monitors mounted the other way round.
+- **Narrow Picture** (added) sends the same picture in less time per line, for tubes that hide its edges.
+- **Game Speed**: Original, Smooth (faster).
+- **Picture Rate**: 55 Hz, Original 50 Hz.
+- **Shot Speed (guess)**: Normal, Slow, Fast, Very Fast.
+- **CRT H Position and CRT V Position** (added) move the picture on a CRT.
+
+## Tested
+
+Both versions ran on a cabinet with a 15 kHz CRT. 2 to 3 lines were cut at the far left.
+
+Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
+
+## Known issues
+
+- No real machine or video was at hand to compare with. The speed of the shots is a guess and can be set in the menu.
+- The original picture rate is 50 Hz. The menu's default is 55 Hz.
+
+## Credits and sources
+
+### MAME
+
+This core was written with [MAME](https://github.com/mamedev/mame) as a reference. Thank you to the authors of these files:
+
+| File | Used for | Authors | Licence |
+| --- | --- | --- | --- |
+| `src/mame/misc/fastinvaders.cpp` | board description | David Haywood | BSD-3-Clause |
+
+### Documents
+
+* Schematics of the board, Fiberglass
+* Intel 8275 data sheet
+
+### Parts by others
+
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+
+### Licence
+
+The core is GPL-3.0-or-later, see [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).

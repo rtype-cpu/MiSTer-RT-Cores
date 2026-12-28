@@ -1,0 +1,8 @@
+--- a/src/mame/misc/spcforce.cpp
++++ b/src/mame/misc/spcforce.cpp
+In t0_r():
+-	return machine().rand() & 1;
++	return m_sn_ready[0] & m_sn_ready[1] & m_sn_ready[2];
+At the start of sn76496_select_w():
++	static FILE *log = fopen("sn.log", "w");
++	for (int i = 0; i < 3; i++) if (!BIT(data, 6 - i)) { fprintf(log, "%.6f sn%d %02X\n", machine().time().as_double(), i, m_sn76496_latch); fflush(log); }

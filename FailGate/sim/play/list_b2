@@ -1,0 +1,3 @@
+bplay3 1900 play3.txt 0xff 0xff board
+btwo 1900 two.txt 0xff 0xff board
+bdemo 3300 - 0xff 0xff board

@@ -1,0 +1,7 @@
+0 dsw 0x28
+20 coin 1
+26 coin 0
+30 pedal 25
+100 gear 1
+60 steer 3
+90 steer 60

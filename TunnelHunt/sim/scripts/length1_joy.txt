@@ -1,0 +1,6 @@
+60 joy 0x80
+66 joy 0
+180 joy 0x80
+210 joy 0
+330 joy 0x80
+450 joy 0

@@ -1,0 +1,79 @@
+# Dynamic Trial 7
+
+Toaplan, 1993. An arcade core for MiSTer FPGA.
+
+Toaplan's armed racing game with two screens, a prototype. MAME marks it as not working properly. An SDRAM module is needed.
+
+<img src="screenshot.png" alt="Dynamic Trial 7" width="336">
+
+Drawn by the core in simulation.
+
+## Versions
+
+| Game | MAME set |
+| --- | --- |
+| Dynamic Trial 7 (prototype, coin patch, not working in MAME) | `dt7` |
+| Dynamic Trial 7 (prototype, not working in MAME) | `dt7` |
+
+The game is made for an upright monitor turned counter-clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included.
+
+## Controls
+
+| Control | Default on a MiSTer pad |
+| --- | --- |
+| Move | 8-way stick |
+| Accelerator | A |
+| Brake | B |
+| Weapon | X |
+| Start | Start |
+| Coin | Select |
+| Coin Slot 2 | Y |
+| Service Coin | L |
+| Pause (added) | R |
+| Tilt, Test Switch | not set, choose your own buttons |
+
+## Settings
+
+- **Screen**: Player 1, Player 2.
+- **Sound**: Shown Player, Both Mixed, P1 Left P2 Right.
+- **Flip Screen** (additional functionality over original hardware) turns the picture by 180 degrees, for monitors mounted the other way round.
+- **Pause in this menu** (added): On, Off.
+- **Test Switch**: Off, On.
+- **H Position and V Position** (added) move the picture on a CRT.
+
+## Tested
+
+A whole race ran on a cabinet with a 15 kHz CRT. The CREDIT row was off the tube. Brake, weapon, the second player and continue have not been tried there.
+
+Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
+
+## Known issues
+
+- The board drives two monitors. The menu picks which player's screen is shown.
+- The program was never finished. One of the two game files changes 17 bytes so that the coin settings work.
+
+## Credits and sources
+
+### MAME
+
+This core was written with [MAME](https://github.com/mamedev/mame) as a reference. Thank you to the authors of these files:
+
+| File | Used for | Authors | Licence |
+| --- | --- | --- | --- |
+| `src/mame/toaplan/dt7.cpp` | board description | David Haywood, Andrea Bogazzi | BSD-3-Clause |
+| `src/mame/toaplan/gp9001.cpp` | board description | Quench, David Haywood | BSD-3-Clause |
+| `src/devices/cpu/nec/necinstr.hxx` | processor | Bryan McPhail | BSD-3-Clause |
+
+### Documents
+
+No schematics or manual of the board are named in the core's records.
+
+### Parts by others
+
+* `sys/`: MiSTer framework by Alexey Melnikov (Sorgelig) and others, GPL
+* `rtl/fx68k`: 68000 by Jorge Cwik, GPL-3.0
+* `rtl/jt51`: YM2151 by Jose Tejada, GPL-3.0
+
+### Licence
+
+The core is GPL-3.0-or-later, see [LICENSE](LICENSE). How the core works and how it was checked: [technical notes](TECHNICAL_NOTES.md).

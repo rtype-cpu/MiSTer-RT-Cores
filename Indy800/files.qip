@@ -1,0 +1,7 @@
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/car.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/indy800.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/sound.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/controls.sv
+set_global_assignment -name QIP_FILE rtl/pll.qip
+set_global_assignment -name SDC_FILE Arcade-Indy800.sdc
+set_global_assignment -name SYSTEMVERILOG_FILE Arcade-Indy800.sv

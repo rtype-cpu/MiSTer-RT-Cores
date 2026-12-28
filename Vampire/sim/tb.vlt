@@ -1,0 +1,17 @@
+`verilator_config
+public_flat_rd -module "board" -var "ma"
+public_flat_rd -module "board" -var "sa"
+public_flat_rd -module "board" -var "mdo"
+public_flat_rd -module "board" -var "sdo"
+public_flat_rd -module "board" -var "mwr"
+public_flat_rd -module "board" -var "swr"
+public_flat_rd -module "board" -var "vbl_start"
+public_flat_rd -module "board" -var "flags"
+public_flat_rd -module "board" -var "blit_busy"
+public_flat_rd -module "board" -var "blit_start"
+public_flat_rd -module "board" -var "stall"
+public_flat_rd -module "board" -var "out1"
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rd -module "board" -var "run"
+public_flat_rd -module "board" -var "cen_e"
+lint_off

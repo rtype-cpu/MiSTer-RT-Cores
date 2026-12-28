@@ -1,0 +1,7 @@
+`verilator_config
+public_flat_rw -module "tryout" -var "ctl0" @(posedge clk)
+public_flat_rw -module "tryout" -var "ctl1" @(posedge clk)
+public_flat_rw -module "tryout" -var "ctl2" @(posedge clk)
+public_flat_rw -module "tryout" -var "flip" @(posedge clk)
+public_flat_rw -module "dpram" -var "mem" @(posedge clk)
+lint_off

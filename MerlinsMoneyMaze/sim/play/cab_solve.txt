@@ -1,0 +1,12 @@
+606 btn 32
+612 btn 0
+727 btn 32
+848 btn 0
+970 btn 256
+988 btn 0
+1152 btn 16
+1161 btn 0
+1333 btn 16
+1342 btn 0
+1394 solve 1
+2727 solve 0

@@ -1,0 +1,5 @@
+0 dswa 8
+0 dswb 8
+60 coin1 1
+66 coin1 0
+300 b1 0

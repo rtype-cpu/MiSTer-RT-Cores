@@ -1,0 +1,6 @@
+`verilator_config
+public_flat_rd -module "champbwl" -var "a"
+public_flat_rd -module "champbwl" -var "rd"
+public_flat_rd -module "champbwl" -var "cpu_ce"
+public_flat_rd -module "champbwl" -var "din"
+public_flat_rd -module "champbwl" -var "misc"

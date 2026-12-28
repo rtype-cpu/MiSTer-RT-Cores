@@ -1,0 +1,5 @@
+0 dsw 168
+60 steer 9
+120 coin 1
+130 coin 0
+200 gear 1

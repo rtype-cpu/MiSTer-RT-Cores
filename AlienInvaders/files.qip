@@ -1,0 +1,5 @@
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/dpram.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/cpu6502.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/alinvade_board.sv
+set_global_assignment -name SDC_FILE Arcade-AlienInvaders.sdc
+set_global_assignment -name SYSTEMVERILOG_FILE Arcade-AlienInvaders.sv

@@ -1,0 +1,31 @@
+// Behaviour of the SDRAM chip at CL2, burst 1, on the inverted clock. Reports broken timing.
+module sdram_model (input clk, inout [15:0] dq, input [12:0] a, input [1:0] ba, input [1:0] dqm, input ras_n, cas_n, we_n);
+reg [15:0] mem [0:2**22-1] /* verilator public_flat_rw */;   // bank[0], row[11:0], col[8:0]
+reg [12:0] row [0:3]; reg open [0:3]; int t_act [0:3], t_pre [0:3]; int now = 0, t_ref = 0, bad /* verilator public_flat_rd */ = 0, last_ref=0;
+reg [15:0] q, q1; reg oe = 0, oe1 = 0;
+initial for (int i = 0; i < 4; i++) begin open[i] = 0; t_act[i] = -99; t_pre[i] = -99; end
+assign dq = oe ? q : 16'hZZZZ;
+wire [2:0] cmd = {ras_n, cas_n, we_n};
+wire [21:0] ad = {ba[0], row[ba][11:0], a[8:0]};
+always @(negedge clk) begin
+	now <= now + 1;
+	oe <= oe1; q <= q1; oe1 <= 0;
+	case (cmd)
+	3'b011: begin
+		if (open[ba] || now - t_pre[ba] < 1 || now - t_act[ba] < 4 || now - t_ref < 4) begin bad <= bad + 1; if (bad < 5) $display("sdram: ACT too early %0d", now); end
+		open[ba] <= 1; row[ba] <= a; t_act[ba] <= now; end
+	3'b101, 3'b100: begin
+		if (!open[ba] || now - t_act[ba] < 1) begin bad <= bad + 1; if (bad < 5) $display("sdram: access to a closed row %0d", now); end
+		if (we_n) begin q1 <= mem[ad]; oe1 <= 1; end
+		else begin if (!dqm[0]) mem[ad][7:0] <= dq[7:0]; if (!dqm[1]) mem[ad][15:8] <= dq[15:8]; end
+		if (a[10]) begin open[ba] <= 0; t_pre[ba] <= now + (we_n ? 1 : 3); end
+	end
+	3'b001: begin
+		for (int i = 0; i < 4; i++) if (open[i] || now - t_pre[i] < 1) begin bad <= bad + 1; if (bad < 5) $display("sdram: refresh with open bank %0d", now); end
+		t_ref <= now; last_ref <= now; end
+	3'b010: for (int i = 0; i < 4; i++) begin open[i] <= 0; t_pre[i] <= now; end
+	default: ;
+	endcase
+	if (now > 20000 && now - last_ref > 700) begin bad <= bad + 1; if (bad < 5) $display("sdram: no refresh %0d", now); end
+end
+endmodule

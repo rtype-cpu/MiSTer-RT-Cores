@@ -1,0 +1,15 @@
+`verilator_config
+public_flat_rd -module "board" -var "ma"
+public_flat_rd -module "board" -var "sa"
+public_flat_rd -module "board" -var "latch"
+public_flat_rd -module "board" -var "rst_n"
+public_flat_rd -module "board" -var "mwr"
+public_flat_rd -module "board" -var "ay_wr"
+public_flat_rd -module "board" -var "mdo"
+public_flat_rd -module "board" -var "sdo"
+public_flat_rd -module "board" -var "ay1_sound"
+public_flat_rd -module "board" -var "ay2_sound"
+public_flat_rw -module "board" -var "scroll_x"
+public_flat_rw -module "board" -var "scroll_y"
+public_flat_rw -module "dpram" -var "mem"
+lint_off

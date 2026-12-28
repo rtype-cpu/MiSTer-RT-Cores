@@ -1,0 +1,11 @@
+`verilator_config
+public_flat_rw -module "darwin_board" -var "flip"
+public_flat_rw -module "darwin_board" -var "scroll"
+public_flat_rw -module "darwin_board" -var "bank"
+public_flat_rw -module "darwin_board" -var "bg_color"
+public_flat_rw -module "sound" -var "fm"
+public_flat_rw -module "sound" -var "opl"
+public_flat_rw -module "sound" -var "psg"
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rw -module "rom" -var "mem"
+lint_off

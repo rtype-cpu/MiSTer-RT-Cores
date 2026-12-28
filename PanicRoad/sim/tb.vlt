@@ -1,0 +1,4 @@
+`verilator_config
+public_flat_rd -module "dpram" -var "mem"
+public_flat_rd -module "sdpram" -var "mem"
+lint_off

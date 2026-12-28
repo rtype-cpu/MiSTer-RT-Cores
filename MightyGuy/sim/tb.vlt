@@ -1,0 +1,13 @@
+`verilator_config
+public_flat_rd -module "mightguy_board" -var "a"
+public_flat_rd -module "mightguy_board" -var "dout"
+public_flat_rd -module "mightguy_board" -var "halt"
+public_flat_rd -module "mightguy_board" -var "io_wr"
+public_flat_rd -module "mightguy_board" -var "vbl_tick"
+public_flat_rd -module "mightguy_board" -var "irq_tick"
+public_flat_rd -module "sound" -var "a"
+public_flat_rd -module "sound" -var "dout"
+public_flat_rd -module "sound" -var "io_wr"
+public_flat_rd -module "dpram" -var "mem"
+public_flat_rd -module "rom" -var "mem"
+lint_off

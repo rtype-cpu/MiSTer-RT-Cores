@@ -1,0 +1,95 @@
+PANIC ROAD - NUMBERS
+"Pictures" are compared pixel by pixel. For the comparison MAME 0.276 gets the right collision by a script, because its own is wrong,
+and the core gets the clocks of the V20 that MAME runs. All other runs are the core as it is on MiSTer.
+
+AGAINST MAME
+  MAME as it is:
+    demo, 50 s, no input                 2971 of 2998 pictures equal, all 12648 writes to the picture registers equal
+    two players, upright, 33 s           1868 of 1998 equal, 8927 of 8929 writes
+    two players, cocktail, 67 s          3336 of 3998 equal; to 50 s 2952 of 2998 equal, 13433 of 13433 writes
+    one player, 63 s                     equal for 17 s, then the ball goes another way (see below)
+  MAME with its processor 10 clocks per picture (0.0075%) slower:
+    demo, 62 s                           3680 of 3698 equal, all 16148 writes equal
+    two players, upright, 62 s           3696 of 3698 equal, 17149 of 17149 writes
+    two players, cocktail, 62 s          3685 of 3698 equal, 16659 of 16659 writes
+    one player, 63 s                     3796 of 3798 equal, 18101 of 18101 writes
+    German, two players, cocktail, 62 s  3684 of 3698 equal, 16659 of 16659 writes
+  MAME as it is, short runs:
+  every value of every switch, 25 runs in each of the two sets: 337 or 338 of 338 pictures equal, all register writes equal
+  coin 1 and coin 2, 0.1, 0.5 and 2 s  327 or 328 of 328 equal each. 2 s: COIN ERROR in both
+
+  Cause of the unequal pictures: none is left unexplained. Each is a picture MAME itself shows at another tiny speed, or a text or sprite that comes one
+  picture earlier or later. In the 50 switch runs it is always picture 301 (26 to 228 pixels), where a text is
+  written around the start of the blanking.
+
+WHY THE BALL PARTS
+  The program looks for hits in its free running main loop, while the ball moves in the picture interrupt. A few clocks decide in which picture a hit is
+  seen. MAME parts from itself in the same way: with its processor 2 clocks slower in each picture (of 133,333) the one-player game parts at picture 1011
+  and at the same register write as the core. With 10 clocks slower it follows the core to the end. (sim/mame: robust.sh, late.sh)
+
+WHAT EACH SWITCH DOES IN THE GAME, core and MAME alike
+  Extra Ball        given when the score passes 50,000 / 100,000 / 200,000 / 500,000 (tried with the score set just below). MAME's names are 10 times too low.
+  Balls             1, 2, 3 or 4 at the start
+  Difficulty        pull on the ball: -14 easy, -20, -26, -32 hardest
+  Coin switches     credits for the coins given, all 7 other values of the first, all 3 of the second
+  Continue          the question comes at picture 1464, or never
+  Demo sound        11 sounds in the demo, or 1
+  Cocktail          picture turned for the second player
+  Service           test screen
+  Switch 1-8        nothing. The program does not use it.
+  At the end of each of the 50 runs the settings in the game's memory are the same in core and MAME.
+
+SOUND
+  Every write of the sound program to the YM2151, the waiting loop (0f to register 14) left out. MAME with the main processor 10 clocks per picture
+  slower, so that both play the same game. "Same place": the n-th write is the same in both. "In order": longest common order of all writes.
+                                         writes core/MAME   same place   in order   by channel, in order     ticks A, B core / MAME        longest time without a new note
+  demo, 62 s                              61028 / 60995       19050       57371      9708 of 9770  99.4%   5703, 5656 / 5700, 5660       0.72 s / 0.76 s
+  two players, upright, 62 s              65023 / 65214        8402       60046     13648 of 13805 98.9%   5724, 5645 / 5735, 5652       2.02 s / 2.02 s
+  two players, cocktail, 62 s             64245 / 64263       10890       60617     12810 of 12928 99.1%   not counted apart               2.21 s / 2.21 s
+  German, two players, cocktail, 62 s     64251 / 64263        9525       60521     12828 of 12902 99.4%   not counted apart               2.21 s / 2.21 s
+  one player, 63 s                        66448 / 66457        8956       60939     13628 of 13731 99.3%   5875, 5804 / 5884, 5800       0.68 s / 0.69 s
+  First difference: write 295 in every run, at 0.060 s, before any sound: the core clears the registers of the chip two ticks earlier than MAME.
+  All commands of the main processor come through. The music never stops. In 5 minutes of play (314,997 writes, 5385 notes) the timer never pauses for more than 33 ms.
+  The longest silence there, 5.9 s, follows the command 13 5a 80 10, with which the game stops its tune: silent 3 of 3 times in the core and 14 of 14 in
+  four MAME runs of the same game (there up to 11.7 s).
+  Notes come up to 0.2 s earlier or later and fall back into step.
+  Cause: the program starts both timers anew after each tick, and what it does between depends on where the ticks fall. MAME with its sound processor
+  started 37 to 15013 clocks later (11 runs) parts from itself in the same way: 99.3 to 99.7% by channel in the demo, up to 0.15 s off, 98.8 to 99.4% with
+  two players. The core lies within that. (sim/ymcmp.py, sim/mame.lua SLAG=n)
+  One steady difference: the core starts a timer on the next step of 64 clocks of the chip, MAME at once. Most likely for that reason the two timers run in step from the start, in
+  MAME only after 8 s. In the silent beginning of the demo the waiting loop runs 4647 times a second, in MAME 9910. Number of ticks and notes: the same.
+  Sound: spectrum 0.72 to 0.89 (1 = same), as loud as MAME (0.95 to 0.99); the highest peaks are cut, 0.02% of the time (MAME: less than 0.001%).
+
+THE CORE'S OWN RULES, against a separate model of the picture
+  with loader and memory chip, 15 s    597 of 597 different pictures equal, no memory chip errors, no late line after the loading
+  cocktail, turned picture, 33 s       1632 of 1632
+  Flip Screen on, 12 s                 401 of 401
+  Flip Screen on, German, 62 s         3186 of 3186. One of them (2093) needs the text as it stood when the beam passed: a sign was wiped and drawn
+                                       again within that picture. Checked so, 0 of 57,344 pixels are wrong (sim/beam.py).
+  5 minutes of play, 300 s           17,938 pictures, no hang, every 20th checked: 834 of 834 different ones equal. 35 coins of 0.1, 0.5 and 2 s
+                                       on both buttons, each counted once (28 credits left after 31 coins and 3 starts), games with continue and name entry, both pads.
+                                       Ball in play in 12,706 pictures: never outside the field, never wholly in a wall, 99% without touching any wall pixel.
+                                       Repeated with the second build: the same game, the log identical.
+
+CHECKS OF THE HARDWARE SIDE (second build)
+  Pause                      199 pauses at random moments, 1 clock to about 3 pictures long, in two games of 17 s, and 60 more in cocktail:
+                             register writes, memory, pictures and sound identical to the same game without pauses.
+                             The game stops and goes on only at the start of the blanking. (In the first build a pause there lost an interrupt.)
+  Memory chip                22 million word pairs compared with the ROM, 0 wrong, 0 lines late. With random answer times and random refresh:
+                             all files identical to the normal run. The longest line takes 1871 of 3136 clocks, 2414 with the random delays.
+                             Program and sound do not come from this chip but from block RAM.
+  Resets                     60 at random moments, 1 clock to 1 ms: the game starts in the same order each time, all 5739 writes of the sound
+                             processor equal, 290 of 290 pictures right, 15 million word pairs right.
+  Block RAM                  Every cell read in the clock of its writing gave random values: all files identical. (In the first build one letter
+                             could be wrong for one line in one picture, 8 of 2000 pictures. Mended.)
+  Game itself                without pause the same writes as the first build over 1000 pictures, so the numbers above hold.
+
+SIGNAL
+  15.306 kHz, 59.79 Hz, 392 pixels, 256 lines. All 256 values of H and V Position, changed at any moment of the picture: each pulse whole
+  (28 pixels, 3 lines), no line more than 32 pixels off. 1200 changes at random moments in 807 pictures: 206,648 line pulses all 28 pixels, 808 picture
+  pulses all 3 lines, line distance 362 to 422 pixels, no pulse inside the picture.
+  Picture and blanking read just before the pixel clock, as MiSTer takes them: 600 pictures identical, 256 full columns, no shift. The sync generator has no reset and does not hang on the loading.
+
+BUILD
+  Quartus 17.0.2, clean copy, seed 2. Setup +0.394 ns, hold +0.241 ns, no path fails. 12,585 ALMs (30%), 394 RAM blocks (71%), 35 DSP.
+  Processor: 28,000 recorded 8086-type instructions, 1 differs (a jump to itself, a limit of the test).

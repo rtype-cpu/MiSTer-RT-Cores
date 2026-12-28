@@ -1,0 +1,9 @@
+*.zip
+*.bin
+*.rom
+sim/obj*/
+output_files/
+db/
+incremental_db/
+build_id.v
+releases/*.rbf

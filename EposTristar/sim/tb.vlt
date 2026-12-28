@@ -1,0 +1,17 @@
+`verilator_config
+public_flat_rd -module "tristar_board" -var "rst_n"
+public_flat_rd -module "tristar_board" -var "iorq_n"
+public_flat_rd -module "tristar_board" -var "m1_n"
+public_flat_rd -module "tristar_board" -var "rd_n"
+public_flat_rd -module "tristar_board" -var "wr_n"
+public_flat_rd -module "tristar_board" -var "a"
+public_flat_rd -module "tristar_board" -var "cpu_do"
+public_flat_rd -module "tristar_board" -var "cpu_di"
+public_flat_rd -module "tristar_board" -var "wd_cnt"
+public_flat_rd -module "tristar_board" -var "wait_n"
+public_flat_rd -module "tristar_board" -var "key"
+public_flat_rd -module "tristar_board" -var "cpu_cen_p"
+public_flat_rd -module "tristar_board" -var "ay_cen"
+public_flat_rd -module "tristar_board" -var "v256"
+public_flat_rd -module "dpram" -var "mem"
+lint_off

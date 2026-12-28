@@ -1,0 +1,14 @@
+500 btn 32
+506 btn 0
+560 btn 32
+590 btn 0
+640 btn 32
+761 btn 0
+800 btn 64
+806 btn 0
+860 btn 32
+890 btn 0
+920 btn 128
+950 btn 0
+980 btn 256
+1010 btn 0

@@ -1,0 +1,15 @@
+`verilator_config
+public_flat_rd -module "tenspot_board" -var "a"
+public_flat_rd -module "tenspot_board" -var "dout"
+public_flat_rd -module "tenspot_board" -var "mem_wr"
+public_flat_rd -module "tenspot_board" -var "mem_rd"
+public_flat_rd -module "tenspot_board" -var "din"
+public_flat_rd -module "tenspot_board" -var "sel"
+public_flat_rd -module "tenspot_board" -var "out8"
+public_flat_rd -module "tenspot_board" -var "playing"
+public_flat_rd -module "tenspot_board" -var "wait_n"
+public_flat_rd -module "tenspot_board" -var "dog_bite"
+public_flat_rd -module "dpram" -var "mem"
+public_flat_rd -module "rom" -var "mem"
+public_flat_rw -module "tenspot_board" -var "nmi"
+lint_off

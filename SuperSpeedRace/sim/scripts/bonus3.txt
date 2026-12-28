@@ -1,0 +1,10 @@
+0 dsw 63
+20 coin 1
+50 coin 0
+80 coin 1
+110 coin 0
+130 pedal 25
+180 gear 1
+460 poke2020 2
+1020 poke2020 2
+1580 poke2020 2

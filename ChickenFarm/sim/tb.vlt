@@ -1,0 +1,13 @@
+`verilator_config
+public_flat_rd -module "board" -var "io_wr"
+public_flat_rd -module "board" -var "wr_blt"
+public_flat_rd -module "board" -var "wr_ok1"
+public_flat_rd -module "board" -var "wr_ok2"
+public_flat_rd -module "board" -var "wr_ok3"
+public_flat_rd -module "board" -var "wr_ctl"
+public_flat_rd -module "board" -var "addr"
+public_flat_rd -module "board" -var "wdata"
+public_flat_rd -module "board" -var "cpu_rd"
+public_flat_rd -module "board" -var "cpu_wr"
+public_flat_rd -module "board" -var "notch_s"
+public_flat_rd -module "board" -var "pc"

@@ -1,0 +1,6 @@
+`verilator_config
+public_flat_rd -module "siv01_board" -var "snd1"
+public_flat_rd -module "siv01_board" -var "snd2"
+public_flat_rd -module "siv01_board" -var "snd3"
+public_flat_rd -module "dpram" -var "mem"
+lint_off

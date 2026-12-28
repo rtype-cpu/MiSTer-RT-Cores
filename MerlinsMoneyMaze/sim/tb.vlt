@@ -1,0 +1,6 @@
+`verilator_config
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rw -module "tdpram" -var "mem"
+public_flat_rw -module "merlin_board" -var "irq"
+public_flat_rw -module "merlin_board" -var "run"
+lint_off

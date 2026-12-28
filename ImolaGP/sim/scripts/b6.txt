@@ -1,0 +1,3 @@
+0 dswb 64
+60 coin1 1
+66 coin1 0

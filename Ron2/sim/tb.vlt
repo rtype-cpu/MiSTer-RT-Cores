@@ -1,0 +1,26 @@
+`verilator_config
+public_flat_rw -module "ron2_board" -var "pdiv"
+public_flat_rw -module "ron2_board" -var "cdiv"
+public_flat_rw -module "ron2_board" -var "half"
+public_flat_rd -module "ron2_board" -var "cen_p"
+public_flat_rd -module "ron2_board" -var "ma"
+public_flat_rd -module "ron2_board" -var "mdo"
+public_flat_rd -module "ron2_board" -var "iow"
+public_flat_rd -module "ron2_board" -var "ior"
+public_flat_rd -module "ron2_board" -var "port"
+public_flat_rd -module "ron2_board" -var "nmi"
+public_flat_rd -module "ron2_board" -var "picture_end"
+public_flat_rd -module "ron2_board" -var "hold"
+public_flat_rd -module "ron2_board" -var "dot"
+public_flat_rd -module "ron2_sound" -var "talk"
+public_flat_rd -module "ron2_sound" -var "first"
+public_flat_rd -module "ron2_sound" -var "last"
+
+
+
+
+public_flat_rd -module "jt49" -var "regarray"
+public_flat_rw -module "ron2_timing" -var "h"
+public_flat_rw -module "ron2_timing" -var "v"
+public_flat_rd -module "dpram" -var "mem"
+lint_off

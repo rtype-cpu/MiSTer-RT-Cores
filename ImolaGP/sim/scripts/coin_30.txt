@@ -1,0 +1,12 @@
+60 coin1 1
+90 coin1 0
+130 coin1 1
+160 coin1 0
+200 coin1 1
+230 coin1 0
+600 coin2 1
+630 coin2 0
+670 coin2 1
+700 coin2 0
+740 coin2 1
+770 coin2 0

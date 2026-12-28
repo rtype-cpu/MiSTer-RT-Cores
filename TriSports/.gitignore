@@ -1,0 +1,9 @@
+sim/obj*
+sim/*.log
+sim/*.mem
+output_files/
+db/
+incremental_db/
+build_id.v
+*.rbf
+sim/video_mixer_sim.sv
