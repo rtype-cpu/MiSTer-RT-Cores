@@ -6,7 +6,7 @@ Quiz games by Merit for up to four players. Edition 2, its other version and Edi
 
 <img src="screenshot.png" alt="Trivia ? Whiz" width="336" height="448">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

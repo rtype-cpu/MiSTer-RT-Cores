@@ -4,9 +4,9 @@ Konami, 1995. An arcade core for MiSTer FPGA.
 
 Konami's table football game for two trackballs, on a PowerPC board. An SDRAM module is needed.
 
-<img src="screenshot.png" alt="Five a Side Soccer" width="336">
+<img src="screenshot.png" alt="Five a Side Soccer" width="336" height="448">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

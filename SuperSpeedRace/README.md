@@ -6,7 +6,7 @@ Midway's version of Taito's racing game, with a steering wheel, a pedal and a ge
 
 <img src="screenshot.png" alt="Super Speed Race" width="336" height="448">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

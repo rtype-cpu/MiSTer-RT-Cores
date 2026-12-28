@@ -4,9 +4,9 @@ Fiberglass, 1979. An arcade core for MiSTer FPGA.
 
 An invaders game on two versions of a character board. MAME lists it as not working and draws only the characters. The rest is rebuilt from the original drawings.
 
-<img src="screenshot.png" alt="Fast Invaders" width="336">
+<img src="screenshot.png" alt="Fast Invaders" width="336" height="448">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

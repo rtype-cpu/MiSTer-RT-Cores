@@ -6,7 +6,7 @@ A space shooter by Williams for four players on four monitors, a prototype.
 
 <img src="screenshot.png" alt="The Predators" width="336" height="448">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

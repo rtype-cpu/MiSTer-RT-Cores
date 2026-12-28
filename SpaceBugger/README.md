@@ -6,7 +6,7 @@ Shoot bugs to the left and right from a lift in the middle. MAME lists this game
 
 <img src="screenshot.png" alt="Space Bugger" width="336" height="448">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

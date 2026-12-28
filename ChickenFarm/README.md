@@ -6,7 +6,7 @@ A ticket game for one player: look through the eggs and send each one to the pan
 
 <img src="screenshot.png" alt="Chicken Farm" width="336" height="448">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

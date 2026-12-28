@@ -30,7 +30,7 @@ The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Co
 | <a href="RocknTread"><img src="RocknTread/screenshot.png" alt="Rock'n Tread / Rock'n 2 / 3 / 4" width="130" height="173"></a> | [**Rock'n Tread / Rock'n 2 / 3 / 4**](RocknTread) | 1999 | Jaleco | On a 15 kHz CRT |
 | <a href="ChickenFarm"><img src="ChickenFarm/screenshot.png" alt="Chicken Farm" width="130" height="173"></a> | [**Chicken Farm**](ChickenFarm) | 1999 | LAI Games | On a 15 kHz CRT |
 | <a href="Gemcrush"><img src="Gemcrush/screenshot.png" alt="Gemcrush" width="130" height="173"></a> | [**Gemcrush**](Gemcrush) | 1996 | Star Fish | On a 15 kHz CRT |
-| <a href="FiveASide"><img src="FiveASide/screenshot.png" alt="Five a Side Soccer" width="130"></a> | [**Five a Side Soccer**](FiveASide) | 1995 | Konami | On a 15 kHz CRT |
+| <a href="FiveASide"><img src="FiveASide/screenshot.png" alt="Five a Side Soccer" width="130" height="173"></a> | [**Five a Side Soccer**](FiveASide) | 1995 | Konami | On a 15 kHz CRT |
 | <a href="GrandCross"><img src="GrandCross/screenshot.png" alt="Grand Cross" width="130" height="173"></a> | [**Grand Cross**](GrandCross) | 1994 | Excellent System | On a 15 kHz CRT |
 | <a href="SuperPaintNPuzzle"><img src="SuperPaintNPuzzle/screenshot.png" alt="Super Paint 'N Puzzle" width="130" height="173"></a> | [**Super Paint 'N Puzzle**](SuperPaintNPuzzle) | 1994 | Century Vending / Green Concepts International | On a 15 kHz CRT |
 | <a href="DynamicTrial7"><img src="DynamicTrial7/screenshot.png" alt="Dynamic Trial 7" width="130"></a> | [**Dynamic Trial 7**](DynamicTrial7) | 1993 | Toaplan | On a 15 kHz CRT |
@@ -129,7 +129,7 @@ The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Co
 | <a href="SpaceGuerrilla"><img src="SpaceGuerrilla/screenshot.png" alt="Space Guerrilla" width="130"></a> | [**Space Guerrilla**](SpaceGuerrilla) | 1979 | Omori Electric Co., Ltd. | On a 15 kHz CRT |
 | <a href="BeamInvader"><img src="BeamInvader/screenshot.png" alt="Beam Invader / Dora-chan" width="130"></a> | [**Beam Invader / Dora-chan**](BeamInvader) | 1979 | Teknon Kogyo | On a 15 kHz CRT |
 | <a href="SafariRally"><img src="SafariRally/screenshot.png" alt="Safari Rally" width="130"></a> | [**Safari Rally**](SafariRally) | 1979 | SNK | On a 15 kHz CRT, other versions in simulation |
-| <a href="FastInvaders"><img src="FastInvaders/screenshot.png" alt="Fast Invaders" width="130"></a> | [**Fast Invaders**](FastInvaders) | 1979 | Fiberglass | On a 15 kHz CRT |
+| <a href="FastInvaders"><img src="FastInvaders/screenshot.png" alt="Fast Invaders" width="130" height="173"></a> | [**Fast Invaders**](FastInvaders) | 1979 | Fiberglass | On a 15 kHz CRT |
 | <a href="Galaxia"><img src="Galaxia/screenshot.png" alt="Galaxia / Astro Wars" width="130"></a> | [**Galaxia / Astro Wars**](Galaxia) | 1979 | Zaccaria / Zelco | On a 15 kHz CRT, other versions in simulation |
 | <a href="Dai3Wakusei"><img src="Dai3Wakusei/screenshot.png" alt="Dai 3 Wakusei / Warp-1 / Runaway" width="130"></a> | [**Dai 3 Wakusei / Warp-1 / Runaway**](Dai3Wakusei) | 1979 | Sun Electronics | On a 15 kHz CRT, other versions in simulation |
 | <a href="RotaryFighter"><img src="RotaryFighter/screenshot.png" alt="Rotary Fighter / Space Stranger" width="130"></a> | [**Rotary Fighter / Space Stranger**](RotaryFighter) | 1979 | Kasco | On a 15 kHz CRT |

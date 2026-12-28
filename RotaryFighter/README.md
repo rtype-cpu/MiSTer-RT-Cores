@@ -63,6 +63,7 @@ This core builds on the work of the MAME authors named below.
 
 ## Known issues
 
+- Rotary Fighter is always white here. MAME's newest source shows a colour foil in seven bands over the picture. A build with it is being made.
 - The red flash of Rotary Fighter is a guess.
 
 ## Credits and sources

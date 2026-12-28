@@ -6,7 +6,7 @@ Eight cars, eight steering wheels and no processor at all: Kee Games' racing tab
 
 <img src="screenshot.png" alt="Indy 800" width="336" height="448">
 
-Drawn by the core in simulation.
+A MiSTer screenshot, taken during play.
 
 ## Versions
 

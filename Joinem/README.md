@@ -66,6 +66,7 @@ This core builds on the work of the MAME authors named below.
 
 ## Known issues
 
+- Full blue is a little too dark, so white looks slightly yellow. MAME's newer source corrects it, and a corrected build is being made.
 - The speed of the music follows MAME's estimate.
 
 ## Credits and sources
