@@ -27,6 +27,8 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 | Pause (added) | L |
 | Service | not set, choose your own buttons |
 
+**Initials:** they come right after the coin. The wheel chooses a letter and Gas confirms it. After a time limit the race starts by itself.
+
 ## Settings
 
 - **Flip Screen** (additional functionality over original hardware) turns the picture by 180 degrees, for monitors mounted the other way round.

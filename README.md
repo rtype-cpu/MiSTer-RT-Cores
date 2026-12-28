@@ -114,6 +114,7 @@ The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Co
 | <a href="SuperTank"><img src="SuperTank/screenshot.png" alt="Super Tank" width="130"></a> | [**Super Tank**](SuperTank) | 1981 | Video Games GmbH | On a 15 kHz CRT |
 | <a href="Ron2"><img src="Ron2/screenshot.png" alt="Futari Mahjong Ron II" width="130"></a> | [**Futari Mahjong Ron II**](Ron2) | 1981 | Sanritsu | On a 15 kHz CRT, other versions in simulation |
 | <a href="Gomoku"><img src="Gomoku/screenshot.png" alt="Gomoku Narabe Renju" width="130"></a> | [**Gomoku Narabe Renju**](Gomoku) | 1981 | Nichibutsu | On a 15 kHz CRT |
+| <a href="BlackHoleEFG"><img src="BlackHoleEFG/screenshot.png" alt="Black Hole (EFG Sanremo)" width="130"></a> | [**Black Hole (EFG Sanremo)**](BlackHoleEFG) | 1981 | EFG Sanremo | On a 15 kHz CRT |
 | <a href="ElFinDelTiempo"><img src="ElFinDelTiempo/screenshot.png" alt="El Fin Del Tiempo" width="130"></a> | [**El Fin Del Tiempo**](ElFinDelTiempo) | 1981 | Niemer | On a 15 kHz CRT |
 | <a href="SpaceBugger"><img src="SpaceBugger/screenshot.png" alt="Space Bugger" width="130" height="173"></a> | [**Space Bugger**](SpaceBugger) | 1981 | Game-A-Tron | On a 15 kHz CRT |
 | <a href="AstroFighter"><img src="AstroFighter/screenshot.png" alt="Astro Fighter" width="130"></a> | [**Astro Fighter**](AstroFighter) | 1980 | Olympia | On a 15 kHz CRT |
@@ -135,7 +136,9 @@ The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Co
 | <a href="RotaryFighter"><img src="RotaryFighter/screenshot.png" alt="Rotary Fighter / Space Stranger" width="130"></a> | [**Rotary Fighter / Space Stranger**](RotaryFighter) | 1979 | Kasco | On a 15 kHz CRT |
 | <a href="MiniGolf"><img src="MiniGolf/screenshot.png" alt="Mini Golf" width="130"></a> | [**Mini Golf**](MiniGolf) | 1978 | Atari | On a 15 kHz CRT |
 | <a href="BlockFever"><img src="BlockFever/screenshot.png" alt="Block Fever" width="130"></a> | [**Block Fever**](BlockFever) | 1978 | Nintendo | On a 15 kHz CRT |
+| <a href="MiconKit"><img src="MiconKit/screenshot.png" alt="Micon-Kit Part II / Space Micon Kit" width="130"></a> | [**Micon-Kit Part II / Space Micon Kit**](MiconKit) | 1978 | SNK | On a 15 kHz CRT |
 | <a href="3DBowling"><img src="3DBowling/screenshot.png" alt="3-D Bowling" width="130"></a> | [**3-D Bowling**](3DBowling) | 1978 | Meadows Games | On a 15 kHz CRT |
+| <a href="BlockChallenger"><img src="BlockChallenger/screenshot.png" alt="G.T. Block Challenger / TV Game 8080" width="130" height="173"></a> | [**G.T. Block Challenger / TV Game 8080**](BlockChallenger) | 1978 | Sun Electronics / Gifu Tokki | On a 15 kHz CRT |
 | <a href="Indy800"><img src="Indy800/screenshot.png" alt="Indy 800" width="130" height="173"></a> | [**Indy 800**](Indy800) | 1975 | Kee Games (Atari) | On a 15 kHz CRT |
 | <a href="GalaxyGame"><img src="GalaxyGame/screenshot.png" alt="Galaxy Game" width="130" height="173"></a> | [**Galaxy Game**](GalaxyGame) | 1971 | Computer Recreations, Inc | On a 15 kHz CRT |
 

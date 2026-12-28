@@ -36,6 +36,8 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 | Pause (added) | L |
 | Coin 2, Service | not set, choose your own buttons |
 
+**Initials in Up Your Alley:** the marker follows the stick only while you hold it, and goes back to ERASE when you let go. Press Start to confirm.
+
 ## Settings
 
 - **Flip Screen** (additional functionality over original hardware) turns the picture by 180 degrees, for monitors mounted the other way round.

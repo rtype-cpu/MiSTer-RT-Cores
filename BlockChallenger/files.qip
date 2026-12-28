@@ -1,0 +1,7 @@
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/blockch_board.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/paddle.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/blockch_snd.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/cpu8080.sv
+set_global_assignment -name QIP_FILE rtl/pll.qip
+set_global_assignment -name SDC_FILE Arcade-BlockChallenger.sdc
+set_global_assignment -name SYSTEMVERILOG_FILE Arcade-BlockChallenger.sv

@@ -1,0 +1,6 @@
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/blackhole.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/stick4.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/cpu8080.sv
+set_global_assignment -name QIP_FILE rtl/pll.qip
+set_global_assignment -name SDC_FILE Arcade-BlackHoleEFG.sdc
+set_global_assignment -name SYSTEMVERILOG_FILE Arcade-BlackHoleEFG.sv

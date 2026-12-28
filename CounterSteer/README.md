@@ -39,7 +39,7 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 
 ## Tested
 
-Ran on a cabinet with a 15 kHz CRT without a fault. The edges have not been checked on an upright cabinet.
+Ran on a cabinet with a 15 kHz CRT without a fault. On an upright cabinet, V Position -6 fits best. A sliver of the time's last digit and of the yellow bar at the right stays cut there, and top and bottom are complete.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 

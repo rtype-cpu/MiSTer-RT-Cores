@@ -1,0 +1,7 @@
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/miconkit.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ppi8255.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/paddle.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/cpu8080.sv
+set_global_assignment -name QIP_FILE rtl/pll.qip
+set_global_assignment -name SDC_FILE Arcade-MiconKit.sdc
+set_global_assignment -name SYSTEMVERILOG_FILE Arcade-MiconKit.sv
