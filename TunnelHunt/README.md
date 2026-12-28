@@ -40,7 +40,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 ## Tested
 
-The Atari and the Centuri version ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine.
+The Atari and the Centuri version ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. On one 15 kHz tube turned clockwise, only the end of the copyright text was cut.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 

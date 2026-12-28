@@ -48,7 +48,7 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 
 ## Tested
 
-All three games ran on a cabinet with a 15 kHz CRT at 15.63 kHz and 59.64 Hz: coins, start, play and pause were fine in Rotary Fighter, and both Space Stranger games ran with a two-player start. On some tubes the top and bottom rows are cut. Shorter Picture may help there, but that has not been tried.
+All three games ran on a cabinet with a 15 kHz CRT at 15.63 kHz and 59.64 Hz: coins, start, play and pause were fine in Rotary Fighter, and both Space Stranger games ran with a two-player start. On some tubes the top and bottom rows are cut. Shorter Picture may help there, but that has not been tried. On one 15 kHz tube turned clockwise, Space Stranger 1 and 2 fitted at H Position -3.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 

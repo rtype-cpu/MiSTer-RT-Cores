@@ -39,7 +39,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 ## Tested
 
-Wiping ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. The other versions have only run in simulation.
+Wiping ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. The other versions have only run in simulation. On one 15 kHz tube turned clockwise, the whole picture was visible.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 

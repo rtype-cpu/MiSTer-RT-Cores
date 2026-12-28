@@ -42,7 +42,7 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 
 ## Tested
 
-Dai 3 Wakusei ran on a cabinet with a 15 kHz CRT without a fault. With Shorter Picture and H Position -4 everything was visible. The other versions have only run in simulation.
+Dai 3 Wakusei ran on a cabinet with a 15 kHz CRT without a fault. On one tube turned clockwise, everything was visible with Flip Screen, Shorter Picture and H Position -4. The other versions have only run in simulation.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 

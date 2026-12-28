@@ -38,7 +38,7 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 
 ## Tested
 
-The Deep ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. A few dots were cut at the left and right. Run Deep has only run in simulation.
+The Deep ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. A few dots were cut at the left and right. Run Deep has only run in simulation. On one 15 kHz tube turned clockwise, about 8 dots were cut at the left.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 

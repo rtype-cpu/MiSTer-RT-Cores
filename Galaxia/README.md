@@ -41,7 +41,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 ## Tested
 
-Galaxia (set 1) ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. The fuel bar was slightly cut. Astro Wars has only run in simulation.
+Galaxia (set 1) ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. The fuel bar was slightly cut. Astro Wars has only run in simulation. On one 15 kHz tube turned clockwise, the FULL box at the right end of the fuel bar was off the tube.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 

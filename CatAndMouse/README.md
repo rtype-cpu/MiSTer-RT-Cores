@@ -38,7 +38,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 ## Tested
 
-The type 02 version ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. The score line at the bottom was slightly cut. Type 01 has only run in simulation.
+The type 02 version ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. The score line at the bottom was slightly cut. Type 01 has only run in simulation. On one 15 kHz tube turned clockwise, the picture fitted at 55.5 Hz with Shorter Picture and V Position -7.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
