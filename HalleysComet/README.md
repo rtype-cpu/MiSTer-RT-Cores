@@ -66,7 +66,6 @@ This core builds on the work of the MAME authors named below.
 ## Known issues
 
 - MAME marks the graphics as imperfect. The core follows films of two real cabinets, and MAME's way is in the menu.
-- At V Position 7 the picture has 239 lines, one too few.
 - Ben Bero Beh, which used the same board, is horizontal and not included.
 
 ## Credits and sources

@@ -26,6 +26,9 @@ Coins are counted by the switch itself and the board has no output that could lo
   cocktail table.
 - **Shorter Picture**: 6% or 12% shorter along the lines, for tubes that don't show all 256 dots. The same dots come a little faster,
   one line later; the line and picture rates stay.
+- **Picture Rate**: 59.5 Hz in place of the board's 54.7 Hz, for monitors that don't take that: 268 lines of 332 dots at 15.96 kHz
+  instead of 288 of 336 at 15.77 kHz. The game counts pictures, so it and the tempo of its sounds run 8.8% faster; the pitch stays.
+  Only 12 lines are dark in place of 32, so a CRT can hide some lines at the side where the picture begins.
 - **CRT Position**, 4 dots a step along the lines (H) and 1 line a step (V), taken over once a picture away from both syncs, and **Pause**, which stops the board for whole pictures, so that
   the program doesn't notice it.
 - A coin press lasts at least 50 ms for the board, and one that comes during a pause counts afterwards.

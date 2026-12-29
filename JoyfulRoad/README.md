@@ -46,7 +46,7 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 ## Known issues
 
-- V Position +3 to +7 starts the vertical sync a few lines before the picture ends.
+None known so far.
 
 ## Credits and sources
 

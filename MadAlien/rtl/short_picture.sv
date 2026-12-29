@@ -13,6 +13,7 @@ module short_picture
 (
 	input             clk,
 	input       [1:0] mode,
+	input             fast,         // 332 dots in a line in place of 336
 
 	input             ce_in,        // every 8th clock; the inputs change just after it
 	input      [23:0] rgb_in,
@@ -29,8 +30,6 @@ module short_picture
 	output            vsync_out
 );
 
-localparam [11:0] LINE = 12'd2688;         // clocks in a line, 336 x 8
-
 reg   [1:0] on = 0;                        // the mode in use
 reg         hb_old = 1, hs_old = 0;
 reg  [11:0] t = 0;                         // clocks since the first dot of the line
@@ -43,7 +42,7 @@ wire        first = hb_old & ~hblank_in;
 always @(posedge clk) begin
 	hb_old <= hblank_in;
 	hs_old <= hsync_in;
-	t      <= first ? 12'd1 : (t == LINE - 1'd1) ? 12'd0 : t + 1'd1;
+	t      <= first ? 12'd1 : t + 1'd1;
 	if (first) begin
 		bank    <= ~bank;
 		vb_line <= vblank_in;
@@ -72,7 +71,7 @@ always @(posedge clk) begin
 end
 
 wire [11:0] start = on[1] ? 12'd128 : 12'd64;     // half of the time saved
-wire  [8:0] last  = on[1] ? 9'd383 : 9'd357;      // the last whole dot of a line
+wire  [8:0] last  = on[1] ? (fast ? 9'd378 : 9'd383) : (fast ? 9'd353 : 9'd357);   // the last whole dot of a line
 wire  [2:0] len   = 3'd6 + (~on[1] & dot[0]);     // clocks in this dot, less one
 reg   [2:0] div  = 0;
 reg   [8:0] dot  = 0;

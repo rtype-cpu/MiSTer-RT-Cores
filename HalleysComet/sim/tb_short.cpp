@@ -11,9 +11,8 @@ int main(int argc, char **argv) {
 	int first_on = argc > 1 ? atoi(argv[1]) : 0, last_on = argc > 1 ? first_on : 1;
 	if (first_on > 1) last_on = -1;   // 2: only the random changes
 	for (int on = first_on; on <= last_on; on++) for (int ha = 0; ha < 16; ha++) for (int va = 0; va < 16; va++) {
-		if (ha % 5 && va % 5) continue;
 		Vshort_top t; t.on = on; t.h_adj = ha; t.v_adj = va;
-		long hs_t = 0, vs_t = 0, first = 0; int phs = 0, pvs = 0, n = 0, rows = 0, frames = 0, errors = 0, row = -1;
+		long hs_t = 0, vs_t = 0, first = 0; int phs = 0, pvs = 0, n = 0, rows = 0, frames = 0, errors = 0, row = -1, inside = 0;
 		std::set<long> line, frame, width, middle, hs_len, vs_len;
 		for (long c = 0; c < 2560L * 262 * 4; c++) {
 			t.clk = 0; t.eval();
@@ -25,6 +24,7 @@ int main(int argc, char **argv) {
 			if (!o.hs && phs && ok) hs_len.insert(c - hs_t);
 			if (o.vs && !pvs) { if (ok) { frame.insert(c - vs_t); if (rows != 240) errors++; } vs_t = c; frames++; rows = 0; }
 			if (!o.vs && pvs && ok) vs_len.insert(c - vs_t);
+			if (ok && (o.vs || o.hs) && !o.hb && !o.vb) inside++;
 			phs = o.hs; pvs = o.vs;
 			if (!o.hb && !o.vb) {
 				int h = o.rgb & 511, v = o.rgb >> 9 & 511;
@@ -33,9 +33,9 @@ int main(int argc, char **argv) {
 				if (++n == 256) { if (ok) { width.insert(c - first); middle.insert((first + c) / 2 - hs_t); } }
 			} else { if (n && n != 256 && ok) errors++; if (n) rows++; n = 0; }
 		}
-		bool good = !errors && line.size() == 1 && *line.begin() == 2560 && frame.size() == 1 && *frame.begin() == 2560 * 262 && width.size() == 1 && middle.size() == 1 && hs_len.size() == 1 && vs_len.size() == 1 && *vs_len.begin() == 3 * 2560;
+		bool good = !errors && !inside && line.size() == 1 && *line.begin() == 2560 && frame.size() == 1 && *frame.begin() == 2560 * 262 && width.size() == 1 && middle.size() == 1 && hs_len.size() == 1 && vs_len.size() == 1 && *vs_len.begin() == 3 * 2560;
 		runs++; if (!good) bad++;
-		if (!good || va == 0) printf("short %d H %2d V %2d: errors %d line %ld frame %ld width %ld middle %ld sync %ld %s\n", on, ha, va, errors, *line.begin(), *frame.begin(), *width.begin(), *middle.begin(), *hs_len.begin(), good ? "ok" : "BAD");
+		if (!good || va == 0) printf("short %d H %2d V %2d: errors %d, dots during a sync %d, line %ld frame %ld width %ld middle %ld sync %ld %s\n", on, ha, va, errors, inside, *line.begin(), *frame.begin(), *width.begin(), *middle.begin(), *hs_len.begin(), good ? "ok" : "BAD");
 	}
 	// new values at random moments: every pulse stays whole, one picture sync per picture
 	Vshort_top t; srand(1); long hs_t = 0, vs_t = 0, changes = 0, lines = 0, frames = 0, odd = 0; bool phs = 0, pvs = 0; std::set<long> hs_len, vs_len, gap, frame;

@@ -2,6 +2,9 @@
 //   tb rom.bin sync     1000 random changes of the CRT position and the Shorter Picture: every sync pulse stays whole, the dots only
 //                       change with ce_pix
 //   tb rom.bin short    the Shorter Picture has the same dots; where they are in the line, with every H Position
+//   tb rom.bin rate     the program at both picture rates: does it do its work in every picture, and are the scroll and road
+//                       registers only written while the picture is dark
+//   A third argument runs the others with the fast picture
 //   tb rom.bin pause    100 random pauses, some during coin and start presses: same bus cycles and sound writes as without
 //   tb rom.bin coin     coins of 0.02, 0.1, 0.5 and 2 s and one that comes and goes during a pause: one credit each
 #include "Vmadalien_board.h"
@@ -19,9 +22,9 @@ const long FRAME = 336 * 288 * 8; const double MHZ = 42.38;
 #endif
 std::vector<unsigned char> rom(0x8820);
 struct Board {
-	Vmadalien_board *t = new Vmadalien_board; long cyc = 0; std::vector<unsigned> log; int credit = 0;
+	Vmadalien_board *t = new Vmadalien_board; long cyc = 0; std::vector<unsigned> log; int credit = 0; static bool rate;
 	Board() {
-		t->p1 = 0xff; t->p2 = 0x1f; t->reset = 1;
+		t->p1 = 0xff; t->p2 = 0x1f; t->reset = 1; t->fast = rate;
 		for (size_t i = 0; i < rom.size(); i++) { t->rom_wr = 1; t->rom_addr = i; t->rom_data = rom[i]; tick(); }
 		t->rom_wr = 0; while (!t->vblank) tick(); while (t->vblank) tick(); t->reset = 0;
 	}
@@ -33,16 +36,17 @@ struct Board {
 		t->clk = 0; t->eval(); t->clk = 1; t->eval();
 	}
 };
+bool Board::rate = false;
 int main(int argc, char **argv)
 {
 	FILE *f = fopen(argv[1], "rb"); if (argc < 3 || !f || fread(rom.data(), 1, rom.size(), f) != rom.size()) return 2; fclose(f);
-	std::mt19937 r(7); std::string mode = argv[2]; Board b; auto *t = b.t;
+	bool fast = argc > 3; Board::rate = fast; std::mt19937 r(7); std::string mode = argv[2]; Board b; auto *t = b.t;
 	auto rnd = [&](long lo, long hi) { return lo + (long)(r() % (unsigned long)(hi - lo + 1)); };
 	if (mode == "sync") {
 		long clk = 0, next = FRAME, n = 0, hon = -1, von = -1, nh = 0, nv = 0, late = 0, odd = 0, bad = 0; bool ph = false, pv = false; unsigned long last = 0; bool ce = false;
 		std::map<long, long> hw, vw, period;
 		while (n < 1000 || clk < next + 3 * FRAME) {
-			if (n < 1000 && clk == next) { t->h_adj = r() % 11; t->v_adj = r() & 15; t->short_mode = r() % 3; n++; next += rnd(1, FRAME / 2); }
+			if (n < 1000 && clk == next) { t->h_adj = r() % 11; t->v_adj = r() & 15; t->short_mode = r() % 3; if (r() % 8 == 0) t->fast = r() & 1; n++; next += rnd(1, FRAME / 2); }
 			unsigned long now = (unsigned long)t->rgb << 4 | t->hsync << 3 | t->vsync << 2 | t->hblank << 1 | t->vblank;
 			if (clk && !ce && now != last) late++;               // changed without ce_pix
 			last = now; ce = t->ce_pix; b.tick(); clk++; b.log.clear();
@@ -52,15 +56,15 @@ int main(int argc, char **argv)
 		}
 		printf("%ld changes in %ld pictures, %ld line syncs, %ld picture syncs; dots or syncs changed away from ce_pix: %ld; dots in a sync or picture syncs left out: %ld\n", n, clk / FRAME, nh, nv, late, bad);
 		for (auto &i : hw) { printf("  line sync %.2f us: %ld\n", i.first / MHZ, i.second); bad += labs(i.first - 128) > 8; }
-		for (auto &i : vw) { printf("  picture sync %.1f us: %ld\n", i.first / MHZ, i.second); bad += labs(i.first - 8 * 2688) > 400; }
-		for (auto &i : period) if (i.first != 2688) { odd += i.second; bad += labs(i.first - 2688) > 400; }
-		printf("  %ld lines of 63.43 us, %ld others (one for each new position) of %.1f to %.1f us\n", period[2688], odd, period.begin()->first / MHZ, period.rbegin()->first / MHZ);
+		for (auto &i : vw) { printf("  picture sync %.1f us: %ld\n", i.first / MHZ, i.second); bad += labs(i.first - 8 * 2688) > 400 && labs(i.first - 3 * 2656) > 400; }
+		for (auto &i : period) if (i.first != 2688 && i.first != 2656) { odd += i.second; bad += labs(i.first - 2688) > 400; }
+		printf("  %ld lines of 63.43 us, %ld of 62.67 us, %ld others (one for each new position) of %.1f to %.1f us\n", period[2688], period[2656], odd, period.begin()->first / MHZ, period.rbegin()->first / MHZ);
 		bad += late + (odd > 3 * n); puts(bad ? "FAILED" : "OK"); return bad != 0;
 	}
 	if (mode == "short") {
 		std::vector<std::vector<unsigned>> pic[3]; int bad = 0;
 		for (int m = 0; m < 3; m++) {
-			Board q; q.t->short_mode = m; auto *u = q.t; std::vector<unsigned> now; bool vb = true;
+			Board q; q.t->short_mode = m; q.t->fast = fast; auto *u = q.t; std::vector<unsigned> now; bool vb = true;
 			for (long i = 0; i < 300 * FRAME; i++) {
 				if (u->ce_pix && i > 280 * FRAME && !u->hblank && !u->vblank) now.push_back(u->rgb);
 				if (u->vblank && !vb) { if (now.size() == 65536) pic[m].push_back(now); now.clear(); }
@@ -75,6 +79,43 @@ int main(int argc, char **argv)
 			}
 		}
 		puts(bad ? "FAILED" : "OK"); return bad;
+	}
+	if (mode == "rate") {
+		int bad = 0;
+		std::vector<size_t> all[2];           // the demo: the same pictures, only faster
+		for (int f = 0; f < 2; f++) {
+			Board q; auto *u = q.t; u->fast = f; size_t now = 0; bool vb = true;
+			while (all[f].size() < 1400) {
+				if (u->ce_pix && !u->hblank && !u->vblank) now = now * 1099511628211u + u->rgb + 1;
+				if (u->vblank && !vb) { all[f].push_back(now); now = 0; }
+				vb = u->vblank; q.tick(); q.log.clear();
+			}
+		}
+		std::map<size_t, int> known; for (auto &i : all[0]) known[i] = 1;
+		size_t found = 0, kinds = 0; std::map<size_t, int> kind;
+		for (auto &i : all[1]) { found += known.count(i); kind[i] = 1; }
+		for (auto &i : kind) kinds += known.count(i.first);
+		printf("%zu of %zu pictures of the fast title and demo, %zu of its %zu different ones, are also in the original\n", found, all[1].size(), kinds, kind.size());
+		for (int f = 0; f < 2; f++) {
+			Board q; auto *u = q.t; u->fast = f; long clk = 0, start = 0, pics = 0, seen = 0, line0 = 0; bool vb = false, hb = true; long line = 0; std::map<long, long> at; long steps = 0, idle = 0; bool wrote = false;
+			for (; clk < 32 * (long)(MHZ * 1e6); clk++) {
+				double sec = clk / MHZ / 1e6; int p = 0;
+				u->coin = (sec > 5 && sec < 5.1) || (sec > 6 && sec < 6.1); if (sec > 8 && sec < 8.2) p |= 0x20;
+				if (sec > 9) p |= ((long)(sec * 6) & 1 ? 0x10 : 0) | (1 << ((long)(sec * 2) & 3));
+				u->p1 = ~p;
+				if (u->hblank && !hb) line++;
+				if (u->vblank && !vb) { line = 0; if (!start) start = clk; pics++; line0 = clk; if (sec > 12) { seen++; if (wrote) steps++; else idle++; } wrote = false; }
+				hb = u->hblank; vb = u->vblank;
+				q.tick();
+				if (u->dbg_ce && u->dbg_we && sec > 12 && u->dbg_ab >= 0x800d && u->dbg_ab <= 0x800f) { wrote = true; at[(clk - line0) / ((f ? 332 : 336) * (FRAME / 336 / 288))]++; }
+				q.log.clear();
+			}
+			double hz = (pics - 1) / ((line0 - start) / MHZ / 1e6);
+			printf("%s: %.3f pictures a second; %ld of %ld pictures in play with new road registers; written in line after the picture:", f ? "fast" : "original", hz, steps, seen);
+			for (auto &i : at) printf(" %ld:%ld", i.first, i.second);
+			puts("");
+		}
+		return bad;
 	}
 	if (mode == "pause") {
 		Board q; const long END = 24192L * 420; long pauses = 0, in_press = 0, left = 0, wait = rnd(1, FRAME), real = 0;

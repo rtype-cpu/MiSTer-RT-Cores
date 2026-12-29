@@ -14,7 +14,7 @@ module video_timing
 	input            clk,
 	input            ce_pix,
 	input      [3:0] h_adj,    // signed, 2 pixel steps
-	input      [3:0] v_adj,    // signed, 1 line steps
+	input      [3:0] v_adj,    // signed, 1 line steps, 7 is the same as 6
 	output reg [8:0] h = 0,    // 0-255 picture
 	output reg [8:0] v = 0,    // 8-247 picture
 	output reg       hblank,
@@ -26,9 +26,10 @@ module video_timing
 localparam [8:0] H_TOTAL = 9'd320, HS_START = 9'd276, HS_LEN = 9'd24;
 localparam [8:0] V_TOTAL = 9'd262, VS_START = 9'd253, VS_LEN = 9'd3;
 
+// One line higher than 6, the sync would begin before the picture's last line.
 // new places in the middle of the picture, far from every sync pulse
 reg  [3:0] h_set = 0, v_set = 0;
-always @(posedge clk) if (ce_pix && h == 9'd128 && v == 9'd128) {h_set, v_set} <= {h_adj, v_adj};
+always @(posedge clk) if (ce_pix && h == 9'd128 && v == 9'd128) {h_set, v_set} <= {h_adj, (v_adj == 4'd7) ? 4'd6 : v_adj};
 
 wire [8:0] hs_at = HS_START - {{4{h_set[3]}}, h_set, 1'b0};
 wire [8:0] vs_at = VS_START - {{5{v_set[3]}}, v_set};

@@ -107,6 +107,7 @@ int main(int argc, char **argv)
 	long still = 0, still_at = -1;
 	unsigned held = 0, crnd = opt["coins"]; long moved = 0, stopped = 0, next = 0; bool down = false; int pressed = 0, quiet = 0; double shortest = 9, longest = 0;
 	t->use_joy = 0; t->joy = 0;
+	long over = 0, vs_first = -1, vs_dots = 0, vs_count = 0, dots = 0;
 	long last_hs = 0, last_vs = 0, hs_period = 0, vs_period = 0, w = 0, width = 0, lines = 0;
 	long first = opt["first"], every = opt["every"];
 	auto shown = [&](long k) { return k >= first && (k - first) % every == 0; };
@@ -171,6 +172,11 @@ int main(int argc, char **argv)
 		if (prst && !rst) printf("reset in frame %ld\n", fr);
 		prst = rst;
 		if (!ce) continue;
+		if (fr > 0) {   // where the syncs are, from the second picture on, when the position has been taken over
+			if (t->vblank && !pvb) dots = 0; else dots++;
+			over += (t->hsync && !t->hblank) + (t->vsync && !t->vblank); vs_dots += t->vsync;
+			if (t->vsync && !pvs) { vs_count++; vs_first = dots; }
+		}
 		if (t->hsync && !phs) { hs_period = clk - last_hs; last_hs = clk; }
 		if (t->vsync && !pvs) { vs_period = clk - last_vs; last_vs = clk; }
 		if (!t->hblank && !t->vblank) {
@@ -202,6 +208,7 @@ int main(int argc, char **argv)
 	}
 	fclose(au); fclose(a2); if (a3) fclose(a3); if (log) fclose(log); if (vt) fclose(vt);
 	if (opt["pauses"]) printf("%ld pauses, %ld frames shown, %ld of the game\n", pauses, clk / 993504, fr);
+	printf("syncs: %ld dots inside the picture; vsync begins %.2f lines after the last line, %ld pulses, %ld dots\n", over, vs_first / 474., vs_count, vs_dots);
 	printf("hsync %.3f kHz, vsync %.3f Hz, width %ld\n", hz / 1000 / hs_period, hz / vs_period, width);
 	return 0;
 }

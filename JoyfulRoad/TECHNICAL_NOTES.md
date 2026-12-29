@@ -54,7 +54,8 @@ interrupt, when the program has finished the picture.
 
 * A sprite dot or two can be shown again two lines lower when the program changes bit 7 of BF07 in the
   middle of a line. The line buffer is wiped one dot off then. It is not known if the board does it.
-* At the picture positions V +3 to +7 the vertical sync begins up to 5 lines before the picture ends.
+* V Position ends at +2: the sync then begins in the first line after the picture. Beyond that it would begin before the
+  picture has ended. A saved setting of 3 to 7 acts as 2; the other numbers mean the same as before.
 * Not checked on the real board: the exact place of the picture with INV on.
 
 ## Tests
@@ -79,7 +80,8 @@ interrupt, when the program has finished the picture.
   steps of the sound chips with the test program of `ay_rom.py`
 * `table_switches.py`, `table_bonus.py` what the game made of every DIP switch, in MAME and in the core
 * `compare_flip_pause.py` Flip Screen as an exact half turn, a run with random pauses equal to one without
-* `sync_test.cpp` full syncs at every picture position
+* `sync_test.cpp` full syncs at every picture position, none of them in the picture
+* `test_position.py` the same on the whole board with Flip Screen off and on, and the picture unchanged
 * `t80_nmi.sh` an NMI at every clock around EI and RETN
 
 The table and flip programs take a folder with `mame/<set>/<run>/` and `sim/<set>/<run>*`.

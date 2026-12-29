@@ -46,5 +46,5 @@ int main()
 	}
 	bool lost = hs != PICTURES * 262 || vs != PICTURES;
 	printf("%d changes in %ld pictures: %d cut syncs, %d of %ld horizontal and %d of %ld vertical syncs\n", changes, PICTURES, cut, hs, PICTURES * 262, vs, PICTURES);
-	return bad != 0 || cut || lost;
+	return bad != 0 || early || cut || lost;
 }

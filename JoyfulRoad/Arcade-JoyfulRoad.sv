@@ -47,7 +47,7 @@ localparam CONF_STR = {
 	"O[7],Flip Screen (added),Off,On;",
 	"P1,CRT Position;",
 	"P1O[19:16],H Position,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;",
-	"P1O[23:20],V Position,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;",
+	"P1O[23:20],V Position,0,1,2,2,2,2,2,2,-8,-7,-6,-5,-4,-3,-2,-1;",
 	"-;",
 	"O[13],Pause when OSD is open,On,Off;",
 	"-;",

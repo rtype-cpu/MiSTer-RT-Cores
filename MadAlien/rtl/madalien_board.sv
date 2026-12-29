@@ -34,6 +34,7 @@ module madalien_board
 	input             osd_flip,
 	input       [3:0] h_adj,
 	input       [3:0] v_adj,
+	input             fast,         // added: 59.5 pictures a second in place of 54.7
 	input       [1:0] short_mode,   // added: shorter picture, 1 for 6%, 2 for 12%
 
 	output            ce_pix,
@@ -65,7 +66,7 @@ always @(posedge clk) div <= div + STEP[4:0];
 
 wire   ce_dot = &div[2:0];
 // A pause lasts whole pictures and begins and ends at the same dot: the program doesn't notice it
-wire tick;
+wire tick, quick;
 reg  halt = 0;
 always @(posedge clk) if (reset) halt <= 0; else if (tick) halt <= pause;
 wire   cpu_ce = &div & ~halt;
@@ -259,8 +260,8 @@ crtc6845 crtc
 (
 	.clk(clk), .ce_dot(ce_dot),
 	.wr(wr & cs_io & (io[2:1] == 2'd0)), .rs(cpu_a[0]), .din(cpu_dout),
-	.h_adj(h_adj), .v_adj(v_adj),
-	.dot(dot), .ma(ma), .ra(ra), .hblank(hbl), .vblank(vbl), .tick(tick), .hsync(hs), .vsync(vs),
+	.h_adj(h_adj), .v_adj(v_adj), .fast(fast),
+	.dot(dot), .ma(ma), .ra(ra), .hblank(hbl), .vblank(vbl), .tick(tick), .quick(quick), .hsync(hs), .vsync(vs),
 	.hsync_out(hs_out), .vsync_out(vs_out)
 );
 
@@ -337,7 +338,7 @@ end
 
 short_picture short_picture
 (
-	.clk(clk), .mode(short_mode),
+	.clk(clk), .mode(short_mode), .fast(quick),
 	.ce_in(ce_dot), .rgb_in(rgb_b), .hblank_in(hblank_b), .vblank_in(vblank_b), .hsync_in(hsync_b), .vsync_in(vsync_b),
 	.ce_out(ce_pix), .rgb_out(rgb), .hblank_out(hblank), .vblank_out(vblank), .hsync_out(hsync), .vsync_out(vsync)
 );

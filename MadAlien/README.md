@@ -34,17 +34,18 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 
 - **Flip Screen** (additional functionality over original hardware) turns the picture by 180 degrees, for monitors mounted the other way round.
 - **Shorter Picture** (added) sends the same picture in 6% or 12% less time per line, for tubes that hide its edges. Try 12% with H Position 6 if the score is cut off.
+- **Picture Rate** (added): 59.5 Hz in place of the board's own 54.7 Hz, for monitors that don't take that. The game counts pictures, so it runs about 9% faster at this setting. The pitch of the sounds stays the same.
 - **H Position and V Position** (CRT Position menu, added) move the picture on a CRT.
 
 ## Tested
 
-Set 1 ran twice on a cabinet with a 15 kHz CRT at 15.77 kHz and 54.74 Hz: coins, driving, shooting, the tunnel and pauses. Set 2 has only run in simulation.
+Set 1 ran on two cabinets with 15 kHz CRTs, at the board's own 15.77 kHz and 54.74 Hz and at the added 15.96 kHz and 59.54 Hz: coins, driving, shooting, the tunnel and pauses. The picture was whole at both rates, and changing the rate during play worked. Set 2 has only run in simulation.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
 ## Known issues
 
-- The picture rate of 54.74 Hz is the board's own. Some displays may not accept it.
+- The board's own picture rate of 54.74 Hz is the default. Some displays may not accept it, use Picture Rate then.
 
 ## Credits and sources
 

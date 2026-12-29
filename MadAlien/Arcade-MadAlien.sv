@@ -46,6 +46,7 @@ localparam CONF_STR = {
 	"O[6:4],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;",
 	"O[7],Flip Screen,Off,On;",
 	"P1,CRT Picture;",
+	"P1O[10],Picture Rate,Original 54.7 Hz,59.5 Hz (added);",
 	"P1O[9:8],Shorter Picture (added),Off,6%,12%;",
 	"P1O[19:16],H Position,0,1,2,3,4,5,6,7,-3,-2,-1;",
 	"P1O[23:20],V Position,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;",
@@ -155,7 +156,7 @@ madalien_board board
 	.rom_wr(ioctl_wr && ioctl_download && ioctl_index[7:0] == 0 && !ioctl_addr[26:16]),
 	.rom_addr(ioctl_addr[15:0]), .rom_data(ioctl_dout),
 	.p1(p1), .p2(p2), .coin(coin), .dsw(sw[6:0]),
-	.osd_flip(status[7]), .h_adj(status[19:16]), .v_adj(status[23:20]), .short_mode(status[9:8]),
+	.osd_flip(status[7]), .h_adj(status[19:16]), .v_adj(status[23:20]), .fast(status[10]), .short_mode(status[9:8]),
 	.ce_pix(ce_pix), .rgb(rgb), .hblank(hblank), .vblank(vblank), .hsync(hsync), .vsync(vsync),
 	.audio(audio)
 );

@@ -21,7 +21,7 @@ module video_timing
 	input            ce_pix,
 
 	input      [3:0] h_adj,    // signed, moves the picture, 2 pixel steps
-	input      [3:0] v_adj,    // signed, 1 line steps
+	input      [3:0] v_adj,    // signed, 1 line steps, at most +2
 
 	output reg [8:0] h = 0,    // picture is 0-319
 	output reg [8:0] v = 0,    // picture is 0-239
@@ -41,6 +41,7 @@ localparam [8:0] HS_START  = 9'd376;
 localparam [8:0] HS_LEN    = 9'd32;
 localparam [8:0] VS_START  = 9'd242;
 localparam [8:0] VS_LEN    = 9'd4;
+localparam [3:0] V_ADJ_MAX = 4'd2;  // = VS_START - V_VISIBLE: beyond it the sync would begin before the picture has ended
 
 assign hblank    = h >= H_VISIBLE;
 assign vblank    = v >= V_VISIBLE;
@@ -50,7 +51,10 @@ assign last_line = v == V_TOTAL - 1'd1;
 // moving the sync later moves the picture earlier on the screen
 // a new position is taken in the middle of the picture, never during a sync
 reg  [3:0] h_pos = 0, v_pos = 0;
-always @(posedge clk) if (ce_pix && h == 0 && v == 9'd120) begin h_pos <= h_adj; v_pos <= v_adj; end
+always @(posedge clk) if (ce_pix && h == 0 && v == 9'd120) begin
+	h_pos <= h_adj;
+	v_pos <= (!v_adj[3] && v_adj > V_ADJ_MAX) ? V_ADJ_MAX : v_adj;
+end
 wire [8:0] hs_start = HS_START - {{4{h_pos[3]}}, h_pos, 1'b0};
 wire [8:0] vs_start = VS_START - {{5{v_pos[3]}}, v_pos};
 
