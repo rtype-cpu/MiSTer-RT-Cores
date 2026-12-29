@@ -6,6 +6,8 @@ New cores for arcade games. The focus is on vertical games, made for a monitor t
 
 Found a bug? Please [open an issue](https://github.com/rtype-cpu/MiSTer-RT-Cores/issues) with the name of the game file (`.mra`), what you did and what went wrong. A photo or a short video helps, and so does anything you know about the real machine.
 
+Do you own one of these boards, or have a manual or a schematic? See [Help wanted](#help-wanted).
+
 ## Install with update_all
 
 1. Open [downloader_rt-cores.ini](downloader_rt-cores.ini) and press GitHub's download button (*Download raw file*).
@@ -209,6 +211,44 @@ These versions don't work properly, so they are in neither list.
 | [Looping (US, set 4)](Looping) | Restarts about every 5 minutes of play | The other four versions |
 | [Revenger '84 (older)](EposTristar) | The ROM dump is damaged | The newer version |
 | [Space Bugger (main set)](SpaceBugger) | One ROM is badly dumped | Set 2 |
+
+## Help wanted
+
+Some games are incomplete because a drawing, a recording or a good copy of a chip is missing. If you can help with one of these, please [open an issue](https://github.com/rtype-cpu/MiSTer-RT-Cores/issues). Photos, scans and recordings of a real machine are welcome.
+
+### Schematics and recordings
+
+| Game | What is wanted | What it would fix |
+| --- | --- | --- |
+| [3-D Bowling](3DBowling#help-wanted-the-sound-board-schematic) | **Schematic "3-D Bowling Sound", Meadows Games drawing 025-0064, 2 sheets** | All sounds. They are invented now, and off by default |
+| [Alien Invaders](AlienInvaders) | Sound circuit drawing or a recording | All sounds. MAME made up a tone, which is off by default |
+| [Beam Invader / Dora-chan and others](BeamInvader) | Sound circuit drawing or a recording | All sounds. The games are silent |
+| [Black Hole (EFG Sanremo)](BlackHoleEFG) | Sound circuit drawing or a recording | All sounds. The game is silent |
+| [Fighting Roller](FightingRoller) | Sound circuit drawing or a recording | The analogue sound effects, which are missing |
+| [G.T. Block Challenger / TV Game 8080](BlockChallenger) | Sound circuit drawing or a recording | All sounds. The beeps are invented, and off by default |
+| [Marine Date](MarineDate) | Sound circuit drawing or a recording | All sounds. The tune is invented, and off by default |
+| [Mini Golf (Atari, prototype)](MiniGolf) | Sound circuit drawing or a recording | All sounds except the hole-in-one fanfare |
+| [Rotary Fighter](RotaryFighter) | Sound circuit drawing or a recording | All sounds. They are a guess |
+| [Safari Rally](SafariRally) | Sound circuit drawing or a recording, or how the sound chip is wired | The pitch and length of every sound, which are a guess |
+| [Saturn](AstroFighter), [Space Fighter Mark II](AstroFighter) | Sound circuit drawing or a recording | All sounds. Both games are silent |
+| [Space Cyclone](SpaceCyclone) | Sound circuit drawing or a recording | Shots, explosions and the saucer, which are made up |
+| [Space Guerrilla](SpaceGuerrilla) | Drawing of the sound boards OEC-5 and IOC2-A, or a recording | All sounds. They are an approximation |
+| [Strike Bowling](StrikeBowling) | Sound circuit drawing or a recording | The rolling ball, the gutter and the pins, which are silent |
+| [Space Force / Meteors](SpaceForce) | How a Meteors board makes the moving stars behind the picture | The stars, which are missing |
+
+### Chips to be read again
+
+This is for owners of the original boards. Please check your own chips against MAME, and if they are different or missing there, submit them to MAME. The cores can use them once MAME has them. **ROMs can't be posted or requested here.**
+
+| Game | Which chips | What it would fix |
+| --- | --- | --- |
+| [Catapult](EposTristar), [Revenger '84 (older version)](EposTristar) | ROMs. The known dumps are damaged | These two don't run |
+| [Counter Run (original version)](Gigas) | The processor module, which was never read out | This version doesn't run. Two bootlegs do |
+| [Grand Champion (set 2)](GrandChampion), [Space Bugger (main set)](SpaceBugger) | ROMs. The known dumps are probably bad (Space Bugger: one ROM is) | These versions don't run. Others do |
+| [Quiz Punch 2](QuizPunch) | One question ROM. The known dump is bad | Wrong or cut questions |
+| [Super Trivia Master](ProgressiveMusicTrivia) | Both colour PROMs. The known dumps are bad | The colours of the title and message pages |
+| [Super Wing](SuperWing) | Program ROM 6.8s, whose known dump is damaged, and the two colour PROMs, which were never read out | The second table without a repair, and the real colours |
+| [Swinging Singles](SwingingSingles) | The colour PROMs, which were never read out. A photo of a running game helps too | All colours. They are a guess |
 
 ## What is in a folder
 
