@@ -62,13 +62,30 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 **Still a guess or not solved:**
 
-- The sound board's circuit is unknown. The menu can add invented ones, off by default.
+- The sounds are missing, because the full schematic of the sound board has not been found ([help wanted](#help-wanted-the-sound-board-schematic)). The menu can add invented ones, off by default.
 
 This core builds on the work of the MAME authors named below.
 
 ## Known issues
 
-- The original sound is not known. The core is silent, and invented sounds can be switched on in the menu.
+- The original sounds are missing, because the full schematic of the sound board has not been found: [can you help?](#help-wanted-the-sound-board-schematic) The core is silent, and invented sounds can be switched on in the menu.
+
+## Help wanted: the sound board schematic
+
+One drawing is missing to give this game its real sounds:
+
+- **"3-D Bowling Sound", Meadows Games drawing 025-0064, 2 sheets.** It shows the sound board, 024-0064.
+
+It is in the original paper manual of the game, which has 21 pages with foldout diagrams. The [scan on arcade-museum.com](https://www.arcade-museum.com/manuals-videogames/M/Meadows-3D-Bowling-Schematics-partial.pdf) has only three of its pages (8, 10 and 14), and the sound circuit is not on them.
+
+| Sheet | What is on it | State |
+| --- | --- | --- |
+| 1 | Rolling ball, ball return, pin sweeper, footsteps | Seen in a photo and mostly readable, but the top edge is cut off |
+| 2 | Probably the other sounds, such as the crashing pins and the applause (a guess) | Never seen |
+
+With both sheets, the invented sounds could be replaced by the real circuit. A flat scan or a sharp photo of both sheets is enough. A recording of a real machine would help too.
+
+Do you have the manual, the board or a machine? Please [open an issue](https://github.com/rtype-cpu/MiSTer-RT-Cores/issues).
 
 ## Credits and sources
 

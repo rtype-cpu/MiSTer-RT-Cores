@@ -42,7 +42,7 @@ Meadows board 025-0060 turned the picture with that signal; the board used here 
 
 ## Sound
 
-Off by default. The sound board (024-0064) is on no drawing we found, and we know of no recording. The program sets one bit for each sound,
+Off by default. The drawing of the sound board (024-0064) is 025-0064, "3-D Bowling Sound", two sheets. No complete copy was found, and no recording is known. The program sets one bit for each sound,
 so the moments are real: ball fast, ball slow, pins, gutter, sweeper, applause, a step, the ball coming back. *INVENTED Sounds* makes a noise at each of these moments; how
 they sound comes from us, not from the machine.
 
