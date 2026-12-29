@@ -1,13 +1,13 @@
 # ROMs needed for all games
 
-Get a **merged MAME 0.289 ROM set** and put the 202 zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs. They cover all 134 cores and their 355 games. If you only want some of the games, look them up in the table.
+Get a **merged MAME 0.289 ROM set** and put the 203 zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs. They cover all 135 cores and their 359 games. If you only want some of the games, look them up in the table.
 
 **ROMs are not included and can't be requested here.**
 
 ## All zip files in one list
 
 <details>
-<summary>Show the 202 names</summary>
+<summary>Show the 203 names</summary>
 
 ```text
 alinvade.zip
@@ -69,6 +69,7 @@ futflash.zip
 galaxia.zip
 galaxygn.zip
 galgame.zip
+galpani3.zip
 gcpinbal.zip
 geebee.zip
 gekisou.zip
@@ -341,6 +342,10 @@ The name of a game leads to its list of files further down. To find a game, use 
 | [Galaxy Game](#galaxygame) | `galgame.zip` |
 | [Galaxy Gunners (1990 year hack)](#galaxygunners) | `galaxygn.zip` |
 | [Galaxy Gunners](#galaxygunners) | `galaxygn.zip` |
+| [Gals Panic 3 (Euro)](#galspanic3) | `galpani3.zip` |
+| [Gals Panic 3 (Hong Kong)](#galspanic3) | `galpani3.zip` |
+| [Gals Panic 3 (Japan)](#galspanic3) | `galpani3.zip` |
+| [Gals Panic 3 (Korea)](#galspanic3) | `galpani3.zip` |
 | [Gemcrush (Japan, prototype)](#gemcrush) | `gemcrush.zip` |
 | [Counter Run (bootleg set 1)](#gigas) | `countrun.zip` |
 | [Counter Run (bootleg set 3)](#gigas) | `countrun.zip` |
@@ -3295,6 +3300,84 @@ gg30.bin  65,536  ded7cacf
 - Galaxy Gunners (1990 year hack): never dumped: `pal10_as_a_palce16v8h-25pc.bin`, `pal11_de_a_tibpal16r4-25cn.bin`, `pal12_dd_a_palce16v8h-25pc.bin`, `pal13_d_a_palce16v8h-25pc.bin`, `pal14_c_a_palce16v8h-25pc.bin`, `pal15_a_a_tibpal16r8-25cn.bin`, `pal16_ag_a_tibpal16r4-25cn.bin`, `pal18_ah_a_tibpal16r4-25cn.bin`, `pal19_ai_a_tibpal16r4-25cn.bin`, `pal1_ae_a_palce16v8h-25pc.bin`, `pal2_ad_a_tibpal16r8-25cn.bin`, `pal3_af_a_palce16v8h-25pc.bin`, `pal5_x_b_pal20l10acns.bin`, `pal6_ar_a_palce16v8h-25pc.bin`, `pal7_dc_a_palce16v8h-25pc.bin`, `pal8_db_a_pal20l8acns.bin`, `pal9_da_a_pal20l8acns.bin`.
 - Galaxy Gunners (1990 year hack): marked in MAME as a bad dump: `22_ci0_b.bin`.
 - Galaxy Gunners (1990 year hack): in the MAME zip but not used by the core: `pal4_u7_b_palce16v8h-25pc.bin`, `pal17_b_a_palce16v8h-25pc.bin`.
+
+<a name="galspanic3"></a>
+
+## Gals Panic 3
+
+[Page of this core](GalsPanic3)
+
+**Gals Panic 3 (Euro) (`galpani3`)**
+
+```text
+File              Bytes  CRC32
+g3p0e0.u71      524,288  fa681118
+g3p1e0.u102     524,288  f1150f1b
+gp320000.1    2,097,152  a0112827
+gp340000.123  2,097,152  a58a26b1
+gp340100.122  2,097,152  746fe4a8
+gp340200.121  2,097,152  e9bc15c8
+gp340300.120  2,097,152  59062eef
+g3g0j0.101      262,144  fbb1e0dc
+g3g1j0.100      262,144  18edb5f0
+gp310100.40   2,097,152  6a0b1d12
+gp310000.41   1,048,576  641062ef
+g3d0x0.134      131,072  4ace10f9
+```
+
+**Gals Panic 3 (Hong Kong) (`galpani3hk`)**
+
+```text
+File              Bytes  CRC32
+gp3_hk.u71      524,288  b8fc7826
+gp3_hk.u102     524,288  658f5fe8
+gp320000.1    2,097,152  a0112827
+gp340000.123  2,097,152  a58a26b1
+gp340100.122  2,097,152  746fe4a8
+gp340200.121  2,097,152  e9bc15c8
+gp340300.120  2,097,152  59062eef
+g3g0h0.101      262,144  dca3109a
+g3g1h0.100      262,144  2ebe6ed0
+gp310100.40   2,097,152  6a0b1d12
+gp310000.41   1,048,576  641062ef
+g3d0x0.134      131,072  4ace10f9
+```
+
+**Gals Panic 3 (Japan) (`galpani3j`)**
+
+```text
+File              Bytes  CRC32
+g3p0j1.71       524,288  52893326
+g3p1j1.102      524,288  05f935b4
+gp320000.1    2,097,152  a0112827
+gp340000.123  2,097,152  a58a26b1
+gp340100.122  2,097,152  746fe4a8
+gp340200.121  2,097,152  e9bc15c8
+gp340300.120  2,097,152  59062eef
+g3g0j0.101      262,144  fbb1e0dc
+g3g1j0.100      262,144  18edb5f0
+gp310100.40   2,097,152  6a0b1d12
+gp310000.41   1,048,576  641062ef
+g3d0x0.134      131,072  4ace10f9
+```
+
+**Gals Panic 3 (Korea) (`galpani3k`)**
+
+```text
+File              Bytes  CRC32
+g3p0k0.71       524,288  98147760
+g3p1k0.102      524,288  27416b22
+gp320000.1    2,097,152  a0112827
+gp340000.123  2,097,152  a58a26b1
+gp340100.122  2,097,152  746fe4a8
+gp340200.121  2,097,152  e9bc15c8
+gp340300.120  2,097,152  59062eef
+g3g0k0.101      524,288  23d895b0
+g3g1k0.100      524,288  9b1eac6d
+gp310100.40   2,097,152  6a0b1d12
+gp310000.41   1,048,576  641062ef
+g3d0x0.134      131,072  4ace10f9
+```
 
 <a name="gemcrush"></a>
 

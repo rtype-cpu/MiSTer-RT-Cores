@@ -43,6 +43,7 @@ Newest first, and by name within a year. The same list by name: [all games from 
 | <a href="RocknTread"><img src="RocknTread/screenshot.png" alt="Rock'n Tread / Rock'n 2 / 3 / 4" width="130" height="173"></a> | [**Rock'n Tread / Rock'n 2 / 3 / 4**](RocknTread) | 1999 | Jaleco | On a 15 kHz CRT |
 | <a href="Gemcrush"><img src="Gemcrush/screenshot.png" alt="Gemcrush" width="130" height="173"></a> | [**Gemcrush**](Gemcrush) | 1996 | Star Fish | On a 15 kHz CRT |
 | <a href="FiveASide"><img src="FiveASide/screenshot.png" alt="Five a Side Soccer" width="130" height="173"></a> | [**Five a Side Soccer**](FiveASide) | 1995 | Konami | On a 15 kHz CRT |
+| <a href="GalsPanic3"><img src="GalsPanic3/screenshot.png" alt="Gals Panic 3" width="130" height="173"></a> | [**Gals Panic 3**](GalsPanic3) | 1995 | Kaneko | On a 15 kHz CRT, other versions in simulation |
 | <a href="GrandCross"><img src="GrandCross/screenshot.png" alt="Grand Cross" width="130" height="173"></a> | [**Grand Cross**](GrandCross) | 1994 | Excellent System | On a 15 kHz CRT |
 | <a href="SuperPaintNPuzzle"><img src="SuperPaintNPuzzle/screenshot.png" alt="Super Paint 'N Puzzle" width="130" height="173"></a> | [**Super Paint 'N Puzzle**](SuperPaintNPuzzle) | 1994 | Century Vending / Green Concepts International | On a 15 kHz CRT |
 | <a href="DiscoBoy"><img src="DiscoBoy/screenshot.png" alt="Disco Boy / DJ Girl" width="130" height="173"></a> | [**Disco Boy / DJ Girl**](DiscoBoy) | 1993 | Soft Art / Promat | On a 15 kHz CRT |

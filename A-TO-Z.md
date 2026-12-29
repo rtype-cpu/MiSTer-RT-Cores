@@ -1,6 +1,6 @@
 # All games from A to Z
 
-134 cores. The same list with the newest games first is on the [front page](README.md#games). Names that begin with "A" or "The" are sorted by the next word.
+135 cores. The same list with the newest games first is on the [front page](README.md#games). Names that begin with "A" or "The" are sorted by the next word.
 
 | Screenshot | Game | Year | Maker | Tested |
 | --- | --- | --- | --- | --- |
@@ -50,6 +50,7 @@
 | <a href="Galaxia"><img src="Galaxia/screenshot.png" alt="Galaxia / Astro Wars" width="130" height="173"></a> | [**Galaxia / Astro Wars**](Galaxia) | 1979 | Zaccaria / Zelco | On a 15 kHz CRT, other versions in simulation |
 | <a href="GalaxyGame"><img src="GalaxyGame/screenshot.png" alt="Galaxy Game" width="130" height="173"></a> | [**Galaxy Game**](GalaxyGame) | 1971 | Computer Recreations, Inc | On a 15 kHz CRT |
 | <a href="GalaxyGunners"><img src="GalaxyGunners/screenshot.png" alt="Galaxy Gunners" width="130" height="173"></a> | [**Galaxy Gunners**](GalaxyGunners) | 1990 | Electronic Devices Italy | On a 15 kHz CRT |
+| <a href="GalsPanic3"><img src="GalsPanic3/screenshot.png" alt="Gals Panic 3" width="130" height="173"></a> | [**Gals Panic 3**](GalsPanic3) | 1995 | Kaneko | On a 15 kHz CRT, other versions in simulation |
 | <a href="Gemcrush"><img src="Gemcrush/screenshot.png" alt="Gemcrush" width="130" height="173"></a> | [**Gemcrush**](Gemcrush) | 1996 | Star Fish | On a 15 kHz CRT |
 | <a href="Gigas"><img src="Gigas/screenshot.png" alt="Gigas / Free Kick / Omega" width="130" height="173"></a> | [**Gigas / Free Kick / Omega**](Gigas) | 1986 | Sega | On a 15 kHz CRT, other versions in simulation |
 | <a href="Gomoku"><img src="Gomoku/screenshot.png" alt="Gomoku Narabe Renju" width="130" height="173"></a> | [**Gomoku Narabe Renju**](Gomoku) | 1981 | Nichibutsu | On a 15 kHz CRT |
