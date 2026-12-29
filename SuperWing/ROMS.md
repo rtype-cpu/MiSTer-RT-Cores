@@ -9,7 +9,6 @@ Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame`
 
 | Game | Zip files |
 | --- | --- |
-| Super Wing (alternate) | `superwng.zip` |
 | Super Wing | `superwng.zip` |
 
 *Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
@@ -30,5 +29,5 @@ Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame`
 
 - Super Wing: never dumped: `bprom.bin`.
 - Super Wing: marked in MAME as a bad dump: `6.8s`.
-- Super Wing (alternate); Super Wing: 64 bytes come from the game file itself, not from a zip (colours made up in MAME, because the colour PROMs were never dumped).
-- Super Wing (alternate): the game file changes 221 bytes after loading, a repair of the badly dumped `6.8s` worked out from the program.
+- Super Wing: 64 bytes come from the game file itself, not from a zip (colours made up in MAME, because the colour PROMs were never dumped).
+- Super Wing: the game file changes 221 bytes after loading, a repair of the badly dumped `6.8s` worked out from the program.

@@ -36,6 +36,12 @@ A MiSTer screenshot, taken during play.
 
 The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included: [ROMS.md](ROMS.md) lists the zip files and the ROMs inside, with sizes and CRCs.
 
+**Only in the [second download list](../README.md#games-with-known-issues):** these games have a known issue. The other games of this core come with the normal list.
+
+- **Saturn - Space Fighter 3D.** No sound at all: nobody has documented the sound circuit.
+- **Space Fighter Mark II (set 1).** No sound at all: nobody has documented the sound circuit.
+- **Space Fighter Mark II (set 2).** No sound at all: nobody has documented the sound circuit.
+
 ## Controls
 
 | Control | Default on a MiSTer pad |

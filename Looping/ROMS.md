@@ -13,7 +13,6 @@ Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame`
 | Looping (US, set 1) | `looping.zip` |
 | Looping (US, set 2) | `looping.zip` |
 | Looping (US, set 3) | `looping.zip` |
-| Looping (US, set 4) | `looping.zip` |
 | Sky Bumper | `skybump.zip` |
 
 *Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
@@ -89,25 +88,6 @@ Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame`
 | 6a | 2,048 | `c434c14c` |
 | tbp18s030.11b | 32 | `6a0c7d87` |
 
-## Files for Looping (US, set 4) (`loopinguc`)
-
-| File | Size in bytes | CRC32 |
-| --- | ---: | --- |
-| lo401.a2 | 4,096 | `55106ad6` |
-| lo402.a4 | 4,096 | `f257b6da` |
-| lo403.a5 | 4,096 | `984cfdd7` |
-| lo404.a7 | 4,096 | `5c88d100` |
-| lo405.a8 | 4,096 | `cf091131` |
-| lo406.a9 | 4,096 | `601708bd` |
-| lo407.a10 | 4,096 | `587f2320` |
-| lo40a.c13 | 4,096 | `ff9ac4ec` |
-| lo40a.a13 | 4,096 | `1de29f25` |
-| lo40a.a11 | 4,096 | `61c74c79` |
-| cop420-njd_n | 1,024 | `d47fecec` |
-| video.a8 | 2,048 | `ef3284ac` |
-| video.a6 | 2,048 | `c434c14c` |
-| tbp18s030.b11 | 32 | `6a0c7d87` |
-
 ## Files for Sky Bumper (`skybump`)
 
 | File | Size in bytes | CRC32 |
@@ -123,7 +103,3 @@ Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame`
 | vid.8a | 2,048 | `459ccc55` |
 | vid.6a | 2,048 | `12ebbe74` |
 | vid.clr | 32 | `6a0c7d87` |
-
-## Notes
-
-- Looping (US, set 4): never dumped: `looping.b6`.

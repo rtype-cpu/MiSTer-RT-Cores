@@ -6,7 +6,7 @@ a 272 x 236 bitmap screen in 16 colours on a monitor turned on its side, and one
 | Game | Sets | Board | Control |
 |---|---|---|---|
 | Megadon | megadon | 8000 | 2-way stick |
-| Catapult | catapult | 8000 | 8-way stick, damaged ROM dump, does not run |
+| Catapult | catapult | 8000 | 8-way stick, damaged ROM dump, does not run, no game file |
 | Super Glob, The Glob | suprglob, theglob, theglob2, theglob3 | 8000 | 4-way stick |
 | Eeekk! | eeekk | 8000 | 4-way stick |
 | IGMO | igmo | 8000 | 8-way stick |

@@ -16,7 +16,6 @@ Looping. A MiSTer screenshot, taken during play.
 | Looping (US, set 1) | `loopingu` |
 | Looping (US, set 2) | `loopingua` |
 | Looping (US, set 3) | `loopingub` |
-| Looping (US, set 4) | `loopinguc` |
 | Sky Bumper | `skybump` |
 
 The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included: [ROMS.md](ROMS.md) lists the zip files and the ROMs inside, with sizes and CRCs.
@@ -56,14 +55,14 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 **Still a guess or not solved:**
 
-- **Set 4 still restarts about every five minutes of play here too.** It keeps asking the protection chip and gives up when it gets the same answer eleven times. Whether a real board does this is not known. The other versions stop asking.
+- **Set 4 restarts about every five minutes of play here too,** so it is left out. It keeps asking the protection chip and gives up when it gets the same answer eleven times. Whether a real board does this is not known. The other versions stop asking.
 - One resistor is missing in the drawing, so the loudness of music against speech is a guess.
 
 This core builds on the work of the MAME authors named below.
 
 ## Known issues
 
-- Looping (US, set 4) restarts itself about every 5 minutes. That is the original program.
+- Looping (US, set 4) is left out. It restarts itself about every 5 minutes of play, in MAME too.
 
 ## Credits and sources
 

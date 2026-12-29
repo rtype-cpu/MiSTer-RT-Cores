@@ -10,12 +10,10 @@ Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame`
 | Game | Zip files |
 | --- | --- |
 | Beastie Feastie | `suprglob.zip` |
-| Catapult | `catapult.zip` |
 | Eeekk! | `eeekk.zip` |
 | IGMO | `igmo.zip` |
 | Megadon | `megadon.zip` |
 | Revenger '84 (newer) | `revngr84.zip` |
-| Revenger '84 (older) | `revngr84.zip` |
 | Super Glob | `suprglob.zip` |
 | The Dealer | `dealer.zip` |
 | The Glob (earlier) | `suprglob.zip` |
@@ -33,20 +31,6 @@ Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame`
 | u_3__beastie__feastie__b09084.m5l2764k.u3 | 8,192 | `3edb5381` |
 | u_4__beastie__feastie__b09084.m5l2764k.u4 | 8,192 | `c8cd9640` |
 | beastf.nv | 4,096 | `98017b09` |
-
-## Files for Catapult (`catapult`)
-
-| File | Size in bytes | CRC32 |
-| --- | ---: | --- |
-| co3223.u10 | 4,096 | `50abcfd2` |
-| co3223.u09 | 4,096 | `fd5a9a1c` |
-| co3223.u08 (bad dump) | 4,096 | `4bfc36f3` |
-| co3223.u07 | 4,096 | `4113bb99` |
-| co3223.u06 | 4,096 | `966bb9f5` |
-| co3223.u05 | 4,096 | `65f9fb9a` |
-| co3223.u04 | 4,096 | `648453bc` |
-| co3223.u11 | 2,048 | `08fb8c28` |
-| co3223.u66 | 32 | `e7de76a7` |
 
 ## Files for Eeekk! (`eeekk`)
 
@@ -98,16 +82,6 @@ Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame`
 | u_2__revenger__r06254__=c=_epos_corp.m5l2764k.u2 | 8,192 | `e80bbfb4` |
 | u_3__revenger__r06254__=c=_epos_corp.m5l2764k.u3 | 8,192 | `d9270929` |
 | u_4__revenger__r06254__=c=_epos_corp.m5l2764k.u4 | 8,192 | `d6e6cfa8` |
-| revngr84.nv | 4,096 | `a4417770` |
-
-## Files for Revenger '84 (older) (`revenger`)
-
-| File | Size in bytes | CRC32 |
-| --- | ---: | --- |
-| r06124.u1 (bad dump) | 8,192 | `fad1a2a5` |
-| r06124.u2 (bad dump) | 8,192 | `a8e0ee7b` |
-| r06124.u3 (bad dump) | 8,192 | `cca414a5` |
-| r06124.u4 (bad dump) | 8,192 | `0b81c303` |
 | revngr84.nv | 4,096 | `a4417770` |
 
 ## Files for Super Glob (`suprglob`)
@@ -178,6 +152,4 @@ Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame`
 
 ## Notes
 
-- Catapult: marked in MAME as a bad dump: `co3223.u08`.
-- Revenger '84 (newer); Revenger '84 (older): in the MAME zip but not used by the core: `dm74s288n.u60`.
-- Revenger '84 (older): marked in MAME as a bad dump: `r06124.u1`, `r06124.u2`, `r06124.u3`, `r06124.u4`.
+- Revenger '84 (newer): in the MAME zip but not used by the core: `dm74s288n.u60`.

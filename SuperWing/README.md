@@ -13,7 +13,6 @@ A MiSTer screenshot, taken during play.
 | Game | MAME set |
 | --- | --- |
 | Super Wing | `superwng` |
-| Super Wing (alternate) | `superwngr` |
 
 The game is made for an upright monitor turned clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included: [ROMS.md](ROMS.md) lists the zip files and the ROMs inside, with sizes and CRCs.
 
@@ -51,8 +50,7 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 **In this core:**
 
-- **The cause is a damaged ROM dump** (6.8s), the program of the second table. `Super Wing (alternate).mra` repairs 221 bytes of it while the game loads, and the second table then plays.
-- `Super Wing.mra` has the ROM as it was dumped and crashes at the same place as MAME.
+- **The cause is a damaged ROM dump** (6.8s), the program of the second table. The game file repairs 221 bytes of it while the game loads, and the second table then plays.
 
 **Still a guess or not solved:**
 
@@ -63,8 +61,7 @@ This core builds on the work of the MAME authors named below.
 
 ## Known issues
 
-- One program ROM of the only known dump is damaged, so the game crashes at the second table, as in MAME.
-- `Super Wing.mra` has the ROMs as they were dumped. `Super Wing (alternate).mra` repairs 221 bytes of that ROM while it loads. The repair was worked out from the program, it is not a dump. Every byte is listed in the technical notes.
+- One program ROM of the only known dump is damaged, and with it the game crashes at the second table, as in MAME. The game file repairs 221 bytes of that ROM while it loads. The repair was worked out from the program, it is not a dump. Every byte is listed in the technical notes.
 - The two colour PROMs were never read out. The colours are MAME's.
 
 ## Credits and sources

@@ -7,11 +7,11 @@ original program does not work here either (see below).
 The board: two 68000 at 16 MHz with 64 KB of shared memory, V25 at 16 MHz as sound processor, two GP9001 graphics chips, two YM2151,
 two OKI M6295, settings in a serial EEPROM. 15.625 kHz, 59.64 Hz, 320 x 240 dots, screens turned counterclockwise.
 
-## Two .mra files
+## A change to the program
 
-* **Dynamic Trial 7 (alternate)**: the ROMs as they were found. Coins give no credit, because the coin
-  routine reads its table from the wrong place. Free play works.
-* **Dynamic Trial 7**: the same ROMs, with 17 bytes of the main program changed while loading.
+* The ROMs as they were found: coins give no credit, because the coin
+  routine reads its table from the wrong place. Free play works. There is no game file for this any more.
+* `Dynamic Trial 7.mra`: the same ROMs, with 17 bytes of the main program changed while loading.
   With it each coin gives one credit. No other part of the game is changed.
 
 The coin rates are in two tables at 2B13C and 2B15C. The program reads them in four places (2B09E, 2B0A8, 2B0C6, 2B0D0) with an

@@ -13,7 +13,6 @@ A MiSTer screenshot, taken during play.
 | Game | MAME set |
 | --- | --- |
 | Dynamic Trial 7 | `dt7` |
-| Dynamic Trial 7 (alternate) | `dt7` |
 
 The game is made for an upright monitor turned counter-clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included: [ROMS.md](ROMS.md) lists the zip files and the ROMs inside, with sizes and CRCs.
 
@@ -53,7 +52,7 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 **In this core:**
 
-- **Coins:** the program reads its coin table from an address that is off by 100h, so it gets program code instead. `Dynamic Trial 7.mra` corrects this with a change of 17 bytes that is described in MAME's source. The alternate game file leaves the ROM as it was.
+- **Coins:** the program reads its coin table from an address that is off by 100h, so it gets program code instead. `Dynamic Trial 7.mra` corrects this with a change of 17 bytes that is described in MAME's source. Without the change, coins do nothing.
 - **The rest of the board** follows MAME's description and Toaplan's related boards. Races can be played.
 
 **Still a guess or not solved:**
@@ -66,7 +65,7 @@ This core builds on the work of the MAME authors named below.
 ## Known issues
 
 - The board drives two monitors. The menu picks which player's screen is shown.
-- The program was never finished. `Dynamic Trial 7.mra` changes 17 bytes of the program while it loads, because without that the coins give no credit. `Dynamic Trial 7 (alternate).mra` has the ROMs as they were found, so coins do nothing there.
+- The program was never finished. `Dynamic Trial 7.mra` changes 17 bytes of the program while it loads, because without that the coins give no credit.
 
 ## Credits and sources
 

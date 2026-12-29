@@ -16,6 +16,10 @@ A MiSTer screenshot, taken during play.
 
 The game is made for an upright monitor turned counter-clockwise. The game files (`.mra`) are in [releases](releases). ROMs are not included: [ROMS.md](ROMS.md) lists the zip files and the ROMs inside, with sizes and CRCs.
 
+**Only in the [second download list](../README.md#games-with-known-issues):** the game has a known issue.
+
+- **Mini Golf (Atari, prototype).** Only the hole-in-one fanfare plays. Other sounds are invented and off by default.
+
 ## Controls
 
 | Control | Default on a MiSTer pad |

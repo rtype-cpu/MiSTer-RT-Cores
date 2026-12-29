@@ -41,7 +41,7 @@ program then leaves out repeated phrases. Here they are spoken as often as the p
 
 ## Looping (US, set 4) resets itself
 
-This version asks the protection chip every 1.7 s of play and restarts when it gets the same answer eleven
+This version is left out of the game files. It asks the protection chip every 1.7 s of play and restarts when it gets the same answer eleven
 times in a row. That happens about every 5 minutes here, as in MAME, whatever the clock of the chip is.
 How often it happens on a real board is not known. The other versions stop asking after twelve questions,
 the European one never asks.

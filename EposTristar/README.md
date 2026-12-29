@@ -17,12 +17,10 @@ A MiSTer screenshot, taken during play.
 | Game | MAME set |
 | --- | --- |
 | Beastie Feastie | `beastf` |
-| Catapult | `catapult` |
 | Eeekk! | `eeekk` |
 | IGMO | `igmo` |
 | Megadon | `megadon` |
 | Revenger '84 (newer) | `revngr84` |
-| Revenger '84 (older) | `revenger` |
 | Super Glob | `suprglob` |
 | The Dealer | `dealer` |
 | The Glob | `theglob` |
@@ -63,13 +61,13 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 **In this core:**
 
-- Nothing could be done for these two. **They don't run here either,** until somebody finds a good set of ROMs. The newer version of Revenger '84 works.
+- Nothing could be done for these two. **They don't run here either** and are left out, until somebody finds a good set of ROMs. The newer version of Revenger '84 works.
 
 This core builds on the work of the MAME authors named below.
 
 ## Known issues
 
-- Catapult's ROM dump is damaged, so it doesn't run.
+- Catapult and the older version of Revenger '84 are left out. Their ROM dumps are damaged, so they don't run.
 - The Glob, Beastie Feastie and Eeekk! also exist as Pac-Man versions, which MiSTer's Pac-Man core plays.
 
 ## Credits and sources

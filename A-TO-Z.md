@@ -5,16 +5,16 @@
 | Screenshot | Game | Year | Maker | Tested |
 | --- | --- | --- | --- | --- |
 | <a href="ProGolf"><img src="ProGolf/screenshot.png" alt="18 Holes Pro Golf" width="130" height="173"></a> | [**18 Holes Pro Golf**](ProGolf) | 1981 | Data East Corporation | On a 15 kHz CRT |
-| <a href="3DBowling"><img src="3DBowling/screenshot.png" alt="3-D Bowling" width="130" height="173"></a> | [**3-D Bowling**](3DBowling) | 1978 | Meadows Games | On a 15 kHz CRT |
+| <a href="3DBowling"><img src="3DBowling/screenshot.png" alt="3-D Bowling" width="130" height="173"></a> | [**3-D Bowling**](3DBowling)<br>[Second list](README.md#games-with-known-issues) | 1978 | Meadows Games | On a 15 kHz CRT |
 | <a href="Jantotsu"><img src="Jantotsu/screenshot.png" alt="4nin-uchi Mahjong Jantotsu" width="130" height="173"></a> | [**4nin-uchi Mahjong Jantotsu**](Jantotsu) | 1983 | Sanritsu | On a 15 kHz CRT |
-| <a href="AlienInvaders"><img src="AlienInvaders/screenshot.png" alt="Alien Invaders" width="130" height="173"></a> | [**Alien Invaders**](AlienInvaders) | 1980 | Forbes? | On a 15 kHz CRT |
-| <a href="AstroFighter"><img src="AstroFighter/screenshot.png" alt="Astro Fighter" width="130" height="173"></a> | [**Astro Fighter**](AstroFighter) | 1980 | Olympia | On a 15 kHz CRT |
+| <a href="AlienInvaders"><img src="AlienInvaders/screenshot.png" alt="Alien Invaders" width="130" height="173"></a> | [**Alien Invaders**](AlienInvaders)<br>[Second list](README.md#games-with-known-issues) | 1980 | Forbes? | On a 15 kHz CRT |
+| <a href="AstroFighter"><img src="AstroFighter/screenshot.png" alt="Astro Fighter" width="130" height="173"></a> | [**Astro Fighter**](AstroFighter)<br>[Second list](README.md#games-with-known-issues): Saturn, Space Fighter Mark II | 1980 | Olympia | On a 15 kHz CRT |
 | <a href="AstroInvader"><img src="AstroInvader/screenshot.png" alt="Astro Invader / Kamikaze / Space Intruder" width="130" height="173"></a> | [**Astro Invader / Kamikaze / Space Intruder**](AstroInvader) | 1979 and 1980 | Konami / Shoei | On a 15 kHz CRT, other versions in simulation |
 | <a href="AttackUFO"><img src="AttackUFO/screenshot.png" alt="Attack UFO" width="130" height="173"></a> | [**Attack UFO**](AttackUFO) | 1980 | Ryoto Electric Co. | On a 15 kHz CRT |
 | <a href="Bandit"><img src="Bandit/screenshot.png" alt="Bandit" width="130" height="173"></a> | [**Bandit**](Bandit) | 1989 | Data East USA | On a 15 kHz CRT |
-| <a href="BeamInvader"><img src="BeamInvader/screenshot.png" alt="Beam Invader / Dora-chan" width="130" height="173"></a> | [**Beam Invader / Dora-chan**](BeamInvader) | 1979 | Teknon Kogyo | On a 15 kHz CRT |
+| <a href="BeamInvader"><img src="BeamInvader/screenshot.png" alt="Beam Invader / Dora-chan" width="130" height="173"></a> | [**Beam Invader / Dora-chan**](BeamInvader)<br>[Second list](README.md#games-with-known-issues) | 1979 | Teknon Kogyo | On a 15 kHz CRT |
 | <a href="BirdieKing"><img src="BirdieKing/screenshot.png" alt="Birdie King / Birdie King 2 / Birdie King 3" width="130" height="173"></a> | [**Birdie King / Birdie King 2 / Birdie King 3**](BirdieKing) | 1982 to 1984 | Taito | Birdie King on a 15 kHz CRT, 2 and 3 over HDMI |
-| <a href="BlackHoleEFG"><img src="BlackHoleEFG/screenshot.png" alt="Black Hole (EFG Sanremo)" width="130" height="173"></a> | [**Black Hole (EFG Sanremo)**](BlackHoleEFG) | 1981 | EFG Sanremo | On a 15 kHz CRT |
+| <a href="BlackHoleEFG"><img src="BlackHoleEFG/screenshot.png" alt="Black Hole (EFG Sanremo)" width="130" height="173"></a> | [**Black Hole (EFG Sanremo)**](BlackHoleEFG)<br>[Second list](README.md#games-with-known-issues) | 1981 | EFG Sanremo | On a 15 kHz CRT |
 | <a href="BlockFever"><img src="BlockFever/screenshot.png" alt="Block Fever" width="130" height="173"></a> | [**Block Fever**](BlockFever) | 1978 | Nintendo | On a 15 kHz CRT |
 | <a href="CarJamboree"><img src="CarJamboree/screenshot.png" alt="Car Jamboree" width="130" height="173"></a> | [**Car Jamboree**](CarJamboree) | 1983 | Omori Electric Co., Ltd. | On a 15 kHz CRT |
 | <a href="CatAndMouse"><img src="CatAndMouse/screenshot.png" alt="Cat and Mouse" width="130" height="173"></a> | [**Cat and Mouse**](CatAndMouse) | 1982 | Zaccaria | On a 15 kHz CRT, other versions in simulation |
@@ -34,7 +34,7 @@
 | <a href="DDay"><img src="DDay/screenshot.png" alt="D-Day (Jaleco)" width="130" height="173"></a> | [**D-Day (Jaleco)**](DDay) | 1984 | Jaleco | On a 15 kHz CRT, other versions in simulation |
 | <a href="TheDeep"><img src="TheDeep/screenshot.png" alt="The Deep / Run Deep" width="130" height="173"></a> | [**The Deep / Run Deep**](TheDeep) | 1987 | Woodplace | On a 15 kHz CRT, other versions in simulation |
 | <a href="DiscoBoy"><img src="DiscoBoy/screenshot.png" alt="Disco Boy / DJ Girl" width="130" height="173"></a> | [**Disco Boy / DJ Girl**](DiscoBoy) | 1993 | Soft Art / Promat | On a 15 kHz CRT |
-| <a href="DiveBomber"><img src="DiveBomber/screenshot.png" alt="Dive Bomber Squad" width="130" height="173"></a> | [**Dive Bomber Squad**](DiveBomber) | 1989 | Konami | On a 15 kHz CRT |
+| <a href="DiveBomber"><img src="DiveBomber/screenshot.png" alt="Dive Bomber Squad" width="130" height="173"></a> | [**Dive Bomber Squad**](DiveBomber)<br>[Second list](README.md#games-with-known-issues) | 1989 | Konami | On a 15 kHz CRT |
 | <a href="DynamicTrial7"><img src="DynamicTrial7/screenshot.png" alt="Dynamic Trial 7" width="130" height="173"></a> | [**Dynamic Trial 7**](DynamicTrial7) | 1993 | Toaplan | On a 15 kHz CRT |
 | <a href="ElFinDelTiempo"><img src="ElFinDelTiempo/screenshot.png" alt="El Fin Del Tiempo" width="130" height="173"></a> | [**El Fin Del Tiempo**](ElFinDelTiempo) | 1981 | Niemer | On a 15 kHz CRT |
 | <a href="Equites"><img src="Equites/screenshot.png" alt="Equites" width="130" height="173"></a> | [**Equites**](Equites) | 1984 | Alpha Denshi | Equites, Bull Fighter and Gekisou on a 15 kHz CRT, other versions in simulation |
@@ -55,7 +55,7 @@
 | <a href="Gomoku"><img src="Gomoku/screenshot.png" alt="Gomoku Narabe Renju" width="130" height="173"></a> | [**Gomoku Narabe Renju**](Gomoku) | 1981 | Nichibutsu | On a 15 kHz CRT |
 | <a href="GrandChampion"><img src="GrandChampion/screenshot.png" alt="Grand Champion" width="130" height="173"></a> | [**Grand Champion**](GrandChampion) | 1981 | Taito | On a 15 kHz CRT |
 | <a href="GrandCross"><img src="GrandCross/screenshot.png" alt="Grand Cross" width="130" height="173"></a> | [**Grand Cross**](GrandCross) | 1994 | Excellent System | On a 15 kHz CRT |
-| <a href="BlockChallenger"><img src="BlockChallenger/screenshot.png" alt="G.T. Block Challenger / TV Game 8080" width="130" height="173"></a> | [**G.T. Block Challenger / TV Game 8080**](BlockChallenger) | 1978 | Sun Electronics / Gifu Tokki | On a 15 kHz CRT |
+| <a href="BlockChallenger"><img src="BlockChallenger/screenshot.png" alt="G.T. Block Challenger / TV Game 8080" width="130" height="173"></a> | [**G.T. Block Challenger / TV Game 8080**](BlockChallenger)<br>[Second list](README.md#games-with-known-issues) | 1978 | Sun Electronics / Gifu Tokki | On a 15 kHz CRT |
 | <a href="GunDealer"><img src="GunDealer/screenshot.png" alt="Gun Dealer" width="130" height="173"></a> | [**Gun Dealer**](GunDealer) | 1990 | Dooyong | On a 15 kHz CRT, other versions in simulation |
 | <a href="HalleysComet"><img src="HalleysComet/screenshot.png" alt="Halley's Comet" width="130" height="173"></a> | [**Halley's Comet**](HalleysComet) | 1986 | Taito America (Coin-It license) | On a 15 kHz CRT, other versions in simulation |
 | <a href="TheHand"><img src="TheHand/screenshot.png" alt="The Hand / Got-Ya" width="130" height="173"></a> | [**The Hand / Got-Ya**](TheHand) | 1981 | T.I.C. | On a 15 kHz CRT, other versions in simulation |
@@ -73,13 +73,13 @@
 | <a href="MadAlien"><img src="MadAlien/screenshot.png" alt="Mad Alien" width="130" height="173"></a> | [**Mad Alien**](MadAlien) | 1980 | Data East | On a 15 kHz CRT, other versions in simulation |
 | <a href="Jongbou"><img src="Jongbou/screenshot.png" alt="Mahjong Block Jongbou 1 and 2" width="130" height="173"></a> | [**Mahjong Block Jongbou 1 and 2**](Jongbou) | 1987 | SNK | On a 15 kHz CRT |
 | <a href="MahjongSatsujinJiken"><img src="MahjongSatsujinJiken/screenshot.png" alt="Mahjong Satsujin Jiken / Telephone Mahjong" width="130" height="173"></a> | [**Mahjong Satsujin Jiken / Telephone Mahjong**](MahjongSatsujinJiken) | 1988 | Nichibutsu | On a 15 kHz CRT |
-| <a href="MarineDate"><img src="MarineDate/screenshot.png" alt="Marine Date" width="130" height="173"></a> | [**Marine Date**](MarineDate) | 1981 | Taito | On a 15 kHz CRT |
+| <a href="MarineDate"><img src="MarineDate/screenshot.png" alt="Marine Date" width="130" height="173"></a> | [**Marine Date**](MarineDate)<br>[Second list](README.md#games-with-known-issues) | 1981 | Taito | On a 15 kHz CRT |
 | <a href="EposTristar"><img src="EposTristar/screenshot.png" alt="Megadon / Eeekk! and other Epos games" width="130" height="173"></a> | [**Megadon / Eeekk! and other Epos games**](EposTristar) | 1982 | Epos Corporation (Photar Industries license) | On a 15 kHz CRT |
 | <a href="MerlinsMoneyMaze"><img src="MerlinsMoneyMaze/screenshot.png" alt="Merlin's Money Maze" width="130" height="173"></a> | [**Merlin's Money Maze**](MerlinsMoneyMaze) | 1986 | Zilec-Zenitone | On a 15 kHz CRT |
 | <a href="MetalFreezer"><img src="MetalFreezer/screenshot.png" alt="Metal Freezer" width="130" height="173"></a> | [**Metal Freezer**](MetalFreezer) | 1989 | Seibu Kaihatsu | On a 15 kHz CRT |
 | <a href="MiconKit"><img src="MiconKit/screenshot.png" alt="Micon-Kit Part II / Space Micon Kit" width="130" height="173"></a> | [**Micon-Kit Part II / Space Micon Kit**](MiconKit) | 1978 | SNK | On a 15 kHz CRT |
 | <a href="MightyGuy"><img src="MightyGuy/screenshot.png" alt="Mighty Guy" width="130" height="173"></a> | [**Mighty Guy**](MightyGuy) | 1986 | Nichibutsu | On a 15 kHz CRT |
-| <a href="MiniGolf"><img src="MiniGolf/screenshot.png" alt="Mini Golf" width="130" height="173"></a> | [**Mini Golf**](MiniGolf) | 1978 | Atari | On a 15 kHz CRT |
+| <a href="MiniGolf"><img src="MiniGolf/screenshot.png" alt="Mini Golf" width="130" height="173"></a> | [**Mini Golf**](MiniGolf)<br>[Second list](README.md#games-with-known-issues) | 1978 | Atari | On a 15 kHz CRT |
 | <a href="MonkeyMagic"><img src="MonkeyMagic/screenshot.png" alt="Monkey Magic" width="130" height="173"></a> | [**Monkey Magic**](MonkeyMagic) | 1979 | Nintendo | On a 15 kHz CRT |
 | <a href="Mouser"><img src="Mouser/screenshot.png" alt="Mouser" width="130" height="173"></a> | [**Mouser**](Mouser) | 1983 | UPL | On a 15 kHz CRT, other versions in simulation |
 | <a href="NightMare"><img src="NightMare/screenshot.png" alt="Night Mare" width="130" height="173"></a> | [**Night Mare**](NightMare) | 1982 | E.F.O. | On a 15 kHz CRT, at 60 Hz |
@@ -110,7 +110,7 @@
 | <a href="SpaceForce"><img src="SpaceForce/screenshot.png" alt="Space Force / Meteoroids" width="130" height="173"></a> | [**Space Force / Meteoroids**](SpaceForce) | 1980 | Venture Line | On a 15 kHz CRT |
 | <a href="SpaceGuerrilla"><img src="SpaceGuerrilla/screenshot.png" alt="Space Guerrilla" width="130" height="173"></a> | [**Space Guerrilla**](SpaceGuerrilla) | 1979 | Omori Electric Co., Ltd. | On a 15 kHz CRT |
 | <a href="SpecialForces"><img src="SpecialForces/screenshot.png" alt="Special Forces 1 and 2" width="130" height="173"></a> | [**Special Forces 1 and 2**](SpecialForces) | 1985 | Senko Industries (Magic Electronics Inc. license) | On a 15 kHz CRT |
-| <a href="StrikeBowling"><img src="StrikeBowling/screenshot.png" alt="Strike Bowling" width="130" height="173"></a> | [**Strike Bowling**](StrikeBowling) | 1982 | Taito | On a 15 kHz CRT |
+| <a href="StrikeBowling"><img src="StrikeBowling/screenshot.png" alt="Strike Bowling" width="130" height="173"></a> | [**Strike Bowling**](StrikeBowling)<br>[Second list](README.md#games-with-known-issues) | 1982 | Taito | On a 15 kHz CRT |
 | <a href="StuntAir"><img src="StuntAir/screenshot.png" alt="Stunt Air" width="130" height="173"></a> | [**Stunt Air**](StuntAir) | 1983 | Nuova Videotron | On a 15 kHz CRT |
 | <a href="Submarine"><img src="Submarine/screenshot.png" alt="Submarine" width="130" height="173"></a> | [**Submarine**](Submarine) | 1985 | Sigma | On a 15 kHz CRT |
 | <a href="SuperFreeKick"><img src="SuperFreeKick/screenshot.png" alt="Super Free Kick" width="130" height="173"></a> | [**Super Free Kick**](SuperFreeKick) | 1988 | Haesung / HJ Corp | On a 15 kHz CRT, other versions in simulation |

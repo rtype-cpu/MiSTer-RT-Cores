@@ -1,13 +1,13 @@
 # ROMs needed for all games
 
-Get a **merged MAME 0.289 ROM set** and put the 203 zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs. They cover all 134 cores and their 360 games. If you only want some of the games, look them up in the table.
+Get a **merged MAME 0.289 ROM set** and put the 202 zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs. They cover all 134 cores and their 355 games. If you only want some of the games, look them up in the table.
 
 **ROMs are not included and can't be requested here.**
 
 ## All zip files in one list
 
 <details>
-<summary>Show the 203 names</summary>
+<summary>Show the 202 names</summary>
 
 ```text
 alinvade.zip
@@ -29,7 +29,6 @@ bombbee.zip
 bowl3d.zip
 bullfgtr.zip
 carjmbre.zip
-catapult.zip
 catnmous.zip
 cchasm.zip
 cedmag.zip
@@ -309,7 +308,6 @@ The name of a game leads to its list of files further down. To find a game, use 
 | [Disco Boy (Promat license)](#discoboy) | `discoboy.zip` |
 | [Disco Boy](#discoboy) | `discoboy.zip` |
 | [Kyuukoukabakugekitai - Dive Bomber Squad (Japan, prototype)](#divebomber) | `divebomb.zip` |
-| [Dynamic Trial 7 (alternate)](#dynamictrial7) | `dt7.zip` |
 | [Dynamic Trial 7](#dynamictrial7) | `dt7.zip` |
 | [El Fin Del Tiempo](#elfindeltiempo) | `efdt.zip` |
 | [Bull Fighter (Sega)](#equites) | `bullfgtr.zip` |
@@ -408,7 +406,6 @@ The name of a game leads to its list of files further down. To find a game, use 
 | [Looping (US, set 1)](#looping) | `looping.zip` |
 | [Looping (US, set 2)](#looping) | `looping.zip` |
 | [Looping (US, set 3)](#looping) | `looping.zip` |
-| [Looping (US, set 4)](#looping) | `looping.zip` |
 | [Sky Bumper](#looping) | `skybump.zip` |
 | [Mad Alien (set 1)](#madalien) | `madalien.zip` |
 | [Mad Alien (set 2)](#madalien) | `madalien.zip` |
@@ -419,12 +416,10 @@ The name of a game leads to its list of files further down. To find a game, use 
 | [Telephone Mahjong (Japan 890111)](#mahjongsatsujinjiken) | `telmahjn.zip` |
 | [Marine Date](#marinedate) | `marinedt.zip` |
 | [Beastie Feastie](#epostristar) | `suprglob.zip` |
-| [Catapult](#epostristar) | `catapult.zip` |
 | [Eeekk!](#epostristar) | `eeekk.zip` |
 | [IGMO](#epostristar) | `igmo.zip` |
 | [Megadon](#epostristar) | `megadon.zip` |
 | [Revenger '84 (newer)](#epostristar) | `revngr84.zip` |
-| [Revenger '84 (older)](#epostristar) | `revngr84.zip` |
 | [Super Glob](#epostristar) | `suprglob.zip` |
 | [The Dealer](#epostristar) | `dealer.zip` |
 | [The Glob (earlier)](#epostristar) | `suprglob.zip` |
@@ -535,7 +530,6 @@ The name of a game leads to its list of files further down. To find a game, use 
 | [Super Rider](#superrider) | `suprridr.zip` |
 | [Super Speed Race](#superspeedrace) | `sspeedr.zip` |
 | [Super Tank](#supertank) | `supertnk.zip` |
-| [Super Wing (alternate)](#superwing) | `superwng.zip` |
 | [Super Wing](#superwing) | `superwng.zip` |
 | [Swinging Singles](#swingingsingles) | `ssingles.zip` |
 | [Tank Busters](#tankbusters) | `tankbust.zip` |
@@ -4636,26 +4630,6 @@ cop420-njd_n   1,024  d47fecec
 tbp18s030.11b     32  6a0c7d87
 ```
 
-**Looping (US, set 4) (`loopinguc`)**
-
-```text
-File           Bytes  CRC32
-lo401.a2       4,096  55106ad6
-lo402.a4       4,096  f257b6da
-lo403.a5       4,096  984cfdd7
-lo404.a7       4,096  5c88d100
-lo405.a8       4,096  cf091131
-lo406.a9       4,096  601708bd
-lo407.a10      4,096  587f2320
-lo40a.c13      4,096  ff9ac4ec
-lo40a.a13      4,096  1de29f25
-lo40a.a11      4,096  61c74c79
-cop420-njd_n   1,024  d47fecec
-video.a8       2,048  ef3284ac
-video.a6       2,048  c434c14c
-tbp18s030.b11     32  6a0c7d87
-```
-
 **Sky Bumper (`skybump`)**
 
 ```text
@@ -4672,10 +4646,6 @@ vid.8a   2,048  459ccc55
 vid.6a   2,048  12ebbe74
 vid.clr     32  6a0c7d87
 ```
-
-**Notes**
-
-- Looping (US, set 4): never dumped: `looping.b6`.
 
 <a name="madalien"></a>
 
@@ -4908,21 +4878,6 @@ u_4__beastie__feastie__b09084.m5l2764k.u4  8,192  c8cd9640
 beastf.nv                                  4,096  98017b09
 ```
 
-**Catapult (`catapult`)**
-
-```text
-File                   Bytes  CRC32
-co3223.u10             4,096  50abcfd2
-co3223.u09             4,096  fd5a9a1c
-co3223.u08 (bad dump)  4,096  4bfc36f3
-co3223.u07             4,096  4113bb99
-co3223.u06             4,096  966bb9f5
-co3223.u05             4,096  65f9fb9a
-co3223.u04             4,096  648453bc
-co3223.u11             2,048  08fb8c28
-co3223.u66                32  e7de76a7
-```
-
 **Eeekk! (`eeekk`)**
 
 ```text
@@ -4977,17 +4932,6 @@ u_2__revenger__r06254__=c=_epos_corp.m5l2764k.u2  8,192  e80bbfb4
 u_3__revenger__r06254__=c=_epos_corp.m5l2764k.u3  8,192  d9270929
 u_4__revenger__r06254__=c=_epos_corp.m5l2764k.u4  8,192  d6e6cfa8
 revngr84.nv                                       4,096  a4417770
-```
-
-**Revenger '84 (older) (`revenger`)**
-
-```text
-File                  Bytes  CRC32
-r06124.u1 (bad dump)  8,192  fad1a2a5
-r06124.u2 (bad dump)  8,192  a8e0ee7b
-r06124.u3 (bad dump)  8,192  cca414a5
-r06124.u4 (bad dump)  8,192  0b81c303
-revngr84.nv           4,096  a4417770
 ```
 
 **Super Glob (`suprglob`)**
@@ -5063,9 +5007,7 @@ globu11.bin  2,048  9e05dee3
 
 **Notes**
 
-- Catapult: marked in MAME as a bad dump: `co3223.u08`.
-- Revenger '84 (newer); Revenger '84 (older): in the MAME zip but not used by the core: `dm74s288n.u60`.
-- Revenger '84 (older): marked in MAME as a bad dump: `r06124.u1`, `r06124.u2`, `r06124.u3`, `r06124.u4`.
+- Revenger '84 (newer): in the MAME zip but not used by the core: `dm74s288n.u60`.
 
 <a name="merlinsmoneymaze"></a>
 
@@ -7435,8 +7377,8 @@ File              Bytes  CRC32
 
 - Super Wing: never dumped: `bprom.bin`.
 - Super Wing: marked in MAME as a bad dump: `6.8s`.
-- Super Wing (alternate); Super Wing: 64 bytes come from the game file itself, not from a zip (colours made up in MAME, because the colour PROMs were never dumped).
-- Super Wing (alternate): the game file changes 221 bytes after loading, a repair of the badly dumped `6.8s` worked out from the program.
+- Super Wing: 64 bytes come from the game file itself, not from a zip (colours made up in MAME, because the colour PROMs were never dumped).
+- Super Wing: the game file changes 221 bytes after loading, a repair of the badly dumped `6.8s` worked out from the program.
 
 <a name="swingingsingles"></a>
 

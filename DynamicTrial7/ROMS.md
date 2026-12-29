@@ -9,7 +9,6 @@ Get a **merged MAME 0.289 ROM set** and put the zips listed here in `games/mame`
 
 | Game | Zip files |
 | --- | --- |
-| Dynamic Trial 7 (alternate) | `dt7.zip` |
 | Dynamic Trial 7 | `dt7.zip` |
 
 *Split and non-merged sets work too.* Then also copy the zip named after the version you want to play. Its name stands in brackets in the lists of files below. With a split set you need the main version's zip as well.
