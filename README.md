@@ -1,4 +1,4 @@
-# New arcade cores for MiSTer FPGA
+# New vertical arcade cores for MiSTer FPGA
 
 New cores for arcade games. The focus is on vertical games, made for a monitor that stands upright (TATE). Each game has its own folder with a screenshot, the controls, the settings, known issues and the full source. ROMs are not included.
 
