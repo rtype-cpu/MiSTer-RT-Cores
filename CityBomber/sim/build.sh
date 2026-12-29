@@ -1,0 +1,20 @@
+#!/bin/sh
+# needs Verilator 5 and GHDL 4. The result is sim/obj_board/tb
+cd "$(dirname "$0")" || exit 1
+[ -f obj/cpu/T80pa.v ] || ./make_cpu.sh || exit 1
+cp ../rtl/fx68k/*.mem .
+O=${O:-obj_board}; mkdir -p "$O"; R=../rtl
+sed 's/^module jtopl(/module jtopl_core(/' $R/jtopl/jtopl.v > $O/jtopl_core.v
+sed 's/^module fx68k(/module fx68k_core(/' $R/fx68k/fx68k.sv > $O/fx68k_core.sv
+make_tb() {
+rm -f $O/*.o $O/*.gch $O/*.a $O/tb
+verilator --cc --exe --build -j 4 -O3 -MAKEFLAGS "OPT_FAST=-O3 OPT_SLOW=-O1 OPT_GLOBAL=-O3" -Wno-fatal -Wno-lint -Wno-style --x-assign fast --x-initial fast --no-assert --no-timing \
+	--top-module top -Mdir $O -o tb -CFLAGS "-O3 -march=native ${STRICT:+-DSTRICT} $1" -LDFLAGS "-lm $1" tb.vlt top.sv ${STRICT:+-DSTRICT sdram_strict.sv} \
+	$R/citybomb_board.sv $R/sound.sv $R/k007232.sv $R/k051649.sv $R/controls.sv $R/sdram.sv $R/video.sv $R/video_timing.sv $R/ram.sv \
+	$O/fx68k_core.sv $R/fx68k/fx68kAlu.sv $R/fx68k/uaddrPla.sv \
+	$O/jtopl_core.v $R/jtopl/jtopl_*.v fast.sv obj/cpu/T80pa.v tb.cpp
+}
+# made twice: the second time with the profile of a short run of the first
+P=$PWD/$O/prof; rm -rf "$P"; mkdir -p "$P"
+[ -f "$1" ] || { make_tb "$F"; exit; }
+make_tb "-fprofile-generate -fprofile-update=single -fprofile-dir=$P" && $O/tb "$1" 25 "$P/x" && make_tb "-fprofile-use -fprofile-dir=$P -fprofile-partial-training -Wno-missing-profile -Wno-coverage-mismatch"

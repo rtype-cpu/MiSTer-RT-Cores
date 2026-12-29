@@ -1,0 +1,36 @@
+City Bomber core: where the board (or this core) differs from MAME 0.276
+
+1. Sprites are shown two pictures later than tiles.
+   The lower board (GX400, Nemesis schematics) copies the sprite memory to a table on
+   lines 224-239 and draws the table into one of two frame buffers, which is shown one
+   picture later. The program allows for this: it writes its scroll values two pictures
+   after the sprite positions they belong to (measured in demo and play). MAME draws both
+   at once, so there cars slide against the road by up to two pictures of movement.
+2. The first byte of a sprite is its place in the table. Places 240-255 are never drawn,
+   and of two sprites with the same place only the last one is seen. The game uses neither.
+   A place that is not written keeps its old sprite.
+3. Bits 9 and 10 of the control register are coin counters, not coin lockouts: the service
+   menu counts to 20 with each of them and the game never holds them. So the core never
+   blocks a coin.
+4. Switch 3-1: MAME calls the reading 0 "Off". The game's own switch page calls it "UPSIDE
+   DOWN", and the turned picture "NORMAL". So a real cabinet has the screen turned
+   clockwise and the switch in MAME's position "On".
+5. The tile, character, scroll and sprite memories make the 68000 wait for its turn
+   between the accesses of the picture, by the rule in the Nemesis schematics of the upper
+   board. The upper board of City Bomber was not found, so this is a guess. MAME has no
+   waits. "Video memory waits: None" in the menu gives MAME's speed.
+6. A coin button gives one pulse of about 6 pictures however long it is held.
+   The pulse waits while the game is paused or the menu is open.
+7. The timers of the YM3812 count steps of 288 clocks that never stop. MAME starts a
+   step anew each time the program switches the timer on, so its music loop takes 14655
+   clocks a turn and the chip's 14400: music in the core is 1.7 % faster than in MAME.
+   With MAME's timers put into the simulation, the core's sound program sends the same
+   values to the 051649, the 007232 and the bank register as MAME.
+8. When the picture turns for player two in a cocktail cabinet, the sprites stay unturned
+   for two pictures, because they were drawn into their buffer before the turn. This follows
+   from the buffers; whether the real board turns them when writing or reading the buffer
+   was not found. MAME turns them at once.
+
+Taken over from MAME without proof: rounding of the sprite zoom, order of the layers, the
+colours being linear, the loudness of the three sound chips (1, 0.38, 0.30), the time of
+the analog converter (100.9 us) and the watchdog (180 pictures).

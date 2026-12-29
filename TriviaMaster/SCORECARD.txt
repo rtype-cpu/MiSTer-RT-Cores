@@ -1,0 +1,19 @@
+TRIVIA MASTER (sets 1 to 5) AND TRIVIA GENIUS - ACCURACY SCORECARD, 27 December 2026
+Build        TriviaMaster_20261227.rbf, commit 5cd5ec4, sha256 00e063fb26ad10f55e52bda0be4fb054a922a798a7f7898a0aab8eb20a16e28f, timing met (0.244 ns)
+Reference    MAME 0.276, original ROMs, unchanged. Details of every line: COMPARISON_WITH_MAME.txt
+Output       15.625 kHz, 61.04 Hz (board drawing; MAME says 60), 288 x 224, monitor turned clockwise, DIP 44, no flip needed
+Writes       to picture, sound and questions: all equal and in order in every run; the last 12 runs of 63 s alone 1000558
+Pictures     those 12 runs: 9120, 6667 equal, 2161 equal but for MAME's one dot at a turned table, 292 caught while they change, 0 wrong
+Questions    every byte read by the core's processor from C000: 131072 of 131072 equal to the ROMs in all 6 sets, the same in MAME.
+             They lie in the FPGA's own memory, there is no SDRAM in this core. Also with the real 48 MHz (set 5)
+Switches     every value run in all sets, with the sign that the game took it
+Coins        384 presses of 0.02 to 2 s, both slots, both pads, all sets: one credit each. Saves nothing
+Pause        100 random pauses: memory equal to a run without them in 2400 of 2400 snapshots
+Position     1000 random changes: no bad sync pulse
+Cab          27 December, set 5 (report of the session that runs the cab): passed. 15.63 kHz / 61.04 Hz, steady, upright with DIP 44, nothing cut,
+             title and best scores identical to MAME; coins, two players, categories, bets, answers, points and a pause of 137 s work.
+             Sound not judged. Sets 1 to 4 and Trivia Genius not run there.
+ROM's own    CATAGORY. NEW KELHI IS THE CAPITAL OF (set 5, Histo-Geography, question 465 of 744): the K is in history_geo_hi.u3 at 2B2D,
+mistakes     word 1427 of the word list; "DELHI" is nowhere in these ROMs. MAME writes the same, checked with that question drawn in both.
+Guesses      sound level and ring of the organ notes (data sheet values), IC63 colours of Trivia Master (never dumped, IC64 used twice)
+Not checked  real board, sound by ear, HDMI rotation

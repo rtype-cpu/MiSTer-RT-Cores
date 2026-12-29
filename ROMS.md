@@ -1,16 +1,17 @@
 # ROMs needed for all games
 
-Get a **merged MAME 0.289 ROM set** and put the 179 zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs. They cover all 120 cores and their 295 games. If you only want some of the games, look them up in the table.
+Get a **merged MAME 0.289 ROM set** and put the 195 zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs. They cover all 130 cores and their 347 games. If you only want some of the games, look them up in the table.
 
 **ROMs are not included and can't be requested here.**
 
 ## All zip files in one list
 
 <details>
-<summary>Show the 179 names</summary>
+<summary>Show the 195 names</summary>
 
 ```text
 alinvade.zip
+alphaxz.zip
 androidp.zip
 arkatour.zip
 astrof.zip
@@ -33,7 +34,10 @@ cfarm.zip
 champbwl.zip
 chanbara.zip
 chinhero.zip
+citybomb.zip
 cntsteer.zip
+cocoloco.zip
+commsega.zip
 countrun.zip
 cutieq.zip
 dai3wksi.zip
@@ -53,6 +57,7 @@ failgate.zip
 fcombat.zip
 fgoal.zip
 fi6845.zip
+fightrol.zip
 firebatl.zip
 fiveside.zip
 flipjack.zip
@@ -91,9 +96,11 @@ koikoi.zip
 koikoip2.zip
 kouyakyu.zip
 ladyfrog.zip
+ladymstr.zip
 lasso.zip
 looping.zip
 loverboy.zip
+m660.zip
 madalien.zip
 mag_day.zip
 mag_war.zip
@@ -105,6 +112,7 @@ mgolf.zip
 micon2.zip
 mightguy.zip
 mmagic.zip
+mouser.zip
 msjiken.zip
 navarone.zip
 nightmare.zip
@@ -136,11 +144,13 @@ rockn3.zip
 rockn4.zip
 ron2.zip
 rotaryf.zip
+route16.zip
 runaways.zip
 safarir.zip
 satsf3d.zip
 sbowling.zip
 sbugger.zip
+scyclone.zip
 sexyboom.zip
 sfkick.zip
 shettle.zip
@@ -154,6 +164,7 @@ spbactn.zip
 spcforce.zip
 spcfrcii.zip
 spclforc.zip
+speakres.zip
 spfghmk2.zip
 ssingles.zip
 sspeedr.zip
@@ -172,23 +183,28 @@ taxidriv.zip
 telmahjn.zip
 tenspot.zip
 thedeep.zip
+thehand.zip
 timelimt.zip
 tomahawk.zip
 toucheme.zip
 trisport.zip
+trvmstr.zip
 trvwz.zip
 trvwz2.zip
 trvwz3.zip
 tryout.zip
+tsamurai.zip
 tunhunt.zip
 unclepoo.zip
 upyoural.zip
 vampire.zip
 vega.zip
 videopin.zip
+vsgongf.zip
 warp1.zip
 warpwarp.zip
 wiping.zip
+yamagchi.zip
 ```
 
 </details>
@@ -247,6 +263,12 @@ The name of a game leads to its list of files further down. To find a game, use 
 | [Chinese Hero](#chinesehero) | `chinhero.zip` |
 | [Chinese Heroe (Taito)](#chinesehero) | `chinhero.zip` |
 | [Dynamic Ski](#chinesehero) | `dynamski.zip` |
+| [City Bomber (Japan)](#citybomber) | `citybomb.zip` |
+| [City Bomber (World)](#citybomber) | `citybomb.zip` |
+| [Coco Doble (Coco Loco set 3)](#cocoloco) | `cocoloco.zip` |
+| [Coco Loco (Recel)](#cocoloco) | `cocoloco.zip` |
+| [Coco Loco](#cocoloco) | `cocoloco.zip` |
+| [Commando (Sega)](#commandosega) | `commsega.zip` |
 | [Cosmic Chasm (set 1)](#cosmicchasm) | `cchasm.zip` |
 | [Cosmic Chasm (set 2)](#cosmicchasm) | `cchasm.zip` |
 | [Counter Steer (Japan)](#countersteer) | `cntsteer.zip` |
@@ -283,6 +305,9 @@ The name of a game leads to its list of files further down. To find a game, use 
 | [Field Combat](#fieldcombat) | `fcombat.zip` |
 | [Field Goal (Set 2)](#fieldgoal) | `fgoal.zip` |
 | [Field Goal](#fieldgoal) | `fgoal.zip` |
+| [Fighting Roller](#fightingroller) | `fightrol.zip` |
+| [Roller Aces (set 1)](#fightingroller) | `fightrol.zip` |
+| [Roller Aces (set 2)](#fightingroller) | `fightrol.zip` |
 | [Five a Side Soccer (ver UAA)](#fiveaside) | `fiveside.zip` |
 | [Flipper Jack](#flipperjack) | `flipjack.zip` |
 | [Futari Mahjong Ron II (set 1)](#ron2) | `ron2.zip` |
@@ -335,6 +360,8 @@ The name of a game leads to its list of files further down. To find a game, use 
 | [Halley's Comet (Japan, prototype)](#halleyscomet) | `halleysc.zip` |
 | [Halley's Comet (Japan, rev 1)](#halleyscomet) | `halleysc.zip` |
 | [Halley's Comet (US)](#halleyscomet) | `halleysc.zip` |
+| [Got-Ya](#thehand) | `thehand.zip` |
+| [The Hand](#thehand) | `thehand.zip` |
 | [Hayaoshi Taisen Quiz Hyhoo (Japan)](#hyhoo) | `hyhoo.zip` |
 | [Hayaoshi Taisen Quiz Hyhoo 2 (Japan)](#hyhoo) | `hyhoo2.zip` |
 | [Android (prototype, early build)](#himeshikibu) | `androidp.zip` |
@@ -391,6 +418,8 @@ The name of a game leads to its list of files further down. To find a game, use 
 | [Mighty Guy](#mightyguy) | `mightguy.zip` |
 | [Mini Golf (Atari, prototype)](#minigolf) | `mgolf.zip` |
 | [Monkey Magic](#monkeymagic) | `mmagic.zip` |
+| [Mouser (Cosmos)](#mouser) | `mouser.zip` |
+| [Mouser](#mouser) | `mouser.zip` |
 | [Night Mare (Spain)](#nightmare) | `nightmare.zip` |
 | [Oh! Paipee (Japan 890227)](#ohpaipee) | `ohpaipee.zip` |
 | [Panic Road (Germany)](#panicroad) | `panicr.zip` and `t5182.zip` |
@@ -428,12 +457,45 @@ The name of a game leads to its list of files further down. To find a game, use 
 | [Rotary Fighter](#rotaryfighter) | `rotaryf.zip` |
 | [Space Stranger 2](#rotaryfighter) | `sstrangr.zip` |
 | [Space Stranger](#rotaryfighter) | `sstrangr.zip` |
+| [Route 16](#route16) | `route16.zip` |
+| [Speak & Rescue](#route16) | `speakres.zip` |
+| [Route 16 (Centuri, Set 1)](#route16) | `route16.zip` |
+| [Route 16 (Centuri, Set 2)](#route16) | `route16.zip` |
+| [Route 16 (Centuri, Set 3)](#route16) | `route16.zip` |
+| [Route 16 (Sun Electronics, Set 2)](#route16) | `route16.zip` |
+| [Route 16 (bootleg)](#route16) | `route16.zip` |
+| [Route X (bootleg, Set 1)](#route16) | `route16.zip` |
+| [Route X (bootleg, Set 2)](#route16) | `route16.zip` |
+| [Space Echo (Set 1)](#route16) | `speakres.zip` |
+| [Space Echo (Set 2)](#route16) | `speakres.zip` |
+| [Speak & Help](#route16) | `speakres.zip` |
+| [Speak & Rescue (bootleg)](#route16) | `speakres.zip` |
+| [Stratovox (Set 1)](#route16) | `speakres.zip` |
+| [Stratovox (Set 2)](#route16) | `speakres.zip` |
+| [Stratovox (bootleg)](#route16) | `speakres.zip` |
 | [Safari Rally (Japan)](#safarirally) | `safarir.zip` |
 | [Safari Rally (World)](#safarirally) | `safarir.zip` |
+| [Go Go Mr. Yamaguchi](#samurainihonichi) | `yamagchi.zip` |
+| [Lady Master of Kung Fu (rev 1)](#samurainihonichi) | `ladymstr.zip` |
+| [Lady Master of Kung Fu](#samurainihonichi) | `ladymstr.zip` |
+| [Mission 660 (Japan)](#samurainihonichi) | `m660.zip` |
+| [Mission 660 (US)](#samurainihonichi) | `m660.zip` |
+| [Mission 660 (bootleg)](#samurainihonichi) | `m660.zip` |
+| [Nunchackun](#samurainihonichi) | `ladymstr.zip` |
+| [Ring Fighter (rev 1)](#samurainihonichi) | `vsgongf.zip` |
+| [Ring Fighter](#samurainihonichi) | `vsgongf.zip` |
+| [Samurai Nihon-Ichi (bootleg, harder)](#samurainihonichi) | `tsamurai.zip` |
+| [Samurai Nihon-Ichi (rev 1)](#samurainihonichi) | `tsamurai.zip` |
+| [Samurai Nihon-Ichi](#samurainihonichi) | `tsamurai.zip` |
+| [The 26th Z (Japan, location test)](#samurainihonichi) | `alphaxz.zip` |
+| [The Alphax Z (Japan)](#samurainihonichi) | `alphaxz.zip` |
+| [VS Gong Fight (player colour fix)](#samurainihonichi) | `vsgongf.zip` |
+| [VS Gong Fight](#samurainihonichi) | `vsgongf.zip` |
 | [Exerizer (Japan)](#skyfox) | `skyfox.zip` |
 | [Exerizer (bootleg)](#skyfox) | `skyfox.zip` |
 | [Sky Fox](#skyfox) | `skyfox.zip` |
 | [Space Bugger (set 2)](#spacebugger) | `sbugger.zip` |
+| [Space Cyclone (Japan)](#spacecyclone) | `scyclone.zip` |
 | [Meteoroids](#spaceforce) | `spcforce.zip` |
 | [Meteors](#spaceforce) | `spcforce.zip` |
 | [Space Force (set 2)](#spaceforce) | `spcforce.zip` |
@@ -467,6 +529,12 @@ The name of a game leads to its list of files further down. To find a game, use 
 | [Trivia Whiz Edition 2 (Alt Sex trivia)](#triviawhiz) | `trvwz2.zip` |
 | [Trivia Whiz Edition 2](#triviawhiz) | `trvwz2.zip` |
 | [Trivia Whiz Edition 3 (Vertical)](#triviawhiz) | `trvwz3.zip` |
+| [Trivia Genius](#triviamaster) | `trvmstr.zip` |
+| [Trivia Master (set 1)](#triviamaster) | `trvmstr.zip` |
+| [Trivia Master (set 2)](#triviamaster) | `trvmstr.zip` |
+| [Trivia Master (set 3)](#triviamaster) | `trvmstr.zip` |
+| [Trivia Master (set 4)](#triviamaster) | `trvmstr.zip` |
+| [Trivia Master (set 5)](#triviamaster) | `trvmstr.zip` |
 | [Tunnel Hunt (Centuri)](#tunnelhunt) | `tunhunt.zip` |
 | [Tunnel Hunt](#tunnelhunt) | `tunhunt.zip` |
 | [Alley Master](#upyouralley) | `upyoural.zip` |
@@ -1511,6 +1579,119 @@ dynski.11e     256  e625aa09
 
 - Chinese Hero (older, set 1); Chinese Hero (older, set 2); Chinese Hero; Chinese Heroe (Taito): in the MAME zip but not used by the core: `v_ic8`, `ic8`, `ic22`, `ic42`.
 
+<a name="citybomber"></a>
+
+## City Bomber
+
+[Page of this core](CityBomber)
+
+**City Bomber (Japan) (`citybombj`)**
+
+```text
+File           Bytes  CRC32
+787-h10.15k   65,536  66fecf69
+787-h09.15h   65,536  a0e29468
+787-g08.15f  131,072  6242ef35
+787-g07.15d  131,072  21be5e9e
+787-e06.14f  131,072  c251154a
+787-e05.14d  131,072  0781e22d
+787-g04.13f  131,072  137cf39f
+787-g03.13d  131,072  0cc704dc
+787-e02.4h    32,768  f4591e46
+787-e01.1k   524,288  edc34d01
+```
+
+**City Bomber (World) (`citybomb`)**
+
+```text
+File           Bytes  CRC32
+787-g10.15k   65,536  26207530
+787-g09.15h   65,536  ce7de262
+787-g08.15f  131,072  6242ef35
+787-g07.15d  131,072  21be5e9e
+787-e06.14f  131,072  c251154a
+787-e05.14d  131,072  0781e22d
+787-g04.13f  131,072  137cf39f
+787-g03.13d  131,072  0cc704dc
+787-e02.4h    32,768  f4591e46
+787-e01.1k   524,288  edc34d01
+```
+
+<a name="cocoloco"></a>
+
+## Coco Loco
+
+[Page of this core](CocoLoco)
+
+**Coco Loco (set 3) (`cocolocob`)**
+
+```text
+File      Bytes  CRC32
+b1.bin    2,048  5ead42c4
+b-c1.bin  2,048  104db6b3
+c1.bin    2,048  64a51a8c
+d1.bin    2,048  41b22627
+d-e1.bin  2,048  db93f941
+e1.bin    2,048  4e5705f0
+```
+
+**Coco Loco (set 2) (`cocolocoa`)**
+
+```text
+File          Bytes  CRC32
+coco1-c1.b1   2,048  bac1df7f
+coco1-d1.bc1  2,048  f5a3754e
+coco1-e1.c1   2,048  0dd5abbf
+coco1-f1.d1   2,048  5afb8f77
+coco1-g1.de1  2,048  481616ce
+coco1-h1.e1   2,048  16613f90
+```
+
+**Coco Loco (set 1) (`cocoloco`)**
+
+```text
+File        Bytes  CRC32
+coco1-c.b1  2,048  f2a699a9
+coco1-d.b1  2,048  08e00d09
+coco1-e.c1  2,048  2adbf6ff
+coco1-f.c1  2,048  2ada04a0
+coco1-g.e1  2,048  454fbc8e
+coco1-h.e1  2,048  b6d0ebea
+```
+
+**Notes**
+
+- Coco Loco (set 3): in the MAME zip but not used by the core: `tbp18s22n.bin`.
+- Coco Loco (set 2): in the MAME zip but not used by the core: `tbp28l22.bin`.
+- Coco Loco (set 1): in the MAME zip but not used by the core: `prom.c10`.
+
+<a name="commandosega"></a>
+
+## Commando (Sega)
+
+[Page of this core](CommandoSega)
+
+**Commando (Sega) (`commsega`)**
+
+```text
+File     Bytes  CRC32
+csega1   4,096  92de3405
+csega2   4,096  f14e2f9a
+csega3   4,096  941dbf48
+csega4   4,096  e0ac69b4
+csega5   4,096  bc56ebd0
+csega8   4,096  588b4210
+csega7   4,096  e8e374f9
+csega6   4,096  cf07fd5e
+gg3.bpr    256  ae7fd962
+gg1.bpr     32  f69e585a
+gg2.bpr    256  0b756e30
+```
+
+**Notes**
+
+- Commando (Sega): in the MAME zip but not used by the core: `gg0.bpr`, `tt3.bpr`.
+
 <a name="cosmicchasm"></a>
 
 ## Cosmic Chasm
@@ -2431,6 +2612,112 @@ tf07.m12  1,024  0b1d01c4
 tf08.m5   1,024  5cbc7dfd
 tf09.m13    256  b0fc4b80
 tf10.m6     256  7b30b15d
+```
+
+<a name="fightingroller"></a>
+
+## Fighting Roller / Roller Aces
+
+[Page of this core](FightingRoller)
+
+**Fighting Roller (`fightrol`)**
+
+```text
+File         Bytes  CRC32
+4.8k         8,192  efa2f430
+5.8h         8,192  2497d9f6
+6.8f         8,192  f39727b9
+7.8d         8,192  ee65b728
+3.7m         8,192  ca4f353c
+2.8m         8,192  93786171
+1.9m         8,192  dc072be1
+6.20k        8,192  003d7515
+7.18k        8,192  27843afa
+5.20f        8,192  51dd0108
+8.17m        8,192  08ad783e
+9.17r        8,192  69b23461
+10.17t       8,192  ba6ccd8c
+11.18m       8,192  06a5d849
+12.18r       8,192  569815ef
+13.18t       8,192  4f8af872
+14.19m       8,192  93f3c649
+15.19r       8,192  5b3d87e4
+16.19u       8,192  a2c24b64
+1.17a        8,192  f0fa72fc
+3.18b        8,192  954268f7
+2.17d        8,192  2e38bb0e
+4.18d        8,192  3d9e16ab
+tbp24s10.7u    256  9d199d33
+tbp24s10.7t    256  c0426582
+tbp24s10.6t    256  c096e05c
+8.6f         4,096  6ec3c545
+```
+
+**Roller Aces (set 1) (`rollace`)**
+
+```text
+File         Bytes  CRC32
+w1.8k        8,192  c0bd3cf3
+w2.8h        8,192  c1900a75
+w3.8f        8,192  16ceced6
+w4.8d        8,192  ae826a96
+w3.7m        8,192  f9970aae
+w2.8m        8,192  80573091
+w1.9m        8,192  b37effd8
+6.20k        8,192  003d7515
+7.18k        8,192  27843afa
+5.20f        8,192  51dd0108
+w8.17m       8,192  e2afe3a3
+w9.17p       8,192  8a8e6b62
+w10.17t      8,192  70bf7b23
+11.18m       8,192  06a5d849
+12.18r       8,192  569815ef
+13.18t       8,192  4f8af872
+14.19m       8,192  93f3c649
+15.19r       8,192  5b3d87e4
+16.19u       8,192  a2c24b64
+1.17a        8,192  f0fa72fc
+3.18b        8,192  954268f7
+2.17d        8,192  2e38bb0e
+4.18d        8,192  3d9e16ab
+tbp24s10.7u    256  9d199d33
+tbp24s10.7t    256  c0426582
+tbp24s10.6t    256  c096e05c
+8.6f         4,096  6ec3c545
+```
+
+**Roller Aces (set 2) (`rollace2`)**
+
+```text
+File         Bytes  CRC32
+8k.764       8,192  a7abff82
+8h.764       8,192  9716ba03
+8f.764       8,192  3eadb0e8
+8d.764       8,192  baac14db
+8c.764       8,192  b418ce84
+7m.764       8,192  8b9b27af
+8m.764       8,192  2dfc38f2
+9m.764       8,192  2e3a825b
+6.20k        8,192  003d7515
+7.18k        8,192  27843afa
+5.20f        8,192  51dd0108
+17n.764      8,192  3365703c
+9.17r        8,192  69b23461
+17t.764      8,192  5e84cc9b
+11.18m       8,192  06a5d849
+12.18r       8,192  569815ef
+13.18t       8,192  4f8af872
+14.19m       8,192  93f3c649
+15.19r       8,192  5b3d87e4
+16.19u       8,192  a2c24b64
+1.17a        8,192  f0fa72fc
+3.18b        8,192  954268f7
+17d.764      8,192  32e69320
+4.18d        8,192  3d9e16ab
+tbp24s10.7u    256  9d199d33
+tbp24s10.7t    256  c0426582
+tbp24s10.6t    256  c096e05c
+8.6f         4,096  6ec3c545
 ```
 
 <a name="fiveaside"></a>
@@ -3507,6 +3794,52 @@ a62_05.90  16,384  c3c877ef
 **Notes**
 
 - Halley's Comet '87; Halley's Comet (Japan); Halley's Comet (Japan, prototype); Halley's Comet (Japan, rev 1); Halley's Comet (US): in the MAME zip but not used by the core: `a26-13.109`, `a26-13.110`, `a26-13.111`.
+
+<a name="thehand"></a>
+
+## The Hand / Got-Ya
+
+[Page of this core](TheHand)
+
+**Got-Ya (12/24/1981) (`gotya`)**
+
+```text
+File       Bytes  CRC32
+gb-06.bin  4,096  7793985a
+gb-05.bin  4,096  683d188b
+gb-04.bin  4,096  15b72f09
+gb-03.bin  4,096  f34d90ab
+gb-12.bin  4,096  4993d735
+gb-11.bin  4,096  5d5eca1b
+prom.1a       32  4864a5a0
+prom.4c      256  4745b5f6
+gb-01.bin  2,048  c31dba64
+gb-02.bin  2,048  65a7e284
+gb-10.bin  4,096  8101915f
+gb-09.bin  4,096  619bba76
+gb-08.bin  4,096  82f59528
+gb-07.bin  4,096  92a9f8bf
+```
+
+**The Hand (`thehand`)**
+
+```text
+File        Bytes  CRC32
+hand6.bin   4,096  a33b806c
+hand5.bin   4,096  89bcde82
+hand4.bin   4,096  c6844a83
+gb-03.bin   4,096  f34d90ab
+hand12.bin  4,096  95773b46
+gb-11.bin   4,096  5d5eca1b
+prom.1a        32  4864a5a0
+prom.4c       256  4745b5f6
+hand1.bin   2,048  ccc537e0
+gb-02.bin   2,048  65a7e284
+gb-10.bin   4,096  8101915f
+gb-09.bin   4,096  619bba76
+gb-08.bin   4,096  82f59528
+hand7.bin   4,096  fbf1c5de
+```
 
 <a name="hyhoo"></a>
 
@@ -4661,6 +4994,44 @@ File     Bytes  CRC32
 7j.7jk     512  b7eb8e1c
 ```
 
+<a name="mouser"></a>
+
+## Mouser
+
+[Page of this core](Mouser)
+
+**Mouser (Cosmos) (`mouserc`)**
+
+```text
+File           Bytes  CRC32
+83001.0        8,192  e20f9601
+83001.1        8,192  ae375d49
+83001.2        8,192  ef5817e4
+83001.5        4,096  50705eec
+83001.3        8,192  aca2834e
+83001.4        8,192  943ab2e2
+tbp24s10n.4b     256  dd233851
+tbp24s10n.4c     256  60aaa686
+tbp18s030n.5v     32  7f8930b2
+tbp18s030n.5u     32  0086feed
+```
+
+**Mouser (`mouser`)**
+
+```text
+File           Bytes  CRC32
+m0.5e          8,192  b56e00bc
+m1.5f          8,192  ae375d49
+m2.5j          8,192  ef5817e4
+m5.3v          4,096  50705eec
+m3.11h         8,192  aca2834e
+m4.11k         8,192  943ab2e2
+tbp24s10n.4b     256  dd233851
+tbp24s10n.4c     256  60aaa686
+tbp18s030n.5v     32  7f8930b2
+tbp18s030n.5u     32  0086feed
+```
+
 <a name="nightmare"></a>
 
 ## Night Mare
@@ -5590,6 +5961,293 @@ hss-07.64  1,024  2e41d0f0
 hss-08.65  1,024  bd14d0b0
 ```
 
+<a name="route16"></a>
+
+## Route 16 / Speak & Rescue
+
+[Page of this core](Route16)
+
+**Route 16 (Sun Electronics, set 1) (`route16`)**
+
+```text
+File       Bytes  CRC32
+stvg54.a0  2,048  b8471cdc
+stvg55.a1  2,048  3ec52fe5
+stvg56.a2  2,048  a8e92871
+stvg57.a3  2,048  a0fc9fc5
+stvg58.a4  2,048  cc95c02c
+stvg59.a5  2,048  a39ef648
+stvg60.b0  2,048  fef605f3
+stvg61.b1  2,048  d0d6c189
+stvg62.b2  2,048  defc5797
+stvg63.b3  2,048  88d94a66
+mb7052.59    256  08793ef7
+mb7052.61    256  08793ef7
+```
+
+**Speak & Rescue (`speakres`)**
+
+```text
+File        Bytes  CRC32
+speakres.1  2,048  6026e4ea
+speakres.2  2,048  93f0d4da
+speakres.3  2,048  a3874304
+speakres.4  2,048  f484be3a
+speakres.5  2,048  61b12a67
+speakres.6  2,048  220e0ab2
+speakres.7  2,048  d417be13
+speakres.8  2,048  52485d60
+im5623.f10    256  08793ef7
+im5623.f12    256  08793ef7
+```
+
+**Route 16 (Centuri license, set 1) (`route16a`)**
+
+```text
+File       Bytes  CRC32
+tvg54.a0   2,048  aef9ffc1
+tvg55.a1   2,048  389bc077
+tvg56.a2   2,048  1065a468
+tvg57.a3   2,048  0b1987f3
+tvg58.a4   2,048  f67d853a
+tvg59.a5   2,048  d85cf758
+tvg60.b0   2,048  0f9588a7
+tvg61.b1   2,048  2b326cf9
+tvg62.b2   2,048  529cad13
+tvg63.b3   2,048  3bd8b899
+mb7052.59    256  08793ef7
+mb7052.61    256  08793ef7
+```
+
+**Route 16 (Centuri license, set 2) (`route16b`)**
+
+```text
+File        Bytes  CRC32
+vg-54       2,048  0c966319
+vg-55       2,048  a6a8c212
+vg-56       2,048  5c74406a
+vg-57       2,048  313e68ab
+vg-58       2,048  40824e3c
+vg-59       2,048  9313d2c2
+route16.b0  2,048  0f9588a7
+vg-61       2,048  b216c88c
+route16.b2  2,048  529cad13
+route16.b3  2,048  3bd8b899
+im5623.f10    256  08793ef7
+im5623.f12    256  08793ef7
+```
+
+**Route 16 (Centuri license, set 3, bootleg?) (`route16c`)**
+
+```text
+File        Bytes  CRC32
+route16.a0  2,048  8f9101bd
+route16.a1  2,048  389bc077
+route16.a2  2,048  1065a468
+route16.a3  2,048  0b1987f3
+route16.a4  2,048  f67d853a
+route16.a5  2,048  d85cf758
+route16.b0  2,048  0f9588a7
+route16.b1  2,048  2b326cf9
+route16.b2  2,048  529cad13
+route16.b3  2,048  3bd8b899
+im5623.f10    256  08793ef7
+im5623.f12    256  08793ef7
+```
+
+**Route 16 (Sun Electronics, set 2) (`route16d`)**
+
+```text
+File       Bytes  CRC32
+a0.7.bin   2,048  025a4f63
+a1.bin     2,048  ab6117fa
+a2.8.bin   2,048  5174f9ac
+a3.bin     2,048  3ba19f10
+a4.bin     2,048  1da34bde
+a5.bin     2,048  74438cf5
+b0.bin     2,048  fef605f3
+b1.bin     2,048  49f265fc
+b2.bin     2,048  defc5797
+b3.bin     2,048  88d94a66
+mb7052.59    256  08793ef7
+mb7052.61    256  08793ef7
+```
+
+**Route 16 (bootleg) (`route16bl`)**
+
+```text
+File        Bytes  CRC32
+rt16.0      2,048  b1f0f636
+rt16.1      2,048  3ec52fe5
+rt16.2      2,048  a8e92871
+rt16.3      2,048  a0fc9fc5
+rt16.4      2,048  6dcaf8c4
+rt16.5      2,048  63d7b05b
+rt16.6      2,048  fef605f3
+rt16.7      2,048  d0d6c189
+rt16.8      2,048  defc5797
+rt16.9      2,048  88d94a66
+im5623.f10    256  08793ef7
+im5623.f12    256  08793ef7
+```
+
+**Route X (bootleg, set 1) (`routex`)**
+
+```text
+File         Bytes  CRC32
+routex01.a0  2,048  99b500e7
+rt16.1       2,048  3ec52fe5
+rt16.2       2,048  a8e92871
+rt16.3       2,048  a0fc9fc5
+routex05.a4  2,048  2fef7653
+routex06.a5  2,048  a39ef648
+routex07.a6  2,048  89f80c1c
+routex11.b0  2,048  b51edd1d
+rt16.7       2,048  d0d6c189
+rt16.8       2,048  defc5797
+rt16.9       2,048  88d94a66
+im5623.f10     256  08793ef7
+im5623.f12     256  08793ef7
+```
+
+**Route X (bootleg, set 2) (`routexa`)**
+
+```text
+File        Bytes  CRC32
+r1.bin      2,048  78c819c8
+r2.bin      2,048  3ec52fe5
+r3.bin      2,048  a8e92871
+r4.bin      2,048  a0fc9fc5
+r5.bin      2,048  2fef7653
+r6.bin      2,048  a39ef648
+r7.bin      2,048  2aeb3102
+r8.bin      2,048  fef605f3
+r9.bin      2,048  d0d6c189
+r10.bin     2,048  defc5797
+r11.bin     2,048  88d94a66
+im5623.f10    256  08793ef7
+im5623.f12    256  08793ef7
+```
+
+**Space Echo (set 1) (`spacecho`)**
+
+```text
+File        Bytes  CRC32
+rom.a0      2,048  40d74dce
+rom.a1      2,048  a5f0a34f
+rom.a2      2,048  cbbb3acb
+rom.a3      2,048  311050ca
+rom.a4      2,048  28943803
+rom.a5      2,048  851c9f28
+rom.b0      2,048  db45689d
+rom.b2      2,048  1e074157
+rom.b3      2,048  d50a8b20
+im5623.f10    256  08793ef7
+im5623.f12    256  08793ef7
+```
+
+**Space Echo (set 2) (`spacecho2`)**
+
+```text
+File       Bytes  CRC32
+c11.5.6t   2,048  90637f25
+c2.5t      2,048  a5f0a34f
+c3.4.5t    2,048  cbbb3acb
+c4.4t      2,048  311050ca
+cb5.3t     2,048  28943803
+cb6.2.3t   2,048  851c9f28
+cb7.5b     2,048  db45689d
+cb9.4b     2,048  1e074157
+cb10.3b    2,048  d50a8b20
+mb7052.6k    256  08793ef7
+mb7052.6m    256  08793ef7
+```
+
+**Speak & Help (`speakhlp`)**
+
+```text
+File     Bytes  CRC32
+b1.56t   2,048  ce009d85
+b2.5t    2,048  935219f1
+b3.45t   2,048  083c28de
+b4.4t    2,048  b0927e3b
+b5.3t    2,048  ccd25c4e
+b6.23t   2,048  a657dd4b
+b07.5b   2,048  c9317d91
+b09.4b   2,048  29310c32
+b010.3b  2,048  4d567bc9
+prom.6k    256  08793ef7
+prom.6m    256  08793ef7
+```
+
+**Speak & Rescue (bootleg) (`speakresb`)**
+
+```text
+File     Bytes  CRC32
+hmi1.27  2,048  6026e4ea
+hmi2.28  2,048  93f0d4da
+hmi3.29  2,048  a3874304
+hmi4.30  2,048  f484be3a
+hmi5.31  2,048  aa2aaabe
+hmi6.32  2,048  220e0ab2
+hmi.33   2,048  beafe7c5
+hmi.34   2,048  12ecd87b
+hmi.62     256  08793ef7
+hmi.64     256  08793ef7
+```
+
+**Stratovox (set 1) (`stratvox`)**
+
+```text
+File        Bytes  CRC32
+ls01.bin    2,048  bf4d582e
+ls02.bin    2,048  16739dd4
+ls03.bin    2,048  083c28de
+ls04.bin    2,048  b0927e3b
+ls05.bin    2,048  ccd25c4e
+ls06.bin    2,048  07a907a7
+ls07.bin    2,048  4d333985
+ls08.bin    2,048  35b753fc
+im5623.f10    256  08793ef7
+im5623.f12    256  08793ef7
+```
+
+**Stratovox (set 2) (`stratvoxa`)**
+
+```text
+File        Bytes  CRC32
+sv-1        2,048  bf4d582e
+sv-2        2,048  16739dd4
+sv-3        2,048  083c28de
+sv-4        2,048  b0927e3b
+sv-5        2,048  ccd25c4e
+sv-6        2,048  07a907a7
+sv-7        2,048  4d333985
+sv-8        2,048  9b2377e0
+im5623.f10    256  08793ef7
+im5623.f12    256  08793ef7
+```
+
+**Stratovox (bootleg) (`stratvoxb`)**
+
+```text
+File        Bytes  CRC32
+j0-1        2,048  93c78274
+j0-2        2,048  93b2b02d
+j0-3        2,048  655facb5
+j0-4        2,048  b0927e3b
+j0-5        2,048  9d2178d9
+j0-6        2,048  79118ffc
+b0-a        2,048  4d333985
+j0-a        2,048  3416a830
+im5623.f10    256  08793ef7
+im5623.f12    256  08793ef7
+```
+
+**Notes**
+
+- Route 16 (Sun Electronics, set 1); Route 16 (Centuri license, set 1); Route 16 (Centuri license, set 2); Route 16 (Centuri license, set 3, bootleg?); Route 16 (Sun Electronics, set 2): never dumped: `mb8841_322m.a6`.
+
 <a name="safarirally"></a>
 
 ## Safari Rally
@@ -5623,6 +6281,366 @@ rl-06.3   1,024  24c1cd42
 rl-10.43  1,024  c04466c6
 rl-07.40  1,024  ba525203
 ```
+
+<a name="samurainihonichi"></a>
+
+## Samurai Nihon-Ichi / Mission 660 / VS Gong Fight
+
+[Page of this core](SamuraiNihonIchi)
+
+**Go Go Mr. Yamaguchi / Yuke Yuke Yamaguchi-kun (`yamagchi`)**
+
+```text
+File         Bytes  CRC32
+a38-01.3s   16,384  1a6c8498
+a38-02.3t   16,384  fa66b396
+a38-03.3v   16,384  6a4239cf
+a38-14.4e    8,192  5a758992
+a38-13.4j    8,192  a26445bb
+a38-04.10a   8,192  6bc69d4d
+a38-05.10b   8,192  047fb315
+a38-06.10d   8,192  a636afb2
+a38-10.11n   4,096  51ab4671
+a38-11.11p   4,096  27890169
+a38-12.11r   4,096  c98d5cf2
+a38-07.12h  16,384  a3a521b6
+a38-08.12j  16,384  553afc66
+a38-09.12l  16,384  574156ae
+mb7114e.2k     256  e7648110
+mb7114e.2l     256  7b874ee6
+mb7114e.2m     256  938d0fce
+```
+
+**Lady Master of Kung Fu (rev 1) (`ladymstr`)**
+
+```text
+File          Bytes  CRC32
+a49-01-1.3r  16,384  acbd0b64
+a49-02.3t    16,384  b0a9020b
+a49-03.3v    16,384  641c94ed
+a49-14.4e     8,192  d83a3c02
+a49-15.4c     8,192  d24ee5fd
+a49-13.4j     8,192  7942bd7c
+a49-04.10a    8,192  1fed96e6
+a49-05.10c    8,192  e0fce676
+a49-06.10d    8,192  f895672e
+a49-10.11n    4,096  a7a361ba
+a49-11.11q    4,096  801902e3
+a49-12.11r    4,096  cef75565
+a49-07.12h   16,384  8c749828
+a49-08.12j   16,384  03c10aed
+a49-09.12k   16,384  f61316d2
+a49-16.2j       256  a7b077d4
+a49-17.2l       256  1c04c087
+a49-18.2m       256  f5ce3c45
+```
+
+**Lady Master of Kung Fu (`ladymstra`)**
+
+```text
+File         Bytes  CRC32
+a49-01.3r   16,384  8729e50e
+a49-02.3t   16,384  b0a9020b
+a49-03.3v   16,384  641c94ed
+a49-14.4e    8,192  d83a3c02
+a49-15.4c    8,192  d24ee5fd
+a49-13.4j    8,192  7942bd7c
+a49-04.10a   8,192  1fed96e6
+a49-05.10c   8,192  e0fce676
+a49-06.10d   8,192  f895672e
+a49-10.11n   4,096  a7a361ba
+a49-11.11q   4,096  801902e3
+a49-12.11r   4,096  cef75565
+a49-07.12h  16,384  8c749828
+a49-08.12j  16,384  03c10aed
+a49-09.12k  16,384  f61316d2
+a49-16.2j      256  a7b077d4
+a49-17.2l      256  1c04c087
+a49-18.2m      256  f5ce3c45
+```
+
+**Mission 660 (Japan) (`m660j`)**
+
+```text
+File     Bytes  CRC32
+1.3c    16,384  4c8f96aa
+2.3d    16,384  e6661504
+3.3f    16,384  3a389ccd
+14.4n   16,384  5734db5a
+13.4j   16,384  fba51cf7
+d.4e    16,384  93f3d852
+e.4d    16,384  12f5c077
+4.7k    16,384  e24e431a
+5.6k    16,384  b2c93d46
+6.5k    16,384  763c5983
+a.16j    8,192  06f44c8c
+b.16k    8,192  94b8b69f
+c.16m    8,192  d6768c68
+7.15e   16,384  990c0cee
+8.15d   16,384  d9aa7834
+9.15b   16,384  27b26905
+4r.bpr     256  cd16d0f1
+4p.bpr     256  22e8b22c
+5r.bpr     256  b7d6fdb5
+```
+
+**Mission 660 (US) (`m660`)**
+
+```text
+File       Bytes  CRC32
+660l.bin  16,384  57c0d1cc
+660m.bin  16,384  628c6686
+660n.bin  16,384  1b418a97
+14.4n     16,384  5734db5a
+13.4j     16,384  fba51cf7
+660x.bin  32,768  b82f0cfa
+4.7k      16,384  e24e431a
+5.6k      16,384  b2c93d46
+6.5k      16,384  763c5983
+660u.bin   8,192  030af716
+660v.bin   8,192  51a6e160
+660w.bin   8,192  8a45b469
+7.15e     16,384  990c0cee
+8.15d     16,384  d9aa7834
+9.15b     16,384  27b26905
+4r.bpr       256  cd16d0f1
+4p.bpr       256  22e8b22c
+5r.bpr       256  b7d6fdb5
+```
+
+**Mission 660 (bootleg) (`m660b`)**
+
+```text
+File          Bytes  CRC32
+m660-1.bin   16,384  18f6c4be
+2.3d         16,384  e6661504
+3.3f         16,384  3a389ccd
+14.4n        16,384  5734db5a
+13.4j        16,384  fba51cf7
+660x.bin     32,768  b82f0cfa
+4.7k         16,384  e24e431a
+5.6k         16,384  b2c93d46
+6.5k         16,384  763c5983
+m660-10.bin   8,192  b11405a6
+b.16k         8,192  94b8b69f
+c.16m         8,192  d6768c68
+7.15e        16,384  990c0cee
+8.15d        16,384  d9aa7834
+9.15b        16,384  27b26905
+4r.bpr          256  cd16d0f1
+4p.bpr          256  22e8b22c
+5r.bpr          256  b7d6fdb5
+```
+
+**Nunchackun (`nunchaku`)**
+
+```text
+File                      Bytes  CRC32
+nunchack.p1              16,384  4385aca6
+nunchack.p2              16,384  f9beb72c
+nunchack.p3              16,384  cde5d674
+nunchack.m3               8,192  9036c945
+nunchack.m4               8,192  e7206724
+nunchack.m1               8,192  b53d73f6
+nunchack.m2               8,192  f37d7c49
+nunchack.b1               8,192  48c88fea
+nunchack.b2               8,192  eec818e4
+nunchack.b3               8,192  5f16473f
+nunchack.v1               4,096  358a3714
+nunchack.v2               4,096  54c18d8e
+nunchack.v3               4,096  f7ac203a
+nunchack.c1              16,384  797cbc8a
+nunchack.c2              16,384  701a0cc3
+nunchack.c3              16,384  ffb841fc
+nunchack.016 (bad dump)     256  a7b077d4
+nunchack.017 (bad dump)     256  1c04c087
+nunchack.018 (bad dump)     256  f5ce3c45
+```
+
+**Ring Fighter (rev 1) (`ringfgt`)**
+
+```text
+File         Bytes  CRC32
+rft_04-1.5a  8,192  11030866
+rft_03-1.5c  8,192  357a2085
+rft_01.5n    8,192  785b9000
+rft_02.5l    8,192  76dbfde9
+rft_05.6f    4,096  a7b732fd
+rft_06.7f    4,096  ff2721f7
+rft_07.8f    4,096  ec1d7ba4
+rft_08.15j   8,192  80d67d28
+rft_09.15h   8,192  ea8f0656
+rft_10.15f   8,192  833ca89f
+rft-11.6s      256  578bfbea
+rft-12.6r      256  3ec00739
+rft-13.6p      256  0e4fd17a
+```
+
+**Ring Fighter (`ringfgta`)**
+
+```text
+File        Bytes  CRC32
+rft_04.5a   8,192  6b9b3f3d
+rft_03.5c   8,192  1821974b
+rft_01.5n   8,192  785b9000
+rft_02.5l   8,192  76dbfde9
+rft_05.6f   4,096  a7b732fd
+rft_06.7f   4,096  ff2721f7
+rft_07.8f   4,096  ec1d7ba4
+rft_08.15j  8,192  80d67d28
+rft_09.15h  8,192  ea8f0656
+rft_10.15f  8,192  833ca89f
+rft-11.6s     256  578bfbea
+rft-12.6r     256  3ec00739
+rft-13.6p     256  0e4fd17a
+```
+
+**Samurai Nihon-Ichi (bootleg, harder) (`tsamuraih`)**
+
+```text
+File         Bytes  CRC32
+a35-01h.3r  16,384  551e1fd1
+a35-02.3t   16,384  e3fa0cfa
+a35-03.3v   16,384  2fff1e0a
+a35-14.4e    8,192  f10aee3b
+a35-15.4c    8,192  1e0d1e33
+a35-13.4j    8,192  3828f4d2
+a35-04.10a   8,192  b97ce9b1
+a35-05.10b   8,192  55a17b08
+a35-06.10d   8,192  f5ee6f8f
+a35-10.11n   4,096  0b5a0c45
+a35-11.11q   4,096  93346d75
+a35-12.11r   4,096  f4c69d8a
+a35-07.12h  16,384  38fc349f
+a35-08.12j  16,384  a07d6dc3
+a35-09.12k  16,384  c0784a0e
+a35-16.2j      256  72d8b332
+a35-17.2l      256  9bf1829e
+a35-18.2m      256  918e4732
+```
+
+**Samurai Nihon-Ichi (rev 1) (`tsamurai`)**
+
+```text
+File          Bytes  CRC32
+a35-01-1.3r  16,384  d09c8609
+a35-02-1.3t  16,384  d0f2221c
+a35.03-1.3v  16,384  eee8b0c9
+a35-14.4e     8,192  220e9c04
+a35-15.4c     8,192  1e0d1e33
+a35-13.4j     8,192  73feb0e2
+a35-04.10a    8,192  b97ce9b1
+a35-05.10b    8,192  55a17b08
+a35-06.10d    8,192  f5ee6f8f
+a35-10.11n    4,096  0b5a0c45
+a35-11.11q    4,096  93346d75
+a35-12.11r    4,096  f4c69d8a
+a35-07.12h   16,384  38fc349f
+a35-08.12j   16,384  a07d6dc3
+a35-09.12k   16,384  c0784a0e
+a35-16.2j       256  72d8b332
+a35-17.2l       256  9bf1829e
+a35-18.2m       256  918e4732
+```
+
+**Samurai Nihon-Ichi (`tsamuraia`)**
+
+```text
+File         Bytes  CRC32
+a35-01.3r   16,384  282d96ad
+a35-02.3t   16,384  e3fa0cfa
+a35-03.3v   16,384  2fff1e0a
+a35-14.4e    8,192  f10aee3b
+a35-15.4c    8,192  1e0d1e33
+a35-13.4j    8,192  3828f4d2
+a35-04.10a   8,192  b97ce9b1
+a35-05.10b   8,192  55a17b08
+a35-06.10d   8,192  f5ee6f8f
+a35-10.11n   4,096  0b5a0c45
+a35-11.11q   4,096  93346d75
+a35-12.11r   4,096  f4c69d8a
+a35-07.12h  16,384  38fc349f
+a35-08.12j  16,384  a07d6dc3
+a35-09.12k  16,384  c0784a0e
+a35-16.2j      256  72d8b332
+a35-17.2l      256  9bf1829e
+a35-18.2m      256  918e4732
+```
+
+**The 26th Z (Japan, location test) (`the26thz`)**
+
+```text
+File         Bytes  CRC32
+a72_01.3r   16,384  2be77520
+a72_02.3t   16,384  ef2646f2
+a72_03.3v   16,384  d83b7758
+a72_16.4n   16,384  5734db5a
+a72_15.4j   16,384  fba51cf7
+a72_14.4e   16,384  d078373e
+a72_13.4d   16,384  11980449
+a72_04.10a  16,384  23da4e3d
+a72_05.10b  16,384  8746ff69
+a72_06.10d  16,384  6e494964
+a72_10.11n   4,096  a23e4829
+a72_11.11q   4,096  9717229f
+a72_12.11r   4,096  7a602979
+a72_07.12h  16,384  5f9cc65e
+a72_08.12j  16,384  23e3a6ba
+a72_09.12k  16,384  7096fa71
+a72_17.2k      256  cd16d0f1
+a72_18.2l      256  22e8b22c
+a72_19.2m      256  b7d6fdb5
+```
+
+**The Alphax Z (Japan) (`alphaxz`)**
+
+```text
+File        Bytes  CRC32
+az-01.bin  16,384  5336f842
+az-02.bin  16,384  a0779b6b
+az-03.bin  16,384  2797bc7b
+14.4n      16,384  5734db5a
+13.4j      16,384  fba51cf7
+660x.bin   32,768  b82f0cfa
+az-04.bin  16,384  23da4e3d
+az-05.bin  16,384  8746ff69
+az-06.bin  16,384  6e494964
+az-10.bin   8,192  10b499bb
+az-11.bin   8,192  d91993f6
+az-12.bin   8,192  8ea48ef3
+az-07.bin  16,384  5f9cc65e
+az-08.bin  16,384  23e3a6ba
+az-09.bin  16,384  7096fa71
+4r.bpr        256  cd16d0f1
+4p.bpr        256  22e8b22c
+5r.bpr        256  b7d6fdb5
+```
+
+**VS Gong Fight (`vsgongf`)**
+
+```text
+File    Bytes  CRC32
+1.5a    8,192  2c056dee
+2       8,192  1a634daf
+3.5d    8,192  5ac16861
+4.5f    8,192  1d1baf7b
+6.5n    8,192  785b9000
+5.5l    8,192  76dbfde9
+7.6f    4,096  6ec68692
+8.7f    4,096  afba16c8
+9.8f    4,096  536bf710
+13.15j  8,192  a2451a31
+14.15h  8,192  b387403e
+15.15f  8,192  0e649334
+clr.6s    256  578bfbea
+clr.6r    256  3ec00739
+clr.6p    256  0e4fd17a
+```
+
+**Notes**
+
+- Nunchackun: marked in MAME as a bad dump: `nunchack.016`, `nunchack.017`, `nunchack.018`.
+- VS Gong Fight (player colour fix): the game file changes 1 byte after loading, which corrects the colours of the player.
 
 <a name="skyfox"></a>
 
@@ -5710,6 +6728,35 @@ spbugger.gfx            4,096  d3f345b5
 **Notes**
 
 - Space Bugger (set 2): marked in MAME as a bad dump: `bug_d10.u32`.
+
+<a name="spacecyclone"></a>
+
+## Space Cyclone
+
+[Page of this core](SpaceCyclone)
+
+**Space Cyclone (Japan) (`scyclone`)**
+
+```text
+File            Bytes  CRC32
+de07.1h.2716    2,048  fa9c93a3
+de08.3h.2716    2,048  bdff3e77
+de09.4h.2716    2,048  eed05875
+de10.5h.2716    2,048  71301be6
+de11.6h.2716    2,048  d241db51
+de12.7h.2716    2,048  208e3e9a
+de18.ic1.2716   2,048  182a5c24
+de04.ic9.2716   2,048  098269ac
+de05.ic14.2716  2,048  878f68b2
+de06.ic19.2716  2,048  0b1ead90
+de01.11c.2716   2,048  bf770730
+de02.5b.82s137  1,024  fe4b278c
+de15.3a.82s137  1,024  c2816161
+```
+
+**Notes**
+
+- Space Cyclone (Japan): in the MAME zip but not used by the core: `de16.4a.82s123`, `de17.2e.82s123`.
 
 <a name="spaceforce"></a>
 
@@ -6485,6 +7532,145 @@ sex-002_02        32,768  647f3394
 
 - Trivia ? Whiz (6221-02, Vertical): in the MAME zip but not used by the core: `sc-001`.
 - Trivia ? Whiz Edition 2 (6221-05, Original rev Sex trivia ROMs); Trivia ? Whiz Edition 2 (6221-05, Rev A question ROMs); Trivia ? Whiz Edition 3 (6221-04, U5-0E, vertical): in the MAME zip but not used by the core: `sc-002`.
+
+<a name="triviamaster"></a>
+
+## Trivia Master / Trivia Genius
+
+[Page of this core](TriviaMaster)
+
+**Trivia Genius (`trvgns`)**
+
+```text
+File              Bytes  CRC32
+trvgns.30         4,096  a17f172c
+trvgns.28         4,096  681a1bff
+trvgns.26         4,096  5b4068b8
+trvgns.44         4,096  cd67f2cb
+trvgns.46         4,096  f4021941
+trvgns.48         4,096  6d05845e
+trvgns.50         4,096  ac292be8
+82s129.ic63.bin     256  8ab6076a
+82s129.ic64.bin     256  c766c54a
+trvgns.u2        16,384  109bd359
+trvgns.u1        16,384  8e8b5f71
+trvgns.u4        16,384  b73f2e31
+trvgns.u3        16,384  bf654110
+trvgns.u6        16,384  4a2263a7
+trvgns.u5        16,384  bd31f382
+trvgns.u8        16,384  dbfce45f
+trvgns.u7        16,384  c8f5a02d
+```
+
+**Trivia Master (set 1) (`trvmstr`)**
+
+```text
+File          Bytes  CRC32
+ic30.bin      4,096  4ccd0537
+ic28.bin      4,096  782a2b8c
+ic26.bin      4,096  1362010a
+ic44.bin      4,096  dac8cff7
+ic46.bin      4,096  a97ab879
+ic48.bin      4,096  79952015
+ic50.bin      4,096  f09da428
+ic64.bin        256  e9915da8
+sport_lo.u2  16,384  24f30489
+sport_hi.u1  16,384  d64a7480
+etain_lo.u4  16,384  a2af9709
+etain_hi.u3  16,384  82a60dea
+sex_lo.u6    16,384  f2ecfa88
+sex_hi.u5    16,384  de4a6c4b
+scien_lo.u8  16,384  01a01ff1
+scien_hi.u7  16,384  0bc68078
+```
+
+**Trivia Master (set 2) (`trvmstra`)**
+
+```text
+File           Bytes  CRC32
+ic30a.bin      8,192  4c175c45
+ic28a.bin      8,192  3a8ca87d
+ic26a.bin      8,192  3c655400
+ic44.bin       4,096  dac8cff7
+ic46.bin       4,096  a97ab879
+ic48.bin       4,096  79952015
+ic50.bin       4,096  f09da428
+ic64.bin         256  e9915da8
+enter_lo.u2   16,384  a65b8f83
+enter_hi.u1   16,384  caede447
+sports_lo.u4  16,384  d5317b26
+sports_hi.u3  16,384  9f706db2
+sex2_lo.u6    16,384  b73f2e31
+sex2_hi.u5    16,384  bf654110
+comic_lo.u8   16,384  109bd359
+comic_hi.u7   16,384  8e8b5f71
+```
+
+**Trivia Master (set 3) (`trvmstrb`)**
+
+```text
+File            Bytes  CRC32
+ic30b.bin       4,096  d3eb4197
+ic28b.bin       4,096  70322d65
+ic26b.bin       4,096  31dfa9cf
+ic44.bin        4,096  dac8cff7
+ic46.bin        4,096  a97ab879
+ic48.bin        4,096  79952015
+ic50.bin        4,096  f09da428
+ic64.bin          256  e9915da8
+earlytv_lo.u2  16,384  dbfce45f
+earlytv_hi.u1  16,384  c8f5a02d
+sex_lo.u4      16,384  27a4ff7a
+sex_hi.u3      16,384  de84fc2f
+rock_lo.u6     16,384  ec1df27b
+rock_hi.u5     16,384  8a4eccc9
+lifesci_lo.u8  16,384  b58ba9eb
+lifesci_hi.u7  16,384  e03dfa12
+```
+
+**Trivia Master (set 4) (`trvmstrc`)**
+
+```text
+File        Bytes  CRC32
+jaleco.30   4,096  9a80c5a7
+jaleco.28   4,096  70322d65
+jaleco.26   4,096  3431a2ba
+jaleco.44   4,096  dac8cff7
+jaleco.46   4,096  a97ab879
+jaleco.48   4,096  79952015
+jaleco.50   4,096  f09da428
+jaleco.64     256  e9915da8
+jaleco.2   16,384  1ad4c446
+jaleco.1   16,384  9c308849
+jaleco.4   16,384  38dd45cd
+jaleco.3   16,384  83b5465b
+jaleco.6   16,384  4a2263a7
+jaleco.5   16,384  bd31f382
+jaleco.8   16,384  b73f2e31
+jaleco.7   16,384  bf654110
+```
+
+**Trivia Master (set 5) (`trvmstrd`)**
+
+```text
+File                Bytes  CRC32
+ic30                4,096  9a80c5a7
+ic28                4,096  70322d65
+ic26                4,096  31dfa9cf
+ic44                4,096  dac8cff7
+ic46                4,096  a97ab879
+ic48                4,096  79952015
+ic50                4,096  f09da428
+ic64                  256  e9915da8
+rock_lo.u2         16,384  ec1df27b
+rock_hi.u1         16,384  8a4eccc9
+history_geo_lo.u4  16,384  15686fb3
+history_geo_hi.u3  16,384  86bb748f
+sports_lo.u6       16,384  d5317b26
+sports_hi.u5       16,384  9f706db2
+earlytv_lo.u8      16,384  dbfce45f
+earlytv_hi.u7      16,384  c8f5a02d
+```
 
 <a name="tunnelhunt"></a>
 

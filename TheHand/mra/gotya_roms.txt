@@ -1,0 +1,14 @@
+gb-06.bin 7793985a
+gb-05.bin 683d188b
+gb-04.bin 15b72f09
+gb-03.bin f34d90ab
+gb-12.bin 4993d735
+gb-11.bin 5d5eca1b
+prom.1a 4864a5a0
+prom.4c 4745b5f6
+gb-01.bin c31dba64
+gb-02.bin 65a7e284
+gb-10.bin 8101915f
+gb-09.bin 619bba76
+gb-08.bin 82f59528
+gb-07.bin 92a9f8bf

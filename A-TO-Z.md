@@ -1,6 +1,6 @@
 # All games from A to Z
 
-120 cores. The same list with the newest games first is on the [front page](README.md#games). Names that begin with "A" or "The" are sorted by the next word.
+130 cores. The same list with the newest games first is on the [front page](README.md#games). Names that begin with "A" or "The" are sorted by the next word.
 
 | Screenshot | Game | Year | Maker | Tested |
 | --- | --- | --- | --- | --- |
@@ -20,6 +20,9 @@
 | <a href="Chanbara"><img src="Chanbara/screenshot.png" alt="Chanbara" width="130" height="173"></a> | [**Chanbara**](Chanbara) | 1985 | Data East Corporation | On a 15 kHz CRT |
 | <a href="ChickenFarm"><img src="ChickenFarm/screenshot.png" alt="Chicken Farm" width="130" height="173"></a> | [**Chicken Farm**](ChickenFarm) | 1999 | LAI Games | On a 15 kHz CRT |
 | <a href="ChineseHero"><img src="ChineseHero/screenshot.png" alt="Chinese Hero / Dynamic Ski" width="130" height="173"></a> | [**Chinese Hero / Dynamic Ski**](ChineseHero) | 1984 | Taiyo System | On a 15 kHz CRT, other versions in simulation |
+| <a href="CityBomber"><img src="CityBomber/screenshot.png" alt="City Bomber" width="130" height="173"></a> | [**City Bomber**](CityBomber) | 1987 | Konami | On a 15 kHz CRT, other versions in simulation |
+| <a href="CocoLoco"><img src="CocoLoco/screenshot.png" alt="Coco Loco" width="130" height="173"></a> | [**Coco Loco**](CocoLoco) | 1981 | Petaco S.A. | On a 15 kHz CRT, other versions in simulation |
+| <a href="CommandoSega"><img src="CommandoSega/screenshot.png" alt="Commando (Sega)" width="130" height="173"></a> | [**Commando (Sega)**](CommandoSega) | 1983 | Sega | On a 15 kHz CRT |
 | <a href="CosmicChasm"><img src="CosmicChasm/screenshot.png" alt="Cosmic Chasm" width="130" height="173"></a> | [**Cosmic Chasm**](CosmicChasm) | 1983 | Cinematronics / GCE | On a 15 kHz CRT |
 | <a href="CounterSteer"><img src="CounterSteer/screenshot.png" alt="Counter Steer" width="130" height="173"></a> | [**Counter Steer**](CounterSteer) | 1985 | Data East Corporation | On a 15 kHz CRT |
 | <a href="Dai3Wakusei"><img src="Dai3Wakusei/screenshot.png" alt="Dai 3 Wakusei / Warp-1 / Runaway" width="130" height="173"></a> | [**Dai 3 Wakusei / Warp-1 / Runaway**](Dai3Wakusei) | 1979 | Sun Electronics | On a 15 kHz CRT, other versions in simulation |
@@ -37,6 +40,7 @@
 | <a href="FastInvaders"><img src="FastInvaders/screenshot.png" alt="Fast Invaders" width="130" height="173"></a> | [**Fast Invaders**](FastInvaders) | 1979 | Fiberglass | On a 15 kHz CRT |
 | <a href="FieldCombat"><img src="FieldCombat/screenshot.png" alt="Field Combat" width="130" height="173"></a> | [**Field Combat**](FieldCombat) | 1985 | Jaleco | On a 15 kHz CRT |
 | <a href="FieldGoal"><img src="FieldGoal/screenshot.png" alt="Field Goal" width="130" height="173"></a> | [**Field Goal**](FieldGoal) | 1979 | Taito | On a 15 kHz CRT, other versions in simulation |
+| <a href="FightingRoller"><img src="FightingRoller/screenshot.png" alt="Fighting Roller / Roller Aces" width="130" height="173"></a> | [**Fighting Roller / Roller Aces**](FightingRoller) | 1983 | Kaneko | On a 15 kHz CRT |
 | <a href="FiveASide"><img src="FiveASide/screenshot.png" alt="Five a Side Soccer" width="130" height="173"></a> | [**Five a Side Soccer**](FiveASide) | 1995 | Konami | On a 15 kHz CRT |
 | <a href="FlipperJack"><img src="FlipperJack/screenshot.png" alt="Flipper Jack" width="130" height="173"></a> | [**Flipper Jack**](FlipperJack) | 1983 | Jackson Co., Ltd. | On a 15 kHz CRT |
 | <a href="Ron2"><img src="Ron2/screenshot.png" alt="Futari Mahjong Ron II" width="130" height="173"></a> | [**Futari Mahjong Ron II**](Ron2) | 1981 | Sanritsu | On a 15 kHz CRT, other versions in simulation |
@@ -52,6 +56,7 @@
 | <a href="BlockChallenger"><img src="BlockChallenger/screenshot.png" alt="G.T. Block Challenger / TV Game 8080" width="130" height="173"></a> | [**G.T. Block Challenger / TV Game 8080**](BlockChallenger) | 1978 | Sun Electronics / Gifu Tokki | On a 15 kHz CRT |
 | <a href="GunDealer"><img src="GunDealer/screenshot.png" alt="Gun Dealer" width="130" height="173"></a> | [**Gun Dealer**](GunDealer) | 1990 | Dooyong | On a 15 kHz CRT, other versions in simulation |
 | <a href="HalleysComet"><img src="HalleysComet/screenshot.png" alt="Halley's Comet" width="130" height="173"></a> | [**Halley's Comet**](HalleysComet) | 1986 | Taito America (Coin-It license) | On a 15 kHz CRT, other versions in simulation |
+| <a href="TheHand"><img src="TheHand/screenshot.png" alt="The Hand / Got-Ya" width="130" height="173"></a> | [**The Hand / Got-Ya**](TheHand) | 1981 | T.I.C. | On a 15 kHz CRT, other versions in simulation |
 | <a href="Hyhoo"><img src="Hyhoo/screenshot.png" alt="Hayaoshi Taisen Quiz Hyhoo 1 and 2" width="130" height="173"></a> | [**Hayaoshi Taisen Quiz Hyhoo 1 and 2**](Hyhoo) | 1987 | Nichibutsu | On a 15 kHz CRT |
 | <a href="Himeshikibu"><img src="Himeshikibu/screenshot.png" alt="Himeshikibu / Android" width="130" height="173"></a> | [**Himeshikibu / Android**](Himeshikibu) | 1989 | Hi-Soft / Nasco | On a 15 kHz CRT, other versions in simulation |
 | <a href="ImolaGP"><img src="ImolaGP/screenshot.png" alt="Imola Grand Prix" width="130" height="173"></a> | [**Imola Grand Prix**](ImolaGP) | 1981 | RB Bologna | On a 15 kHz CRT |
@@ -74,6 +79,7 @@
 | <a href="MightyGuy"><img src="MightyGuy/screenshot.png" alt="Mighty Guy" width="130" height="173"></a> | [**Mighty Guy**](MightyGuy) | 1986 | Nichibutsu | On a 15 kHz CRT |
 | <a href="MiniGolf"><img src="MiniGolf/screenshot.png" alt="Mini Golf" width="130" height="173"></a> | [**Mini Golf**](MiniGolf) | 1978 | Atari | On a 15 kHz CRT |
 | <a href="MonkeyMagic"><img src="MonkeyMagic/screenshot.png" alt="Monkey Magic" width="130" height="173"></a> | [**Monkey Magic**](MonkeyMagic) | 1979 | Nintendo | On a 15 kHz CRT |
+| <a href="Mouser"><img src="Mouser/screenshot.png" alt="Mouser" width="130" height="173"></a> | [**Mouser**](Mouser) | 1983 | UPL | On a 15 kHz CRT, other versions in simulation |
 | <a href="NightMare"><img src="NightMare/screenshot.png" alt="Night Mare" width="130" height="173"></a> | [**Night Mare**](NightMare) | 1982 | E.F.O. | On a 15 kHz CRT, at 60 Hz |
 | <a href="OhPaipee"><img src="OhPaipee/screenshot.png" alt="Oh! Paipee" width="130" height="173"></a> | [**Oh! Paipee**](OhPaipee) | 1989 | Nichibutsu | On a 15 kHz CRT |
 | <a href="PanicRoad"><img src="PanicRoad/screenshot.png" alt="Panic Road" width="130" height="173"></a> | [**Panic Road**](PanicRoad) | 1986 | Seibu Kaihatsu (Taito license) | On a 15 kHz CRT, other versions in simulation |
@@ -92,9 +98,12 @@
 | <a href="RedlineRacer"><img src="RedlineRacer/screenshot.png" alt="Redline Racer" width="130" height="173"></a> | [**Redline Racer**](RedlineRacer) | 1987 | Cinematronics (Tradewest license) | On a 15 kHz CRT |
 | <a href="RocknTread"><img src="RocknTread/screenshot.png" alt="Rock'n Tread / Rock'n 2 / 3 / 4" width="130" height="173"></a> | [**Rock'n Tread / Rock'n 2 / 3 / 4**](RocknTread) | 1999 | Jaleco | On a 15 kHz CRT |
 | <a href="RotaryFighter"><img src="RotaryFighter/screenshot.png" alt="Rotary Fighter / Space Stranger" width="130" height="173"></a> | [**Rotary Fighter / Space Stranger**](RotaryFighter) | 1979 | Kasco | On a 15 kHz CRT |
+| <a href="Route16"><img src="Route16/screenshot.png" alt="Route 16 / Speak & Rescue" width="130" height="173"></a> | [**Route 16 / Speak & Rescue**](Route16) | 1980 and 1981 | Sun Electronics | On a 15 kHz CRT, other versions in simulation |
 | <a href="SafariRally"><img src="SafariRally/screenshot.png" alt="Safari Rally" width="130" height="173"></a> | [**Safari Rally**](SafariRally) | 1979 | SNK | On a 15 kHz CRT, other versions in simulation |
+| <a href="SamuraiNihonIchi"><img src="SamuraiNihonIchi/screenshot.png" alt="Samurai Nihon-Ichi / Mission 660 / VS Gong Fight" width="130" height="173"></a> | [**Samurai Nihon-Ichi / Mission 660 / VS Gong Fight**](SamuraiNihonIchi) | 1984 to 1986 | Kaneko / Wood Place | On a 15 kHz CRT, other versions in simulation |
 | <a href="SkyFox"><img src="SkyFox/screenshot.png" alt="Sky Fox / Exerizer" width="130" height="173"></a> | [**Sky Fox / Exerizer**](SkyFox) | 1987 | Jaleco (Nichibutsu USA license) | On a 15 kHz CRT, other versions in simulation |
 | <a href="SpaceBugger"><img src="SpaceBugger/screenshot.png" alt="Space Bugger" width="130" height="173"></a> | [**Space Bugger**](SpaceBugger) | 1981 | Game-A-Tron | On a 15 kHz CRT |
+| <a href="SpaceCyclone"><img src="SpaceCyclone/screenshot.png" alt="Space Cyclone" width="130" height="173"></a> | [**Space Cyclone**](SpaceCyclone) | 1980 | Taito | On a 15 kHz CRT |
 | <a href="SpaceForce"><img src="SpaceForce/screenshot.png" alt="Space Force / Meteoroids" width="130" height="173"></a> | [**Space Force / Meteoroids**](SpaceForce) | 1980 | Venture Line | On a 15 kHz CRT |
 | <a href="SpaceGuerrilla"><img src="SpaceGuerrilla/screenshot.png" alt="Space Guerrilla" width="130" height="173"></a> | [**Space Guerrilla**](SpaceGuerrilla) | 1979 | Omori Electric Co., Ltd. | On a 15 kHz CRT |
 | <a href="SpecialForces"><img src="SpecialForces/screenshot.png" alt="Special Forces 1 and 2" width="130" height="173"></a> | [**Special Forces 1 and 2**](SpecialForces) | 1985 | Senko Industries (Magic Electronics Inc. license) | On a 15 kHz CRT |
@@ -116,6 +125,7 @@
 | <a href="TournamentArkanoid"><img src="TournamentArkanoid/screenshot.png" alt="Tournament Arkanoid" width="130" height="173"></a> | [**Tournament Arkanoid**](TournamentArkanoid) | 1987 | Taito America (Romstar license) | On a 15 kHz CRT |
 | <a href="TriSports"><img src="TriSports/screenshot.png" alt="Tri-Sports" width="130" height="173"></a> | [**Tri-Sports**](TriSports) | 1989 | Bally Midway | On a 15 kHz CRT |
 | <a href="TriviaWhiz"><img src="TriviaWhiz/screenshot.png" alt="Trivia ? Whiz" width="130" height="173"></a> | [**Trivia ? Whiz**](TriviaWhiz) | 1985 | Merit | On a 15 kHz CRT, other versions in simulation |
+| <a href="TriviaMaster"><img src="TriviaMaster/screenshot.png" alt="Trivia Master / Trivia Genius" width="130" height="173"></a> | [**Trivia Master / Trivia Genius**](TriviaMaster) | 1985 | Enerdyne Technologies Inc. | On a 15 kHz CRT, other versions in simulation |
 | <a href="TunnelHunt"><img src="TunnelHunt/screenshot.png" alt="Tunnel Hunt" width="130" height="173"></a> | [**Tunnel Hunt**](TunnelHunt) | 1981 | Atari | On a 15 kHz CRT |
 | <a href="UpYourAlley"><img src="UpYourAlley/screenshot.png" alt="Up Your Alley / Alley Master" width="130" height="173"></a> | [**Up Your Alley / Alley Master**](UpYourAlley) | 1987 | Cinematronics | On a 15 kHz CRT |
 | <a href="Vampire"><img src="Vampire/screenshot.png" alt="Vampire" width="130" height="173"></a> | [**Vampire**](Vampire) | 1983 | Entertainment Enterprises, Ltd. | On a 15 kHz CRT |

@@ -1,0 +1,7 @@
+`verilator_config
+public_flat_rw -module "dpram" -var "mem"
+public_flat_rw -module "thehand_board" -var "scroll"
+public_flat_rw -module "thehand_board" -var "flip"
+public_flat_rw -module "thehand_board" -var "wdog"
+public_flat_rw -module "thehand_board" -var "held"
+public_flat_rw -module "thehand_board" -var "vb_old"

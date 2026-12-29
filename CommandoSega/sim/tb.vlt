@@ -1,0 +1,17 @@
+`verilator_config
+public_flat_rd -module "commsega_board" -var "a"
+public_flat_rd -module "commsega_board" -var "dout"
+public_flat_rd -module "commsega_board" -var "wr"
+public_flat_rd -module "commsega_board" -var "sa"
+public_flat_rd -module "commsega_board" -var "sdo"
+public_flat_rd -module "commsega_board" -var "swr"
+public_flat_rd -module "commsega_board" -var "vbl_start"
+public_flat_rd -module "commsega_board" -var "latch"
+public_flat_rd -module "commsega_board" -var "shape"
+public_flat_rd -module "commsega_board" -var "dog"
+public_flat_rd -module "commsega_board" -var "sum"
+public_flat_rd -module "commsega_board" -var "hold"
+public_flat_rd -module "commsega_board" -var "h"
+public_flat_rd -module "commsega_board" -var "v"
+public_flat_rd -module "dpram" -var "mem"
+lint_off

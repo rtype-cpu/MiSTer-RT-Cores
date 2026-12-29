@@ -1,0 +1,22 @@
+200 DSW Coin 1 1
+206 DSW Coin 1 0
+300 DSW 1 Player Start 1
+306 DSW 1 Player Start 0
+500 P1 P1 Left 1
+560 P1 P1 Left 0
+560 P1 P1 Up 1
+640 P1 P1 Up 0
+640 P1 P1 Right 1
+760 P1 P1 Right 0
+760 P1 P1 Down 1
+900 P1 P1 Down 0
+900 P1 P1 Rock 1
+910 P1 P1 Rock 0
+920 P1 P1 Left 1
+1100 P1 P1 Left 0
+1100 P1 P1 Up 1
+1300 P1 P1 Up 0
+1300 P1 P1 Scissors 1
+1310 P1 P1 Scissors 0
+1320 P1 P1 Right 1
+1500 P1 P1 Right 0

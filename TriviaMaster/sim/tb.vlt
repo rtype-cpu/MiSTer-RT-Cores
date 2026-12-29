@@ -1,0 +1,15 @@
+`verilator_config
+public_flat_rd -module "trivia_board" -var "a"
+public_flat_rd -module "trivia_board" -var "cpu_do"
+public_flat_rd -module "trivia_board" -var "mwr"
+public_flat_rd -module "trivia_board" -var "mreq_n"
+public_flat_rd -module "trivia_board" -var "m1_n"
+public_flat_rw -module "nb8202" -var "h"
+public_flat_rw -module "nb8202" -var "v"
+public_flat_rd -module "dpram" -var "mem"
+public_flat_rd -module "trivia_board" -var "wait_n"
+public_flat_rd -module "trivia_board" -var "vc"
+public_flat_rd -module "trivia_board" -var "rd_n"
+public_flat_rw -module "dpram2" -var "mem"
+public_flat_rw -module "t80_0_1_0_1_2_3_4_5_6_7" -var "r"
+lint_off

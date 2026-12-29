@@ -1,0 +1,462 @@
+TRIVIA MASTER: COMPARISON WITH MAME 0.276 (2026-12-26)
+Same input in both, times of MAME in the core. Compared for every picture: 1 KB work RAM and both character layers;
+every 3rd picture dot by dot; every write to the picture, sound and question ports with its value, order and time.
+"change while they are drawn": MAME draws a picture in one moment, the core line by line. "1 of 1000 not equal, most 1": one write fell on the moment of the snapshot.
+The stack area differs by one register pair that was never set (FFFF in MAME, 0000 in the core). Sets 2 to 5 and Trivia Genius start their random
+numbers from the refresh register; it was given MAME's value so that both ask the same questions (they differed by one round of a wait loop).
+Switches with Cabinet = Cocktail (0xC.) and a turned picture: the middle of MAME's picture is one dot off; with that dot allowed for, every still picture is equal.
+
+== demo_trvmstr: trvmstr 1500 pictures, input demo, switches 0x44
+   RAM: 1500 of 1500 frames equal
+   upper layer: 1500 of 1500 frames equal
+   lower layer: 1500 of 1500 frames equal
+   pictures: 495 of 500 equal, 5 of the others change while they are drawn; rest []; most 28155
+   port and sound writes: first 5334 of 5334 / 5334 equal, ours -33 to 0 cycles later
+   coins (NMI): 0 / 0 []
+== demo2_trvmstra: trvmstra 1500 pictures, input demo, switches 0x44
+   RAM: 1500 of 1500 frames equal
+   upper layer: 1500 of 1500 frames equal
+   lower layer: 1500 of 1500 frames equal
+   pictures: 495 of 500 equal, 5 of the others change while they are drawn; rest []; most 28117
+   port and sound writes: first 5334 of 5334 / 5334 equal, ours -33 to 0 cycles later
+   coins (NMI): 0 / 0 []
+== demo2_trvmstrb: trvmstrb 1500 pictures, input demo, switches 0x44
+   RAM: 1500 of 1500 frames equal
+   upper layer: 1500 of 1500 frames equal
+   lower layer: 1500 of 1500 frames equal
+   pictures: 495 of 500 equal, 5 of the others change while they are drawn; rest []; most 28117
+   port and sound writes: first 5334 of 5334 / 5334 equal, ours -33 to 0 cycles later
+   coins (NMI): 0 / 0 []
+== demo2_trvmstrc: trvmstrc 1500 pictures, input demo, switches 0x44
+   RAM: 1500 of 1500 frames equal
+   upper layer: 1500 of 1500 frames equal
+   lower layer: 1500 of 1500 frames equal
+   pictures: 495 of 500 equal, 5 of the others change while they are drawn; rest []; most 28117
+   port and sound writes: first 5334 of 5334 / 5334 equal, ours -33 to 0 cycles later
+   coins (NMI): 0 / 0 []
+== demo2_trvmstrd: trvmstrd 1500 pictures, input demo, switches 0x44
+   RAM: 1500 of 1500 frames equal
+   upper layer: 1500 of 1500 frames equal
+   lower layer: 1500 of 1500 frames equal
+   pictures: 495 of 500 equal, 5 of the others change while they are drawn; rest []; most 28117
+   port and sound writes: first 5334 of 5334 / 5334 equal, ours -33 to 0 cycles later
+   coins (NMI): 0 / 0 []
+== demo2_trvgns: trvgns 1500 pictures, input demo, switches 0x44
+   RAM: 1500 of 1500 frames equal
+   upper layer: 1500 of 1500 frames equal
+   lower layer: 1500 of 1500 frames equal
+   pictures: 495 of 500 equal, 5 of the others change while they are drawn; rest []; most 28562
+   port and sound writes: first 5334 of 5334 / 5334 equal, ours -33 to 0 cycles later
+   coins (NMI): 0 / 0 []
+== play1: trvmstr 2200 pictures, input play1, switches 0x44
+   RAM: 2200 of 2200 frames equal
+   upper layer: 2200 of 2200 frames equal
+   lower layer: 2200 of 2200 frames equal
+   pictures: 706 of 733 equal, 27 of the others change while they are drawn; rest []; most 28155
+   port and sound writes: first 54321 of 54321 / 54321 equal, ours -33 to 0 cycles later
+   coins (NMI): 2 / 2 [-2, -2]
+== play2: trvmstr 2200 pictures, input play2, switches 0x44
+   RAM: 2200 of 2200 frames equal
+   upper layer: 2200 of 2200 frames equal
+   lower layer: 2199 of 2200 frames equal, first [(494, 1)], most 1
+   pictures: 704 of 733 equal, 29 of the others change while they are drawn; rest []; most 28155
+   port and sound writes: first 52738 of 52738 / 52738 equal, ours -33 to 0 cycles later
+   coins (NMI): 3 / 3 [-2, -2, -2]
+== play3: trvmstr 2200 pictures, input play3, switches 0x44
+   RAM: 2200 of 2200 frames equal
+   upper layer: 2200 of 2200 frames equal
+   lower layer: 2200 of 2200 frames equal
+   pictures: 710 of 733 equal, 23 of the others change while they are drawn; rest []; most 28155
+   port and sound writes: first 36433 of 36433 / 36433 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, -2]
+== play4: trvmstr 2200 pictures, input play4, switches 0x44
+   RAM: 2200 of 2200 frames equal
+   upper layer: 2200 of 2200 frames equal
+   lower layer: 2200 of 2200 frames equal
+   pictures: 709 of 733 equal, 24 of the others change while they are drawn; rest []; most 28155
+   port and sound writes: first 39857 of 39857 / 39857 equal, ours -33 to 0 cycles later
+   coins (NMI): 5 / 5 [-2, -2, 11, 6, -2]
+== play_trvmstra: trvmstra 2200 pictures, input play2, switches 0x44
+   RAM: 2200 of 2200 frames equal
+   upper layer: 2200 of 2200 frames equal
+   lower layer: 2200 of 2200 frames equal
+   pictures: 702 of 733 equal, 31 of the others change while they are drawn; rest []; most 28117
+   port and sound writes: first 30514 of 30514 / 30514 equal, ours -33 to 0 cycles later
+   coins (NMI): 3 / 3 [-2, -2, -2]
+== play_trvmstrb: trvmstrb 2200 pictures, input play2, switches 0x44
+   RAM: 2200 of 2200 frames equal
+   upper layer: 2200 of 2200 frames equal
+   lower layer: 2200 of 2200 frames equal
+   pictures: 702 of 733 equal, 31 of the others change while they are drawn; rest []; most 28117
+   port and sound writes: first 45947 of 45947 / 45947 equal, ours -33 to 0 cycles later
+   coins (NMI): 3 / 3 [-2, -2, -2]
+== play_trvmstrc: trvmstrc 2200 pictures, input play2, switches 0x44
+   RAM: 2200 of 2200 frames equal
+   upper layer: 2200 of 2200 frames equal
+   lower layer: 2199 of 2200 frames equal, first [(480, 1)], most 1
+   pictures: 703 of 733 equal, 30 of the others change while they are drawn; rest []; most 28117
+   port and sound writes: first 47757 of 47757 / 47757 equal, ours -33 to 0 cycles later
+   coins (NMI): 3 / 3 [-2, -2, 6]
+== play_trvmstrd: trvmstrd 2200 pictures, input play2, switches 0x44
+   RAM: 2200 of 2200 frames equal
+   upper layer: 2200 of 2200 frames equal
+   lower layer: 2200 of 2200 frames equal
+   pictures: 705 of 733 equal, 28 of the others change while they are drawn; rest []; most 28117
+   port and sound writes: first 36833 of 36833 / 36833 equal, ours -33 to 0 cycles later
+   coins (NMI): 3 / 3 [-2, -2, -2]
+== play_trvgns: trvgns 2200 pictures, input play2, switches 0x44
+   RAM: 2200 of 2200 frames equal
+   upper layer: 2200 of 2200 frames equal
+   lower layer: 2199 of 2200 frames equal, first [(204, 1)], most 1
+   pictures: 703 of 733 equal, 30 of the others change while they are drawn; rest []; most 28562
+   port and sound writes: first 60276 of 60276 / 60276 equal, ours -33 to 0 cycles later
+   coins (NMI): 3 / 3 [11, 6, -2]
+== coins: trvmstr 1500 pictures, input coins, switches 0x44
+   RAM: 1500 of 1500 frames equal
+   upper layer: 1500 of 1500 frames equal
+   lower layer: 1500 of 1500 frames equal
+   pictures: 295 of 300 equal, 5 of the others change while they are drawn; rest []; most 62
+   port and sound writes: first 5722 of 5722 / 5722 equal, ours -33 to 0 cycles later
+   coins (NMI): 6 / 6 [-2, -2, -2, 6, -2, -2]
+== test: trvmstr 2600 pictures, input test, switches 0x44
+   RAM: 2600 of 2600 frames equal
+   upper layer: 2600 of 2600 frames equal
+   lower layer: 2598 of 2600 frames equal, first [(154, 1), (333, 1)], most 1
+   pictures: 852 of 867 equal, 15 of the others change while they are drawn; rest []; most 28672
+   port and sound writes: first 7596 of 7596 / 7596 equal, ours -33 to 0 cycles later
+   coins (NMI): 0 / 0 []
+== test_a: trvmstra 2600 pictures, input test, switches 0x44
+   RAM: 2600 of 2600 frames equal
+   upper layer: 2600 of 2600 frames equal
+   lower layer: 2598 of 2600 frames equal, first [(244, 1), (881, 1)], most 1
+   pictures: 852 of 867 equal, 15 of the others change while they are drawn; rest []; most 28672
+   port and sound writes: first 7596 of 7596 / 7596 equal, ours -33 to 0 cycles later
+   coins (NMI): 0 / 0 []
+== sw_0x45: trvmstr 1000 pictures, input fast, switches 0x45
+   RAM: 1000 of 1000 frames equal
+   upper layer: 1000 of 1000 frames equal
+   lower layer: 999 of 1000 frames equal, first [(269, 1)], most 1
+   pictures: 321 of 333 equal, 12 of the others change while they are drawn; rest []; most 28149
+   port and sound writes: first 15742 of 15742 / 15742 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, 10]
+== sw_0x46: trvmstr 1000 pictures, input fast, switches 0x46
+   RAM: 1000 of 1000 frames equal
+   upper layer: 1000 of 1000 frames equal
+   lower layer: 999 of 1000 frames equal, first [(269, 1)], most 1
+   pictures: 318 of 333 equal, 15 of the others change while they are drawn; rest []; most 28155
+   port and sound writes: first 15742 of 15742 / 15742 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, 2]
+== sw_0x47: trvmstr 1000 pictures, input fast, switches 0x47
+   RAM: 1000 of 1000 frames equal
+   upper layer: 1000 of 1000 frames equal
+   lower layer: 1000 of 1000 frames equal
+   pictures: 321 of 333 equal, 12 of the others change while they are drawn; rest []; most 28153
+   port and sound writes: first 15742 of 15742 / 15742 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, -2]
+== sw_0x40: trvmstr 1000 pictures, input fast, switches 0x40
+   RAM: 1000 of 1000 frames equal
+   upper layer: 1000 of 1000 frames equal
+   lower layer: 998 of 1000 frames equal, first [(270, 1), (547, 1)], most 1
+   pictures: 318 of 333 equal, 15 of the others change while they are drawn; rest []; most 28203
+   port and sound writes: first 15742 of 15742 / 15742 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, -9]
+== sw_0x4c: trvmstr 1000 pictures, input fast, switches 0x4c
+   RAM: 1000 of 1000 frames equal
+   upper layer: 1000 of 1000 frames equal
+   lower layer: 1000 of 1000 frames equal
+   pictures: 318 of 333 equal, 15 of the others change while they are drawn; rest []; most 28155
+   port and sound writes: first 15742 of 15742 / 15742 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, -2]
+== sw_0x54: trvmstr 1000 pictures, input fast, switches 0x54
+   RAM: 999 of 1000 frames equal, first [(903, 1)], most 1
+   upper layer: 1000 of 1000 frames equal
+   lower layer: 1000 of 1000 frames equal
+   pictures: 322 of 333 equal, 11 of the others change while they are drawn; rest []; most 28155
+   port and sound writes: first 16307 of 16307 / 16307 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, -2]
+== sw_0x64: trvmstr 1000 pictures, input fast, switches 0x64
+   RAM: 1000 of 1000 frames equal
+   upper layer: 1000 of 1000 frames equal
+   lower layer: 1000 of 1000 frames equal
+   pictures: 318 of 333 equal, 15 of the others change while they are drawn; rest []; most 28155
+   port and sound writes: first 15742 of 15742 / 15742 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, -2]
+== sw_0x74: trvmstr 1000 pictures, input fast, switches 0x74
+   RAM: 1000 of 1000 frames equal
+   upper layer: 1000 of 1000 frames equal
+   lower layer: 998 of 1000 frames equal, first [(547, 1), (548, 1)], most 1
+   pictures: 319 of 333 equal, 14 of the others change while they are drawn; rest []; most 28155
+   port and sound writes: first 15742 of 15742 / 15742 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, -2]
+== sw_0x04: trvmstr 1000 pictures, input fast, switches 0x04
+   RAM: 1000 of 1000 frames equal
+   upper layer: 1000 of 1000 frames equal
+   lower layer: 999 of 1000 frames equal, first [(548, 1)], most 1
+   pictures: 318 of 333 equal, 15 of the others change while they are drawn; rest []; most 28155
+   port and sound writes: first 15742 of 15742 / 15742 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, -2]
+== sw_0xc4: trvmstr 1000 pictures, input fast, switches 0xc4
+   RAM: 1000 of 1000 frames equal
+   upper layer: 1000 of 1000 frames equal
+   lower layer: 1000 of 1000 frames equal
+   pictures: 275 of 333 equal, 15 of the others change while they are drawn; rest [(309, 10711), (312, 10711), (315, 10711), (318, 10711), (321, 10711), (324, 10711), (32
+   port and sound writes: first 15742 of 15742 / 15742 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, -2]
+== sw_0xc0: trvmstr 1000 pictures, input fast, switches 0xc0
+   RAM: 1000 of 1000 frames equal
+   upper layer: 1000 of 1000 frames equal
+   lower layer: 998 of 1000 frames equal, first [(270, 1), (547, 1)], most 1
+   pictures: 318 of 333 equal, 15 of the others change while they are drawn; rest []; most 28203
+   port and sound writes: first 15742 of 15742 / 15742 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, -9]
+== sw_0xc6: trvmstr 1000 pictures, input fast, switches 0xc6
+   RAM: 1000 of 1000 frames equal
+   upper layer: 1000 of 1000 frames equal
+   lower layer: 1000 of 1000 frames equal
+   pictures: 50 of 333 equal, 17 of the others change while they are drawn; rest [(27, 7308), (30, 7308), (33, 7308), (36, 7308), (39, 7308), (42, 7308), (45, 7308), (48,
+   port and sound writes: first 7193 of 7193 / 7193 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, -2]
+== sw_0xc2: trvmstr 1000 pictures, input fast, switches 0xc2
+   RAM: 1000 of 1000 frames equal
+   upper layer: 1000 of 1000 frames equal
+   lower layer: 999 of 1000 frames equal, first [(21, 1)], most 1
+   pictures: 7 of 333 equal, 18 of the others change while they are drawn; rest [(27, 7308), (30, 7308), (33, 7308), (36, 7308), (39, 7308), (42, 7308), (45, 7308), (48, 
+   port and sound writes: first 7193 of 7193 / 7193 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, -2]
+== sw_0xc5: trvmstr 1000 pictures, input fast, switches 0xc5
+   RAM: 1000 of 1000 frames equal
+   upper layer: 1000 of 1000 frames equal
+   lower layer: 999 of 1000 frames equal, first [(269, 1)], most 1
+   pictures: 278 of 333 equal, 12 of the others change while they are drawn; rest [(309, 16914), (312, 16914), (315, 16914), (318, 16914), (321, 16914), (324, 16914), (32
+   port and sound writes: first 15742 of 15742 / 15742 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, 10]
+== sw_0xc7: trvmstr 1000 pictures, input fast, switches 0xc7
+   RAM: 1000 of 1000 frames equal
+   upper layer: 1000 of 1000 frames equal
+   lower layer: 1000 of 1000 frames equal
+   pictures: 50 of 333 equal, 18 of the others change while they are drawn; rest [(27, 7254), (30, 7254), (33, 7254), (36, 7254), (39, 7254), (42, 7254), (45, 7254), (48,
+   port and sound writes: first 7193 of 7193 / 7193 equal, ours -33 to 0 cycles later
+   coins (NMI): 4 / 4 [-2, -2, -2, -2]
+
+TIMES OF THE BOARD, INPUT FROM PADS
+== b_pos: trvmstr 190 pictures, input pos, switches 0x44
+shortest and longest: line 61.50 64.17 us, hsync 4.67 4.67 us, picture 15.424 16.448 ms, vsync 256.0 256.0 us, 0 dots without a sync in time
+15.625 kHz 60.798 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+15.625 kHz 61.035 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+15.625 kHz 61.044 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+15.625 kHz 64.834 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+190 frames, 0 pictures of wrong size; 12.95 % of the time waiting for character RAM, 4773 of 4773 writes to it while the picture is drawn, 0 writes 0 reads 4400-7FFF
+out/b_pos 190 pictures of 49152.0 cycles; main loop passes in a picture {1: 130} ; organ notes 1 ; tone writes 1 ; question bytes 0
+== b_pads: trvmstr 950 pictures, input pads, switches 0x44
+shortest and longest: line 64.00 64.00 us, hsync 4.67 4.67 us, picture 16.384 16.384 ms, vsync 256.0 256.0 us, 0 dots without a sync in time
+15.625 kHz 61.035 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+950 frames, 0 pictures of wrong size; 8.81 % of the time waiting for character RAM, 25726 of 35024 writes to it while the picture is drawn, 30750 writes 0 reads 4400-7FFF
+out/b_pads 950 pictures of 49152.0 cycles; main loop passes in a picture {1: 755, 0: 129, 711: 2, 1229: 2, 108: 2} ; organ notes 389 ; tone writes 3 ; question bytes 96
+== b_snd5: trvmstrd 1500 pictures, input snd, switches 0x44
+shortest and longest: line 64.00 64.00 us, hsync 4.67 4.67 us, picture 16.384 16.384 ms, vsync 256.0 256.0 us, 0 dots without a sync in time
+15.625 kHz 61.035 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+1500 frames, 0 pictures of wrong size; 4.45 % of the time waiting for character RAM, 17715 of 23545 writes to it while the picture is drawn, 0 writes 0 reads 4400-7FFF
+out/b_snd5 1500 pictures of 49152.0 cycles; main loop passes in a picture {1: 1314, 0: 126} ; organ notes 497 ; tone writes 46 ; question bytes 3581
+== b_long: trvmstr 8000 pictures, input long, switches 0x44
+shortest and longest: line 64.00 64.00 us, hsync 4.67 4.67 us, picture 16.384 16.384 ms, vsync 256.0 256.0 us, 0 dots without a sync in time
+15.625 kHz 61.035 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+8000 frames, 0 pictures of wrong size; 4.04 % of the time waiting for character RAM, 108847 of 149574 writes to it while the picture is drawn, 10 writes 0 reads 4400-7FFF
+out/b_long 8000 pictures of 49152.0 cycles; main loop passes in a picture {1: 5829, 0: 2111} ; organ notes 2227 ; tone writes 1768 ; question bytes 125955
+== b_long5: trvmstrd 8000 pictures, input long, switches 0x44
+shortest and longest: line 64.00 64.00 us, hsync 4.67 4.67 us, picture 16.384 16.384 ms, vsync 256.0 256.0 us, 0 dots without a sync in time
+15.625 kHz 61.035 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+8000 frames, 0 pictures of wrong size; 3.92 % of the time waiting for character RAM, 106769 of 144243 writes to it while the picture is drawn, 10 writes 0 reads 4400-7FFF
+out/b_long5 8000 pictures of 49152.0 cycles; main loop passes in a picture {1: 6342, 0: 1598} ; organ notes 2042 ; tone writes 1242 ; question bytes 51585
+
+TIMING OF THE BUILD, smallest slack for each clock
+Type  : Setup 'pll_hdmi|pll_hdmi_inst'	Slack : 0.245
+Type  : Setup 'sysmem|fpga_interfaces|clocks_resets|h2f_user0_clk'	Slack : 3.594
+Type  : Setup 'spi_sck'	Slack : 5.354
+Type  : Setup 'emu|pll|pll_inst'	Slack : 5.774
+Type  : Setup 'FPGA_CLK1_50'	Slack : 7.112
+Type  : Setup 'FPGA_CLK2_50'	Slack : 12.126
+Type  : Setup 'pll_audio|pll_audio_inst'	Slack : 15.635
+Type  : Hold 'pll_hdmi|pll_hdmi_inst'	Slack : 0.167
+Type  : Hold 'emu|pll|pll_inst'	Slack : 0.248
+Type  : Hold 'sysmem|fpga_interfaces|clocks_resets|h2f_user0_clk'	Slack : 0.294
+Type  : Hold 'pll_audio|pll_audio_inst'	Slack : 0.319
+Type  : Hold 'spi_sck'	Slack : 0.339
+Type  : Hold 'FPGA_CLK2_50'	Slack : 0.343
+Type  : Hold 'FPGA_CLK1_50'	Slack : 0.353
+Type  : Recovery 'pll_hdmi|pll_hdmi_inst'	Slack : 3.828
+Type  : Recovery 'sysmem|fpga_interfaces|clocks_resets|h2f_user0_clk'	Slack : 7.261
+Type  : Recovery 'emu|pll|pll_inst'	Slack : 12.647
+Type  : Recovery 'FPGA_CLK1_50'	Slack : 16.968
+Type  : Removal 'pll_hdmi|pll_hdmi_inst'	Slack : 0.772
+Type  : Removal 'FPGA_CLK1_50'	Slack : 1.054
+Type  : Removal 'sysmem|fpga_interfaces|clocks_resets|h2f_user0_clk'	Slack : 1.548
+Type  : Removal 'emu|pll|pll_inst'	Slack : 1.707
+Type  : Minimum Pulse Width 'emu|pll|pll_inst|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'	Slack : 1.041
+Type  : Minimum Pulse Width 'pll_hdmi|pll_hdmi_inst|altera_pll_i|cyclonev_pll|fpll_0|fpll|vcoph[0]'	Slack : 1.122
+Type  : Minimum Pulse Width 'pll_audio|pll_audio_inst|altera_pll_i|general[0].gpll~FRACTIONAL_PLL|vcoph[0]'	Slack : 1.196
+Type  : Minimum Pulse Width 'pll_hdmi|pll_hdmi_inst'	Slack : 1.931
+Type  : Minimum Pulse Width 'sysmem|fpga_interfaces|clocks_resets|h2f_user0_clk'	Slack : 3.592
+Type  : Minimum Pulse Width 'spi_sck'	Slack : 4.207
+Type  : Minimum Pulse Width 'emu|pll|pll_inst'	Slack : 8.988
+Type  : Minimum Pulse Width 'FPGA_CLK2_50'	Slack : 9.205
+Type  : Minimum Pulse Width 'FPGA_CLK1_50'	Slack : 9.208
+Type  : Minimum Pulse Width 'FPGA_CLK3_50'	Slack : 9.730
+Type  : Minimum Pulse Width 'pll_audio|pll_audio_inst'	Slack : 18.918
+
+ADDED LATER: two whole games of set 5 against MAME, every 5th picture
+== game1: trvmstrd 8400 pictures, input one_mame, switches 0x44
+   RAM: 8400 of 8400 frames equal
+   upper layer: 8400 of 8400 frames equal
+   lower layer: 8399 of 8400 frames equal, first [(305, 1)], most 1
+   pictures: 1651 of 1680 equal, 29 of the others change while they are drawn; rest []; most 28616
+   port and sound writes: first 191290 of 191290 / 191290 equal, ours -33 to 0 cycles later
+   coins (NMI): 1 / 1 [-2]
+== game2: trvmstrd 6700 pictures, input cab_mame, switches 0x44
+   RAM: 6699 of 6700 frames equal, first [(4982, 1)], most 1
+   upper layer: 6700 of 6700 frames equal
+   lower layer: 6698 of 6700 frames equal, first [(964, 1), (965, 1)], most 1
+   pictures: 1319 of 1340 equal, 21 of the others change while they are drawn; rest []; most 4134
+   port and sound writes: first 102378 of 102378 / 102378 equal, ours -33 to 0 cycles later
+   coins (NMI): 2 / 2 [-2, 10]
+
+TIMES OF THE BOARD, INPUT FROM PADS, second round
+== a_pos: trvmstrd 190 pictures, input pos, switches 0x44
+shortest and longest: line 61.50 64.17 us, hsync 4.67 4.67 us, picture 15.424 16.448 ms, vsync 256.0 256.0 us, 0 dots without a sync in time, 0 dots of sync inside the picture
+15.625 kHz 60.798 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+15.625 kHz 61.035 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+15.625 kHz 61.044 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+15.625 kHz 64.834 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+190 frames, 0 pictures of wrong size; 12.97 % of the time waiting for character RAM, 4773 of 4773 writes to it while the picture is drawn, 0 writes 0 reads 4400-7FFF
+out/a_pos 190 pictures of 49152.0 cycles; main loop passes in a picture {1: 130} ; organ notes 1 ; tone writes 1 ; question bytes 0
+== a_five1: trvmstr 18400 pictures, input five, switches 0x44
+shortest and longest: line 64.00 64.00 us, hsync 4.67 4.67 us, picture 16.384 16.384 ms, vsync 256.0 256.0 us, 0 dots without a sync in time, 0 dots of sync inside the picture
+15.625 kHz 61.035 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+18400 frames, 0 pictures of wrong size; 3.53 % of the time waiting for character RAM, 228468 of 307348 writes to it while the picture is drawn, 22 writes 0 reads 4400-7FFF
+out/a_five1 18400 pictures of 49152.0 cycles; main loop passes in a picture {1: 14462, 0: 3878} ; organ notes 4504 ; tone writes 3130 ; question bytes 170710
+== a_five5: trvmstrd 18400 pictures, input five, switches 0x44
+shortest and longest: line 64.00 64.00 us, hsync 4.67 4.67 us, picture 16.384 16.384 ms, vsync 256.0 256.0 us, 0 dots without a sync in time, 0 dots of sync inside the picture
+15.625 kHz 61.035 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+18400 frames, 0 pictures of wrong size; 3.73 % of the time waiting for character RAM, 234112 of 321421 writes to it while the picture is drawn, 32 writes 0 reads 4400-7FFF
+out/a_five5 18400 pictures of 49152.0 cycles; main loop passes in a picture {1: 14261, 0: 4079} ; organ notes 5063 ; tone writes 3569 ; question bytes 130318
+== a_cab: trvmstrd 7000 pictures, input cab, switches 0x44
+shortest and longest: line 64.00 64.00 us, hsync 4.67 4.67 us, picture 16.384 16.384 ms, vsync 256.0 256.0 us, 0 dots without a sync in time, 0 dots of sync inside the picture
+15.625 kHz 61.035 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+7000 frames, 0 pictures of wrong size; 3.87 % of the time waiting for character RAM, 98686 of 128042 writes to it while the picture is drawn, 134 writes 0 reads 4400-7FFF
+out/a_cab 7000 pictures of 49152.0 cycles; main loop passes in a picture {1: 5753, 0: 1187} ; organ notes 1490 ; tone writes 926 ; question bytes 31624
+== a_q7: trvmstrd 14000 pictures, input one, switches 0x44
+shortest and longest: line 64.00 64.00 us, hsync 4.67 4.67 us, picture 16.384 16.384 ms, vsync 256.0 256.0 us, 0 dots without a sync in time, 0 dots of sync inside the picture
+15.625 kHz 61.035 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+14000 frames, 0 pictures of wrong size; 3.86 % of the time waiting for character RAM, 224600 of 279343 writes to it while the picture is drawn, 482 writes 0 reads 4400-7FFF
+out/a_q7 14000 pictures of 49152.0 cycles; main loop passes in a picture {1: 12263, 0: 1677} ; organ notes 1866 ; tone writes 1313 ; question bytes 69950
+== a_q5: trvmstrd 14000 pictures, input one, switches 0x0c
+shortest and longest: line 64.00 64.00 us, hsync 4.67 4.67 us, picture 16.384 16.384 ms, vsync 256.0 256.0 us, 0 dots without a sync in time, 0 dots of sync inside the picture
+15.625 kHz 61.035 Hz, hsync 4.67 us, vsync 4.0 lines, 288 x 224
+14000 frames, 0 pictures of wrong size; 4.08 % of the time waiting for character RAM, 248387 of 303788 writes to it while the picture is drawn, 654 writes 0 reads 4400-7FFF
+out/a_q5 14000 pictures of 49152.0 cycles; main loop passes in a picture {1: 12738, 0: 1202} ; organ notes 1599 ; tone writes 951 ; question bytes 36574
+
+WHAT THE GAME DID WITH EACH SWITCH (times of the board)
+  Orientation 0 1 2 3   seen on the title. With Cocktail, 2 and 3 are exact half turns of 0 and 1: 49 of 49 pictures each.
+  Turn for Players      Cocktail: player 2 gets the turned picture and the second pad. Off: neither.
+  Show Correct Answer   Yes: "CORRECT ANSWER: B". No: only RIGHT or WRONG.
+  Coinage               3 coins gave 3, 1 and 6 credits. Free Play: the game can be started without a coin.
+  Number of Questions   7: seven questions and bonus. 5: five questions and bonus.
+
+
+SWITCHES OF SETS 2, 3, 4 AND TRIVIA GENIUS (72 runs: 15 values for 15 s and the longer runs to question 6 or the end, for each version)
+  Pictures: 25805 of 29920 equal, 3408 turned ones equal but for the one dot of MAME's middle, 707 change while they are drawn, none left over.
+  Writes: all 2273758 equal in value, order and time. Work RAM: 70 of 72 runs equal or one byte caught in the middle of a copy.
+  The other two (Trivia Genius with 5 questions, once more in the longer run of the same game): at the end of the game two letters of an old question
+  in work RAM are wiped, by the writes to 7ED6 and 7F16 that land in the board's 1 KB (see DIFFERENCES). Nothing of it is seen.
+  What each game did, the same in all four versions:
+    Orientation 0 1 2 3   upright and cocktail; 1 and 3 use the horizontal layout, 2 and 3 are turned with Cocktail only.
+    Turn for Players      Cocktail: player 2 gets the turned picture and the second pad (button B of the test). Off: neither.
+    Show Correct Answer   Yes: "CORRECT ANSWER". No: only RIGHT or WRONG.
+    Coinage               3 coins gave 3, 1 and 6 credits. Free Play: started without a coin, the 3 coins stayed.
+    Number of Questions   7: question 6 comes. 5: sets 2, 3 and 4 go to the bonus questions, Trivia Genius ends the game.
+  version_switches | result
+  g2_0c | pictures 922+0 of 940, changing 18, rest [] | writes 110009 of 110009/110009 | coins 1 / 1 | RAM 4700 | up 4699 | low 4699 | QUESTION 1@844 QUESTION 2@1696 QUESTION 3@2416 RIGHT@2824 QUESTION 4@3180 QUESTION 5@3900 BONUS QUESTION@4680
+  g2_44 | pictures 926+0 of 940, changing 14, rest [] | writes 158484 of 158484/158484 | coins 1 / 1 | RAM 4700 | up 4700 | low 4699 | QUESTION 1@844 RIGHT@1384 CORRECT ANSWER@1384 QUESTION 2@1740 QUESTION 3@2460 QUESTION 4@3136 QUESTION 5@3900 QUESTION 6@4576
+  g3_0c | pictures 924+0 of 940, changing 16, rest [] | writes 82804 of 82804/82804 | coins 1 / 1 | RAM 4700 | up 4700 | low 4698 | QUESTION 1@844 RIGHT@1384 QUESTION 2@1740 QUESTION 3@2700 QUESTION 4@3616 QUESTION 5@4336
+  g3_44 | pictures 914+0 of 940, changing 26, rest [] | writes 93587 of 93587/93587 | coins 1 / 1 | RAM 4700 | up 4700 | low 4698 | QUESTION 1@844 CORRECT ANSWER@1384 QUESTION 2@1696 QUESTION 3@2460 QUESTION 4@3136 QUESTION 5@3856 QUESTION 6@4620
+  g4_0c | pictures 915+0 of 940, changing 25, rest [] | writes 97165 of 97165/97165 | coins 1 / 1 | RAM 4700 | up 4700 | low 4699 | QUESTION 1@844 QUESTION 2@1740 QUESTION 3@2460 QUESTION 4@3376 RIGHT@3784 QUESTION 5@4140
+  g4_44 | pictures 919+0 of 940, changing 21, rest [] | writes 80570 of 80570/80570 | coins 1 / 1 | RAM 4700 | up 4700 | low 4699 | QUESTION 1@844 CORRECT ANSWER@1384 QUESTION 2@1740 RIGHT@2104 QUESTION 3@2460 QUESTION 4@3180 WRONG@3784 QUESTION 5@4096
+  gg_0c | pictures 919+0 of 940, changing 21, rest [] | writes 69347 of 69347/69347 | coins 1 / 1 | RAM 4607 | up 4700 | low 4699 | QUESTION 1@844 QUESTION 2@1696 WRONG@2104 QUESTION 3@2416 QUESTION 4@3136 QUESTION 5@3856
+  gg_44 | pictures 919+0 of 940, changing 21, rest [] | writes 114409 of 114409/114409 | coins 1 / 1 | RAM 4700 | up 4700 | low 4700 | QUESTION 1@844 CORRECT ANSWER@1384 QUESTION 2@1696 QUESTION 3@2460 WRONG@2824 QUESTION 4@3136 QUESTION 5@3900 QUESTION 6@4620
+  h3_0c | pictures 1079+0 of 1100, changing 21, rest [] | writes 89492 of 89492/89492 | coins 1 / 1 | RAM 5500 | up 5500 | low 5498 | QUESTION 1@844 RIGHT@1384 QUESTION 2@1740 QUESTION 3@2700 QUESTION 4@3616 QUESTION 5@4336 BONUS QUESTION@4964
+  h4_0c | pictures 1069+0 of 1100, changing 31, rest [] | writes 111948 of 111948/111948 | coins 1 / 1 | RAM 5500 | up 5500 | low 5499 | QUESTION 1@844 QUESTION 2@1740 QUESTION 3@2460 QUESTION 4@3376 RIGHT@3784 QUESTION 5@4140 BONUS QUESTION@4920
+  h4_44 | pictures 1076+0 of 1100, changing 24, rest [] | writes 101740 of 101740/101740 | coins 1 / 1 | RAM 5500 | up 5500 | low 5499 | QUESTION 1@844 CORRECT ANSWER@1384 QUESTION 2@1740 RIGHT@2104 QUESTION 3@2460 QUESTION 4@3180 WRONG@3784 QUESTION 5@4096 QUESTION 6@4816
+  hg_0c | pictures 1078+0 of 1100, changing 22, rest [] | writes 71033 of 71033/71033 | coins 1 / 1 | RAM 4607 | up 5500 | low 5498 | QUESTION 1@844 QUESTION 2@1696 WRONG@2104 QUESTION 3@2416 QUESTION 4@3136 QUESTION 5@3856
+  s2_04 | pictures 294+0 of 300, changing 6, rest [] | writes 19884 of 19884/19884 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  s2_40 | pictures 294+0 of 300, changing 6, rest [] | writes 29233 of 29233/29233 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 2:0:7f/ff
+  s2_45 | pictures 295+0 of 300, changing 5, rest [] | writes 27238 of 27238/27238 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  s2_46 | pictures 294+0 of 300, changing 6, rest [] | writes 12508 of 12508/12508 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:ff 1:1:7f/ff 2:0:7f/ff 2:1:ff
+  s2_47 | pictures 295+0 of 300, changing 5, rest [] | writes 16259 of 16259/16259 | coins 3 / 3 | RAM 900 | up 900 | low 897 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:ff 1:1:7f/ff 2:0:7f/ff 2:1:ff
+  s2_4c | pictures 294+0 of 300, changing 6, rest [] | writes 19884 of 19884/19884 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  s2_54 | pictures 288+0 of 300, changing 12, rest [] | writes 11339 of 11339/11339 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>00 | step ffc0 offsets e0 | player:turned:reads 1:0:00/7f/ff
+  s2_64 | pictures 294+0 of 300, changing 6, rest [] | writes 15471 of 15471/15471 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>02>04>06>04 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  s2_74 | pictures 292+0 of 300, changing 8, rest [] | writes 15096 of 15096/15096 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  s2_c0 | pictures 294+0 of 300, changing 6, rest [] | writes 29233 of 29233/29233 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 2:0:7f/ff
+  s2_c2 | pictures 7+286 of 300, changing 7, rest [] | writes 4736 of 4736/4736 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:1:bf/ff 2:1:bf/ff
+  s2_c4 | pictures 258+32 of 300, changing 10, rest [] | writes 11486 of 11486/11486 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:bf/ff
+  s2_c5 | pictures 258+33 of 300, changing 9, rest [] | writes 19646 of 19646/19646 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:bf/ff
+  s2_c6 | pictures 40+253 of 300, changing 7, rest [] | writes 18885 of 18885/18885 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:ff 1:1:bf/ff 2:0:7f/ff 2:1:ff
+  s2_c7 | pictures 40+247 of 300, changing 13, rest [] | writes 13824 of 13824/13824 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:ff 1:1:bf/ff 2:0:7f/ff 2:1:ff
+  s3_04 | pictures 293+0 of 300, changing 7, rest [] | writes 18265 of 18265/18265 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  s3_40 | pictures 294+0 of 300, changing 6, rest [] | writes 29198 of 29198/29198 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 2:0:7f/ff
+  s3_45 | pictures 295+0 of 300, changing 5, rest [] | writes 22293 of 22293/22293 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  s3_46 | pictures 294+0 of 300, changing 6, rest [] | writes 29135 of 29135/29135 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:ff 1:1:7f/ff 2:0:7f/ff 2:1:ff
+  s3_47 | pictures 294+0 of 300, changing 6, rest [] | writes 18261 of 18261/18261 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:ff 1:1:7f/ff 2:0:7f/ff 2:1:ff
+  s3_4c | pictures 293+0 of 300, changing 7, rest [] | writes 18265 of 18265/18265 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  s3_54 | pictures 289+0 of 300, changing 11, rest [] | writes 30819 of 30819/30819 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>00 | step ffc0 offsets e0 | player:turned:reads 1:0:00/7f/ff
+  s3_64 | pictures 294+0 of 300, changing 6, rest [] | writes 21143 of 21143/21143 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>02>04>06>04 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  s3_74 | pictures 292+0 of 300, changing 8, rest [] | writes 25488 of 25488/25488 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  s3_c0 | pictures 294+0 of 300, changing 6, rest [] | writes 29198 of 29198/29198 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 2:0:7f/ff
+  s3_c2 | pictures 7+286 of 300, changing 7, rest [] | writes 4736 of 4736/4736 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:1:bf/ff 2:1:bf/ff
+  s3_c4 | pictures 259+32 of 300, changing 9, rest [] | writes 19162 of 19162/19162 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:bf/ff
+  s3_c5 | pictures 259+33 of 300, changing 8, rest [] | writes 20712 of 20712/20712 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:bf/ff
+  s3_c6 | pictures 40+253 of 300, changing 7, rest [] | writes 28799 of 28799/28799 | coins 3 / 3 | RAM 899 | up 900 | low 899 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:ff 1:1:bf/ff 2:0:7f/ff 2:1:ff
+  s3_c7 | pictures 40+249 of 300, changing 11, rest [] | writes 23187 of 23187/23187 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:ff 1:1:bf/ff 2:0:7f/ff 2:1:ff
+  s4_04 | pictures 292+0 of 300, changing 8, rest [] | writes 17301 of 17301/17301 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  s4_40 | pictures 292+0 of 300, changing 8, rest [] | writes 6539 of 6539/6539 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 2:0:7f/ff
+  s4_45 | pictures 294+0 of 300, changing 6, rest [] | writes 10124 of 10124/10124 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  s4_46 | pictures 292+0 of 300, changing 8, rest [] | writes 27264 of 27264/27264 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:ff 1:1:7f/ff 2:0:7f/ff 2:1:ff
+  s4_47 | pictures 295+0 of 300, changing 5, rest [] | writes 22728 of 22728/22728 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:ff 1:1:7f/ff 2:0:7f/ff 2:1:ff
+  s4_4c | pictures 292+0 of 300, changing 8, rest [] | writes 17209 of 17209/17209 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  s4_54 | pictures 288+0 of 300, changing 12, rest [] | writes 10496 of 10496/10496 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>00 | step ffc0 offsets e0 | player:turned:reads 1:0:00/7f/ff
+  s4_64 | pictures 292+0 of 300, changing 8, rest [] | writes 22747 of 22747/22747 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>02>04>06>04 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  s4_74 | pictures 289+0 of 300, changing 11, rest [] | writes 5018 of 5018/5018 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  s4_c0 | pictures 292+0 of 300, changing 8, rest [] | writes 6539 of 6539/6539 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 2:0:7f/ff
+  s4_c2 | pictures 7+286 of 300, changing 7, rest [] | writes 4736 of 4736/4736 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:1:bf/ff 2:1:bf/ff
+  s4_c4 | pictures 258+32 of 300, changing 10, rest [] | writes 16678 of 16678/16678 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:bf/ff
+  s4_c5 | pictures 259+33 of 300, changing 8, rest [] | writes 7282 of 7282/7282 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:bf/ff
+  s4_c6 | pictures 39+253 of 300, changing 8, rest [] | writes 15909 of 15909/15909 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:ff 1:1:bf/ff 2:0:7f/ff 2:1:ff
+  s4_c7 | pictures 40+249 of 300, changing 11, rest [] | writes 22980 of 22980/22980 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:ff 1:1:bf/ff 2:0:7f/ff 2:1:ff
+  sg_04 | pictures 295+0 of 300, changing 5, rest [] | writes 20316 of 20316/20316 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  sg_40 | pictures 295+0 of 300, changing 5, rest [] | writes 15399 of 15399/15399 | coins 3 / 3 | RAM 900 | up 900 | low 898 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 2:0:7f/ff
+  sg_45 | pictures 294+0 of 300, changing 6, rest [] | writes 9765 of 9765/9765 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  sg_46 | pictures 295+0 of 300, changing 5, rest [] | writes 16559 of 16559/16559 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:ff 1:1:7f/ff 2:0:7f/ff 2:1:ff
+  sg_47 | pictures 296+0 of 300, changing 4, rest [] | writes 24613 of 24613/24613 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:ff 1:1:7f/ff 2:0:7f/ff 2:1:ff
+  sg_4c | pictures 295+0 of 300, changing 5, rest [] | writes 20316 of 20316/20316 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  sg_54 | pictures 288+0 of 300, changing 12, rest [] | writes 16939 of 16939/16939 | coins 3 / 3 | RAM 900 | up 900 | low 898 | credits 00>01>00 | step ffc0 offsets e0 | player:turned:reads 1:0:00/7f/ff
+  sg_64 | pictures 295+0 of 300, changing 5, rest [] | writes 29039 of 29039/29039 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>02>04>06>04 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  sg_74 | pictures 292+0 of 300, changing 8, rest [] | writes 4973 of 4973/4973 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:7f/ff
+  sg_c0 | pictures 295+0 of 300, changing 5, rest [] | writes 15399 of 15399/15399 | coins 3 / 3 | RAM 900 | up 900 | low 898 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 2:0:7f/ff
+  sg_c2 | pictures 7+286 of 300, changing 7, rest [] | writes 4736 of 4736/4736 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:1:bf/ff 2:1:bf/ff
+  sg_c4 | pictures 260+32 of 300, changing 8, rest [] | writes 28466 of 28466/28466 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:bf/ff
+  sg_c5 | pictures 260+33 of 300, changing 7, rest [] | writes 11521 of 11521/11521 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:7f/ff 1:1:ff 2:0:ff 2:1:bf/ff
+  sg_c6 | pictures 41+252 of 300, changing 7, rest [] | writes 29212 of 29213/29212 | coins 3 / 3 | RAM 900 | up 900 | low 900 | credits 00>01>02>03>01 | step ffc0 offsets e0 | player:turned:reads 1:0:ff 1:1:bf/ff 2:0:7f/ff 2:1:ff
+  sg_c7 | pictures 42+248 of 300, changing 10, rest [] | writes 28984 of 28984/28984 | coins 3 / 3 | RAM 900 | up 900 | low 899 | credits 00>01>02>03>01 | step 0001 offsets 60 | player:turned:reads 1:0:ff 1:1:bf/ff 2:0:7f/ff 2:1:ff
+
+CHECKS BEFORE THE CAB RUN (2026-12-27, times of the board)
+  H and V Position   1000 random changes at random moments: 281344 line syncs of 28 dots and 1099 picture syncs of 4 lines, none cut or inside the picture.
+  Picture and ce_pix Colours, blanking and syncs change only at a clock with ce_pix: 0 other changes in 216 million clocks, also with the real 48 MHz.
+  Pause              100 random pauses, 8 of them while a coin button was down: all 2400 snapshots of RAM and characters equal to the run without pauses.
+                     (Build of 2026-12-26: same credits, but other random numbers after a pause.)
+                     30 coins pressed during a pause: 29 credits; the other one fell in the first 0.1 s after power-on, where the program clears its memory.
+  Coin buttons       0.02 0.03 0.05 0.1 0.25 0.5 1 and 2 s, both slots on both pads, six sets, before and during a game: 384 presses, one credit each.
+                     Both slots at the same moment: two credits. Two pads pressing the same slot at the same moment: one.
+
+LONGER PLAY (2026-12-27): 63 s in one piece, two players, all six sets, upright (0x44) and cocktail (0xC4), 12 runs, compared with MAME
+  Every 5th picture: 9120, 6667 equal, 2161 turned ones equal but for the one dot of MAME's middle, 292 change while they are drawn, none left over.
+  All 1000558 writes equal. RAM and characters equal in every picture but for one byte caught in the middle of a copy, 6 times.
+  Coin switch closed for 1 to 122 pictures (0.02 to 2 s), 8 times in each set: 8 coins in both, all RAM and writes equal.

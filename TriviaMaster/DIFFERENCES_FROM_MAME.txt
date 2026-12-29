@@ -1,0 +1,29 @@
+TRIVIA MASTER: WHERE THE CORE DIFFERS FROM MAME 0.276, AND WHY
+Sources: schematics of the Jaleco boards NB-8201 and NB-8202, the parts list, the TI data sheets of the TMS3615, and the six programs.
+
+Picture rate     Board 12 MHz / 2 / 384 / 256 = 61.04 Hz. MAME: 60 Hz with a guessed 2.5 ms between two pictures (board: 2.05 ms).
+Character RAM    The board makes the processor wait for it while the picture is drawn, except for 64 dots of each line. MAME never waits.
+                 The program waits about 4 to 15 % of the time and stays in step with the picture.
+Coin             The board takes the coin switch over at the end of the time between two pictures. MAME: at once.
+Work RAM         1 KB, repeated from 4000 to 7FFF. The program writes a few bytes at 7E16-7FD6 that land in it. MAME has 16 KB. No effect seen.
+Colours          IC64 drives the output, IC63 lowers it to about 3/4. MAME takes them as two bits of 1/3 and 2/3.
+                 It shows only in Trivia Genius: its middle shade is 77 % of full, in MAME 67 %.
+                 IC63 of Trivia Master was never dumped; MAME and the core use IC64 twice, so all colours are full.
+Tone             7812.5 Hz (lines / 2) divided by 2 x (16 - n). MAME: 8000 Hz.
+Organ TMS3615    Pitches from the data sheet (G 392 Hz to G 784 Hz with 375 kHz, 16' and 8' mixed 1:1). Every key has its own capacitor and rings
+                 for about 0.5 s (12 V to 3 V in 0.46 s) while the next ones play. MAME fades in 0.15 s and 0.20 s.
+Noise, effects   No program switches them on (all writes in all six programs were read). They are not in the core.
+Orientation      MAME names the switch values 1 = 180 and 2 = 90 degrees. Right is 1 = horizontal monitor, 2 = vertical turned by 180, 3 = both.
+                 The turn works only with Cabinet = Cocktail, on the board as in MAME.
+"Unknown" switch It turns the picture for players 2 and 4 at a cocktail table.
+Turned picture   In MAME the middle 256 dots are one dot off against the fixed columns at both ends. On the board, and in the core, they fit.
+                 Checked: with a shift of one dot every still picture is equal to MAME.
+Sync             The board's line sync is 2.7 us long. The core makes 4.7 us with the same middle, because modern screens expect that.
+
+ADDED BY THE CORE
+  A change of the service switch restarts the game, because the program looks at it only at the start.
+  Each coin press gives one pulse of 50 ms, however long it is held.
+  H and V Position. Pause: it starts and ends at the same point of the picture (up to 16 ms later than the button), so the game goes on as if there had been none.
+
+MISTAKES OF THE ORIGINAL (the same in MAME, left as they are)
+  CATAGORY.  NEW KELHI IS THE CAPITAL OF (set 5, Histo-Geography).
