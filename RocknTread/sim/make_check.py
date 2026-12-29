@@ -13,7 +13,7 @@ def f(name, *subs):
         assert s.count(a) == n, (name, a, s.count(a)); s = s.replace(a, b)
     open(os.path.join(dst, os.path.basename(name)), "w").write(s)
 CNT = "\tint unsigned hits /*verilator public_flat_rd*/ = 0;\n"
-f("mem.sv"); f("video.sv"); f("crtc.sv"); f("ymz280b.sv")
+f("mem.sv"); f("video.sv"); f("short_line.sv"); f("crtc.sv"); f("ymz280b.sv")
 s = open(os.path.join(rtl, "ram16.sv")).read(); b = "b_q" if "b_q <= {hi" in s else "b_dout"; q = ("a_q", "b_q") if "a_q <= mem" in s else ("a_dout", "b_dout")
 f("ram16.sv",
   (f"{b} <= {{hi[b_addr], lo[b_addr]}};", f"{b} <= {{(a_we[1] && a_addr == b_addr) ? 8'($urandom) : hi[b_addr], (a_we[0] && a_addr == b_addr) ? 8'($urandom) : lo[b_addr]}};", 1),

@@ -41,6 +41,12 @@ ROT270). The timing generator only accepts sizes that give a 15 kHz picture.
   Plus is down on a clockwise monitor. Line length and picture are unchanged.
   A 320-dot line is a little longer than many arcade tubes show, so moving it
   uncovers one end and hides more of the other.
+- **Shorter Picture (added)** sends the same 320 dots in 6, 12 or 16 % less
+  time, for tubes that hide the ends of the line: 7.5, 7 or 6 2/3 clocks of
+  48 MHz a dot in place of 8, around the same middle. Every line is stored and
+  sent one line later. Line length, horizontal sync and number of lines stay as
+  they are, and the game does not notice. It works with Flip Screen and H
+  Position, is off by default, and does nothing while the scandoubler is in use.
 
 ## Controls
 
@@ -83,6 +89,7 @@ Verilator 5, in `sim/`:
 | tb_video cap | the same with memory captured from MAME (cap.lua) against MAME's picture |
 | build_hpos.sh, tb_hpos | H Position: only the horizontal sync moves, 0 is the plain timing |
 | build_hstep.sh, tb_hstep | H Position changed while the game runs, every value to every other: no sync lost, doubled or cut, also in MiSTer's composite sync |
+| build_short.sh, tb_short | Shorter Picture beside a machine without it, through MiSTer's video output: the same dots at every size with both flips and five positions, the horizontal sync the same on every clock, also while the option, H Position and Pause change |
 | build_ymz.sh, tb_ymz | the YMZ280B against a separate model |
 | build_mem.sh, tb_mem | the SDRAM side with a chip model that follows the mode register (single word writes) |
 | build_ddr.sh, tb_ddr | the DDR3 port shared by samples and HDMI rotation |

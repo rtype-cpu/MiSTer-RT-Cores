@@ -21,7 +21,7 @@ int main(int c,char**v){
  int N=atoi(v[4]);set<int>want;if(c>6)for(char*s=strtok(v[6],",");s;s=strtok(0,","))want.insert(atoi(s));
  struct I{int f;char p;int m,n;};vector<I>in;if(c>7)for(char*s=strtok(v[7],";");s;s=strtok(0,";")){I i;if(sscanf(s,"%d:%c:%x:%d",&i.f,&i.p,&i.m,&i.n)==4)in.push_back(i);}
  auto E=[](const char*n,int x){char*e=getenv(n);return e?(int)strtol(e,0,0):x;};
- auto*t=new Vboard;int lat=E("LAT",7),dsw=E("DSW",0xffff);t->first=atoi(v[2]);t->prot=atoi(v[3]);t->dsw=dsw;t->flip_osd=E("FLIP",0);t->layer_off=E("OFF",0);t->hpos=E("HPOS",0)&31;
+ auto*t=new Vboard;int lat=E("LAT",7),dsw=E("DSW",0xffff);t->first=atoi(v[2]);t->prot=atoi(v[3]);t->dsw=dsw;t->flip_osd=E("FLIP",0);t->layer_off=E("OFF",0);t->hpos=E("HPOS",0)&31;t->shorter=E("SHORT",0);
  mkdir(o.c_str(),0777);FILE*au=fopen((o+"/snd.s16").c_str(),"wb");vector<uint8_t>px;int fr=0,vbp=0,who=-1,bt=0,sb=0,maxw=0,lateall=0;long ks=0,frk=0,stall=0;
  vector<uint8_t>nv(16384,0);if(char*e=getenv("NV")){FILE*f=fopen(e,"rb");if(f){if(fread(nv.data(),1,nv.size(),f)){}fclose(f);}}
  FILE*st=fopen((o+"/frames.txt").c_str(),"w");uint32_t crc=0;

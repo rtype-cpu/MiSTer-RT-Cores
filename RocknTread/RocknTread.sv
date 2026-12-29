@@ -39,6 +39,7 @@ localparam CONF_STR = {
 	"O[1],Orientation (HDMI),Vertical,Horizontal;",
 	"O[2],Flip Screen (added),Off,On;",
 	"O[14:10],H Position (added),0,+1,+2,+3,+4,+5,+6,+7,+8,+9,+10,+11,+12,-12,-11,-10,-9,-8,-7,-6,-5,-4,-3,-2,-1;",
+	"O[16:15],Shorter Picture (added),Off,6%,12%,16%;",
 	"O[5:3],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;",
 	"-;",
 	"O[7:6],Stereo Mix,None,25%,50%,Mono;",
@@ -167,6 +168,8 @@ controls controls
 
 // The menu lists 0 to +12, then -12 to -1.
 wire signed [4:0] hpos = (status[14:10] <= 5'd12) ? status[14:10] : (status[14:10] <= 5'd24) ? status[14:10] - 5'd25 : 5'd0;
+// For a 15 kHz picture only: the scandoubler takes the lines as the board sends them.
+wire [1:0] shorter = (forced_scandoubler || |status[5:3]) ? 2'd0 : status[16:15];
 
 wire        prg_req, prg_ok, fg_req, fg_ok, bg_req, bg_ok, ro_req, ro_ok, sp_req, sp_ok, snd_req, snd_ok;
 wire [16:0] prg_ra, fg_ra;
@@ -190,6 +193,7 @@ board board
 	.flip_osd(status[2]),
 	.layer_off(4'd0),
 	.hpos(hpos),
+	.shorter(shorter),
 
 	.prg_req(prg_req), .prg_ra(prg_ra), .prg_ok(prg_ok), .prg_rd(prg_rd),
 	.fg_req(fg_req), .fg_ra(fg_ra), .fg_ok(fg_ok),

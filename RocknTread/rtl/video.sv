@@ -19,6 +19,7 @@ module video (
 	input  logic [3:0]   layer_off,      // sprites, text, background, rotation
 	input  logic         pause,
 	input  logic signed [4:0] hpos,      // moves the horizontal sync only, see crtc.sv
+	input  logic [1:0]   shorter,        // the finished picture in less of the line, see short_line.sv
 
 	output logic [12:0]  fg_va, input logic [15:0] fg_vd,
 	output logic [12:0]  bg_va, input logic [15:0] bg_vd,
@@ -41,11 +42,11 @@ module video (
 	output logic [3:0]   late,
 	output logic [15:0]  dbg_words
 );
-	logic        ce_end, hblank, vblank, hsync, vsync, line_start, fetch_on, copy_ev;
+	logic        ce_end, hblank, vblank, hsync, vsync, line_start, fetch_on, copy_ev, std;
 	logic [9:0]  hcnt, hdisp; logic [8:0] vcnt, fetch_line, vdisp;
 	crtc crtc (.clk, .reset, .we(crtc_we && reg_a[5] == 0), .addr(reg_a[4:1]), .din(reg_d), .pause, .hpos,
 		.ce_pix(), .ce_end, .hcnt, .vcnt, .hblank, .vblank, .hsync, .vsync, .line_start,
-		.fetch_line, .fetch_on, .hdisp, .vdisp, .vblank_ev, .field_ev, .copy_ev, .held);
+		.fetch_line, .fetch_on, .hdisp, .vdisp, .vblank_ev, .field_ev, .copy_ev, .held, .std);
 
 	logic [15:0] fs [0:7], bs [0:7], rs [0:23];
 	always_ff @(posedge clk) begin
@@ -94,12 +95,16 @@ module video (
 			default: pal_va <= 0;
 		endcase
 	end
-	function automatic logic [7:0] x5(input logic [4:0] c); x5 = {c, c[4:2]}; endfunction
+	logic ce1, hb1, vb1, hs1, vs1; logic [14:0] c1, c;
 	always_ff @(posedge clk) begin
-		ce_pix <= ce_end;
+		ce1 <= ce_end;
 		if (ce_end) begin
-			hb <= hblank; vb <= vblank; hs <= hsync; vs <= vsync;
-			{r, g, b} <= (hblank || vblank || reset) ? 24'd0 : {x5(pal_vd[5:1]), x5(pal_vd[10:6]), x5(pal_vd[15:11])};
+			hb1 <= hblank; vb1 <= vblank; hs1 <= hsync; vs1 <= vsync;
+			c1 <= (hblank || vblank || reset) ? 15'd0 : {pal_vd[5:1], pal_vd[10:6], pal_vd[15:11]};
 		end
 	end
+	short_line u_short (.clk, .want(shorter), .std, .ce_in(ce1), .hb_in(hb1), .vb_in(vb1), .hs_in(hs1), .vs_in(vs1), .c_in(c1),
+		.ce(ce_pix), .hb, .vb, .hs, .vs, .c);
+	function automatic logic [7:0] x5(input logic [4:0] v); x5 = {v, v[4:2]}; endfunction
+	assign r = x5(c[14:10]), g = x5(c[9:5]), b = x5(c[4:0]);
 endmodule

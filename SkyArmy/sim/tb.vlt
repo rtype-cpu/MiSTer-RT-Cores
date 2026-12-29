@@ -1,0 +1,18 @@
+`verilator_config
+public_flat_rd -module "skyarmy_board" -var "a"
+public_flat_rd -module "skyarmy_board" -var "dout"
+public_flat_rd -module "skyarmy_board" -var "mem_wr"
+public_flat_rd -module "skyarmy_board" -var "io_wr"
+public_flat_rd -module "skyarmy_board" -var "vbl_tick"
+public_flat_rd -module "skyarmy_board" -var "irq_tick"
+public_flat_rd -module "dpram" -var "mem"
+public_flat_rd -module "rom" -var "mem"
+public_flat_rd -module "skyarmy_board" -var "mreq_n"
+public_flat_rd -module "skyarmy_board" -var "rd_n"
+public_flat_rd -module "skyarmy_board" -var "wr_n"
+public_flat_rd -module "skyarmy_board" -var "m1_n"
+public_flat_rd -module "skyarmy_board" -var "din"
+public_flat_rd -module "skyarmy_board" -var "nmi"
+public_flat_rd -module "skyarmy_board" -var "irq"
+public_flat_rd -module "skyarmy_board" -var "halt"
+lint_off

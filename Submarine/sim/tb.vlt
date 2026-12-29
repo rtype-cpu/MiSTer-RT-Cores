@@ -1,0 +1,14 @@
+`verilator_config
+public_flat_rd -module "submarine_board" -var "a"
+public_flat_rd -module "submarine_board" -var "dout"
+public_flat_rd -module "submarine_board" -var "mem_wr"
+public_flat_rd -module "submarine_board" -var "io_wr"
+public_flat_rd -module "submarine_board" -var "vbl_tick"
+public_flat_rd -module "submarine_board" -var "rst"
+public_flat_rd -module "submarine_board" -var "hold"
+public_flat_rd -module "sound" -var "a"
+public_flat_rd -module "sound" -var "dout"
+public_flat_rd -module "sound" -var "mem_wr"
+public_flat_rd -module "sound" -var "io_wr"
+public_flat_rd -module "dpram" -var "mem"
+lint_off

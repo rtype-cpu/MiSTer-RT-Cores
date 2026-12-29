@@ -13,6 +13,7 @@ module board (
 	input  logic         flip_osd,
 	input  logic [3:0]   layer_off,
 	input  logic signed [4:0] hpos,
+	input  logic [1:0]   shorter,
 
 	// graphics and program ROM, 8 bytes at a time, byte 0 in bits 7-0
 	output logic         prg_req, output logic [16:0] prg_ra, input logic prg_ok, input logic [63:0] prg_rd,
@@ -241,7 +242,7 @@ module board (
 
 	// ------------------------------------------------------------- video
 	video u_vid (.clk, .reset, .crtc_we(sys_we), .scr_we(wr_go && s_scr && !a[7:6]), .rot_we(wr_go && s_rrg && !a[7:6]),
-		.reg_a(a[5:1]), .reg_d(dout), .flip_osd, .layer_off, .pause, .hpos,
+		.reg_a(a[5:1]), .reg_d(dout), .flip_osd, .layer_off, .pause, .hpos, .shorter,
 		.fg_va, .fg_vd, .bg_va, .bg_vd, .rot_va, .rot_vd, .obj_va, .obj_vd, .pri_va, .pri_vd, .pal_va, .pal_vd,
 		.fg_req, .fg_ra, .fg_ok, .bg_req, .bg_ra, .bg_ok, .ro_req, .ro_ra, .ro_ok, .tile_rd, .sp_req, .sp_ra, .sp_ok, .sp_rd,
 		.vblank_ev, .field_ev, .held(pause_h), .ce_pix, .hb, .vb, .hs, .vs, .r, .g, .b, .late, .dbg_words);

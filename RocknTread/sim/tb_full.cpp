@@ -1,6 +1,6 @@
 // A game from power-on with the real memory side (sim/board_mem.sv).
 //   tb_full <romdir> <first 0|1> <prot> <frames> <outdir> [frames to save: a-b,c,...] [inputs]
-// romdir and inputs as for tb_board. DSW, FLIP, HPOS and NV come from the environment.
+// romdir and inputs as for tb_board. DSW, FLIP, HPOS, SHORT and NV come from the environment.
 // PAUSE=<seed>,<number>,<first>,<last picture>,<longest, pictures> presses pause at random clocks, each for a random time (from 1.2 pictures
 // on). Pictures, inputs, times and sound samples then count the game's own time: a run with pauses must give the files of the run without.
 // Pictures shown while the game stands still go to held.txt, with the number of the picture before.
@@ -28,7 +28,7 @@ int main(int c,char**v){
  if(c>6)for(char*s=strtok(v[6],",");s;s=strtok(0,",")){int a,b;int k=sscanf(s,"%d-%d",&a,&b);if(k<2)b=a;if(k>0)for(;a<=b;a++)want.insert(a);}
  struct I{int f;char p;int m,n;};vector<I>in;if(c>7)for(char*s=strtok(v[7],";");s;s=strtok(0,";")){I i;if(sscanf(s,"%d:%c%*[^:]:%x:%d",&i.f,&i.p,&i.m,&i.n)==4)in.push_back(i);else{fprintf(stderr,"input? %s\n",s);return 2;}}
  auto E=[](const char*n,int x){char*e=getenv(n);return e?(int)strtol(e,0,0):x;};
- auto*t=new Vboard_mem;t->first=atoi(v[2]);t->prot=atoi(v[3]);t->dsw=E("DSW",0xffff);t->flip_osd=E("FLIP",0);t->hpos=E("HPOS",0)&31;
+ auto*t=new Vboard_mem;t->first=atoi(v[2]);t->prot=atoi(v[3]);t->dsw=E("DSW",0xffff);t->flip_osd=E("FLIP",0);t->hpos=E("HPOS",0)&31;t->shorter=E("SHORT",0);
  {auto&m=t->rootp->board_mem__DOT__u_m__DOT__m;for(size_t i=0;i+1<all.size();i+=2)m[i/2]=all[i]|all[i+1]<<8;}
  #ifdef CHECK
  auto*R=t->rootp;{auto&m=R->board_mem__DOT__u_chk__DOT__rom;for(size_t i=0;i+1<all.size();i+=2)m[i/2]=all[i]|all[i+1]<<8;if(getenv("INJECT"))R->board_mem__DOT__u_m__DOT__m[E("INJECT",0)/2]^=1;}

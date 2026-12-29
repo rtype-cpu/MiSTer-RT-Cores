@@ -1,13 +1,13 @@
 # ROMs needed for all games
 
-Get a **merged MAME 0.289 ROM set** and put the 195 zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs. They cover all 130 cores and their 347 games. If you only want some of the games, look them up in the table.
+Get a **merged MAME 0.289 ROM set** and put the 197 zips listed here in `games/mame` on the SD card. That is all you need. A set of another version works too if its files have the same CRCs. They cover all 132 cores and their 349 games. If you only want some of the games, look them up in the table.
 
 **ROMs are not included and can't be requested here.**
 
 ## All zip files in one list
 
 <details>
-<summary>Show the 195 names</summary>
+<summary>Show the 197 names</summary>
 
 ```text
 alinvade.zip
@@ -154,6 +154,7 @@ scyclone.zip
 sexyboom.zip
 sfkick.zip
 shettle.zip
+skyarmy.zip
 skybump.zip
 skyfox.zip
 smiconk.zip
@@ -172,6 +173,7 @@ sstrangr.zip
 striv.zip
 strvmstr.zip
 stuntair.zip
+sub.zip
 supertnk.zip
 superwng.zip
 suprglob.zip
@@ -491,6 +493,7 @@ The name of a game leads to its list of files further down. To find a game, use 
 | [The Alphax Z (Japan)](#samurainihonichi) | `alphaxz.zip` |
 | [VS Gong Fight (player colour fix)](#samurainihonichi) | `vsgongf.zip` |
 | [VS Gong Fight](#samurainihonichi) | `vsgongf.zip` |
+| [Sky Army](#skyarmy) | `skyarmy.zip` |
 | [Exerizer (Japan)](#skyfox) | `skyfox.zip` |
 | [Exerizer (bootleg)](#skyfox) | `skyfox.zip` |
 | [Sky Fox](#skyfox) | `skyfox.zip` |
@@ -505,6 +508,7 @@ The name of a game leads to its list of files further down. To find a game, use 
 | [Special Forces II](#specialforces) | `spcfrcii.zip` |
 | [Strike Bowling](#strikebowling) | `sbowling.zip` |
 | [Stunt Air](#stuntair) | `stuntair.zip` |
+| [Submarine (Sigma)](#submarine) | `sub.zip` |
 | [Hec's Spinkick](#superfreekick) | `sfkick.zip` |
 | [Super Free Kick (set 2)](#superfreekick) | `sfkick.zip` |
 | [Super Free Kick](#superfreekick) | `sfkick.zip` |
@@ -6642,6 +6646,27 @@ clr.6p    256  0e4fd17a
 - Nunchackun: marked in MAME as a bad dump: `nunchack.016`, `nunchack.017`, `nunchack.018`.
 - VS Gong Fight (player colour fix): the game file changes 1 byte after loading, which corrects the colours of the player.
 
+<a name="skyarmy"></a>
+
+## Sky Army
+
+[Page of this core](SkyArmy)
+
+**Sky Army (`skyarmy`)**
+
+```text
+File     Bytes  CRC32
+a1h.bin  8,192  46507488
+a2h.bin  8,192  0417653e
+a3h.bin  8,192  95485e56
+j4.bin   8,192  843783df
+13b.bin  2,048  3b0e0f7c
+15b.bin  2,048  5ccfd782
+8b.bin   2,048  6ac6bd98
+10b.bin  2,048  cada7682
+a6.bin      32  c721220b
+```
+
 <a name="skyfox"></a>
 
 ## Sky Fox / Exerizer
@@ -6958,6 +6983,35 @@ stuntair.a15   8,192  4531cab5
 dm74s287n.11m    256  d330ff90
 dm74s287n.11l    256  6c98f964
 dm74s288n.7a      32  5779e751
+```
+
+<a name="submarine"></a>
+
+## Submarine
+
+[Page of this core](Submarine)
+
+**Submarine (Sigma) (`sub`)**
+
+```text
+File                                 Bytes  CRC32
+temp 1 pos b6 27128.bin             16,384  6875b31d
+temp 2 pos c6 27128.bin             16,384  bc7f8f43
+temp 3 pos d6 2764.bin               8,192  3546c226
+m sound pos f14 2764.bin             8,192  61536a97
+vram 1 pos f12 27128  version3.bin  16,384  8d176ba0
+vram 2 pos f14 27128  version3.bin  16,384  0677cf3a
+vram 3 pos f15 27128  version3.bin  16,384  9a4cd1a0
+obj 1 pos h1 27128  version3.bin    16,384  63173e65
+obj 2 pos h3 27128  version3.bin    16,384  3898d1a8
+obj 3 pos h4 27128  version3.bin    16,384  304e2145
+prom pos a9 n82s129                    256  8df9cefe
+prom pos a10 n82s129                   256  3c834094
+prom pos a11 n82s129                   256  339afa95
+prom pos e5 n82s131                    512  0024b5dd
+prom pos c7 n82s129                    256  9072d259
+prom pos e4 n82s131                    512  307aa2cf
+prom pos c8 n82s129                    256  351e1ef8
 ```
 
 <a name="superfreekick"></a>

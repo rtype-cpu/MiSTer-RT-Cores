@@ -44,7 +44,7 @@ int main(int c,char**v){
     for(int i=0;i<0x2000;i++){static const int l[]={0,8,16,0x34,0x40,0x0c,0x14,4};pri[2*i]=l[rand()%8];}
     for(int n=0;n<1024;n++){uint8_t*q=&obj[n*16]; if(n%16)q[0]&=~4; q[7]&=63;q[6]&=127; int y=rand()%300-60,x=rand()%420-80;q[8]=y;q[9]=y>>8;q[10]=x;q[11]=x>>8;}
     for(int i=0;i<40;i++)R[i]=rand(); want=model(W,H); }
-  Verilated::commandArgs(c,v); Vvideo*t=new Vvideo; t->flip_osd=flip; t->hpos=0; t->reset=1;
+  Verilated::commandArgs(c,v); Vvideo*t=new Vvideo; t->flip_osd=flip; t->hpos=0; if(getenv("SHORT"))t->shorter=atoi(getenv("SHORT")); t->reset=1;
   auto g8=[](const B&r,uint32_t a){uint64_t x=0;for(int i=7;i>=0;i--)x=x<<8|r[(a*8+i)%r.size()];return x;};
   vector<uint32_t> got; vector<pair<int,uint16_t>> wr; for(int i=0;i<16;i++)wr.push_back({i,R[i]}); for(int i=0;i<24;i++)wr.push_back({0x100|i,R[16+i]}); for(auto&s:sys)if(s.first<9)wr.push_back({0x200|s.first,s.second});
   int lat=atoi(getenv("LAT")?getenv("LAT"):"7"); int bt=0,who=-1; long hs0=0; int frames=0,vbp=0,maxw=0; int hper=0,lastl=0; bool phs=0;

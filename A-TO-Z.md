@@ -1,6 +1,6 @@
 # All games from A to Z
 
-130 cores. The same list with the newest games first is on the [front page](README.md#games). Names that begin with "A" or "The" are sorted by the next word.
+132 cores. The same list with the newest games first is on the [front page](README.md#games). Names that begin with "A" or "The" are sorted by the next word.
 
 | Screenshot | Game | Year | Maker | Tested |
 | --- | --- | --- | --- | --- |
@@ -101,6 +101,7 @@
 | <a href="Route16"><img src="Route16/screenshot.png" alt="Route 16 / Speak & Rescue" width="130" height="173"></a> | [**Route 16 / Speak & Rescue**](Route16) | 1980 and 1981 | Sun Electronics | On a 15 kHz CRT, other versions in simulation |
 | <a href="SafariRally"><img src="SafariRally/screenshot.png" alt="Safari Rally" width="130" height="173"></a> | [**Safari Rally**](SafariRally) | 1979 | SNK | On a 15 kHz CRT, other versions in simulation |
 | <a href="SamuraiNihonIchi"><img src="SamuraiNihonIchi/screenshot.png" alt="Samurai Nihon-Ichi / Mission 660 / VS Gong Fight" width="130" height="173"></a> | [**Samurai Nihon-Ichi / Mission 660 / VS Gong Fight**](SamuraiNihonIchi) | 1984 to 1986 | Kaneko / Wood Place | On a 15 kHz CRT, other versions in simulation |
+| <a href="SkyArmy"><img src="SkyArmy/screenshot.png" alt="Sky Army" width="130" height="173"></a> | [**Sky Army**](SkyArmy) | 1982 | Shoei | On a 15 kHz CRT |
 | <a href="SkyFox"><img src="SkyFox/screenshot.png" alt="Sky Fox / Exerizer" width="130" height="173"></a> | [**Sky Fox / Exerizer**](SkyFox) | 1987 | Jaleco (Nichibutsu USA license) | On a 15 kHz CRT, other versions in simulation |
 | <a href="SpaceBugger"><img src="SpaceBugger/screenshot.png" alt="Space Bugger" width="130" height="173"></a> | [**Space Bugger**](SpaceBugger) | 1981 | Game-A-Tron | On a 15 kHz CRT |
 | <a href="SpaceCyclone"><img src="SpaceCyclone/screenshot.png" alt="Space Cyclone" width="130" height="173"></a> | [**Space Cyclone**](SpaceCyclone) | 1980 | Taito | On a 15 kHz CRT |
@@ -109,6 +110,7 @@
 | <a href="SpecialForces"><img src="SpecialForces/screenshot.png" alt="Special Forces 1 and 2" width="130" height="173"></a> | [**Special Forces 1 and 2**](SpecialForces) | 1985 | Senko Industries (Magic Electronics Inc. license) | On a 15 kHz CRT |
 | <a href="StrikeBowling"><img src="StrikeBowling/screenshot.png" alt="Strike Bowling" width="130" height="173"></a> | [**Strike Bowling**](StrikeBowling) | 1982 | Taito | On a 15 kHz CRT |
 | <a href="StuntAir"><img src="StuntAir/screenshot.png" alt="Stunt Air" width="130" height="173"></a> | [**Stunt Air**](StuntAir) | 1983 | Nuova Videotron | On a 15 kHz CRT |
+| <a href="Submarine"><img src="Submarine/screenshot.png" alt="Submarine" width="130" height="173"></a> | [**Submarine**](Submarine) | 1985 | Sigma | On a 15 kHz CRT |
 | <a href="SuperFreeKick"><img src="SuperFreeKick/screenshot.png" alt="Super Free Kick" width="130" height="173"></a> | [**Super Free Kick**](SuperFreeKick) | 1988 | Haesung / HJ Corp | On a 15 kHz CRT, other versions in simulation |
 | <a href="SuperPaintNPuzzle"><img src="SuperPaintNPuzzle/screenshot.png" alt="Super Paint 'N Puzzle" width="130" height="173"></a> | [**Super Paint 'N Puzzle**](SuperPaintNPuzzle) | 1994 | Century Vending / Green Concepts International | On a 15 kHz CRT |
 | <a href="SuperPinballAction"><img src="SuperPinballAction/screenshot.png" alt="Super Pinball Action" width="130" height="173"></a> | [**Super Pinball Action**](SuperPinballAction) | 1991 | Tecmo | On a 15 kHz CRT, other versions in simulation |

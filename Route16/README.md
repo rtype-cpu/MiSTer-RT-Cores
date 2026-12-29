@@ -8,6 +8,10 @@ Two games by Sun Electronics, later known as Sunsoft: the maze chase Route 16, a
 
 A MiSTer screenshot, taken during play.
 
+<img src="screenshot_2.png" alt="Route 16 / Speak & Rescue" width="336" height="448">
+
+A MiSTer screenshot, taken during play.
+
 ## Versions
 
 | Game | MAME set |

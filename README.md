@@ -80,6 +80,7 @@ Newest first, and by name within a year. The same list by name: [all games from 
 | <a href="Tryout"><img src="Tryout/screenshot.png" alt="Pro Baseball Skill Tryout" width="130" height="173"></a> | [**Pro Baseball Skill Tryout**](Tryout) | 1985 | Data East Corporation | On a 15 kHz CRT |
 | <a href="ProgressiveMusicTrivia"><img src="ProgressiveMusicTrivia/screenshot.png" alt="Progressive Music Trivia / Super Trivia Master" width="130" height="173"></a> | [**Progressive Music Trivia / Super Trivia Master**](ProgressiveMusicTrivia) | 1985 | Enerdyne Technologies Inc. | On a 15 kHz CRT, other versions in simulation |
 | <a href="SpecialForces"><img src="SpecialForces/screenshot.png" alt="Special Forces 1 and 2" width="130" height="173"></a> | [**Special Forces 1 and 2**](SpecialForces) | 1985 | Senko Industries (Magic Electronics Inc. license) | On a 15 kHz CRT |
+| <a href="Submarine"><img src="Submarine/screenshot.png" alt="Submarine" width="130" height="173"></a> | [**Submarine**](Submarine) | 1985 | Sigma | On a 15 kHz CRT |
 | <a href="SuperWing"><img src="SuperWing/screenshot.png" alt="Super Wing" width="130" height="173"></a> | [**Super Wing**](SuperWing) | 1985 | Wing | On a 15 kHz CRT |
 | <a href="TankBusters"><img src="TankBusters/screenshot.png" alt="Tank Busters" width="130" height="173"></a> | [**Tank Busters**](TankBusters) | 1985 | Tehkan / Valadon Automation | On a 15 kHz CRT |
 | <a href="TriviaWhiz"><img src="TriviaWhiz/screenshot.png" alt="Trivia ? Whiz" width="130" height="173"></a> | [**Trivia ? Whiz**](TriviaWhiz) | 1985 | Merit | On a 15 kHz CRT, other versions in simulation |
@@ -115,6 +116,7 @@ Newest first, and by name within a year. The same list by name: [all games from 
 | <a href="EposTristar"><img src="EposTristar/screenshot.png" alt="Megadon / Eeekk! and other Epos games" width="130" height="173"></a> | [**Megadon / Eeekk! and other Epos games**](EposTristar) | 1982 | Epos Corporation (Photar Industries license) | On a 15 kHz CRT |
 | <a href="NightMare"><img src="NightMare/screenshot.png" alt="Night Mare" width="130" height="173"></a> | [**Night Mare**](NightMare) | 1982 | E.F.O. | On a 15 kHz CRT, at 60 Hz |
 | <a href="Quantum"><img src="Quantum/screenshot.png" alt="Quantum" width="130" height="173"></a> | [**Quantum**](Quantum) | 1982 | General Computer Corporation (Atari license) | On a 15 kHz CRT, other versions in simulation |
+| <a href="SkyArmy"><img src="SkyArmy/screenshot.png" alt="Sky Army" width="130" height="173"></a> | [**Sky Army**](SkyArmy) | 1982 | Shoei | On a 15 kHz CRT |
 | <a href="StrikeBowling"><img src="StrikeBowling/screenshot.png" alt="Strike Bowling" width="130" height="173"></a> | [**Strike Bowling**](StrikeBowling) | 1982 | Taito | On a 15 kHz CRT |
 | <a href="TenSpot"><img src="TenSpot/screenshot.png" alt="Ten Spot" width="130" height="173"></a> | [**Ten Spot**](TenSpot) | 1982 | Thomas Automatics | On a 15 kHz CRT |
 | <a href="Vega"><img src="Vega/screenshot.png" alt="Vega" width="130" height="173"></a> | [**Vega**](Vega) | 1982 | Olympia | On a 15 kHz CRT |

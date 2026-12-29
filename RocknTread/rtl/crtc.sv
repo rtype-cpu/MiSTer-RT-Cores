@@ -27,7 +27,8 @@ module crtc (
 	output logic        vblank_ev,    // entering the first blank line
 	output logic        field_ev,     // entering line 0 of every second frame
 	output logic        copy_ev,      // sprite list is taken here
-	output logic        held          // the game stands still
+	output logic        held,         // the game stands still
+	output logic        std           // 320 dots of 8 clocks, 384 to a line
 );
 	// When the sprite list is copied. 0: as the vertical blanking starts, like
 	// Jaleco's MegaSystem 32, the nearest board with the same chips: there the
@@ -125,6 +126,7 @@ module crtc (
 		end
 		if (reset) held <= 0;
 	end
+	assign std    = !d6 && (hdisp == 10'd320) && (ht == 10'd384);
 	assign hblank = (hcnt >= hdisp);
 	assign vblank = (vcnt >= vdisp);
 	assign hsync  = (hcnt >= hs_a) && (hcnt < hs_b);

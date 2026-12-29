@@ -37,19 +37,19 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 ## Settings
 
 - **Flip Screen** (additional functionality over original hardware) turns the picture by 180 degrees, for monitors mounted the other way round.
+- **Shorter Picture** (added) sends the same picture in 6%, 12% or 16% less time per line, for tubes that hide its ends. It is off at first, and many arcade tubes need it: a line is a little longer than they show.
 - **Stereo Mix**: None, 25%, 50%, Mono.
 - **Save settings** keeps what the game stores, when the menu is opened or at once.
 - **H Position** (added) moves the picture on a CRT.
 
 ## Tested
 
-All five versions ran on a cabinet with a 15 kHz CRT with an earlier build. This version ran there with Rock'n Tread: play and pause were fine.
+All five versions ran on a cabinet with a 15 kHz CRT with an earlier build. This version ran there with Rock'n Tread at 15.63 kHz and 59.41 Hz: a song and pause were fine. On one 15 kHz tube turned clockwise, the whole picture was visible with Flip Screen, Shorter Picture at 16% and H Position +3. At 12% it only just fitted.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
 ## Known issues
 
-- A line of the picture is a little longer than many arcade tubes show, so both ends are cut. H Position uncovers one end.
 - Sprites appear one picture later than in MAME. Which is right is not known.
 
 ## Credits and sources

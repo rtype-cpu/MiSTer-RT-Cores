@@ -3,6 +3,7 @@
 module board_mem (
 	input  logic        clk, clk2x, init, reset, pause, first, flip_osd,
 	input  logic signed [4:0] hpos,
+	input  logic [1:0]  shorter,
 	input  logic [15:0] in_players, in_system, dsw,
 	input  logic [2:0]  prot,
 	output logic        snd_req, output logic [26:3] snd_ra, input logic snd_ok, input logic [63:0] snd_rd,
