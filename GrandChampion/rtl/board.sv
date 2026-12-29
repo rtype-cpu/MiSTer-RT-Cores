@@ -46,6 +46,7 @@ module board
 	input       [7:0] in6,          // 7 coin A, 6 coin B (1 = coin), 5 service, 4 tilt, 2 high gear, 1 clear scores
 
 	input             flip,         // added: turns the picture by 180 degrees
+	input             low_rate,     // added: 15.754 kHz instead of 16.000 kHz
 	input       [3:0] h_adj,
 	input       [3:0] v_adj,
 	input       [1:0] trim,
@@ -70,16 +71,26 @@ wire ras_clk = clk, pic_clk = clk, cpu_clk = clk, bus_clk = clk;
 // ---------------------------------------------------------------- clocks, page 34 and 39
 // A line starts with the blanking: 128 dots, sync 48-79. The line counter steps with
 // the sync. Lines 16-239 are the picture, 240-255 blank, 256-263 sync, 0-15 blank.
+//
+// "Line Rate (added)", not on the board: 390 dots x 260 lines instead of 384 x 264, for
+// monitors that don't lock at 16.000 kHz. That is 15.754 kHz, and 60.592 Hz instead of 60.606.
+// All clocks stay. Dot 16 of the blanking lasts 7 dots; nothing happens there. The lines 242,
+// 243, 9 and 10 are left out, two before and two after the sync wherever V Position puts it.
+// Both numbers of dots are even, so the processors keep their place to the dots.
 
 reg [3:0] count = 0;
 reg [8:0] h = 0, v = 9'd240;
+reg       low = 0;                                            // changes with the position, see the end
+reg [2:0] wait_h = 0;
+wire      hold = low && (h == 9'd16) && (wait_h != 3'd6);
 always @(posedge ras_clk) count <= count + 1'd1 + skip;
 wire ce = (count[2:0] == 3'd7);
 assign ce_pix = ce;
 wire step_v = ce && (h == 9'd47);
 always @(posedge ras_clk) if (ce) begin
-	h <= (h == 9'd383) ? 9'd0 : h + 1'd1;
-	if (h == 9'd47) v <= (v == 9'd263) ? 9'd0 : v + 1'd1;
+	wait_h <= hold ? wait_h + 1'd1 : 3'd0;
+	if (!hold) h <= (h == 9'd383) ? 9'd0 : h + 1'd1;
+	if (h == 9'd47) v <= (v == 9'd263) ? 9'd0 : (low && (v == 9'd241 || v == 9'd8)) ? v + 9'd3 : v + 1'd1;
 end
 wire vbl       = (v < 9'd16) || (v >= 9'd240);
 wire vbl_start = step_v && (v == 9'd239);
@@ -390,8 +401,8 @@ dpram #(9, 24) lines (.clk(pic_clk), .b_clk(pic_clk), .a_addr({bank, x1}), .a_di
 // H and V Position (added). The later the sync, the further to the left the picture. A new
 // value counts from the middle of a picture on, far from both syncs. Line 263 is followed by line 0.
 reg  [3:0] h_set = 0, v_set = 0;
-always @(posedge pic_clk) if (ce && v == 9'd100 && h == 9'd200) begin h_set <= h_adj; v_set <= v_adj; end
-wire [8:0] hs_at = 9'd48 - {{4{h_set[3]}}, h_set, 1'b0};
+always @(posedge pic_clk) if (ce && v == 9'd100 && h == 9'd200) begin h_set <= h_adj; v_set <= v_adj; low <= low_rate; end
+wire [8:0] hs_at = 9'd48 - {{4{h_set[3]}}, h_set, 1'b0} - {7'd0, low, 1'b0};      // 2 dots earlier in the longer line: the picture stays in the middle
 wire [9:0] vs_at = 10'd256 - {{6{v_set[3]}}, v_set};
 wire [9:0] vs_v  = {1'b0, v} + (hs_at < 9'd48 ? 10'd1 : 10'd0);         // v steps at the end of dot 47
 wire       in_vs = (vs_v >= vs_at && vs_v < vs_at + 10'd8) || (vs_v + 10'd264 >= vs_at && vs_v + 10'd264 < vs_at + 10'd8);

@@ -42,12 +42,13 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 ## Settings
 
 - **Flip Screen** (additional functionality over original hardware) turns the picture by 180 degrees, for monitors mounted the other way round.
+- **Line Rate** (added) is for monitors that do not lock at the 16.000 kHz of the board, which is a little above the usual 15.6 to 15.8 kHz. Original (the default) gives 16.000 kHz and 60.61 Hz. 15.75kHz gives 15.754 kHz and 60.59 Hz: the game then runs 0.024% slower, and the pitch of the sound stays the same.
 - **Engine Volume**: Normal, Low, Very Low, High. On the board this is a trimmer.
 - **H Position and V Position** (added) move the picture on a CRT.
 
 ## Tested
 
-Set 1 ran on a cabinet with a 15 kHz CRT at 16.00 kHz and 60.61 Hz: coins, the start of a race and both of its ends, at TIME 0 and at the finish, were fine. Steering, the gear lever, pauses and set 3 were seen there with the build before this one. Not tried: a real wheel and pedal, an extra race earned by driving, and the high score entry.
+Set 1 ran on a cabinet with a 15 kHz CRT at both line rates. The rate was switched twice during a race, and the picture was steady and centred after each switch. Pause was fine at both rates. Both ends of a race, at TIME 0 and at the finish, and steering, the gear lever and set 3 were seen there with earlier builds. Not tried: a real wheel and pedal, an extra race earned by driving, and the high score entry.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
@@ -73,7 +74,7 @@ This core builds on the work of the MAME authors named below.
 ## Known issues
 
 - The fog and the sound of the engines are calculated from the schematics. There was no recording of a real machine to compare with.
-- The line rate is 16.0 kHz, a little above the usual 15.6 to 15.8 kHz. Some monitors may not take it.
+- With Flip Screen on and Line Rate at 15.75kHz, a collision may rarely be judged differently: in simulation this happened in 2 of 5,400 pictures.
 - Set 2 is left out. It shows scattered letters and restarts, also in MAME, probably because of a bad copy of its ROMs.
 
 ## Credits and sources

@@ -4,9 +4,11 @@ FPGA core for Taito's Grand Champion (1981), written from the schematics in the 
 with MAME's `grchamp.cpp` as a second source. It is a new implementation and not a port of
 another core.
 
-* Seen there, set 1: 16.00 kHz and 60.61 Hz, picture upright with Flip Screen on a monitor turned clockwise, a race that ends at TIME 0, no race
+* Seen there with this build, set 1: both line rates, read as 15.76 and 16.0 kHz, switched twice during a race, picture steady and in the middle
+  after each switch; Pause at both rates, and the race went on after it. The moment of the switch itself was not watched.
+* Seen with the build before it (20261229), set 1: 16.00 kHz and 60.61 Hz, picture upright with Flip Screen on a monitor turned clockwise, a race that ends at TIME 0, no race
   without a coin in 3.5 minutes, a second coin gives exactly one race, and a race with only the gas held ends with TIME left, as in MAME, where it ends at the finish.
-* Seen with the build before it only: steering, gear lever, pauses, 12 minutes of play, and set 3. That build had the same picture and controls.
+* Seen with an older build only (20261228): steering, gear lever, pauses, 12 minutes of play, and set 3. That build had the same picture and controls.
 * Not tried: a real wheel and pedal, the extra race earned by driving, and the high score entry on its own.
 * Set 2 (grchampa) shows scattered letters and restarts, in MAME too. Probably a bad copy of its ROMs.
 * Sound was compared with MAME in simulation only. MAME has no engine sound and no fog. Here they are calculated from the parts in the
@@ -21,6 +23,24 @@ Sets: grchamp, grchampa, grchampb. Vertical monitor, turned counter-clockwise. R
 
 256 x 224, 16.000 kHz and 60.61 Hz, as the board makes it (18.432 MHz / 3, 384 x 264).
 
+**Line Rate (added)** in the menu, for monitors that don't lock at 16.000 kHz:
+
+| | Original (default) | 15.75kHz |
+| --- | --- | --- |
+| Dots x lines | 384 x 264 | 390 x 260 |
+| Line rate | 16.000 kHz | 15.754 kHz |
+| Picture rate | 60.606 Hz | 60.592 Hz |
+| Game speed | as the board | 0.024% slower, 0.14 s in ten minutes |
+
+The dot clock, both processors and the sound board keep their clocks, so pitch and tempo of the sound chips stay. Only the blanking changes: 6 dots
+more in each line, 4 lines fewer in each picture. The 256 x 224 dots of the picture are the same, but on the tube it should be about 1.5% narrower along
+the lines and about 1.5% larger across them. H Position and V Position work as before.
+
+In simulation: at the original rate it does the same as the build before in every
+picture, write and sample of a 90 s run. At 15.754 kHz the program writes sprites, scroll and the car's place in the blanking only, as at 16 kHz. Text and tiles are
+sometimes written while the picture is drawn, at both rates. With Flip Screen the lines are drawn in the other order, so a collision in such a picture can
+be found or missed: 2 of 5,400 pictures at 15.754 kHz, none at 16 kHz in the same run.
+
 * Wheel: analog stick, spinner, paddle or left and right. Pedal: button, or right stick up.
 * Gear lever: a button changes it; up is high, down is low. The lever stays where it is.
 * Coins: Coin and Coin B are the two slots, each press counts once. There is no start button: a coin starts
@@ -30,7 +50,7 @@ Sets: grchamp, grchampa, grchampb. Vertical monitor, turned counter-clockwise. R
 * In a pause the wheel and the pedal stay where they are.
 * A race ends at TIME 0 or at the finish. At the finish a rank worse than the DIP switch "Extra Race" asks for (4th to 7th) means GAME OVER,
   also with TIME left; a good rank gives a free race. MAME does the same.
-* Added, not on the board: Flip Screen (exact half turn, without a frame buffer), Pause, picture position,
+* Added, not on the board: Flip Screen (exact half turn, without a frame buffer), Line Rate, Pause, picture position,
   engine volume (a trimmer on the board).
 
 ## Where the core differs from MAME

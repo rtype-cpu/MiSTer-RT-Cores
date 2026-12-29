@@ -4,6 +4,7 @@
 //   full speed  rom.bin seconds                    how fast this simulation is
 //   full prep   rom.bin folder a|p [seconds]       states to start from: a = nobody plays, p = the game of the cab test
 //   full power  rom.bin seed                       syncs from the first clock on: ROM loading, reset, position changes
+//                                                  (with LOW=1 it says FAIL: the menu bit comes only after the ROMs, the lines before it are counted as wrong)
 //   full sync   state seed changes                 position changes at any moment
 //   full pix    state pictures [file]              what the framework samples, Flip Screen off and on
 //   full coin   seed presses input state...        single presses, input 0 Coin 1 Coin B 2 Service, one per state and turn
@@ -34,7 +35,9 @@ typedef uint64_t u64; typedef uint32_t u32;
 #define E(x) r->full__DOT__emu__DOT__##x
 #define B(x) r->full__DOT__emu__DOT__board__DOT__##x
 #define MEM(m) B(m##__DOT__mem)
-const double HZ = 49.152e6; const u64 MS = 49152, FRAME = 384 * 264 * 8;
+const double HZ = 49.152e6; const u64 MS = 49152;
+const bool LOW = getenv("LOW");                                         // LOW=1: with "Line Rate (added)" on 15.75 kHz, bit 11
+const long W = LOW ? 390 : 384, P = LOW ? 390 * 260 : 384 * 264; const u64 FRAME = P * 8;
 enum { RIGHT, LEFT, DOWN, UP, GAS, SHIFT, COIN, COINB, SERVICE, PAUSE };
 
 struct Cmd { bool file; std::vector<uint16_t> w; };
@@ -72,7 +75,7 @@ struct Sim {
 	void flush() { while (!q.empty()) tick(); }
 	void joy(u32 j) { p.joy = j; q.push_back({false, {2, (uint16_t)j, (uint16_t)(j >> 16)}}); }
 	void press(int b, bool on) { joy(on ? p.joy | 1u << b : p.joy & ~(1u << b)); }
-	void stat(u32 s) { p.status = s; Cmd c{false, {0x1e, (uint16_t)s, (uint16_t)(s >> 16), 0, 0, 0, 0, 0, 0}}; q.push_back(c); }
+	void stat(u32 s) { if (LOW) s |= 1 << 11; p.status = s; Cmd c{false, {0x1e, (uint16_t)s, (uint16_t)(s >> 16), 0, 0, 0, 0, 0, 0}}; q.push_back(c); }
 	void pos(int h, int v) { stat((p.status & ~0xff0000u) | (h & 15) << 16 | (v & 15) << 20); }
 	void file(int index, const std::vector<unsigned char> &d) {
 		q.push_back({true, {0x55, (uint16_t)index}}); q.push_back({true, {0x53, 1}});
@@ -95,14 +98,14 @@ struct Syncs {
 	long d = 0, hs = 0, vs = 0, badw = 0, badv = 0, wild = 0, moved_h = 0, moved_v = 0, inpic = 0, lines = 0, badn = 0; long hr = -1, vr = -1, last_h = -1, last_v = -1; bool ph = false, pv = false, first = true;
 	void dot(bool h, bool v, bool active) {
 		d++; if (first) { ph = h; pv = v; first = false; }
-		if (h && !ph) { hs++; lines++; if (last_h >= 0 && d - last_h != 384) { moved_h++; if (labs(d - last_h - 384) > 30) wild++; } last_h = hr = d; }
+		if (h && !ph) { hs++; lines++; if (last_h >= 0 && d - last_h != W) { moved_h++; if (labs(d - last_h - W) > 32) wild++; } last_h = hr = d; }
 		if (!h && ph && hr >= 0 && d - hr != 32) badw++;
 		if (v && !pv) {
-			vs++; if (last_v >= 0) { if (d - last_v != 101376) { moved_v++; if (labs(d - last_v - 101376) > 15 * 384 + 30) wild++; }
-				long want = lround((d - last_v) / 384.0); if (labs(lines - want) > 0) badn++; }
+			vs++; if (last_v >= 0) { if (d - last_v != P) { moved_v++; if (labs(d - last_v - P) > 15 * W + 32) wild++; }
+				long want = lround((d - last_v) / double(W)); if (labs(lines - want) > 0) badn++; }
 			lines = 0; last_v = vr = d;
 		}
-		if (!v && pv && vr >= 0 && d - vr != 384 * 8) badv++;
+		if (!v && pv && vr >= 0 && d - vr != W * 8) badv++;
 		if ((h || v) && active) inpic++;
 		ph = h; pv = v;
 	}

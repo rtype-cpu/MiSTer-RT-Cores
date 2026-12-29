@@ -3,6 +3,7 @@
 //
 //   tb rom.bin frames out_prefix [key=value ...]
 //   keys: accel wheel dswa dswb in6 (input ports) flip pause hadj vadj trim
+//         low=1         "Line Rate (added)": 390 x 260 instead of 384 x 264. With sync=1 low=2 it also changes at any moment
 //         first every   pictures and memory of every n-th frame
 //         script=<file> lines "frame port value", as for cap.lua
 //         log=<file>    writes
@@ -40,7 +41,7 @@
 int main(int argc, char **argv)
 {
 	if (argc < 4) { fprintf(stderr, "usage: tb rom frames prefix [key=value]\n"); return 2; }
-	std::map<std::string, long> opt = {{"flip",0},{"first",0},{"every",60},{"hadj",0},{"vadj",0},{"pause",0},{"trim",0},{"mame",0},{"start",0},
+	std::map<std::string, long> opt = {{"flip",0},{"low",0},{"first",0},{"every",60},{"hadj",0},{"vadj",0},{"pause",0},{"trim",0},{"mame",0},{"start",0},
 		{"accel",0},{"wheel",0},{"dswa",0},{"dswb",0x45},{"in6",0x3b}};
 	std::multimap<long, std::pair<std::string,long>> script;
 	std::string ram; FILE *log = nullptr;
@@ -73,7 +74,7 @@ int main(int argc, char **argv)
 	bool held = false;                                                 // pauses and pausefor
 	auto apply = [&]() {
 		t->accel = opt["accel"]; t->wheel = opt["wheel"]; t->dswa = opt["dswa"]; t->dswb = opt["dswb"]; t->in6 = opt["in6"];
-		t->flip = opt["flip"]; t->pause = held || opt["pause"]; t->h_adj = opt["hadj"] & 15; t->v_adj = opt["vadj"] & 15; t->trim = opt["trim"];
+		t->flip = opt["flip"]; t->low = opt["low"]; t->pause = held || opt["pause"]; t->h_adj = opt["hadj"] & 15; t->v_adj = opt["vadj"] & 15; t->trim = opt["trim"];
 	};
 	auto inputs = [&](long fr) { auto q = script.equal_range(fr); for (auto i = q.first; i != q.second; ++i) opt[i->second.first] = i->second.second; apply(); };
 	bool mame = opt["mame"], still = false;                             // still: only the picture circuit runs
@@ -128,7 +129,7 @@ int main(int argc, char **argv)
 		for (size_t i = 0; i < DUMP; i++) fputc(*cell(i), o);
 		fclose(o);
 	};
-	const long FRAME = 384L * 264 * 8;
+	const long FRAME = (opt["low"] ? 390L * 260 : 384L * 264) * 8;
 	// one whole turn of the picture circuit with the rest stopped; keeps the lines from..to
 	auto draw = [&](int from, int to, bool twice) {
 		still = true;
@@ -195,24 +196,28 @@ int main(int argc, char **argv)
 		t->reset = 0; while (!B(rst_n)) tick();
 		std::mt19937 rnd(5); long d = 0, hs0 = 0, vs0 = 0, hr = 0, vr = 0, nh = 0, nv = 0, odd_h = 0, odd_v = 0, badw = 0, badv = 0, wild = 0, blank = 0; bool ph = false, pv = false;
 		long changes = 0, next = 0; int step = 0; std::map<int, int> hseen, vseen;
+		const long W = opt["low"] == 1 ? 390 : 384, P = opt["low"] == 1 ? 101400 : 101376, more = opt["low"] == 2 ? 6 : 0; std::map<long, long> len, plen; t->low = opt["low"] == 1;
 		while (step < 32 + 400) {
 			if (d >= next) {
-				if (step < 16) { t->h_adj = step; t->v_adj = 0; } else if (step < 32) { t->h_adj = 0; t->v_adj = step - 16; } else { t->h_adj = rnd() & 15; t->v_adj = rnd() & 15; changes++; }
-				next = d + (step < 32 ? 101376L * 4 : 1000 + rnd() % 300000); step++;
+				if (step < 16) { t->h_adj = step; t->v_adj = 0; } else if (step < 32) { t->h_adj = 0; t->v_adj = step - 16; } else { t->h_adj = rnd() & 15; t->v_adj = rnd() & 15; if (more) t->low = rnd() & 1; changes++; }
+				next = d + (step < 32 ? P * 4 : 1000 + rnd() % 300000); step++;
 			}
 			if (t->ce_pix) {
 				d++;
-				if (t->hsync && !ph) { if (nh && d - hr != 384) { odd_h++; if (d - hr < 384 - 30 || d - hr > 384 + 30) wild++; } hr = d; nh++; }
+				if (t->hsync && !ph) { if (nh && (len[d - hr]++, d - hr != W)) { odd_h++; if (d - hr < W - 32 || d - hr > W + 32 + more) wild++; } hr = d; nh++; }
 				if (!t->hsync && ph && nh) { if (d - hr != 32) badw++; }
-				if (t->vsync && !pv) { if (nv && d - vr != 101376) { odd_v++; if (labs(d - vr - 101376) > 384 * 16 + 30) wild++; } vr = d; nv++; if (step <= 32) { hseen[t->h_adj]++; vseen[t->v_adj]++; } }
-				if (!t->vsync && pv && nv) { if (d - vr != 384 * 8) badv++; }
+				if (t->vsync && !pv) { if (nv && (plen[d - vr]++, d - vr != P)) { odd_v++; if (labs(d - vr - P) > W * 16 + 32 + more * 270) wild++; } vr = d; nv++; if (step <= 32) { hseen[t->h_adj]++; vseen[t->v_adj]++; } }
+				if (!t->vsync && pv && nv) { if (d - vr != W * 8 && !(more && d - vr == 390 * 8)) badv++; }
 				if ((t->hsync && !t->hblank) || (t->vsync && !t->vblank)) blank++;
 				ph = t->hsync; pv = t->vsync;
 			}
 			tick();
 		}
-		printf("%ld dots = %.2f lines = %.2f pictures: %ld hsyncs, %ld vsyncs; %ld changes at any moment\n", d, d / 384.0, d / 101376.0, nh, nv, changes);
+		printf("%ld dots = %.2f lines = %.2f pictures: %ld hsyncs, %ld vsyncs; %ld changes at any moment\n", d, d / double(W), d / double(P), nh, nv, changes);
 		printf("hsync not 32 dots: %ld, vsync not 8 lines: %ld, lines of another length: %ld, pictures of another length: %ld, further off than the change: %ld, sync outside the blanking: %ld\n", badw, badv, odd_h, odd_v, wild, blank);
+		long ml = 0, mp = 0; for (auto &i : len) if (i.second > len[ml]) ml = i.first;
+		for (auto &i : plen) if (i.second > plen[mp]) mp = i.first;
+		printf("most lines have %ld dots = %.4f kHz, most pictures %ld = %.4f Hz\n", ml, 6144.0 / ml, mp, 6.144e6 / mp);
 		printf("values of H seen with a vsync: %zu, of V: %zu\n", hseen.size(), vseen.size());
 		return 0;
 	}
@@ -224,6 +229,7 @@ int main(int argc, char **argv)
 	for (long i = 0; i < opt["start"]; i++) tick();
 	B(v) = 240; B(h) = 48;
 
+	const long PIC = opt["low"] ? 811200 : 811008;                     // clocks of a picture
 	FILE *au = fopen((prefix + "/sound.s16").c_str(), "wb");
 	const double hz = 49.152e6;
 	long clk = 0, fr = 0, t0 = 0, next = 0; int last_scan = 0; bool ph = false, pv = false, prd = false;
@@ -232,8 +238,8 @@ int main(int argc, char **argv)
 	std::vector<unsigned char> shot; long bad = 0;
 	FILE *ay = opt.count("ay") ? fopen((prefix + "/ay.s16").c_str(), "wb") : nullptr;
 	long pauses = opt.count("pauses") ? opt["pauses"] : 0, npause = 0, tot = 0, pf0 = 0; bool run = true;
-	std::vector<long> plen; std::mt19937 rnd(7); long turn = 811008L * 30 + rnd() % 811008;
-	auto put = [&](const char *w, int v) { if (log) fprintf(log, "%.2f %ld %.1f %s %02X\n", clk / hz * 1e6, fr, (clk - t0) / 3072.0, w, v); };
+	std::vector<long> plen; std::mt19937 rnd(7); long turn = PIC * 30 + rnd() % PIC;
+	auto put = [&](const char *w, int v) { if (log) fprintf(log, "%.2f %ld %.1f %s %02X\n", clk / hz * 1e6, fr, (clk - t0) / (opt["low"] ? 3120.0 : 3072.0), w, v); };
 	while (fr < frames) {
 		char w[8];
 		if (B(pwr) & 1) {
@@ -264,7 +270,7 @@ int main(int argc, char **argv)
 			if (ay) { s = 8 * (S(ay_s)[0] + S(ay_s)[1] + S(ay_s)[2]); fwrite(&s, 2, 1, ay); }
 		}
 		if (pauses && (turn -= 1 + t->skip) <= 0) {
-			long f = 811008; t->pause = held = !held; pauses -= !t->pause;
+			long f = PIC; t->pause = held = !held; pauses -= !t->pause;
 			turn = t->pause ? 983040 + rnd() % 58000000 : f + rnd() % (2 * (frames - fr) * f / (pauses + 1) + f);
 		}
 		if (B(run_r) != run) { run = B(run_r); if (!run) { npause++; pf0 = tot; } else plen.push_back(tot - pf0); }
@@ -305,12 +311,12 @@ int main(int argc, char **argv)
 			if (!mame) { if (shot.size() == img.size()) img = shot; else bad++; shot.clear(); }
 			if (want) { save_ppm(fr, img); save_ram(fr); }
 			inputs(fr);
-			if (opt.count("pausefor") && opt["pausefor"]) { t->pause = held = true; pauses = 1; turn = 811008L * opt["pausefor"]; opt["pausefor"] = 0; }
+			if (opt.count("pausefor") && opt["pausefor"]) { t->pause = held = true; pauses = 1; turn = PIC * opt["pausefor"]; opt["pausefor"] = 0; }
 		}
 	}
 	if (ay) fclose(ay);
 	if (npause || opt.count("pauses")) {
-		long whole = 0, sum = 0; for (long l : plen) { whole += l % 811008 == 0; sum += l / 811008; }
+		long whole = 0, sum = 0; for (long l : plen) { whole += l % PIC == 0; sum += l / PIC; }
 		printf("%ld pauses, %zu ended, %ld of them whole pictures long, %ld pictures in all\n", npause, plen.size(), whole, sum);
 	}
 	fclose(au); if (log) fclose(log);
