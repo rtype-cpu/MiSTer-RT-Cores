@@ -1,6 +1,6 @@
 # All games from A to Z
 
-133 cores. The same list with the newest games first is on the [front page](README.md#games). Names that begin with "A" or "The" are sorted by the next word.
+134 cores. The same list with the newest games first is on the [front page](README.md#games). Names that begin with "A" or "The" are sorted by the next word.
 
 | Screenshot | Game | Year | Maker | Tested |
 | --- | --- | --- | --- | --- |
@@ -13,6 +13,7 @@
 | <a href="AttackUFO"><img src="AttackUFO/screenshot.png" alt="Attack UFO" width="130" height="173"></a> | [**Attack UFO**](AttackUFO) | 1980 | Ryoto Electric Co. | On a 15 kHz CRT |
 | <a href="Bandit"><img src="Bandit/screenshot.png" alt="Bandit" width="130" height="173"></a> | [**Bandit**](Bandit) | 1989 | Data East USA | On a 15 kHz CRT |
 | <a href="BeamInvader"><img src="BeamInvader/screenshot.png" alt="Beam Invader / Dora-chan" width="130" height="173"></a> | [**Beam Invader / Dora-chan**](BeamInvader) | 1979 | Teknon Kogyo | On a 15 kHz CRT |
+| <a href="BirdieKing"><img src="BirdieKing/screenshot.png" alt="Birdie King / Birdie King 2 / Birdie King 3" width="130" height="173"></a> | [**Birdie King / Birdie King 2 / Birdie King 3**](BirdieKing) | 1982 to 1984 | Taito | Birdie King on a 15 kHz CRT, 2 and 3 over HDMI |
 | <a href="BlackHoleEFG"><img src="BlackHoleEFG/screenshot.png" alt="Black Hole (EFG Sanremo)" width="130" height="173"></a> | [**Black Hole (EFG Sanremo)**](BlackHoleEFG) | 1981 | EFG Sanremo | On a 15 kHz CRT |
 | <a href="BlockFever"><img src="BlockFever/screenshot.png" alt="Block Fever" width="130" height="173"></a> | [**Block Fever**](BlockFever) | 1978 | Nintendo | On a 15 kHz CRT |
 | <a href="CarJamboree"><img src="CarJamboree/screenshot.png" alt="Car Jamboree" width="130" height="173"></a> | [**Car Jamboree**](CarJamboree) | 1983 | Omori Electric Co., Ltd. | On a 15 kHz CRT |

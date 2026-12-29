@@ -4,7 +4,7 @@ The cores are under the [GNU General Public License, version 3 or later](LICENSE
 
 ## T80, a Z80
 
-`rtl/T80` in every core that has this folder.
+`rtl/T80` (or `rtl/t80`) in every core that has this folder.
 
 ```text
 Copyright (c) 2001-2002 Daniel Wallner (jesus@opencores.org)
