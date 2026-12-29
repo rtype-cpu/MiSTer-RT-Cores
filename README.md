@@ -19,11 +19,7 @@ If you would rather not add a file, put these two lines at the end of `downloade
 db_url = https://raw.githubusercontent.com/rtype-cpu/MiSTer-RT-Cores-DB/db/db.json.zip
 ```
 
-### Games with known issues
-
-18 games come in a second list, because each has an issue that spoils a part of the game: most of them have no sound, or only sounds that were invented for them, and one was never finished by its maker. They are not installed unless you ask for them, and update_all removes them from a card that got them from the first list before. If you want them, copy [downloader_rt-cores-issues.ini](downloader_rt-cores-issues.ini) to the same place and run update_all. In the table below they are marked *Second list*, and each game's page says what is wrong.
-
-To remove them again, delete that file and the games themselves. Deleting the file alone only stops the updates.
+**Games with known issues** are not installed. They come with a second, optional file: [see the list below](#games-with-known-issues).
 
 ### After the update
 
@@ -174,6 +170,41 @@ Newest first, and by name within a year. The same list by name: [all games from 
 | <a href="MiniGolf"><img src="MiniGolf/screenshot.png" alt="Mini Golf" width="130" height="173"></a> | [**Mini Golf**](MiniGolf)<br>[Second list](README.md#games-with-known-issues) | 1978 | Atari | On a 15 kHz CRT |
 | <a href="Indy800"><img src="Indy800/screenshot.png" alt="Indy 800" width="130" height="173"></a> | [**Indy 800**](Indy800) | 1975 | Kee Games (Atari) | On a 15 kHz CRT |
 | <a href="GalaxyGame"><img src="GalaxyGame/screenshot.png" alt="Galaxy Game" width="130" height="173"></a> | [**Galaxy Game**](GalaxyGame) | 1971 | Computer Recreations, Inc | On a 15 kHz CRT |
+
+## Games with known issues
+
+These 18 game files can be played but are incomplete. They are not installed unless you ask for them: copy [downloader_rt-cores-issues.ini](downloader_rt-cores-issues.ini) to the same place as the first file and run update_all. In the list of all games above they are marked *Second list*.
+
+| Game | Year | What is missing |
+| --- | --- | --- |
+| [Dive Bomber Squad (prototype)](DiveBomber) | 1989 | Never finished by its maker: the plane is missing from level 4 on, and bosses can't hurt you |
+| [Strike Bowling](StrikeBowling) | 1982 | Music plays, but the ball, the gutter and the pins are silent |
+| [Black Hole (EFG Sanremo)](BlackHoleEFG) | 1981 | No sound |
+| [Marine Date](MarineDate) | 1981 | Silent unless you switch on the invented tune. The octopus may die by mistake, as in MAME |
+| [Alien Invaders](AlienInvaders) | 1980 | Silent unless you switch on the tone that MAME made up |
+| [Dora-chan](BeamInvader) | 1980 | No sound |
+| [Beam Invader](BeamInvader), [Pacom Invader (sets 1 and 2)](BeamInvader) | 1979 | No sound |
+| [Saturn](AstroFighter), [Space Fighter Mark II (sets 1 and 2)](AstroFighter) | 1979 | No sound |
+| [3-D Bowling](3DBowling) | 1978 | Silent unless you switch on the invented sounds |
+| [G.T. Block Challenger](BlockChallenger), [TV Game 8080](BlockChallenger) | 1978 | Silent unless you switch on the invented beeps |
+| [Mini Golf (prototype)](MiniGolf) | 1978 | Only the hole-in-one fanfare plays. Other sounds are invented and off by default |
+| [CTA Invader](BeamInvader), [World Invader](BeamInvader) | Not known | No sound |
+
+To remove them again, delete that file and the games themselves. Deleting the file alone only stops the updates.
+
+## Games left out
+
+These versions don't work properly, so they are in neither list.
+
+| Game | Why | Works instead |
+| --- | --- | --- |
+| [Catapult](EposTristar) | The only known ROM dump is damaged | None |
+| [Counter Run (original version)](Gigas) | Its processor module was never read out | Counter Run, bootleg sets 1 and 3 |
+| [Dynamic Trial 7 (alternate)](DynamicTrial7) | Coins give no credit | Dynamic Trial 7 |
+| [Grand Champion (set 2)](GrandChampion) | Shows scattered letters and restarts, probably because of a bad ROM dump | Sets 1 and 3 |
+| [Looping (US, set 4)](Looping) | Restarts about every 5 minutes of play | The other four versions |
+| [Revenger '84 (older)](EposTristar) | The ROM dump is damaged | The newer version |
+| [Space Bugger (main set)](SpaceBugger) | One ROM is badly dumped | Set 2 |
 
 ## What is in a folder
 
