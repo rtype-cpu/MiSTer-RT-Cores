@@ -43,7 +43,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 ## Tested
 
-Both games ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine.
+Both games ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. On one 15 kHz tube turned clockwise, at 15.63 kHz and 59.19 Hz, the picture was steady and all of it was visible at the default settings. Flip Screen turned the first game exactly over. In Jongbou 2 it decides which player sits at the bottom. Two players have not been tried.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
