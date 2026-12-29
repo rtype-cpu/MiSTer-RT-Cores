@@ -1,6 +1,6 @@
 # All games from A to Z
 
-132 cores. The same list with the newest games first is on the [front page](README.md#games). Names that begin with "A" or "The" are sorted by the next word.
+133 cores. The same list with the newest games first is on the [front page](README.md#games). Names that begin with "A" or "The" are sorted by the next word.
 
 | Screenshot | Game | Year | Maker | Tested |
 | --- | --- | --- | --- | --- |
@@ -9,6 +9,7 @@
 | <a href="Jantotsu"><img src="Jantotsu/screenshot.png" alt="4nin-uchi Mahjong Jantotsu" width="130" height="173"></a> | [**4nin-uchi Mahjong Jantotsu**](Jantotsu) | 1983 | Sanritsu | On a 15 kHz CRT |
 | <a href="AlienInvaders"><img src="AlienInvaders/screenshot.png" alt="Alien Invaders" width="130" height="173"></a> | [**Alien Invaders**](AlienInvaders) | 1980 | Forbes? | On a 15 kHz CRT |
 | <a href="AstroFighter"><img src="AstroFighter/screenshot.png" alt="Astro Fighter" width="130" height="173"></a> | [**Astro Fighter**](AstroFighter) | 1980 | Olympia | On a 15 kHz CRT |
+| <a href="AstroInvader"><img src="AstroInvader/screenshot.png" alt="Astro Invader / Kamikaze / Space Intruder" width="130" height="173"></a> | [**Astro Invader / Kamikaze / Space Intruder**](AstroInvader) | 1979 and 1980 | Konami / Shoei | On a 15 kHz CRT, other versions in simulation |
 | <a href="AttackUFO"><img src="AttackUFO/screenshot.png" alt="Attack UFO" width="130" height="173"></a> | [**Attack UFO**](AttackUFO) | 1980 | Ryoto Electric Co. | On a 15 kHz CRT |
 | <a href="Bandit"><img src="Bandit/screenshot.png" alt="Bandit" width="130" height="173"></a> | [**Bandit**](Bandit) | 1989 | Data East USA | On a 15 kHz CRT |
 | <a href="BeamInvader"><img src="BeamInvader/screenshot.png" alt="Beam Invader / Dora-chan" width="130" height="173"></a> | [**Beam Invader / Dora-chan**](BeamInvader) | 1979 | Teknon Kogyo | On a 15 kHz CRT |
