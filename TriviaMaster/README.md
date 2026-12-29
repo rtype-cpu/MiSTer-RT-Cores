@@ -2,7 +2,7 @@
 
 Enerdyne Technologies Inc., 1985. An arcade core for MiSTer FPGA.
 
-Quiz games for up to four players, who bet points on each answer. They run on Jaleco's Naughty Boy board.
+Quiz games for up to four players, who bet points on each answer. They run on Jaleco's Naughty Boy board. Trivia Genius and Trivia Master sets 1, 2 and 3 have questions about sex and are for adults only.
 
 <img src="screenshot.png" alt="Trivia Master / Trivia Genius" width="336" height="448">
 
