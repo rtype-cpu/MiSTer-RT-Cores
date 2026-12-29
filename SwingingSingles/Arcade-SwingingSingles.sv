@@ -52,6 +52,7 @@ localparam CONF_STR = {
 	"O[13],Pause in this menu (added),On,Off;",
 	"-;",
 	"DIP;",
+	"O[15],Game Speed (added),As on the Board,Smooth 5% Slower;",
 	"O[14],Colours (both guessed),MAME 0.289,MAME 0.276;",
 	"-;",
 	"R[0],Reset;",
@@ -144,7 +145,7 @@ wire signed [15:0] audio;
 
 ssingles_board board
 (
-	.clk(clk_sys), .reset(reset), .pause(pause), .as_mame(1'b0),
+	.clk(clk_sys), .reset(reset), .pause(pause), .slow(status[15]), .as_mame(1'b0),
 	.rom_wr(ioctl_wr && ioctl_download && ioctl_index[7:0] == 0 && !ioctl_addr[26:17]), .rom_addr(ioctl_addr[16:0]), .rom_data(ioctl_dout),
 	.in_port(in_port), .in_dsw0(dsw0), .in_dsw1(dsw1),
 	.turn(status[7]), .h_adj(status[19:16]), .v_adj(status[23:20]),

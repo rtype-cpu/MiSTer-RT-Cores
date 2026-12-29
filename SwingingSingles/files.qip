@@ -15,6 +15,7 @@ set_global_assignment -name SYSTEMVERILOG_FILE rtl/palette.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/controls.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/speech.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/ssingles_timing.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/ssingles_frames.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/ssingles_video.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/ssingles_board.sv
 set_global_assignment -name SDC_FILE Arcade-SwingingSingles.sdc

@@ -22,7 +22,8 @@ module ssingles_board
 `endif
 	input             reset,
 	input             pause,
-	input             as_mame,        // simulation: 53 characters in a line, speech always ready
+	input             slow,           // the game keeps step with the monitor, 5.4 % slower than the board
+	input             as_mame,        // simulation: speech always ready
 
 	// 00000 program, 08000 speech, 10000 characters (two halves of 32 KB, one for each colour bit)
 	input             rom_wr,
@@ -88,10 +89,19 @@ wire [7:0] c_mdi = mdi;
 
 // ---------------------------------------------------------------- picture timing
 
+wire       g_hblank, g_vblank;
+wire [4:0] g_pen;
 ssingles_timing timing
 (
-	.clk(clk), .ce_pix(ce_pix), .as_mame(as_mame), .h_adj(h_adj), .v_adj(v_adj),
-	.h(h), .v(v), .line_start(line_start),
+	.clk(clk), .ce_pix(ce_pix), .slow(slow),
+	.h(h), .v(v), .line_start(line_start), .hblank(g_hblank), .vblank(g_vblank)
+);
+
+wire [8:0] mh;
+wire [7:0] mv;
+ssingles_monitor monitor
+(
+	.clk(clk), .ce_pix(ce_pix), .h_adj(h_adj), .v_adj(v_adj), .h(mh), .v(mv),
 	.hblank(hblank), .vblank(vblank), .hsync(hsync), .vsync(vsync)
 );
 
@@ -273,11 +283,16 @@ dpram #(15) gfx1 (.clk(clk), .a_addr(rom_addr[14:0]), .a_din(rom_data), .a_we(ro
 
 ssingles_video video
 (
-	.clk(clk), .ce_pix(ce_pix), .h(h), .v(v), .flip(flip), .turn(turn), .start(start),
-	.vram_a(vram_a), .code_q(cq), .attr_q(aq), .gfx_a(gfx_a), .gfx0_q(g0), .gfx1_q(g1), .pen(pen)
+	.clk(clk), .ce_pix(ce_pix), .h(h), .v(v), .flip(flip), .start(start),
+	.vram_a(vram_a), .code_q(cq), .attr_q(aq), .gfx_a(gfx_a), .gfx0_q(g0), .gfx1_q(g1), .pen(g_pen)
+);
+ssingles_frames frames
+(
+	.clk(clk), .ce_pix(ce_pix), .g_hblank(g_hblank), .g_vblank(g_vblank), .g_pen(g_pen),
+	.h(mh), .v(mv), .turn(turn), .pen(pen)
 );
 `else
-assign vram_a = 0; assign pen = 0;
+assign vram_a = 0; assign g_pen = 0; assign pen = 0;
 `endif
 
 endmodule

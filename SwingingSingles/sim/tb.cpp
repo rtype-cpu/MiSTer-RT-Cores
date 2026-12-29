@@ -2,6 +2,7 @@
 //   tb rom.bin frames out_prefix [key=value ...]
 //   mame=<folder>   compare with it, line length as in MAME
 //   reads=0         give the inputs by script=<file> ("frame port mask 0|1", 1 = pressed) and not by the reads MAME logged
+//   slow=1          game speed of the monitor.   Every picture on the monitor is compared with the newest one the game had finished; <prefix>.shown lists them
 //   dsw=<hex 1122> turn=1 hadj= vadj=   shot=<n,n,..|every:n>  mpic=1 also MAME's picture  wav=1  as=<0|1> timing of MAME  follow=0 do not take MAME's interrupt cycle
 //   noflip=1        keep the board's flip output off, as MAME does      set2=1 the other colours
 //   pause=<seed>    random pauses; the comparison goes by the cycles and pictures of the game, so it must stay equal (use pix=0)
@@ -55,7 +56,7 @@ int main(int argc, char **argv)
 	auto *t = new Vssingles_board; auto *r = t->rootp;
 	auto tick = [&]() { bool c = t->cpu_step; t->clk = 0; t->cpu_clk = 0; t->eval(); t->clk = 1; t->cpu_clk = c; t->eval(); };
 	bool turn = num("turn", 0);
-	t->as_mame = as; t->turn = turn; t->h_adj = num("hadj", 0) & 15; t->v_adj = num("vadj", 0) & 15; t->pause = 0; t->reset = 1;
+	t->as_mame = as; t->slow = num("slow", 0); t->turn = turn; t->h_adj = num("hadj", 0) & 15; t->v_adj = num("vadj", 0) & 15; t->pause = 0; t->reset = 1;
 	unsigned dsw = num("dsw", 0, 16); t->in_dsw0 = dsw >> 8; t->in_dsw1 = dsw; unsigned inp = 0, ext = 0; // INPUTS: 1 coin 1, 2 coin 2; EXTRA as in MAME
 	auto port = [&]() { int c = 7; for (int i = 0; i < 7; i++) if (ext & 0x40 >> i) { c = i; break; } return u8(c << 2 | (inp & 2) | (~inp & 1)); };
 	t->in_port = port();
@@ -85,13 +86,14 @@ int main(int argc, char **argv)
 	long longp = num("long", 0);                              // from this picture on one pause of 12 s
 	unsigned rs = num("pause", 0); ll ptime = 0, nextp = 2000000, pauses = 0; auto rnd = [&]() { rs = rs * 1103515245u + 12345u; return rs >> 8; };
 	FILE *hsh = num("hash", 0) ? fopen((p + ".hash").c_str(), "w") : 0; unsigned hw = 0, ha = 0;
-	unsigned mv = num("move", 0), cred = 0; ll nextm = 1000000, moves = 0; const ll FRAME = 448LL * 256 * DOT; const bool real = num("real", 0);
+	std::map<long, std::vector<u8>> hist; std::vector<u8> gimg, simg; long gidx = 0, sidx = 0, sok = 0, sbad = 0, again = 0, skipped = 0; bool pgv = 1, sturn = 0; FILE *shf = fopen((p + ".shown").c_str(), "w");
+	unsigned mvs = num("move", 0), cred = 0; ll nextm = 1000000, moves = 0; const ll FRAME = 448LL * 256 * DOT; const bool real = num("real", 0);
 	ll hwmin = 1LL << 60, hwmax = 0, vwmin = 1LL << 60, vwmax = 0, hpmin = 1LL << 60, hpmax = 0, hn = 0, vn = 0, inpic = 0, atline = 0; std::set<unsigned> seen;
 	while (real ? clk < frames * FRAME : fr < frames) {
 		if (!begun) { // the 6845 of MAME starts to count when it has been set up
 			if (cyc >= FIRST - 2) { B(timing__DOT__v) = 223; B(timing__DOT__h) = 423 - 2 * (FIRST - cyc) + 1; begun = true; } else B(timing__DOT__v) = 0;
 		}
-		if (mv && clk >= nextm) { mv = mv * 1103515245u + 12345u; t->h_adj = mv >> 12 & 15; t->v_adj = mv >> 20 & 15; moves++; nextm = clk + 1 + (mv >> 8) % (2 * FRAME); }
+		if (mvs && clk >= nextm) { mvs = mvs * 1103515245u + 12345u; t->h_adj = mvs >> 12 & 15; t->v_adj = mvs >> 20 & 15; moves++; nextm = clk + 1 + (mvs >> 8) % (2 * FRAME); }
 		if (real && clk % FRAME == 0) apply(clk / FRAME);
 		if (wram[0xc7] != cred) { cred = wram[0xc7]; fprintf(evf, "%.3f s credit %02x\n", clk / (double)CLK, cred); }
 		if (rs && clk >= nextp) { t->pause = !t->pause; pauses += t->pause; nextp = clk + 1 + rnd() % (t->pause ? 6000000 : 12000000); if (t->pause && longp && fr >= longp) { nextp = clk + 12 * CLK; longp = 0; } }
@@ -146,27 +148,42 @@ int main(int argc, char **argv)
 			if (!real) apply(nm - 1);     // MAME gives an input to the program one picture later
 		}
 		if (hsh && pe) { unsigned h = 0; for (int i = 0; i < 2048; i++) h = (h ^ wram[i]) * 16777619u; for (int i = 0; i < 256; i++) h = (h ^ (vram[i] << 8 | cram[i])) * 16777619u; fprintf(hsh, "%ld %08x %08x %08x\n", fr, h, hw, ha); }
-		bool ce = t->ce_pix, hb = t->hblank, vbl = t->vblank, hsy = t->hsync, vsy = t->vsync; u8 dot = t->pen; tick(); clk++;
+		bool ce = t->ce_pix, hb = t->hblank, vbl = t->vblank, hsy = t->hsync, vsy = t->vsync; u8 dot = t->pen; bool ghb = B(g_hblank), gvb = B(g_vblank); u8 gdot = B(g_pen);
+		bool pick = ce && B(mh) == 0 && B(mv) == 226;
+		tick(); clk++;
 		peak = std::max<unsigned>(peak, (unsigned)B(both)); { int s = (signed char)B(voice); vmin = std::min(vmin, s); vmax = std::max(vmax, s); }
 		if (au && (acc += 48000) >= CLK) { acc -= CLK; short s = t->audio; fwrite(&s, 2, 1, au); }
 		if (pe) fr++;
 		if (!ce) continue;
 		if (fr > 4) {
 			if (hsy && !phs) { hn++; hpmin = std::min(hpmin, clk - hs0); hpmax = std::max(hpmax, clk - hs0); } if (!hsy && phs) { hwmin = std::min(hwmin, clk - hs0); hwmax = std::max(hwmax, clk - hs0); }
-			if (vsy && !pvs) { vn++; seen.insert(B(timing__DOT__ha) << 4 | B(timing__DOT__va)); } if (!vsy && pvs) { vwmin = std::min(vwmin, clk - vs0); vwmax = std::max(vwmax, clk - vs0); }
+			if (vsy && !pvs) { vn++; seen.insert(B(monitor__DOT__ha) << 4 | B(monitor__DOT__va)); } if (!vsy && pvs) { vwmin = std::min(vwmin, clk - vs0); vwmax = std::max(vwmax, clk - vs0); }
 			if ((hsy && !hb) || (vsy && !vbl)) inpic++;
 			if (vsy != pvs && !(hsy && !phs)) atline++;
 		}
 		if (hb && !phb) hbs = clk; if (!hb && phb) hback = clk - hse; phb = hb;
 		if (hsy && !phs) { hsp = clk - hs0; hs0 = clk; hf = clk - hbs; } if (!hsy && phs) { hsw = clk - hs0; hse = clk; }
 		if (vbl && !pvb) vbs = clk; if (vsy && !pvs) { vsp = clk - vs0; if (fr > 4) { vpmin = std::min(vpmin, vsp); vpmax = std::max(vpmax, vsp); } vs0 = clk; vf = clk - vbs; } if (!vsy && pvs) { vsw = clk - vs0; vbe = clk; } if (!vbl && pvb && vbe) vback = clk - vbe; phs = hsy; pvs = vsy;
-		if (!hb && !vbl) { img.push_back(COL[set2][dot]); dots++; }
+		if (!ghb && !gvb) { img.push_back(COL[set2][gdot]); gimg.push_back(gdot); }
+		if (!hb && !vbl) { simg.push_back(dot); dots++; }
 		if (hb && dots) { lines++; maxd = dots; dots = 0; }
 		if (vbl && !pvb) {
 			lastlines = lines; lines = 0;
+			if ((int)simg.size() != N) { if (fr > 2) badsize++; }
+			else if (sidx > 0 && hist.count(sidx)) {
+				if (sturn) std::reverse(simg.begin(), simg.end());
+				long b = 0; unsigned h = 0; for (int i = 0; i < N; i++) { b += simg[i] != hist[sidx][i]; h = (h ^ simg[i]) * 16777619u; }
+				if (b) { sbad++; if (sbad < 10) note("monitor: %ld dots differ from picture %ld\n", b, sidx); } else sok++;
+				fprintf(shf, "%ld %08x\n", sidx, h);
+				if (shots.count(sidx)) { std::vector<unsigned> m(N); for (int i = 0; i < N; i++) m[i] = COL[set2][simg[i]]; if (sturn) std::reverse(m.begin(), m.end()); ppm(p + "_s" + std::to_string(sidx) + ".ppm", m); }
+			}
+			simg.clear();
+		}
+		if (pick) { long n = gidx; if (sidx > 0) { if (n == sidx) again++; else skipped += n - sidx - 1; } sidx = n; sturn = t->turn; }
+		if (gvb && !pgv) {
+			gidx++; if ((int)gimg.size() == N) hist[gidx] = gimg; hist.erase(gidx - 6); gimg.clear();
 			if ((int)img.size() != N) { if (fr > 2) badsize++; }
 			else {
-				if (turn) std::reverse(img.begin(), img.end());
 				long k = nm;
 				if (shots.count(k) || (every && k % every == 0)) ppm(p + "_" + std::to_string(k) + ".ppm", img);
 				// MAME hands out at call k the picture it made one before
@@ -180,7 +197,7 @@ int main(int argc, char **argv)
 			img.clear();
 			if (fr % 1000 == 0) { printf("%s %ld\n", p.c_str(), fr); fflush(stdout); }
 		}
-		pvb = vbl;
+		pvb = vbl; pgv = gvb;
 	}
 	auto spread = [&](std::map<ll, long> &h) { ll n = 0; for (auto &x : h) n += x.second; if (!n) return std::string("none"); std::ostringstream s; s << h.begin()->first << " to " << h.rbegin()->first << " cycles"; ll in = 0; for (auto &x : h) if (std::abs(x.first) <= 40) in += x.second; s << ", " << in << " of " << n << " within 40"; return s.str(); };
 	fprintf(res, "pictures %ld, %.1f s, switches %04x, timing %s\n", fr, clk / (double)CLK, dsw, as ? "MAME" : "core");
@@ -188,7 +205,8 @@ int main(int argc, char **argv)
 	fprintf(res, "sound peak %u of 2046, speech %d to %d, phrases %ld\n", peak, vmin, vmax, phrases);
 	fprintf(res, "position h %lld v %lld: dots before, in, after line sync %lld %lld %lld; lines before, in, after picture sync %.2f %.2f %.2f\n", num("hadj", 0), num("vadj", 0), hf / DOT, hsw / DOT, hback / DOT, vf / (double)hsp, vsw / (double)hsp, vback / (double)hsp);
 	fprintf(res, "all sync pulses: line %lld, width %.2f to %.2f dots, distance %.2f to %.2f; picture %lld, width %.3f to %.3f lines, distance %.3f to %.3f; dots of sync inside the picture %lld, picture sync edges away from a line sync %lld\n", hn, hwmin / (double)DOT, hwmax / (double)DOT, hpmin / (double)DOT, hpmax / (double)DOT, vn, vwmin / (double)hsp, vwmax / (double)hsp, vpmin / (double)hsp, vpmax / (double)hsp, inpic, atline);
-	if (mv) fprintf(res, "position changed %lld times, %zu different ones used\n", moves, seen.size());
+	fprintf(res, "on the monitor: %ld pictures the same as the newest finished one, %ld different; %ld pictures of the game not shown, %ld shown twice\n", sok, sbad, skipped, again);
+	if (mvs) fprintf(res, "position changed %lld times, %zu different ones used\n", moves, seen.size());
 	if (cmp) {
 		fprintf(res, "port and sound writes %ld of %zu, different %ld, time %s\n", wm, nmm, wmbad, spread(hm).c_str());
 		fprintf(res, "memory at each picture: equal %ld, different %ld (stack different %ld)\n", ramok, rambad, stk);
@@ -199,5 +217,5 @@ int main(int argc, char **argv)
 	fprintf(res, "other writes:"); for (auto &x : other) fprintf(res, " %04x:%ld", x.first, x.second); fprintf(res, "\n");
 	if (num("pause", 0)) fprintf(res, "pauses %lld, together %.1f s\n", pauses, ptime / (double)CLK);
 	if (hsh) fclose(hsh);
-	fclose(res); fclose(dif); fclose(evf); if (au) fclose(au); return 0;
+	fclose(shf); fclose(res); fclose(dif); fclose(evf); if (au) fclose(au); return 0;
 }

@@ -15,7 +15,6 @@ module ssingles_video
 	input       [8:0] h,
 	input       [7:0] v,
 	input             flip,           // of the board
-	input             turn,           // added: the whole picture by 180 degrees
 	input       [7:0] start,          // first character, from the 6845
 
 	output      [7:0] vram_a,
@@ -25,15 +24,11 @@ module ssingles_video
 	output reg  [4:0] pen
 );
 
-// place in the picture
-wire [8:0] px = turn ? 9'd287 - h : h;
-wire [7:0] py = turn ? 8'd223 - v : v;
-
-wire [7:0] cell_n = start + {py[7:4], 4'd0} + {3'd0, py[7:4], 1'b0} + {3'd0, px[8:4]};
+wire [7:0] cell_n = start + {v[7:4], 4'd0} + {3'd0, v[7:4], 1'b0} + {3'd0, h[8:4]};
 assign vram_a = cell_n ^ {8{flip}};
 
-wire [3:0] fx = px[3:0] ^ {4{flip}};
-wire [3:0] fy = py[3:0] ^ {4{flip}};
+wire [3:0] fx = h[3:0] ^ {4{flip}};
+wire [3:0] fy = v[3:0] ^ {4{flip}};
 
 // attribute: bits 0 1 character, bits 4 to 6 colour. The right half of a character lies 4000 behind the left
 assign gfx_a = {fx[3], attr_q[1:0], code_q, fy};

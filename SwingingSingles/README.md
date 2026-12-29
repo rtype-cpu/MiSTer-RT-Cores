@@ -31,12 +31,13 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 - **Flip Screen** (additional functionality over original hardware) turns the picture by 180 degrees, for monitors mounted the other way round.
 - **Pause in this menu** (added): On, Off.
+- **Game Speed** (added): As on the Board, Smooth 5% Slower. See Known issues.
 - **Colours (both guessed)**: MAME 0.289, MAME 0.276.
 - **H Position and V Position** (added) move the picture on a CRT.
 
 ## Tested
 
-Ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. V Position was at +2.
+Ran on a cabinet with a 15 kHz CRT at the full game speed: coins, start, steering, shooting and pause were fine. The picture was steady and never torn, with a small extra step in movement about three times a second. V Position was at +2. Not tried on the cabinet: a two-player game, the house, and the setting *Smooth 5% Slower* in this build.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
@@ -58,7 +59,7 @@ This core builds on the work of the MAME authors named below.
 ## Known issues
 
 - The colour PROMs were never read out, so all colours are guesses.
-- The game runs about 5% slower than on the board, whose own rate is too fast for a 15 kHz monitor.
+- The board's own picture rate of 64.5 Hz is too fast for a 15 kHz monitor. The game runs at that speed, and the core shows its newest complete picture 61 times a second, so three or four pictures a second are not shown. With *Game Speed* on *Smooth 5% Slower* every picture is shown, but the game and its music are 5% slower than on the board.
 
 ## Credits and sources
 

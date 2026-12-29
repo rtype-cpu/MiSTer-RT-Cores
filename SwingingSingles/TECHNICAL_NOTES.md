@@ -27,6 +27,7 @@ scene, then the next maze.
 
 * Flip Screen: turns the whole picture by 180 degrees. The board turns it only for player 2 of a cocktail cabinet.
 * CRT Position, and Pause.
+* Game Speed, see below.
 * Colours: the two sets MAME has had. Both are made up.
 
 ## Switches
@@ -76,9 +77,12 @@ No drawing of the board is known.
 
 ## Differences from the board and from MAME
 
-* **The game runs 5.4 % slower than on the board.** The program sets the 6845 to 53 characters in a line and 256 lines, that is 16.51 kHz and
-  64.49 Hz, too fast for a 15 kHz monitor. This core makes lines of 56 characters: 15.625 kHz, 61.04 Hz. The game counts its time in
-  pictures, so it and its music slow down with them. The pitch of the sounds stays right.
+* **Not every picture is shown.** The program sets the 6845 to 53 characters in a line and 256 lines, that is 16.51 kHz and 64.49 Hz, too fast
+  for a 15 kHz monitor. The game runs at that rate and draws into a memory for three pictures (`rtl/ssingles_frames.sv`). A second generator
+  with 56 characters in a line, 15.625 kHz and 61.04 Hz, shows the newest complete one. A picture is always shown whole; 3.5 a second are not
+  shown, which can be seen as a small step in a steady movement. The memory adds up to about one picture of delay.
+* *Game Speed, Smooth 5% Slower* gives the game the monitor's rate. Then every picture is shown, but the game counts its time in pictures, so it
+  and its music are 5.4 % slower. The pitch of the sounds stays right. Builds before 2026-12-29 had only this.
 * The program leaves sound channels on with period 0, a tone of 109 kHz. The core takes the mean of 16 chip clocks so that it does not come back
   as a whistle.
 * The picture is drawn line by line while the program runs. MAME draws all of it at the end.
@@ -86,7 +90,9 @@ No drawing of the board is known.
 
 ## Measured against MAME
 
-See `COMPARISON.txt` in the release folder.
+All in simulation. 22 runs, 65,812 pictures: every dot, both picture memories, the work memory and every write to a port were the same as in MAME,
+except for one picture that the program changed while it was being drawn. Every picture on the monitor was the same as the newest one the game had
+finished, and with Flip Screen it was the exact half turn, over the whole game including the rooms and the bonus scene.
 
 ## Computer Quiz Atama no Taisou
 
