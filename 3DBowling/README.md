@@ -78,6 +78,8 @@ One drawing is missing to give this game its real sounds:
 
 It is in the original paper manual of the game, which has 21 pages with foldout diagrams. The [scan on arcade-museum.com](https://www.arcade-museum.com/manuals-videogames/M/Meadows-3D-Bowling-Schematics-partial.pdf) has only three of its pages (8, 10 and 14), and the sound circuit is not on them.
 
+An original paper manual with this drawing was for sale [on eBay](https://www.ebay.com/itm/335657224775) on December 30, 2026. The listing doesn't show sheet 2, and it may be gone by now. If you buy that copy or own another one, a scan of both sheets is what is needed.
+
 | Sheet | What is on it | State |
 | --- | --- | --- |
 | 1 | Rolling ball, ball return, pin sweeper, footsteps | Seen in a photo and mostly readable, but the top edge is cut off |

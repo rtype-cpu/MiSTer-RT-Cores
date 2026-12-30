@@ -236,6 +236,8 @@ Some games are incomplete because a drawing, a recording or a good copy of a chi
 | [Strike Bowling](StrikeBowling) | Sound circuit drawing or a recording | The rolling ball, the gutter and the pins, which are silent |
 | [Space Force / Meteors](SpaceForce) | How a Meteors board makes the moving stars behind the picture | The stars, which are missing |
 
+For 3-D Bowling, an original paper manual with the drawing was for sale [on eBay](https://www.ebay.com/itm/335657224775) on December 30, 2026. The listing may be gone by now. A scan of both sheets, from that copy or any other, is what is needed.
+
 ### Chips to be read again
 
 This is for owners of the original boards. Please check your own chips against MAME, and if they are different or missing there, submit them to MAME. The cores can use them once MAME has them. **ROMs can't be posted or requested here.**
