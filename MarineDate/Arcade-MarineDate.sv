@@ -52,6 +52,7 @@ localparam CONF_STR = {
 	"-;",
 	"O[10:9],Stick Speed,Normal,Slow,Fast,Fastest;",
 	"O[12:11],Trackball Speed,1x,1/2x,2x,4x;",
+	"O[14],Octopus Touch,MAME,Round (guess);",
 	"O[13],Music (invented sound),Off,On;",
 	"O[7],Pause when OSD is open,On,Off;",
 	"-;",
@@ -168,7 +169,7 @@ marinedt_board board
 	.clk(clk_sys), .reset(reset), .pause(pause), .paused(stopped), .mame(1'b0), .fast(1'b0), .turn(status[8]),
 	.rom_wr(ioctl_wr && rom_dl && !ioctl_addr[26:16]), .rom_addr(ioctl_addr[15:0]), .rom_data(ioctl_dout),
 	.dsw1(sw[0]), .dsw2(sw[1]), .sys(sys), .ball(ball),
-	.h_adj(status[19:16]), .v_adj(status[23:20]), .shorter(status[25:24]),
+	.h_adj(status[19:16]), .v_adj(status[23:20]), .shorter(status[25:24]), .round(status[14]),
 	.ce_pix(ce_pix), .ce_dot(ce_dot), .rgb(rgb), .hblank(hblank), .vblank(vblank), .hsync(hsync), .vsync(vsync),
 	.frame(frame), .bgm(bgm), .sfx(sfx)
 );

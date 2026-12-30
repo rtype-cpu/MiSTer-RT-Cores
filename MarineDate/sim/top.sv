@@ -1,7 +1,7 @@
 // Board and controls together, as in the MiSTer core
 module top
 (
-	input clk, reset, pause, mame, fast, turn, rom_wr, use_joy,
+	input clk, reset, pause, mame, fast, turn, round, rom_wr, use_joy,
 	input [7:0] dsw1, dsw2, sys, input [31:0] ball, input [31:0] joy_0, joy_1, input [15:0] ana_0, ana_1, input [24:0] mouse,
 	input [1:0] stick_speed, ball_speed, input [3:0] h_adj, v_adj, input [1:0] shorter,
 	input [15:0] rom_addr, input [7:0] rom_data,

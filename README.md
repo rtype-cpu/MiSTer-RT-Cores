@@ -186,7 +186,7 @@ These 18 game files can be played but are incomplete. They are not installed unl
 | [Dive Bomber Squad (prototype)](DiveBomber) | 1989 | Never finished by its maker: the plane is missing from level 4 on, and bosses can't hurt you |
 | [Strike Bowling](StrikeBowling) | 1982 | Music plays, but the ball, the gutter and the pins are silent |
 | [Black Hole (EFG Sanremo)](BlackHoleEFG) | 1981 | No sound |
-| [Marine Date](MarineDate) | 1981 | Silent unless you switch on the invented tune. The octopus may die by mistake, as in MAME |
+| [Marine Date](MarineDate) | 1981 | Silent unless you switch on the invented tune. The octopus may die by mistake, as in MAME; setting *Octopus Touch* to *Round* should prevent most of that |
 | [Alien Invaders](AlienInvaders) | 1980 | Silent unless you switch on the tone that MAME made up |
 | [Dora-chan](BeamInvader) | 1980 | No sound |
 | [Beam Invader](BeamInvader), [Pacom Invader (sets 1 and 2)](BeamInvader) | 1979 | No sound |

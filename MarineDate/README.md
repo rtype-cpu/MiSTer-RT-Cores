@@ -18,7 +18,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 **Only in the [second download list](../README.md#games-with-known-issues):** the game has a known issue.
 
-- **Marine Date.** Silent unless you switch on the invented tune, and the octopus may die by mistake, as in MAME.
+- **Marine Date.** Silent unless you switch on the invented tune. The octopus may die by mistake, as in MAME; setting *Octopus Touch* to *Round* should prevent most of that.
 
 ## Controls
 
@@ -40,12 +40,13 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 - **Shorter Picture** (added) sends the same picture in less time per line, for tubes that hide its edges.
 - **Stick Speed**: Normal, Slow, Fast, Fastest.
 - **Trackball Speed**: 1x, 1/2x, 2x, 4x.
+- **Octopus Touch**: MAME, Round (guess).
 - **Music (invented sound)**: Off, On.
 - **H Position and V Position** (added) move the picture on a CRT.
 
 ## Tested
 
-Ran on a monitor with a 15 kHz CRT: play and pause were fine.
+Ran on a cabinet with a 15 kHz CRT: play and pause were fine, both settings of *Octopus Touch* worked, and settings are saved.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
@@ -62,7 +63,8 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 **Still a guess or not solved:**
 
 - **There is still no original sound.** The sound board is analogue and no schematic was found. The menu can add an invented tune, off by default.
-- **The octopus** may still get stuck and die by mistake, as MAME's notes describe. That fault was not looked into. The core uses the same collision area as MAME 0.289, and the area on the real board is not known.
+- **The octopus** can get stuck and die by mistake, as MAME's notes describe. In simulation this is rare: when he stops right at a reef, his resting picture may touch it, and then hardly any shot gets him out until the shark comes. By default the core uses the same collision area as MAME 0.289. The area on the real board is not known.
+- **Octopus Touch: Round** is a guess made for this core, off by default, and not known original behaviour. He then touches the reefs with a small disc the size of his head, taken from a PROM of the board (mg16) that MAME doesn't use. In simulation the deaths at a reef were gone. He can still get stuck just under the surface at a side wall. One thing speaks against the guess: the game never switches on the bit that may belong to this PROM.
 - The colours and the exact place of the objects are MAME's estimates.
 
 This core builds on the work of the MAME authors named below.
@@ -71,6 +73,7 @@ This core builds on the work of the MAME authors named below.
 
 - The sound board is not documented, so the core is silent. An invented tune can be switched on in the menu.
 - The colours follow MAME, which matched them by eye.
+- The octopus can get stuck and die although he has shots left. *Octopus Touch* on *Round* should prevent most of that, see above.
 
 ## Credits and sources
 
@@ -86,7 +89,7 @@ MAME's licence text is in [licenses](licenses).
 
 ### Documents
 
-No schematics or manual of the board are named in the core's records.
+* Crazy Balloon drawings, Taito: its processor board has the same numbers as the lower board of Marine Date. No schematics of the whole game are known
 
 ### Parts by others
 

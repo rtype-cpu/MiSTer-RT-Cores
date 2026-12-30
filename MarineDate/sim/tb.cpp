@@ -36,7 +36,7 @@ int main(int argc, char **argv)
 	FILE *f = fopen(argv[1], "rb"); if (!f || fread(rom.data(), 1, rom.size(), f) != rom.size()) { fprintf(stderr, "rom\n"); return 2; } fclose(f);
 	long frames = atol(argv[2]); std::string p = argv[3]; const bool pc = o["pics"]; const long every = o["every"], cpu = o["fast"] ? 8 : 16;
 	auto *t = new Vtop; auto *r = t->rootp;
-	auto apply = [&]() { t->mame = o["mame"]; t->turn = o["turn"]; t->fast = o["fast"]; t->dsw1 = o["dsw1"]; t->dsw2 = o["dsw2"]; t->sys = o["sys"];
+	auto apply = [&]() { t->mame = o["mame"]; t->turn = o["turn"]; t->round = o["round"]; t->fast = o["fast"]; t->dsw1 = o["dsw1"]; t->dsw2 = o["dsw2"]; t->sys = o["sys"];
 		t->ball = (o["p1x"] & 255) | (o["p2x"] & 255) << 8 | (o["p1y"] & 255) << 16 | (unsigned)(o["p2y"] & 255) << 24;
 		t->joy_0 = o["joy"]; t->joy_1 = o["joy1"]; t->ana_0 = o["ana"]; t->ana_1 = o["ana1"]; t->use_joy = o["usejoy"]; t->stick_speed = o["stick"]; t->ball_speed = o["ball"];
 		t->h_adj = o["hadj"] & 15; t->v_adj = o["vadj"] & 15; t->shorter = o["shorter"]; t->pause = o["pause"]; t->reset = o["reset"]; };
@@ -104,6 +104,7 @@ int main(int argc, char **argv)
 			t->mouse = t->mouse & 0x1000000;
 			auto e = script.equal_range(fr); for (auto i = e.first; i != e.second; ++i) {
 				if (i->second.first == "mouse") { long m = i->second.second, x = m & 255, y = m >> 8 & 255; t->mouse = (y << 16) | (x << 8) | (y & 128 ? 32 : 0) | (x & 128 ? 16 : 0) | (~t->mouse & 0x1000000); }
+				else if (i->second.first.substr(0, 4) == "ram_") B(ram__DOT__mem)[strtol(i->second.first.c_str() + 4, 0, 16)] = i->second.second;
 				else o[i->second.first] = i->second.second; }
 			apply();
 		}

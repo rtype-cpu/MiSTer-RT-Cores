@@ -18,6 +18,7 @@ module marinedt_board
 	input             mame,        // simulation only: frame length and sea of MAME
 	input             fast,        // simulation only: half the clocks for the same work
 	input             turn,        // added: turns the finished picture
+	input             round,       // added, a guess: collision shape from PROM mg16, see video.sv
 
 	input             rom_wr,
 	input      [15:0] rom_addr,
@@ -162,7 +163,7 @@ wire [23:0] o_rgb;
 wire        o_hb, o_vb, o_hs, o_vs;
 video video
 (
-	.clk(clk), .reset(reset), .hold(paused), .ce_pix(ce), .mame(mame), .h(h), .v(v),
+	.clk(clk), .reset(reset), .hold(paused), .ce_pix(ce), .mame(mame), .round(round), .h(h), .v(v),
 	.hblank_in(hb), .vblank_in(vb), .hsync_in(hs), .vsync_in(vs),
 	.flip(flip), .turn(turned), .layer(layer),
 	.obj1_pic(obj1_pic), .obj1_x(obj1_x), .obj1_y(obj1_y),

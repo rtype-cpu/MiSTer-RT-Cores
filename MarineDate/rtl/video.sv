@@ -7,6 +7,8 @@
 //
 //  Everything is looked up anew for each pixel, there are 8 clocks for that.
 //
+//  2026-12-30: option round (Octopus Touch in the menu) added, the rest is unchanged
+//
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
@@ -17,6 +19,7 @@ module video
 	input             hold,        // pause: the collision chip keeps what it has seen
 	input             ce_pix,      // one clock in 8
 	input             mame,        // simulation only: sea exactly as in MAME
+	input             round,       // collision shape: 0 as in MAME, 1 the disc in PROM mg16 (a guess)
 
 	input       [8:0] h,
 	input       [8:0] v,
@@ -72,15 +75,16 @@ wire [2:0] tile = {g2[tx[2:0]], g1[tx[2:0]], g0[tx[2:0]]};
 //////////////////////////////   objects   //////////////////////////////
 
 wire [1:0] o1, o2;
+wire [10:0] rel1;      // {inside, line, pixel} in object 1
 wire       head;       // this pixel is in the middle of object 1
 object mg12
 (
-	.clk(clk), .sx(sx), .sy(sy), .pic(obj1_pic), .x(obj1_x), .y(obj1_y), .middle(head), .pix(o1),
+	.clk(clk), .sx(sx), .sy(sy), .pic(obj1_pic), .x(obj1_x), .y(obj1_y), .middle(head), .rel(rel1), .pix(o1),
 	.we(rom_wr && rom_addr[15:12] == 4'h6), .waddr(rom_addr[11:0]), .din(rom_data)
 );
 object mg13
 (
-	.clk(clk), .sx(sx), .sy(sy), .pic(obj2_pic), .x(obj2_x), .y(obj2_y), .middle(), .pix(o2),
+	.clk(clk), .sx(sx), .sy(sy), .pic(obj2_pic), .x(obj2_x), .y(obj2_y), .middle(), .rel(), .pix(o2),
 	.we(rom_wr && rom_addr[15:12] == 4'h7), .waddr(rom_addr[11:0]), .din(rom_data)
 );
 
@@ -119,10 +123,21 @@ end
 // result of the last picture at the start of the vertical blanking.
 // With the picture turned the first place comes last.
 
+// Option round, a guess and not known from the board: PROM mg16, unused in MAME, holds a disc of
+// 8 x 8 pixels with the place and the size of the octopus's head. With the option on this disc touches
+// the characters, in place of the object's own pixels. Its address is {line in the object, 1}, its bit
+// the pixel - 12. The program never sets bit 2 of port 0D, which could be the switch for this PROM.
+// The option is taken over between two pictures.
+wire [7:0] m16;
+rom #(5, 8) mg16 (.clk(clk), .we(prom_wr && rom_addr[6:5] == 2), .waddr(rom_addr[4:0]), .din(rom_data), .addr({rel1[8:5], 1'b1}), .dout(m16));
+wire [4:0] mx     = rel1[4:0] - 5'd12;
+wire       disc   = rel1[10] & (mx < 8) & (rel1[9:5] >= 12) & (rel1[9:5] < 20) & m16[mx[2:0]];
+reg        shape = 0;
+
 reg        t_hit, o_hit, t_res, o_res;
 reg  [9:0] t_pos, o_pos, t_out, o_out;
 wire       vis    = ~hblank_in & ~vblank_in;
-wire       t_now  = vis & layer[0] & head & (o1 != 0) & (tile != 0);
+wire       t_now  = vis & layer[0] & (shape ? disc : head & (o1 != 0)) & (tile != 0);
 wire       o_now  = vis & layer[0] & layer[1] & (o1 != 0) & (o2 != 0);
 wire [4:0] colm   = sx[7:3] - 5'd1;
 wire [4:0] rowm   = sy[7:3] - 5'd4;
@@ -134,6 +149,7 @@ else if (ce_pix & ~hold) begin
 	if (h == 0 && v == 9'd256) begin
 		{t_res, o_res, t_out, o_out} <= {t_hit, o_hit, t_pos, o_pos};
 		{t_hit, o_hit, t_pos, o_pos} <= 0;
+		shape <= round;
 	end
 	else begin
 		if (t_now) begin t_hit <= 1; if (~t_hit | turn) t_pos <= t_adr; end
@@ -160,6 +176,7 @@ module object
 	input       [7:0] pic,          // 7 flip y (active low), 6 flip x, 5:3 and 2 picture, 1:0 colour
 	input       [7:0] x, y,
 	output            middle,
+	output     [10:0] rel,
 	output      [1:0] pix,
 
 	input             we,
@@ -173,6 +190,7 @@ module object
 wire [7:0] x0 = x + 8'd4, y0 = y + 8'd1;
 wire [7:0] dx = sx - x0, dy = sy - y0;
 wire       in = (sx >= x0) && (sy >= y0) && (dx[7:5] == 0) && (dy[7:5] == 0);
+assign rel = {in, dy[4:0], dx[4:0]};
 assign middle = in && dx[4:0] >= 12 && dx[4:0] <= 20 && dy[4:0] >= 12 && dy[4:0] <= 20;
 
 wire [4:0] px = dx[4:0] ^ {5{pic[6]}};
