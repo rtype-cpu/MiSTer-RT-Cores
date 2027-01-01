@@ -39,7 +39,7 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 
 ## Tested
 
-Quiz Punch ran on a cabinet with a 15 kHz CRT, with Shorter Picture on. Quiz Punch 2 looked fine.
+Both games ran on a cabinet with a 15 kHz CRT at 15.24 kHz and 59.29 Hz, with Flip Screen off and on: coins, start and the answer buttons were fine. On that tube the first and last text rows were cut; in Quiz Punch 2, Shorter Picture at 12% showed them.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 

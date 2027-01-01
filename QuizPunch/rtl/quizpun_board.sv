@@ -247,6 +247,9 @@ wire [7:0] y   = v[7:0] ^ {8{around}};
 assign text_a = {pages[3:2], y[7:4], col};
 assign tile_a = {pages[1:0], y[7:4], col};
 wire [15:0] tile = {tile_b[1], tile_b[0]};
+// Bit 11 turns the order of a tile's 16 lines round: left and right on the turned monitor. The evidence is the program's own
+// pictures, whose frames and title only fit together this way; MAME does the same
+wire  [3:0] tile_y = y[3:0] ^ {4{tile[11]}};
 
 // Text: byte 2 has the colour in bits 4-7 and the kind of character in bits 2 and 3.
 //   bit 3: Chinese, number in bits 0-11. bit 2: Latin, number in bits 0-7.
@@ -273,19 +276,16 @@ reg [15:0] chin_d;
 reg [63:0] s_tile;                                         // shown now
 reg [15:0] s_text;
 reg  [3:0] s_col, s_tcol;
-reg        s_flip;
 always @(posedge clk) if (ce_dot && h[3:0] == 15) begin
 	s_tile <= tile_d;
 	s_col  <= tile[15:12];
-	s_flip <= tile[11];
 	s_text <= chinese ? chin_d : latin ? g26 : g26 | g27 | g28;
 	s_tcol <= t2[7:4];
 end
 
 wire [3:0] dot  = h[3:0] ^ {4{around}};
-wire [3:0] tdot = dot ^ {4{s_flip}};
 // The program fills all 16 places of a text colour with one value and lets only place 1 pulse: that is the one in use
-always @(posedge clk) pen <= s_text[dot] ? {1'b1, s_tcol, 4'd1} : {1'b0, s_col, s_tile[{tdot, 2'b00} +: 4]};
+always @(posedge clk) pen <= s_text[dot] ? {1'b1, s_tcol, 4'd1} : {1'b0, s_col, s_tile[{dot, 2'b00} +: 4]};
 wire [14:0] c = {pal_b[1][6:0], pal_b[0]};
 reg [23:0] full;
 always @(posedge clk) if (ce_dot) full <= {c[14:10], c[14:12], c[9:5], c[9:7], c[4:0], c[4:2]};
@@ -312,7 +312,7 @@ reg   [8:0] ref_n = 0;
 wire        turn_now = phase == 3'd7 && ready;
 wire        cpu_go = cpu_rq, tile_go = ~cpu_go & tile_rq, chin_go = ~cpu_go & ~tile_go & chin_rq;
 wire        rd = (cpu_go | tile_go | chin_go) & ~wr_rq;
-wire [24:0] ad = wr_rq ? {5'd0, wr_ad} : cpu_go ? {7'd0, cpu_ad} : tile_go ? {5'd0, 2'b01, tile[10:0], y[3:0], 3'b000} : {5'd0, 3'b100, text_b[1][3:0], text_b[0], y[3:0], 1'b0};
+wire [24:0] ad = wr_rq ? {5'd0, wr_ad} : cpu_go ? {7'd0, cpu_ad} : tile_go ? {5'd0, 2'b01, tile[10:0], tile_y, 3'b000} : {5'd0, 3'b100, text_b[1][3:0], text_b[0], y[3:0], 1'b0};
 assign rom_wait = wr_rq | ~ready;
 
 always @(posedge clk) begin

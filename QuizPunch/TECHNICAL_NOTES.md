@@ -67,6 +67,9 @@ Text, 4 bytes a character; bits 4-7 of byte 2 are the colour, bits 2 and 3 the k
 * none: a Korean syllable. 18 bits hold the numbers of its first letter (7), vowel (6) and last letter (5), which are taken
   from u26, u27 and u28 and laid over each other
 
+Tiles, 2 bytes each: bits 0-10 number, bit 11 turns the order of the 16 lines round (left and right on the turned monitor),
+bits 12-15 colour.
+
 The right answer to a question is marked in the question ROMs, and the games were played through with that: every one of
 these answers was taken as right.
 
