@@ -11,6 +11,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The picture rate is 60.39 Hz, from the counters in the schematics (video board, sheet 1);
+// this differs from MAME, which has 57 Hz.
 module video_timing
 #(
 	parameter [8:0] H_TOTAL = 9'd474,

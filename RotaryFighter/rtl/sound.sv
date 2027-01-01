@@ -10,6 +10,8 @@
 //  GPL-2.0-or-later
 //============================================================================
 
+// The sounds are worked out from the schematics in the service manual; this differs from MAME,
+// which plays samples.
 module sound
 (
 	input             clk,          // 40 MHz

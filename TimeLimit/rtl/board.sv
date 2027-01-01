@@ -9,6 +9,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The game runs on every other picture, as in a video of a real board; this differs from MAME
+// (its bug report 8046).
 module board
 (
 	input             clk,

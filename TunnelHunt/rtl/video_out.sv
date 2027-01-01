@@ -11,6 +11,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The colours come from the board's PROMs and resistors, from the schematics (sheet 8); this
+// differs from MAME, where the hues are made up.
 module video_out
 (
 	input             clk,

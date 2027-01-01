@@ -7,6 +7,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The watchdog counts 2^14 E clocks and then 8 of those, from the schematics (U75 and U109);
+// this differs from MAME.
 module board
 (
 	input             clk,            // 32 MHz

@@ -8,6 +8,14 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The interrupt comes in lines 128 and 256, from Taito's drawing of the game board in the
+// manual; this differs from MAME, which has a third one in line 0.
+//
+// The processor runs at 1.438 MHz with the jumpers as they are drawn in the manual; this
+// differs from MAME, which has 1.0065 MHz.
+//
+// The picture has 262 lines, from the counters drawn in the manual; this differs from MAME,
+// which has 263.
 module fgoal_board #(parameter MAME = 0, DIV = 4)      // MAME: processor clock, interrupts and 128V come from the test bench
 (
 	input             clk,

@@ -6,6 +6,11 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The interrupt and SENSE are the 42 lines of the vertical reset, from the schematics of the
+// sister board Lazarian; this differs from MAME, which uses 65 lines of blanking.
+//
+// The processor runs at 1.79 MHz, from the schematics of Lazarian; this differs from MAME,
+// which has 3.58 MHz.
 module catnmouse_board #(parameter MAME = 0,     // simulation only: line by line and interrupts at MAME's times
                          parameter RETC_LONG = MAME,     // simulation only: the longer returns of MAME's 2650
                          parameter MAME_PIC = MAME)      // simulation only: MAME's places for the layers

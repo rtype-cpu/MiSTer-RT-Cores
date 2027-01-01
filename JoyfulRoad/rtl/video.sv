@@ -17,6 +17,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The board scans from the other end of the picture while INV is off, from the schematics in
+// the Centuri manual; this differs from MAME.
 module video
 (
 	input             clk,

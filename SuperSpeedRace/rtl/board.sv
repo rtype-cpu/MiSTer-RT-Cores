@@ -10,6 +10,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The tilt switch holds the processor in reset, from the schematics in the Midway manual; MAME
+// does not model it.
 module board
 (
 	input             clk,

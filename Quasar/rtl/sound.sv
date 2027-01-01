@@ -15,6 +15,11 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The 555 that makes the sound of the enemy's shot is in the schematics in the manual; MAME
+// does not model it.
+//
+// Only the tone of the first 2636 goes to the amplifier, from the schematics in the manual;
+// this differs from MAME, which plays all three.
 module sound
 (
 	input             clk,         // 57.27 MHz

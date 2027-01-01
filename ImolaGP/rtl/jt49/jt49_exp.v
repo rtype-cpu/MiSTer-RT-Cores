@@ -274,8 +274,9 @@ initial begin
     lut[223] = 8'd255;
 
     // AY-3-8910/8912, modified December 2026: 16 levels, both entries of a pair alike, which also
-    // gives the envelope the 16 steps of that chip. From the voltages Matthew Westcott measured in
-    // 2001, with the load resistor of the measurement (2 kOhm) or converted to 1 kOhm as MAME does.
+    // gives the envelope the 16 steps of that chip. From the voltages Matthew Westcott measured
+    // on a real chip in 2001, with the 2 kOhm load of the measurement or worked out for 1 kOhm, the
+    // load that MAME uses.
     lut[224] = AY_LOAD_2K ? 8'd0 : 8'd0;
     lut[225] = AY_LOAD_2K ? 8'd0 : 8'd0;
     lut[226] = AY_LOAD_2K ? 8'd3 : 8'd3;

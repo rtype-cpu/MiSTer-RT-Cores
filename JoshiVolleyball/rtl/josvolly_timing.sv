@@ -8,6 +8,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The picture rate was measured in a video of a real board, 61.0 Hz; this differs from MAME,
+// which has 60 Hz.
 module josvolly_timing
 (
 	input            clk,

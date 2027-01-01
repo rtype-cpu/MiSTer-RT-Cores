@@ -14,6 +14,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The frame bit at 9001 is the vertical sync, from the schematics in the manual; this differs
+// from MAME, which gives the blanking.
 module madalien_board
 (
 	input             clk,          // 42.38 MHz, 4 x the 10.595 MHz crystal

@@ -2,6 +2,11 @@
 //   sheets "1187 1" and "1187 2": processor board and picture board of the 6845 version
 //   sheets "1186 1" and "1186 2": the 8275 version, with the game board (shots, cannon, shields, collisions)
 // Everything runs on one enable: ce = one picture dot (11.5 MHz on the board).
+// The DMA controller stops the processor, from the schematics; this differs from MAME, where
+// DMA takes no time.
+//
+// Cannon, shots, shields and collisions are built from the schematics of the game board; MAME
+// does not model them.
 module fi_machine
 (
 	input  logic        clk,

@@ -8,6 +8,11 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// A processor waits 2 or 3 clocks at every write to video RAM, from the Stratovox schematics
+// (sheets LS-CPU 1 to 3); MAME does not model this.
+//
+// The interrupt is low from line 256 to 259, from the Stratovox schematics (AV14); this
+// differs from MAME, which raises it at line 248 and holds it.
 module board #(parameter DIV = 8)     // clocks for a dot, the simulation also runs with 4
 (
 	input             clk,            // 40 MHz

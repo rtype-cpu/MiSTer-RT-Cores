@@ -11,6 +11,11 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// Where objects or bullets overlap the first one in the line memory stays, from the Loco-
+// Motion schematic; this differs from MAME, which keeps the highest number.
+//
+// The last two objects of a line sit one line higher, from the Loco-Motion schematic; this
+// differs from MAME.
 module video
 (
 	input             clk,

@@ -12,6 +12,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// With VIDEO I/II at 0 the picture stands upright on a monitor turned clockwise, from the
+// Stratovox schematics; this differs from MAME.
 module video
 (
 	input             clk,

@@ -6,6 +6,12 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The background colour PROM r9 is used, from the schematics; MAME does not model it.
+//
+// The crystal is 10.7 MHz, from the schematics; this differs from MAME, which has 10.92 MHz.
+//
+// Objects can move in steps of 2 dots over the whole width, from the schematics; this differs
+// from MAME, which places them at half scale.
 module vega
 (
 	input             clk,          // 42.8 MHz, four times the crystal

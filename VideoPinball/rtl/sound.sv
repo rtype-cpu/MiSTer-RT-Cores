@@ -14,6 +14,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The loudness of bell and bong against the notes follows the resistors in the schematics
+// (figure 4-18); this differs from MAME, where they are louder.
 module sound
 (
 	input             clk,       // 48.384 MHz

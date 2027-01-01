@@ -27,6 +27,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// Parts of the ship disappear in front of the comet's wall, as in recordings on film of two
+// real cabinets; this differs from MAME.
 module blitter
 (
 	input             clk,

@@ -5,6 +5,17 @@
 // clk is twice the 16.668 MHz crystal. One character is 24 crystal clocks:
 // three memory slots of 8 clocks (CPU, picture bytes 0-1, picture bytes 2-3),
 // or 8 pixels of 3 clocks. The CPU runs at one sixth of the crystal.
+// The processor is held until its slot at the picture memory, from the schematics (sheet 1);
+// MAME does not model this.
+//
+// The interrupts come at the start of vertical sync and in the middle of the fixed layer, from
+// the schematics (sheet 4); this differs from MAME, which has lines 0 and 128.
+//
+// The backdrop uses colours 16 to 31, from the schematics (sheet 6); this differs from MAME,
+// which takes 0 to 15.
+//
+// HSET scrolls the layer by single dots, from the schematics (3J and 2K); MAME does not model
+// it.
 module futureflash
 (
 	input             clk,

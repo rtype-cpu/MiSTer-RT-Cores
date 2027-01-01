@@ -4,6 +4,7 @@
 //   2 spaceship   oscillator with a wobbling pitch, 1 = silent
 // Frequencies and fading times come from the parts on the drawing. Where a value cannot be read, and for the levels, see the README.
 // Runs at 96 kHz (ce) with fixed numbers, 1.0 = 65536.
+// The five sounds are built from the schematics of the sound board; MAME does not model them.
 module fi_sound
 (
 	input  logic               clk,

@@ -17,6 +17,8 @@
 //  SPDX-License-Identifier: GPL-2.0-or-later
 //============================================================================
 
+// The sounds are worked out from the schematic in the owner's manual, part by part, and use no
+// recordings.
 module sound
 (
 	input             clk,          // 42.38 MHz

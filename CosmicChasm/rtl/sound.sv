@@ -5,6 +5,14 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The Z80 has wait states for fetches (U61) and for 6000-7FFF (U62), from the schematics of
+// the audio board; MAME does not model them.
+//
+// The channels A, B and C of each sound chip share one 1K resistor, from the schematics (R1
+// and R2); this differs from MAME, which gives each channel its own.
+//
+// One channel is 1.9 times as loud as a square wave, from the resistors R4 to R9 in the
+// schematics; this differs from MAME, where the square wave is the louder one.
 module sound
 (
 	input             clk,            // 32 MHz

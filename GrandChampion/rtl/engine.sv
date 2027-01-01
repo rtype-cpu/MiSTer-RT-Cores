@@ -22,6 +22,7 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The two engine voices are built from the schematics (page 51); MAME does not model them.
 module engine_voice #(parameter [10:0] UP_2 = 0, DOWN_2 = 0, UP_3 = 0, DOWN_3 = 0, parameter [6:0] SLEW = 0)
 (
 	input                    clk,

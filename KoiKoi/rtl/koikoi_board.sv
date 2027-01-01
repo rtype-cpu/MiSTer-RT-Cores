@@ -7,6 +7,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The processor runs at a sixth of the crystal, which fits a video of a real board best; this
+// differs from MAME, which has a quarter.
 module koikoi_board
 `ifdef VERILATOR
 #(parameter K = 1)                    // clocks for each clock of the crystal

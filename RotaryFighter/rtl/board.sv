@@ -10,6 +10,14 @@
 //  GPL-2.0-or-later
 //============================================================================
 
+// Space Stranger's processor waits for its turn at the RAM, from the schematics in the service
+// manual; MAME does not model this.
+//
+// Port 44 bit 0 of Space Stranger is a bit of the line counter, from the schematics in the
+// service manual; this differs from MAME, which gives the vertical blanking.
+//
+// The colour strips were measured in two photos of an original machine, with edges at dots 62,
+// 92, 121, 147, 177 and 203 (within about 2 dots).
 module board
 (
 	input             clk,          // 40 MHz

@@ -16,6 +16,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// All sounds are built from the drawing of the sound circuits in the manual; MAME does not
+// model them.
 module fgoal_sound
 (
 	input                    clk,

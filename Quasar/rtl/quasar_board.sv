@@ -10,6 +10,14 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// A shell is one dot and lies behind the characters, from the schematics in the manual; this
+// differs from MAME, which paints 2 x 2 dots over them.
+//
+// Any dot of a character counts for a collision, from the schematics in the manual; this
+// differs from MAME, which counts one colour only.
+//
+// The blanking lasts 65 lines, from the schematics in the manual; this differs from MAME,
+// which has 55.
 module quasar_board #(parameter MAME = 0,   // 1, simulation only: whole screens and interrupts at MAME's times
                       parameter SOUND = 1)  // 0, simulation only: without the sound board, to save time
 (

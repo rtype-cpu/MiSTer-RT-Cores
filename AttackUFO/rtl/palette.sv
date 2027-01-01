@@ -11,6 +11,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The hues come from two photos of an original machine; this differs from MAME, whose colours
+// belong to the later chip.
 module palette
 (
 	input       [3:0] color,

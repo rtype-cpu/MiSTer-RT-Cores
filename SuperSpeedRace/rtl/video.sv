@@ -11,6 +11,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// Positions count only when they are written in the blank, because the latches are held clear
+// outside it in the schematics; this differs from MAME.
 module video
 (
 	input             clk,

@@ -4,6 +4,8 @@
 //  protection controller
 //============================================================================
 
+// Each byte that is not from the work RAM costs a wait state and the screen memory is free
+// only in the blank, from the schematics; MAME does not model this.
 module looping_main
 #(parameter NO_WAITS = 0)             // 1 = no wait states (MAME comparison)
 (

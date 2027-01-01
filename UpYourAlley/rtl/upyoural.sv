@@ -5,6 +5,8 @@
 //
 // clk is any clock that is fast enough: pix_ce = 7.159 MHz, cpu_ce = 6 MHz.
 //
+// Alley Master reads its sticks through an ADC0832, because the game's own program clocks one
+// bit by bit; MAME does not model it and changes the program.
 module upyoural #(parameter GAP = 2)    // clk between two steps of a processor, at least
 (
 	input             clk,

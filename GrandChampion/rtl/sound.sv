@@ -8,6 +8,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// Each access to a sound chip has one wait state, from the schematics (page 49, 7A); MAME does
+// not model it.
 module sound
 (
 	input                    clk,

@@ -10,6 +10,11 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The processor waits for the picture memory during the picture, from the Galaxian schematics;
+// MAME does not model this.
+//
+// The noise is sampled on every fourth line, from the Galaxian schematics; this differs from
+// MAME, which samples every second one.
 module tenspot_board
 (
 	input             clk,         // 36.864 MHz

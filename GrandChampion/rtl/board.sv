@@ -13,6 +13,11 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The processor waits for the text memory until the blanking of the line, from the schematics
+// (page 34); MAME does not model this.
+//
+// The fog is a white that rises along the line, from the schematics (page 45, its strength is
+// estimated from the parts); MAME does not model it.
 module board
 (
 	input             clk,

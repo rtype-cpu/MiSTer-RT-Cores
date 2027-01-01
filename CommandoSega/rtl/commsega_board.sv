@@ -11,6 +11,14 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The processor waits while the video circuit has the memory, from the Loco-Motion schematic;
+// MAME does not model this.
+//
+// The watchdog counts 15 pictures, from the Loco-Motion schematic; this differs from MAME,
+// which waits about 3 seconds.
+//
+// The sound interrupt comes when SOUNDON goes away, from the Loco-Motion schematic (B3); this
+// differs from MAME, which takes the other edge.
 module commsega_board
 #(parameter DOT = 8)                  // clocks for each dot, 2 in the simulation
 (

@@ -7,6 +7,8 @@
 //  contents were never dumped. It plays Camptown Races (S. Foster, 1850), here
 //  as a list of notes with the pitches and lengths heard on a board.
 //============================================================================
+// The effects are tones of the line counter, from recordings of a real board; this differs
+// from MAME, which plays a short sample.
 module sound
 (
 	input                clk,        // 32 MHz

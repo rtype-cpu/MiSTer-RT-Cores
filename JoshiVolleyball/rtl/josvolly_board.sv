@@ -7,6 +7,11 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The music goes on 183.1 steps a second, measured in a video of a real board; this differs
+// from MAME, which has 120.
+//
+// The main processor has one interrupt for each picture, measured in a video of a real board
+// at 61.0 Hz; this differs from MAME, which has 120 a second.
 module josvolly_board
 `ifdef SIM_FAST
 #(parameter K = 1)                    // clk is K x 18 MHz

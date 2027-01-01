@@ -17,6 +17,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The stars blink in steps of 1.23 s, measured in a video of a real board; MAME does not model
+// them.
 module background
 (
 	input            clk,

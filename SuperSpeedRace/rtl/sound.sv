@@ -13,6 +13,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The noise register has 17 stages and repeats after 131071 steps, from the schematics in the
+// Midway manual; this differs from MAME, where it repeats after 559.
 module sound
 #(parameter [13:0] NOISE_DIV = 14'd7045)      // two-gate oscillator, 2.2 x 56k x 0.001 uF: 8.1 kHz
 (

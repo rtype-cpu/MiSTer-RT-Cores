@@ -10,6 +10,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The crow sits 5 pixels further right and 15 lines higher, from the schematics of Birdie King
+// II; this differs from MAME.
 module ball
 (
 	input            clk,

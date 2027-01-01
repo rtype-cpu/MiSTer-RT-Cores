@@ -16,6 +16,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// Each gun is off, on through 2.7k or fully on, from the schematics in the Midway manual; this
+// differs from MAME, which adds a little light.
 module frame
 (
 	input             clk,

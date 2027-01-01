@@ -15,6 +15,14 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// Each line of the picture takes 31 clocks more for the beam to settle, from the schematics
+// (sheet 2, U1 and U2); MAME does not model this.
+//
+// The first word of a list comes from FFFFFE, from the schematics (pull-ups RP11 and RP12);
+// this differs from MAME, which starts at FFB000.
+//
+// The 68000 gives its bus away for every fetch of the list, from the schematics; MAME does not
+// model this.
 module refresh
 (
 	input             clk,

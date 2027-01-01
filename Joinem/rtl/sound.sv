@@ -22,6 +22,14 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The sound processor runs at 1.5 MHz, from the schematic of Jack the Giantkiller; this
+// differs from MAME, which has 3 MHz.
+//
+// The timer's bits 1, 2 and 5 are open and read 1, from the schematic of Jack the Giantkiller;
+// this differs from MAME, which reads 0.
+//
+// A write to 6000-6FFF switches the filter capacitors, from the schematic of Jack the
+// Giantkiller; MAME does not model them.
 module sound
 (
 	input             clk,

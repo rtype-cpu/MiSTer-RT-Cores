@@ -13,6 +13,11 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// Tile, balls and crow go to the colour PROM together, so it decides the colour where they
+// overlap, from the schematics; this differs from MAME, which draws them one over the other.
+//
+// The processor waits for the tile RAM, from the schematics of Birdie King II; MAME does not
+// model this.
 module birdieking_board #(parameter MAME_TIMING = 0, FAST = 0)   // both for the simulation only
 (
 	input             clk,         // 48 MHz

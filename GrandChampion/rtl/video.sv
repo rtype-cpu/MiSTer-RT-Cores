@@ -17,6 +17,14 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// There are 8 sprites and they sit 16 lines lower, from the schematics (pages 35 and 37); this
+// differs from MAME, which draws 16.
+//
+// The mark of the player's own car on the radar is drawn from the schematics (page 36); MAME
+// does not model it.
+//
+// The tile layers lie 4 dots to the left, from the schematics (pages 43, 44 and 47); this
+// differs from MAME.
 module video
 (
 	input             clk,

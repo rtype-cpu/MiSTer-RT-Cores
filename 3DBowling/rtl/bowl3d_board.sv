@@ -26,6 +26,11 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// SENSE rises once in every picture, from the board's drawing 025-0068 in the manual; this
+// differs from MAME, where it rises in every second one and the game runs at half speed.
+//
+// The processor waits for the picture memory, from the same drawing in the manual; MAME does
+// not model this.
 module bowl3d_board
 #(
 	parameter DOT = 8                // clocks for a dot, 8 = 40 MHz. The simulation takes 3

@@ -9,6 +9,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// Collisions are found only in the visible picture, from the schematics of Birdie King II;
+// this differs from MAME.
 module pc3259
 (
 	input            clk,

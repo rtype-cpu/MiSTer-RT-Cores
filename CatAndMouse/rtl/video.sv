@@ -16,6 +16,11 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The first 8 dots of a line are empty, from the schematics of Lazarian; this differs from
+// MAME, which shows characters there.
+//
+// The large object loses its last 3 dots and wraps round at the edges, from the schematics of
+// Lazarian; this differs from MAME.
 module video #(parameter MAME = 0)
 (
 	input             clk,

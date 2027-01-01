@@ -9,6 +9,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The colours of Runaway are read from the photo of an original machine's screen on its flyer;
+// this differs from MAME, which uses the table of Dai 3 Wakusei.
 module siv01_board #(parameter [2:0] STEP = 3'd1)   // more than 1 only to speed up simulation
 (
 	input             clk,

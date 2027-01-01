@@ -18,6 +18,11 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The picture has 240 visible lines, from the schematics and the sync PROM 009402; this
+// differs from MAME, which shows 256.
+//
+// The ball lies one pixel further right, from the delays in the schematics; this differs from
+// MAME.
 module videopin_board
 #(
 	parameter [8:0] VB_READ = 9'd240, // the program sees the blanking from here on (MAME: 256)

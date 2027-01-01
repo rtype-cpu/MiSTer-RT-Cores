@@ -10,6 +10,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The picture rate is 59.19 Hz, from the schematics of Birdie King II; this differs from MAME,
+// which has 60 Hz.
 module video_timing #(parameter MAME_TIMING = 0)
 (
 	input            clk,

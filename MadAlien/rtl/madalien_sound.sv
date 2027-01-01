@@ -14,6 +14,14 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The motor's first resistors sit at QA, QC and QD, from the schematic of the sound board;
+// this differs from MAME, which has QA and QB.
+//
+// C24 is loaded by the mixing point and R63 counts once, from the schematic of the sound
+// board; this differs from MAME.
+//
+// The three direct channels are equally loud, from the 270 ohm switches in the schematic; this
+// differs from MAME, which weights them by their port bit.
 module madalien_sound
 (
 	input             clk,

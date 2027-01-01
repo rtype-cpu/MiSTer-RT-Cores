@@ -12,6 +12,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// Shots are dashes of four dots, as in a video of a real board; this differs from MAME, which
+// draws one dot.
 module video
 (
 	input             clk,

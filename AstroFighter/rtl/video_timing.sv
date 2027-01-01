@@ -9,6 +9,8 @@
 //  SPDX-License-Identifier: GPL-2.0-or-later
 //============================================================================
 
+// The picture rate is 59.95 Hz, from the schematic (Gremlin 800-3014); this differs from MAME,
+// which has 280 lines and 56.3 Hz.
 module video_timing
 (
 	input            clk,

@@ -7,6 +7,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The sound processor waits for the sound chips, from the schematics of the sound board; MAME
+// does not model this.
 module sound_board #(parameter MAME_TIMING = 0)
 (
 	input             clk,         // 48 MHz

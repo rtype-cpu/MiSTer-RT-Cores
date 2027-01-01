@@ -7,6 +7,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// Speech and explosion go through the filters in the Stratovox schematics (LS-GAME 1 and 3);
+// MAME does not model the one for the speech.
 module sound #(parameter DIV = 8)
 (
 	input                    clk,        // 40 MHz

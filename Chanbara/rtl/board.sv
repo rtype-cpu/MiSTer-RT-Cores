@@ -9,6 +9,8 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The sound interrupt comes every 2321 us, near the 2346 us of a recording of a real board;
+// this differs from MAME, which takes 2700 us.
 module board
 #(parameter MAME_BUSY = 0)        // 1 only to compare with MAME, see the busy flag below
 (

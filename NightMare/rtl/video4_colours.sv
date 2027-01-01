@@ -8,6 +8,8 @@
 //  above it); the white of one chip alone is 255. The table is the same both ways round.
 //============================================================================
 
+// The colours come from Y, R-Y and B-Y through the board's own resistors, from the schematics
+// in the manual; this differs from MAME, whose formula gives stronger colours.
 module video4_colours
 (
     input  logic        clk, reset,

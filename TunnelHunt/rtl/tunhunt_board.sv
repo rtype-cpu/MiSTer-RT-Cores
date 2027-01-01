@@ -24,6 +24,17 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The runs of the motion object have six bits of length, from the schematics (sheet 7, P6 and
+// P7); this differs from MAME, which uses five.
+//
+// At slope 1 each line of the motion object is four rows high, from the schematics (sheets 5
+// and 7); this differs from MAME, which has three.
+//
+// The slope memory has 4 bits with a sign, from the schematics (B6, 2101A-2); this differs
+// from MAME, which keeps the whole number.
+//
+// The processor runs at 1.512 MHz, from the divider in the schematics; this differs from MAME,
+// which has 2.016 MHz.
 module tunhunt_board
 #(parameter SIM_MAME = 0)    // simulation only: processor at 2.016 MHz as in MAME, no usable picture
 (

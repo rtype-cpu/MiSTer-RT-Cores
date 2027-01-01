@@ -13,6 +13,10 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The processor waits for its slot at the screen memory, from the Tristar 8000 schematic; MAME
+// does not model this.
+//
+// The watchdog resets the board after 15 screens, from the Tristar 8000 schematic.
 module tristar_board #(parameter [2:0] STEP = 3'd1)   // more than 1 only to speed up simulation
 (
 	input             clk,

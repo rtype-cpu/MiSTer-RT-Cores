@@ -14,6 +14,14 @@
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// Every instruction fetch of the main processor has one wait state, from the schematics in the
+// Centuri manual; MAME does not model it.
+//
+// Register BF07 chooses pages of sprite, background and character memory, from the schematics
+// in the Centuri manual; this differs from MAME, which has one page.
+//
+// The sprite colours have latch bits of their own (CL2 and CL3), from the schematics in the
+// Centuri manual; this differs from MAME.
 module board
 (
 	input             clk,
