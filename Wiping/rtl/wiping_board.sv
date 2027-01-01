@@ -9,11 +9,28 @@
 //  Two Z80, 36 x 28 characters, 64 sprites and eight voices of sampled sound.
 //  Fire Battle has two scrolling backgrounds as well.
 //
+//  Interrupts, watchdog, sync pulses and the audio filter of Wiping and Rug Rats
+//  are from the Rug Rats schematics (Nichibutsu WP-1 and WP-2, 1983). None are
+//  known for the other two boards, whose interrupts are MAME's.
+//
 //  clk is 49.152 MHz, 8 times the pixel clock and 16 times the CPU clock.
 //
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The main interrupt comes at the end of the vertical blanking, where VBLK falls at 5F, from
+// the Rug Rats schematics (WP-1); this differs from MAME, which has its start.
+//
+// The sound interrupt comes every 137 lines, 116.8 Hz, from the counters 6F and 7F in the Rug
+// Rats schematics (WP-1); this differs from MAME, which has 120 Hz.
+//
+// Only the latch ends an interrupt, from the Rug Rats schematics (WP-1); this differs from
+// MAME, where the processor does.
+//
+// The sound goes through a 4.2 kHz filter of 15k, 5k and 10 nF, from the Rug Rats schematics
+// (WP-1); MAME does not model it.
+//
+// The watchdog counts 8 frames, from the Rug Rats schematics (WP-1, counter 9F).
 module wiping_board
 (
 	input             clk,
@@ -82,25 +99,34 @@ wire   cpu_clk = clk;
 wire       line_start = ce_pix && (h == 9'd383);
 wire       vbl_start  = line_start && (v == 9'd223);
 wire       half       = line_start && (v == 9'd95);
+
+// Wiping and Rug Rats: the main interrupt flip-flop 5F works on the falling edge of VBLK.
+wire       vbl_end    = ce_pix && (h == 9'd344) && (v == 9'd263);
+// The sound interrupt comes from the counters 6F and 7F, which are loaded with 77h and
+// step once per line. It is not tied to the picture.
+reg  [7:0] snd_line = 8'h77;
+wire       snd_step   = ce_pix && (h == 9'd263) && run;
+wire       snd_137    = snd_step && (&snd_line);
+always @(posedge clk) if (snd_step) snd_line <= (&snd_line) ? 8'h77 : snd_line + 1'd1;
 `ifdef VERILATOR
 // simulation only: the test bench can give the interrupts of the sound CPU at its own times
 reg        snd_free /*verilator public_flat_rw*/ = 0;
 reg        snd_tick /*verilator public_flat_rw*/ = 0;
-wire       snd_int = snd_free ? snd_tick : (vbl_start || half);
+wire       snd_int = snd_free ? snd_tick : wiping ? snd_137 : (vbl_start || half);
 // and keep an interrupt that waits while the program switches interrupts off
 reg        int_hold /*verilator public_flat_rw*/ = 0;
 `else
-wire       snd_int = vbl_start || half;
+wire       snd_int = wiping ? snd_137 : (vbl_start || half);
 wire       int_hold = 1'b0;
 `endif
 
-// The program of Wiping has to write to B800 at times. How long the board
-// waits is not known, here it is 3 seconds.
-reg  [7:0] wd_cnt;
+// The program of Wiping has to write to B800 at least every 8 frames.
+// The reset then lasts for 8 frames.
+reg  [3:0] wd_cnt;
 wire       wd_clear;
-wire       wd_reset = (wd_cnt == 8'd182);
+wire       wd_reset = wd_cnt[3];
 always @(posedge clk) begin
-	if (reset || wd_clear || wd_reset || !wiping) wd_cnt <= 0;
+	if (reset || wd_clear || !wiping) wd_cnt <= 0;
 	else if (vbl_start && run) wd_cnt <= wd_cnt + 1'd1;
 end
 
@@ -167,9 +193,10 @@ assign s_rst_n    = wiping ? latch[3] : latch[0];
 assign flip_latch = wiping ? latch[2] : latch[4];
 
 always @(posedge clk) begin
-	if (!rst_n || (!m_mask && !int_hold) || (!m_iorq_n && !m_m1_n)) m_int_n <= 1;
-	else if (vbl_start && m_mask) m_int_n <= 0;
-	if (!rst_n || (!s_mask && !int_hold) || !s_rst_n || (!s_iorq_n && !s_m1_n)) s_int_n <= 1;
+	// On Wiping and Rug Rats only the latch takes an interrupt back, not the processor.
+	if (!rst_n || (!m_mask && !int_hold) || (!wiping && !m_iorq_n && !m_m1_n)) m_int_n <= 1;
+	else if ((wiping ? vbl_end : vbl_start) && m_mask) m_int_n <= 0;
+	if (!rst_n || (!s_mask && !int_hold) || !s_rst_n || (!wiping && !s_iorq_n && !s_m1_n)) s_int_n <= 1;
 	else if (snd_int && s_mask) s_int_n <= 0;
 end
 
@@ -442,7 +469,8 @@ dpram2 #(9, 9) line1
 assign lb_q = lb_sel ? lb_q0 : lb_q1;
 
 // ---------------------------------------------------------------- colours
-// Wiping and Alone Shettle Crew: resistors of 1000, 470 and 220 ohm (red and
+// Wiping (the same in the Rug Rats schematics, sheet WP-2) and Alone Shettle Crew:
+// resistors of 1000, 470 and 220 ohm (red and
 // green) and 470 and 220 ohm (blue). Fire Battle: 4 bits for each colour.
 
 function [7:0] level3(input [2:0] c);
@@ -480,6 +508,16 @@ sound sound
 	.rom_a(smp_a), .rom_q(smp_q), .mul_a(mul_a), .mul_q({mulh_q[3:0], mull_q[3:0]}),
 	.audio(snd)
 );
-assign audio = pause ? 16'd0 : snd;
+
+// Wiping and Rug Rats have a filter of 15k, the 5k volume control and 10 nF behind
+// the sound converter, 4.2 kHz.
+reg         [4:0] lp_div;
+reg signed [19:0] lp;
+always @(posedge clk) if (ce_pix) begin
+	lp_div <= lp_div + 1'd1;
+	if (&lp_div) lp <= lp + (20'($signed({snd, 3'd0}) - lp) >>> 3);
+	if (!rst_n) lp <= 0;
+end
+assign audio = pause ? 16'd0 : wiping ? lp[18:3] : snd;
 
 endmodule

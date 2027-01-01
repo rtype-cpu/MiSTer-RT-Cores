@@ -37,17 +37,47 @@ the picture for player 2.
 * **Colour Film** draws the coloured film that Gee Bee and Navarone cabinets had on the glass.
 * Pause, paddle speed and direction, picture position.
 
+## Checked against the schematics
+
+Warp & Warp: Rock-Ola game P.C.B. schematic, sheets 1 to 4. Gee Bee: Gremlin drawing 825-0001,
+sheets 7 to 9. No schematics are known for the other games. Bomb Bee and Cutie Q are taken to work
+like Warp & Warp. Navarone, Kaitei Takara Sagashi and SOS have the sound and sync of Gee Bee, but
+keep MAME's interrupt and no processor waits. With the interrupt of Gee Bee, Kaitei Takara Sagashi
+(Namco licence) gets two in each frame and runs at double speed, so its board probably differs there.
+
+What the schematics show, and where MAME differs:
+
+* **Sound pitch.** The line counter steps once per line, 16 kHz. MAME steps it at 8 kHz, so all
+  sound effects are an octave higher here. The music of the colour games has its own divider and
+  keeps its pitch.
+* **Interrupt.** It comes when the beam leaves the last line of the ball. MAME raises it at the start
+  of the vertical blanking. The ball is therefore always drawn before a game switches it off to
+  acknowledge the interrupt. A game that moves the ball below the beam gets a second interrupt in
+  that frame: in the simulation this happens now and then in Warp & Warp and Bomb Bee.
+* **Processor waits.** The 8080 waits when it uses the video RAM or the character ROM while the
+  picture is made. Gee Bee also has one wait state for its work RAM. MAME has none.
+* **Noise.** The feedback comes from bits 1 and 15 of the shift register, in MAME from 1 and 11.
+* **Music level.** A 74153 scans the four counter bits, so there are five levels. MAME has two.
+* **Decay and mix.** They follow the resistors and capacitors. Music is twice as loud as sound.
+* **Watchdog.** 8 frames (colour boards). Before, the core waited three seconds.
+* **Sync pulses.** H sync is 32 pixels long and starts 32 after the picture, V sync is 8 lines
+  long and starts 16 after the picture.
+
+Size and place of the ball, the colour resistors, the totals of 384 and 264 and the music
+divider were already as in the schematics.
+
 ## Open questions
 
-* **Sound pitch.** The sounds are made from the line counter. The emulation that this core
-  follows steps it at 8 kHz. The line rate is 16 kHz, so the real board may sound an octave
-  higher. *Sound Pitch (test)* switches between the two until a recording settles it.
-* The decay times are estimates from part values, and so is the watchdog time.
-* The place of the sync pulses is not known, so the picture is centred.
-* The games switch the ball off and on again in the interrupt. Cutie Q, Bomb Bee and SOS take up
-  to 139 lines for that, which reaches into the picture. Whether the real board hides the ball
-  meanwhile, for example in the launch lane of Cutie Q, is not known. The core keeps drawing the
-  ball for 180 lines after it is switched off, so it is always seen, as in MAME.
+* How Navarone, Kaitei Takara Sagashi and SOS make their interrupt is not known. Their ball is drawn
+  for 180 lines after the game switches it off, because SOS needs up to 139 lines to acknowledge.
+* None of this has been compared with a real board or a recording of one.
+* The sheet gives R88 as 22k, the parts list as 22 ohm. With 22k the music could not charge its
+  capacitor in the 11 ms it has, so the core uses the parts list.
+* Two values are not in the drawings: the drop of the diodes D18 and D19 (0.5 V is assumed) and the
+  volume control of a Gee Bee cabinet (10k is assumed).
+* How loud Gee Bee's board is next to Warp & Warp's is not known. The level of the black and white
+  games was set so that they are about as loud as Warp & Warp. Bomb Bee and Cutie Q play mostly on
+  the quieter of the two channels and get twice the level; the mix of the channels stays the same.
 * A coin is refused while the game has the coin lockout on, for example in Free Play. Gee Bee (Europe)
   and Gee Bee (UK) have no lockout, as in MAME.
 
@@ -64,6 +94,9 @@ Needs Verilator 5 and Python 3, no ROMs:
 `sim/make_rom.py <zips>` makes the ROM images. `sim/mame_frames.lua` saves every picture and
 register write of a MAME run, `sim/obj/tb ... log=1 align=1` does the same for the core, with the
 same input script. `sim/compare_log.py`, `sim/compare.py` and `sim/compare_sound.py` compare them.
+
+The results below are from the build of December 2026, before the changes from the schematics. Since then
+the interrupts, the waits and the sound differ from MAME on purpose.
 
 Result for 31 seconds of attract mode of all 13 sets and 25 to 28 seconds of play of 8 games:
 every register write has the same order, value and time (within 8 CPU clocks). The pictures are

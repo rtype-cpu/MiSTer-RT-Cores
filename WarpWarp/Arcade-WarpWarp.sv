@@ -54,7 +54,6 @@ localparam CONF_STR = {
 	"h1O[11:10],Paddle Speed,Normal,Fast,Faster,Slow;",
 	"h1O[12],Paddle Direction,Normal,Reversed;",
 	"O[13],Pause when OSD is open,On,Off;",
-	"O[14],Sound Pitch (test),Low,High;",
 	"-;",
 	"DIP;",
 	"h4O[15],Service Mode,Off,On;",
@@ -188,7 +187,7 @@ warpwarp_board board
 	.rom_wr(ioctl_wr && ioctl_download && ioctl_index[7:0] == 0 && !ioctl_addr[26:15]),
 	.rom_addr(ioctl_addr[14:0]), .rom_data(ioctl_dout),
 	.sw0(sw0), .sw1(sw1), .dsw(dsw), .vol(vol), .flip_latch(flip_latch), .coin_open(coin_open), .lamps(),
-	.osd_flip(status[7]), .film(~status[8]), .mono(status[9]), .fast_v(status[14]),
+	.osd_flip(status[7]), .film(~status[8]), .mono(status[9]),
 	.h_adj(status[19:16]), .v_adj(status[23:20]),
 	.ce_pix(ce_pix), .rgb(rgb), .hblank(hblank), .vblank(vblank), .hsync(hsync), .vsync(vsync),
 	.audio(audio)

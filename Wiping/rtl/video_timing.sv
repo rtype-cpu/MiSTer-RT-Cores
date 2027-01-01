@@ -4,9 +4,17 @@
 //  Pixel clock 6.144 MHz (18.432 MHz / 3), 384 pixels per line, 264 lines:
 //  16.0 kHz, 60.6 Hz. The picture is 288 x 224 on a monitor turned on its side.
 //
+//  From the Rug Rats schematics (Nichibutsu WP-2, sheet 2): the counters 4C, 4B
+//  and 5A run from 128 to 511, and 4C, 3C and 3B from 248 to 511. The picture is
+//  288 x 224, H SYNC lasts 32 pixels and V SYNC 8 lines, and the line counter
+//  steps at the end of H SYNC. No schematics are known for the two later boards,
+//  they are taken to have the same timing.
+//
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
 
+// The counters give 384 x 264 and the sync pulses 32 pixels and 8 lines, from the Rug Rats
+// schematics (WP-2).
 module video_timing
 (
 	input            clk,
@@ -29,12 +37,10 @@ localparam [8:0] H_TOTAL   = 9'd384;
 localparam [8:0] V_VISIBLE = 9'd224;
 localparam [8:0] V_TOTAL   = 9'd264;
 
-// The position of the sync pulses inside the blanking is not known from the
-// board, so they are placed to centre the picture.
-localparam [8:0] HS_START  = 9'd316;
-localparam [8:0] HS_LEN    = 9'd30;
-localparam [8:0] VS_START  = 9'd236;
-localparam [8:0] VS_LEN    = 9'd4;
+localparam [8:0] HS_START  = 9'd312;
+localparam [8:0] HS_LEN    = 9'd32;
+localparam [8:0] VS_START  = 9'd239;
+localparam [8:0] VS_LEN    = 9'd8;
 
 assign hblank = h >= H_VISIBLE;
 assign vblank = v >= V_VISIBLE;
@@ -55,7 +61,7 @@ always @(posedge clk) if (ce_pix) begin
 	else h <= h + 1'd1;
 
 	hsync <= (h >= hs_start) && (h < hs_start + HS_LEN);
-	if (h == hs_start) vsync <= (v >= vs_start) && (v < vs_start + VS_LEN);
+	if (h == hs_start + HS_LEN) vsync <= (v >= vs_start) && (v < vs_start + VS_LEN);
 end
 
 endmodule

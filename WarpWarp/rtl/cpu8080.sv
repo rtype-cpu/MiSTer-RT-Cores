@@ -2,12 +2,14 @@
 //  8080A processor
 //
 //  Written from Intel's 8080A data sheet: the same machine cycles, clock
-//  states, status words and flags. Of the pins, HOLD, READY and their
-//  answers are left out, because the boards of this core don't use them.
+//  states, status words and flags. HOLD and its answer are left out, because
+//  the boards of this core don't use them.
 //
 //  f1 and f2 are clock enables for the two phases of the processor clock.
 //  Address and status come with f2 of T1, SYNC lasts until f2 of T2, data is
 //  read with f1 of T3, and WR is low from f1 of T3 to the next f1.
+//
+//  READY is looked at with f2 of T2 and of every wait state, as in the data sheet.
 //
 //  SPDX-License-Identifier: GPL-2.0-or-later
 //============================================================================
@@ -24,6 +26,8 @@ module cpu8080
 	input       [7:0] din,
 	output reg        sync,
 	output reg        wr_n,
+	input             ready,
+	output reg        waiting,    // the WAIT pin
 
 	input             irq,
 	output reg        inte
@@ -50,6 +54,7 @@ reg [15:0] m_addr;
 reg  [7:0] m_status, m_data;
 reg        m_write;
 reg        m_idle;                // DAD works inside the processor, without SYNC
+reg        ready_s;
 
 // ---------------------------------------------------------------- decoding
 
@@ -181,6 +186,7 @@ always @(posedge clk) begin
 		irq_s  <= irq;
 		irq_s1 <= irq_s;
 		irq_s2 <= irq_s1;
+		ready_s <= ready;
 		if (t == 1 && !m_idle) begin
 			a    <= m_addr;
 			dout <= m_status;
@@ -192,7 +198,9 @@ always @(posedge clk) begin
 		end
 	end
 
-	if (f1) begin
+	if (f1 && t == 2 && !ready_s && !m_idle) waiting <= 1;
+	else if (f1) begin
+		waiting <= 0;
 		wr_n <= !(t == 2 && m_write);
 		t    <= t + 1'd1;
 		if (t == 2 && !m_write && !m_idle) begin
@@ -359,6 +367,7 @@ always @(posedge clk) begin
 		irq_s2   <= 0;
 		sync     <= 0;
 		wr_n     <= 1;
+		waiting  <= 0;
 	end
 end
 

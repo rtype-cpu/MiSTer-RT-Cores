@@ -8,12 +8,26 @@
 //    black and white: Gee Bee, Navarone, Kaitei Takara Sagashi, SOS
 //    colour:          Bomb Bee, Cutie Q, Warp & Warp
 //
+//  Checked against the schematics of Warp & Warp (Rock-Ola, sheets 1 to 4) and
+//  of Gee Bee (Gremlin 825-0001, sheets 7 to 9). No schematics are known for
+//  the other games. Bomb Bee and Cutie Q are taken to work like Warp & Warp.
+//  Navarone, Kaitei and SOS keep MAME's interrupt and no processor waits: with
+//  the interrupt of Gee Bee one version of Kaitei runs at double speed.
+//
 //  The memory maps and register functions are documented by the BSD-3-Clause
 //  driver warpwarp.cpp (Chris Hardy and others).
 //
 //  SPDX-License-Identifier: GPL-2.0-or-later
 //============================================================================
 
+// The interrupt comes when the beam leaves the last line of the ball, from the schematics
+// (Warp & Warp sheet 2, Gee Bee sheet 9); this differs from MAME, which has the start of the
+// vertical blanking.
+//
+// The processor waits for the video RAM and the character ROM while the picture is made, from
+// the schematics (Warp & Warp sheets 1 and 2, Gee Bee sheet 8); MAME does not model this.
+//
+// The watchdog counts 8 frames, from the schematics (Warp & Warp sheet 1, counter 7C).
 module warpwarp_board
 (
 	input             clk,          // 49.152 MHz
@@ -40,7 +54,6 @@ module warpwarp_board
 	input             osd_flip,     // turns the finished picture by 180 degrees
 	input             film,         // colour film overlay
 	input             mono,         // black and white monitor on a Kaitei board
-	input             fast_v,       // see sound.sv
 	input       [3:0] h_adj,
 	input       [3:0] v_adj,
 
@@ -63,6 +76,7 @@ localparam [2:0] GAME_WARPWARP = 3'd5;
 
 wire colour = game[2];
 wire warp   = (game == GAME_WARPWARP);
+wire own    = (game == GAME_NAVARONE) || (game == GAME_KAITEI) || (game == GAME_SOS);   // boards nobody has drawings of
 
 // ---------------------------------------------------------------- clocks
 
@@ -78,7 +92,8 @@ wire cpu_f2 = !pause && (div == 5'd12);
 wire [15:0] cpu_a /* verilator public_flat_rd */;
 wire  [7:0] cpu_dout /* verilator public_flat_rd */;
 reg   [7:0] cpu_din;
-wire        cpu_sync, cpu_wr_n;
+wire        cpu_sync, cpu_wr_n, cpu_wait;
+reg         cpu_ready;
 reg         cpu_int;
 reg         wdog_reset;
 wire        cpu_reset = reset | wdog_reset;
@@ -94,6 +109,8 @@ cpu8080 cpu
 	.din(cpu_din),
 	.sync(cpu_sync),
 	.wr_n(cpu_wr_n),
+	.ready(cpu_ready),
+	.waiting(cpu_wait),
 	.irq(cpu_int),
 	.inte()
 );
@@ -238,7 +255,7 @@ end
 
 assign lamps      = latch[2:0];
 wire   invert     = latch[5];        // black and white boards only
-wire   ball_on    = latch[6];        // also enables the interrupt; see ball_hold
+wire   ball_on    = latch[6];        // also enables the interrupt
 assign coin_open  = latch[4];
 assign flip_latch = latch[7];
 
@@ -252,45 +269,61 @@ video_timing timing
 	.h(h), .v(v), .hblank(hbl), .vblank(vbl), .hsync(hs), .vsync(vs)
 );
 
-reg vbl_d;
-always @(posedge clk) vbl_d <= vbl;
-wire vbl_start = vbl & ~vbl_d;
+// The board's line counter: 256-263 are V SYNC, 16-239 the picture. It steps at
+// the start of H SYNC, pixel 304.
+wire [8:0] nv      = (h < 9'd304) ? v : (v == 9'd263) ? 9'd0 : v + 1'd1;
+wire [8:0] line    = (nv >= 9'd248) ? nv - 9'd248 : nv + 9'd16;
+wire       v_sync  = line[8];
 
+// The processor waits when it wants the video RAM or the character ROM while the
+// picture is made (/WRQ): 96 pixels of each line and the lines outside the picture
+// are free. Gee Bee also has one wait state for each use of its work RAM, READY
+// from WAIT, from the schematics (sheet 8).
+wire       fetch   = (h < 9'd272) ? (v < 9'd224) : (h >= 9'd368) && (nv < 9'd224);
+always @(*) begin
+	cpu_ready = 1;
+	if (!own & (cs_vram | cs_char) & fetch) cpu_ready = 0;
+	if (!own & !colour & cs_ram & ~cpu_wait) cpu_ready = 0;
+end
+
+// The interrupt comes when the beam leaves the last line of the ball. Only a ball
+// at position 0 puts it at the vertical blanking. So the ball is always drawn before
+// the program switches BALL ON off and on to acknowledge. A program that moves the
+// ball below the beam gets a second interrupt in that frame.
+// Warp & Warp samples the line of the ball at the end of H SYNC, Gee Bee does not.
+// Navarone, Kaitei and SOS: at the start of the vertical blanking, as in MAME.
+reg        ball_line, ball_line_d, vbl_d;
+wire [7:0] ball_sum = ball_v + line[7:0];
+wire [7:0] ball_top = 8'd0 - {3'd0, ball_t};
 always @(posedge clk) begin
-	if (vbl_start) cpu_int <= 1;
+	if (!colour || (ce_pix && h == 9'd336)) ball_line <= ball_on && !v_sync && (ball_sum >= ball_top);
+	ball_line_d <= ball_line;
+	vbl_d       <= vbl;
+	if (own ? (vbl & ~vbl_d) : (ball_line_d & ~ball_line)) cpu_int <= 1;
 	if (!ball_on || cpu_reset) cpu_int <= 0;
 end
 
-// The games switch latch bit 6 off and on again in the interrupt to acknowledge
-// it. Cutie Q, Bomb Bee and SOS need up to 139 lines for that, which reaches into
-// the picture. It is not known whether the real board hides the ball meanwhile.
-// Here the drawn ball stays for 180 lines after the bit goes off, so it only
-// disappears when a game really switches it off. The interrupt is not affected.
+// With that interrupt SOS needs up to 139 lines to switch BALL ON off and on again,
+// which reaches into the picture. So for these three the drawn ball stays for 180
+// lines after the bit goes off, and only disappears when a game really switches it
+// off. It is not known what their boards do.
 localparam [7:0] BALL_HOLD = 8'd180;
 reg  [7:0] ball_hold;
-wire       ball_show = |ball_hold;
+wire       ball_show = own ? |ball_hold : ball_on;
 always @(posedge clk) begin
 	if (cpu_reset)    ball_hold <= 0;
 	else if (ball_on) ball_hold <= BALL_HOLD;
-	else if (ce_pix && !pause && h == 0 && ball_show) ball_hold <= ball_hold - 1'd1;
+	else if (ce_pix && !pause && h == 0 && |ball_hold) ball_hold <= ball_hold - 1'd1;
 end
 
-// Watchdog of the colour boards. The real time constant is not known; about
-// three seconds is long enough for every game.
-reg [7:0] wdog;
+// Watchdog of the colour boards: 8 frames. The reset lasts for the next 8.
+reg [3:0] wdog;
+reg       v_sync_d;
 always @(posedge clk) begin
-	if (vbl_start) begin
-		wdog_reset <= 0;
-		if (!pause) wdog <= wdog + 1'd1;
-		if (wdog == 8'd180) begin
-			wdog       <= 0;
-			wdog_reset <= 1;
-		end
-	end
-	if (wr_wdog | reset | ~colour) begin
-		wdog       <= 0;
-		wdog_reset <= 0;
-	end
+	v_sync_d <= v_sync;
+	if (v_sync_d & ~v_sync & ~pause) wdog <= wdog + 1'd1;
+	if (wr_wdog | reset | ~colour) wdog <= 0;
+	wdog_reset <= wdog[3];
 end
 
 // ---------------------------------------------------------------- picture
@@ -325,7 +358,8 @@ wire [9:0] ball_dx = 10'd263 - {2'b00, ball_h} - {1'b0, x};     // 0 at the righ
 wire [8:0] ball_dy = 9'd239 - {1'b0, ball_v} - {1'b0, y};       // 0 at the bottom edge
 wire ball = ball_show && (ball_dx < {5'd0, ball_w}) && (ball_dy < {4'd0, ball_t});
 
-// Resistor network of the colour boards: 1.6k, 820 and 390 ohm into 150 ohm
+// Resistors of the colour boards, from the schematics (Warp & Warp sheet 3):
+// 1.6k, 820 and 390 ohm into 150 ohm
 function [7:0] dac3(input [2:0] n);
 	case (n)
 		3'd0: dac3 = 8'd0;
@@ -391,7 +425,7 @@ end
 
 sound sound
 (
-	.clk(clk), .reset(cpu_reset), .pause(pause), .colour(colour), .fast_v(fast_v),
+	.clk(clk), .reset(cpu_reset), .pause(pause), .colour(colour), .loud(game == GAME_BOMBBEE), .line(line[6:0]),
 	.sound_wr(wr_sound), .music1_wr(wr_music1), .music2_wr(wr_music2),
 	.din(cpu_dout), .audio(audio)
 );

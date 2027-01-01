@@ -66,7 +66,7 @@ static int measure(int op, int f, bool irq)
 
 int main()
 {
-	t = new Vcpu8080;
+	t = new Vcpu8080; t->ready = 1;
 	t->irq = 0;
 	int bad = 0;
 	for (int op = 0; op < 256; op++) {

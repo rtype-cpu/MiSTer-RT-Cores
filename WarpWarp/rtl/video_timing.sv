@@ -4,9 +4,17 @@
 //  Pixel clock 6.144 MHz (18.432 MHz / 3), 384 pixels per line, 264 lines:
 //  16.0 kHz, 60.6 Hz. The picture is 272 x 224 on a monitor turned on its side.
 //
+//  From the Warp & Warp schematics (Rock-Ola, sheet 2): the counters 5L and 5N
+//  give 384 pixels, 5N and 5K 264 lines. H SYNC lasts 32 pixels and starts 32
+//  after the end of the picture. The line counter steps at its start. V SYNC
+//  lasts 8 lines. The Gee Bee schematics (Gremlin 825-0001, sheet 8) show the
+//  same circuit.
+//
 //  SPDX-License-Identifier: GPL-2.0-or-later
 //============================================================================
 
+// H SYNC is 32 pixels long and V SYNC 8 lines, from the schematics (Warp & Warp sheet 2, Gee
+// Bee sheet 8).
 module video_timing
 (
 	input            clk,
@@ -29,12 +37,10 @@ localparam [8:0] H_TOTAL   = 9'd384;
 localparam [8:0] V_VISIBLE = 9'd224;
 localparam [8:0] V_TOTAL   = 9'd264;
 
-// The position of the sync pulses inside the blanking is not known from the
-// board, so they are placed to centre the picture.
-localparam [8:0] HS_START  = 9'd308;
-localparam [8:0] HS_LEN    = 9'd30;
-localparam [8:0] VS_START  = 9'd236;
-localparam [8:0] VS_LEN    = 9'd4;
+localparam [8:0] HS_START  = 9'd304;
+localparam [8:0] HS_LEN    = 9'd32;
+localparam [8:0] VS_START  = 9'd239;
+localparam [8:0] VS_LEN    = 9'd8;
 
 assign hblank = h >= H_VISIBLE;
 assign vblank = v >= V_VISIBLE;

@@ -39,7 +39,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 ## Tested
 
-Wiping ran on a cabinet with a 15 kHz CRT: coins, start, play and pause were fine. The other versions have only run in simulation. On one 15 kHz tube turned clockwise, the whole picture was visible.
+Wiping, Rug Rats and Alone Shettle Crew ran on a cabinet with a 15 kHz CRT: coins, start and play were fine. Fire Battle has only run in simulation. On one 15 kHz tube turned clockwise, V Position 4 showed the last column of Wiping. The top text line was off that tube; Shorter Picture showed it with an earlier build.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
@@ -61,6 +61,7 @@ This core builds on the work of the MAME authors named below.
 ## Known issues
 
 - Alone Shettle Crew and Fire Battle read a chip whose contents are not known. The game file supplies the one value Fire Battle needs.
+- The schematics cover Wiping and Rug Rats only. Nothing has been compared with a real board, apart from Fire Battle's background.
 
 ## Credits and sources
 
@@ -80,6 +81,7 @@ MAME's licence text is in [licenses](licenses).
 ### Documents
 
 * Recording of a real Fire Battle board: background
+* Rug Rats schematics by Nichibutsu, sheets WP-1 and WP-2: timing, interrupts, sound filter
 
 ### Parts by others
 

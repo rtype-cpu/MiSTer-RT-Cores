@@ -18,7 +18,7 @@ ROMs are not included. The `.mra` files name the zips they need.
 ## Video
 
 One 18.432 MHz crystal, pixel clock 6.144 MHz, 384 x 264 total: 16.0 kHz, 60.6 Hz. The totals are
-the same as in MAME and have not been measured on a board.
+from the schematics of Rug Rats and have not been measured on a board.
 
 The boards turn their picture only for the second player of a cocktail cabinet.
 
@@ -32,11 +32,30 @@ The boards turn their picture only for the second player of a cocktail cabinet.
 ## Details
 
 * The sound PROMs hold a table of sample x volume. The core uses the PROMs themselves.
-* A pending interrupt is cleared when the program switches it off, as well as when it is taken.
+* On Alone Shettle Crew and Fire Battle a pending interrupt is cleared when the program switches it off, as well as when it is taken.
+
+## Checked against the schematics
+
+Rug Rats, Nichibutsu WP-1 and WP-2 (1983), two sheets. Wiping runs on the same board. What they
+show, and where MAME differs:
+
+* **Main interrupt.** It comes at the end of the vertical blanking. MAME raises it at the start.
+* **Sound interrupt.** Two counters give one every 137 lines, 116.8 Hz. MAME guesses 120 Hz, so the
+  music is 2.7 % slower here.
+* **Interrupts stay** until the program switches them off in the latch. The processor does not take
+  them back itself.
+* **Watchdog.** 8 frames. Before, the core waited three seconds.
+* **Sound filter.** 15k, the 5k volume control and 10 nF, 4.2 kHz. MAME has none.
+* **Sync pulses.** H sync is 32 pixels long and starts 24 after the picture. V sync is 8 lines long
+  and starts 16 after the picture.
+
+The clock dividers, 384 x 264 total, the 288 x 224 picture and the colour resistors were already as
+in the schematics.
 
 ## Open questions
 
-* No schematic is known. Clock dividers, video totals and the times of the sound interrupts are from MAME.
+* None of this has been compared with a real board or a recording of one.
+* No schematic is known for Alone Shettle Crew and Fire Battle. Their interrupts are from MAME.
 * Alone Shettle Crew and Fire Battle have a chip marked Z4 whose contents are not known. Both games
   read from it. Fire Battle needs one value to go on after a lost life, the `.mra` file supplies it.
   Whether anything else is missing is not known.
@@ -46,7 +65,6 @@ The boards turn their picture only for the second player of a cocktail cabinet.
   grey seen in a recording of a real board.
 * An interrupt that comes while the program has interrupts switched off is dropped here and kept in MAME.
   It matters for one picture now and then.
-* The watchdog of Wiping waits 3 seconds here. The real time is not known.
 
 ## Simulation
 

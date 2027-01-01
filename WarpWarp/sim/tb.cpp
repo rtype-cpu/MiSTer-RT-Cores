@@ -3,7 +3,7 @@
 // address, value", for the comparison with mame_writes.lua.
 //
 //   tb rom.bin game frames out_prefix [key=value ...]
-//   keys: sw0 sw1 dsw vol flip film mono fastv hadj vadj pause first every log align script
+//   keys: sw0 sw1 dsw vol flip film mono hadj vadj pause first every log align script
 //   align=1 starts the CPU at the start of the vertical blanking and the sound
 //   counters at zero, as MAME does
 //
@@ -24,7 +24,7 @@ int main(int argc, char **argv)
 {
 	if (argc < 5) { fprintf(stderr, "usage: tb rom game frames prefix [key=value]\n"); return 2; }
 	std::map<std::string, long> opt = {{"sw0",0xff},{"sw1",0xff},{"dsw",0},{"vol",0x60},{"flip",0},{"film",0},
-		{"mono",0},{"fastv",0},{"first",0},{"every",1},{"hadj",0},{"vadj",0},{"pause",0},{"log",0},{"align",0}};
+		{"mono",0},{"first",0},{"every",1},{"hadj",0},{"vadj",0},{"pause",0},{"log",0},{"align",0}};
 	std::multimap<long, std::pair<std::string,long>> script;
 	for (int i = 5; i < argc; i++) {
 		std::string a = argv[i]; size_t e = a.find('=');
@@ -58,7 +58,7 @@ int main(int argc, char **argv)
 			if (coin && !coin_in[i]) refused |= 1 << i;
 		}
 		t->sw0 = opt["sw0"] | refused; t->sw1 = opt["sw1"]; t->dsw = opt["dsw"]; t->vol = opt["vol"];
-		t->osd_flip = opt["flip"]; t->film = opt["film"]; t->mono = opt["mono"]; t->fast_v = opt["fastv"];
+		t->osd_flip = opt["flip"]; t->film = opt["film"]; t->mono = opt["mono"];
 		t->h_adj = opt["hadj"] & 15; t->v_adj = opt["vadj"] & 15; t->pause = opt["pause"];
 	};
 	auto tick = [&]() { t->clk = 0; t->eval(); t->clk = 1; t->eval(); };

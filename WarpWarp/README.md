@@ -46,13 +46,12 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 - **Monitor**: Colour, Black & White.
 - **Paddle Speed**: Normal, Fast, Faster, Slow.
 - **Paddle Direction**: Normal, Reversed.
-- **Sound Pitch**: Low, High.
 - **Service Mode**: Off, On.
 - **H Position and V Position** (added) move the picture on a CRT.
 
 ## Tested
 
-All 13 versions ran on a cabinet with a 15 kHz CRT with an earlier build, and nothing was cut off. This version ran there with Warp & Warp.
+Warp & Warp and Bomb Bee ran on a cabinet with a 15 kHz CRT. Gee Bee, Navarone and Kaitei Takara Sagashi ran there with a build from the day before, which differs only in sound level, and all 13 versions with an older one. On one 15 kHz tube turned clockwise, the top score row was partly cut; H Position 3 showed nearly all of it in Warp & Warp.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
@@ -62,19 +61,19 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 **In this core:**
 
-- Navarone and SOS: the sound follows MAME, and nothing was added for these two.
+- Navarone and SOS: the sound circuit is the one on Gee Bee's schematic, and nothing was added for these two.
+- **Sound effects** play an octave higher than in MAME, in every game of this core: the schematics of Warp & Warp and Gee Bee step their counter once per picture line.
 
 **Still a guess or not solved:**
 
 - It has not been compared with a real machine. Whether these two boards had extra sound parts is not known.
-- All tones may be an octave too low, in MAME and here. *Sound Pitch (test)* in the menu doubles them, for every game of this core.
 
 This core builds on the work of the MAME authors named below.
 
 ## Known issues
 
-- The pitch of the sounds is not certain. The core follows MAME, but the real board may sound an octave higher. The Sound Pitch setting switches between the two.
-- The decay times of the sounds are estimates.
+- The schematics cover Warp & Warp and Gee Bee. Bomb Bee and Cutie Q are taken to work like Warp & Warp. Navarone, Kaitei Takara Sagashi and SOS have the sound of Gee Bee and MAME's interrupt timing.
+- Nothing has been compared with a real board or a recording of one. How loud the games are next to each other is a choice, and so is the voltage drop of two diodes.
 
 ## Credits and sources
 
@@ -93,6 +92,8 @@ MAME's licence text is in [licenses](licenses).
 ### Documents
 
 * Intel 8080A data sheet: the processor is written from it
+* Warp & Warp schematics by Rock-Ola, 4 sheets: timing, processor waits, interrupt, sound
+* Gee Bee schematics by Gremlin, drawing 825-0001: the same
 
 ### Parts by others
 

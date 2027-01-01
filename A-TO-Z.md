@@ -138,4 +138,4 @@
 | <a href="VideoPinball"><img src="VideoPinball/screenshot.png" alt="Video Pinball / Solar War" width="130" height="173"></a> | [**Video Pinball / Solar War**](VideoPinball) | 1979 | Atari | On a 15 kHz CRT, other versions in simulation |
 | <a href="HotSmash"><img src="HotSmash/screenshot.png" alt="Vs. Hot Smash" width="130" height="173"></a> | [**Vs. Hot Smash**](HotSmash) | 1987 | Kaneko / Taito | On a 15 kHz CRT |
 | <a href="WarpWarp"><img src="WarpWarp/screenshot.png" alt="Warp & Warp / Gee Bee / Bomb Bee / Cutie Q" width="130" height="173"></a> | [**Warp & Warp / Gee Bee / Bomb Bee / Cutie Q**](WarpWarp) | 1978 to 1981 | Namco | On a 15 kHz CRT |
-| <a href="Wiping"><img src="Wiping/screenshot.png" alt="Wiping / Rug Rats / Fire Battle" width="130" height="173"></a> | [**Wiping / Rug Rats / Fire Battle**](Wiping) | 1982 | Nichibutsu | On a 15 kHz CRT, other versions in simulation |
+| <a href="Wiping"><img src="Wiping/screenshot.png" alt="Wiping / Rug Rats / Fire Battle" width="130" height="173"></a> | [**Wiping / Rug Rats / Fire Battle**](Wiping) | 1982 | Nichibutsu | On a 15 kHz CRT, Fire Battle in simulation |
