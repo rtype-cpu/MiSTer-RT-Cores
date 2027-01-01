@@ -21,6 +21,15 @@ switch SW1:8.
 Two buttons: drop left and drop right. A press of Coin is always a coin of 87 ms: the board refuses a coin whose
 switch stays closed for more than about nine pictures.
 
+## Requests to the i8751
+
+The Z80 asks the i8751 for work with a write that pulls the i8751's interrupt pin low, and the i8751 releases the pin
+with P3.1. The pin stays high for as long as P3.1 is low, also when the next write comes in that moment. Builds before
+20270101 let such a write end the release too early, and the i8751 never noticed a request again. Run Deep writes
+every 17.5 us at its start and lost its ROM banks that way after about half of all starts. `wait=` and `dirty=` of
+the simulation try other moments for the start and random memory contents. How the board itself joins the two signals
+is not known.
+
 ## Not measured on a board
 
 * The 384 x 272 frame is that of Data East's other boards with these chips and a 12 MHz crystal.

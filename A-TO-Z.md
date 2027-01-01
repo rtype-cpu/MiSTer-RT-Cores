@@ -32,7 +32,7 @@
 | <a href="Darwin4078"><img src="Darwin4078/screenshot.png" alt="Darwin 4078" width="130" height="173"></a> | [**Darwin 4078**](Darwin4078) | 1986 | Data East Corporation | On a 15 kHz CRT |
 | <a href="CedarMagnet"><img src="CedarMagnet/screenshot.png" alt="A Day In Space / War Mission" width="130" height="173"></a> | [**A Day In Space / War Mission**](CedarMagnet) | 1987 | EFO SA / Cedar | On a 15 kHz CRT, other versions in simulation |
 | <a href="DDay"><img src="DDay/screenshot.png" alt="D-Day (Jaleco)" width="130" height="173"></a> | [**D-Day (Jaleco)**](DDay) | 1984 | Jaleco | On a 15 kHz CRT, other versions in simulation |
-| <a href="TheDeep"><img src="TheDeep/screenshot.png" alt="The Deep / Run Deep" width="130" height="173"></a> | [**The Deep / Run Deep**](TheDeep) | 1987 | Woodplace | On a 15 kHz CRT, other versions in simulation |
+| <a href="TheDeep"><img src="TheDeep/screenshot.png" alt="The Deep / Run Deep" width="130" height="173"></a> | [**The Deep / Run Deep**](TheDeep) | 1987 | Woodplace | The Deep on a 15 kHz CRT, Run Deep over HDMI |
 | <a href="DiscoBoy"><img src="DiscoBoy/screenshot.png" alt="Disco Boy / DJ Girl" width="130" height="173"></a> | [**Disco Boy / DJ Girl**](DiscoBoy) | 1993 | Soft Art / Promat | On a 15 kHz CRT |
 | <a href="DiveBomber"><img src="DiveBomber/screenshot.png" alt="Dive Bomber Squad" width="130" height="173"></a> | [**Dive Bomber Squad**](DiveBomber)<br>[Second list](README.md#games-with-known-issues) | 1989 | Konami | On a 15 kHz CRT |
 | <a href="DynamicTrial7"><img src="DynamicTrial7/screenshot.png" alt="Dynamic Trial 7" width="130" height="173"></a> | [**Dynamic Trial 7**](DynamicTrial7) | 1993 | Toaplan | On a 15 kHz CRT |

@@ -152,8 +152,13 @@ always @(posedge clk) begin
 	if (p3_fall[6])   from_mcu <= mcu_p2;
 	if (rd_coin_done) coin_flag <= 0;
 	if (p3_fall[4])   coin_flag <= 1;
-	if (p3_fall[1])   int0_n <= 1;
 	if (wr_mcu) begin to_mcu <= cpu_do; int0_n <= 0; end
+	// Held clear for as long as P3.1 is low, also against a new write. The
+	// i8751 looks at the pin once per machine cycle and needs to see it high.
+	// If a write could end that too early, it would never notice a request
+	// again. Run Deep writes every 17.5 us at the start. The data isn't lost,
+	// the i8751 reads it afterwards.
+	if (~mcu_p3[1])   int0_n <= 1;
 
 	if (vbl_start & nmi_on) nmi_n <= 0;
 	if (wr_nmi) begin

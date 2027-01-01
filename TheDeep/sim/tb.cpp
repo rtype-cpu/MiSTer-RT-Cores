@@ -3,6 +3,8 @@
 //   keys: p1 p2 coins dsw1 dsw2 (input ports, 0 = pressed) hadj vadj pause reset
 //         first, every   which pictures to save as raw RGB (.rgb, 256 x 240)
 //         load=1         load the ROMs through the loader and the SDRAM
+//         wait=<clocks>  the reset ends that long after the start of the blanking
+//         dirty=1        the board's memories hold random bytes at the start
 //         ram=1          save the memory C000-FFFF with each saved picture
 //         script=<file>  lines "picture name value" that change an input
 //         log=<file>     sound codes and YM2203 writes
@@ -20,7 +22,7 @@
 int main(int argc, char **argv)
 {
 	if (argc < 4) return 2;
-	std::map<std::string, long> o = {{"p1", 0xff}, {"p2", 0xff}, {"coins", 7}, {"dsw1", 0xbf}, {"dsw2", 0xff}, {"hadj", 0}, {"vadj", 0}, {"pause", 0}, {"reset", 0}, {"first", 1}, {"every", 60}, {"ram", 0}, {"load", 0}};
+	std::map<std::string, long> o = {{"p1", 0xff}, {"p2", 0xff}, {"coins", 7}, {"dsw1", 0xbf}, {"dsw2", 0xff}, {"hadj", 0}, {"vadj", 0}, {"pause", 0}, {"reset", 0}, {"first", 1}, {"every", 60}, {"ram", 0}, {"load", 0}, {"dirty", 0}, {"wait", 0}};
 	std::multimap<long, std::pair<std::string, long>> script; FILE *log = nullptr;
 	for (int i = 4; i < argc; i++) {
 		std::string a = argv[i]; size_t e = a.find('='); std::string k = a.substr(0, e), v = a.substr(e + 1);
@@ -53,9 +55,17 @@ int main(int argc, char **argv)
 		}
 	}
 	for (int i = 0; i < 3000; i++) tick();
+	if (o["dirty"]) {
+		srand(o["dirty"]);
+		for (int i = 0; i < 0x2000; i++) B(ram__DOT__mem)[i] = rand() >> 8;
+		for (int i = 0; i < 0x200; i++) { B(obj_l__DOT__mem)[i] = rand() >> 8; B(obj_h__DOT__mem)[i] = rand() >> 8; }
+		for (int i = 0; i < 0x800; i++) B(txt__DOT__mem)[i] = rand() >> 8;
+		for (int i = 0; i < 0x1000; i++) B(bg__DOT__mem)[i] = rand() >> 8;
+	}
 	auto run_script = [&](long fr) { auto q = script.equal_range(fr); for (auto i = q.first; i != q.second; ++i) o[i->second.first] = i->second.second; apply(); };
 	// the machine starts with the first line of the blanking
 	while (!t->vblank) tick(); while (t->vblank) tick(); while (!t->vblank) tick();
+	for (long i = 0; i < o["wait"]; i++) tick();
 	run_script(0);
 	FILE *au = fopen((prefix + ".s16").c_str(), "wb");
 	std::vector<unsigned char> img; long fr = 0, clk = 0, last_h = 0, last_v = 0, ph = 0, pv = 0, late = 0; bool hs = 0, vs = 0, vb = 1, pwr = 0, pswr = 0; int reg = 0;
