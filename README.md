@@ -29,7 +29,7 @@ After the update every game is listed in the standard MiSTer _Arcade menu, also 
 
 **On a rotated screen:** each game's page says which way the monitor has to be turned. If yours is turned the other way, the picture is upside down until you switch on the flip setting of that game. update_all doesn't do that for you. It is called *Flip Screen* (*Screen: Reverse* in Championship Bowling) and is in the core's menu, for some games under *DIP Switches*. If the picture stays as it was, use Reset in the same menu.
 
-The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Cores-DB). To stop the updates, delete the file or the two lines.
+The builds are in [MiSTer-RT-Cores-DB](https://github.com/rtype-cpu/MiSTer-RT-Cores-DB); each core's newest build is also in its `releases` folder here. To stop the updates, delete the file or the two lines.
 
 ## Games
 
@@ -258,7 +258,7 @@ This is for owners of the original boards. Please check your own chips against M
 | --- | --- |
 | `README.md` | Screenshot, controls, settings, known issues, credits and sources |
 | `ROMS.md` | The ROM zips and files each game needs, with sizes and CRCs |
-| `releases` | Game files (`.mra`), without ROMs |
+| `releases` | The newest build (`.rbf`) and the game files (`.mra`), without ROMs |
 | `rtl` | The core's source |
 | `sys` | The MiSTer framework |
 | `sim` | Simulation and tests |
