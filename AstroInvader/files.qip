@@ -8,6 +8,7 @@ set_global_assignment -name SYSTEMVERILOG_FILE rtl/video_timing.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/shorter.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/controls.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/sound.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/sound_stern.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/astinvad_board.sv
 set_global_assignment -name SDC_FILE Arcade-AstroInvader.sdc
 set_global_assignment -name SYSTEMVERILOG_FILE Arcade-AstroInvader.sv

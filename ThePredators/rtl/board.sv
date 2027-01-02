@@ -337,14 +337,17 @@ generate for (i = 0; i < 8; i = i + 1) begin : snd
 	end
 end endgenerate
 
-// speech 0.8, converter 0.1 of the full range, as in MAME; both boards at half volume
+// Speech 0.8 behind its filter, converter 0.1 of the full range, as in MAME; both boards at half volume.
+// The filter is linear, so one serves the sum of both boards.
 reg signed [8:0]  dsum;
 reg signed [16:0] csum;
 reg signed [27:0] mix;
+wire signed [16:0] speech;
+speech_filter speech_filter (.clk(clk), .reset(reset), .in(csum), .out(speech));
 always @(posedge clk) begin
 	dsum <= $signed({1'b0, dac[{1'b0, shown}]}) + $signed({1'b0, dac[{1'b1, shown}]}) - 10'sd256;
 	csum <= cvsd[{1'b0, shown}] + cvsd[{1'b1, shown}];
-	mix  <= csum * 10'sd102 + dsum * 14'sd3277;
+	mix  <= speech * 10'sd102 + dsum * 14'sd3277;
 	audio <= mix >>> 8;
 end
 

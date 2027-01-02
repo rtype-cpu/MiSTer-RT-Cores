@@ -8,8 +8,15 @@
 //    - both shots go through a bucket brigade delay with echo
 //    - MM5837 noise, three envelopes and filters: the three explosions
 //
-//  Tomahawk 777 (game 2): the SN76477 with the only effect that is documented,
-//  the UFO under water. Its other effects and those of Space Fighter are not known.
+//  Tomahawk 777 (game 2): the seven sounds of its own audio board, drawing 93-324
+//  (Electro-Sport): sonar, UFO explosion, morse, missile, UFO, explosion and the
+//  SN76477 for the UFO under water.
+//  The first six follow the schematic of this board; MAME does not model them.
+//  Not on the drawing, so chosen here: the sonar's feedback resistor (470K) and
+//  R63 (10K), R33 (47K), R62 of the UFO (75K). The drawing numbers the wires to
+//  IC6 and to the morse timer one too high; the names at IC13 are followed.
+//
+//  The effects of Space Fighter are not known.
 //
 //  The analog part is worked out once in 512 clocks (82.8 kHz) by one multiplier
 //  that runs through a list of steps. Voltages are signed 8.24 numbers.
@@ -94,6 +101,45 @@ always @(posedge clk) if (tick) begin
 	if (vco <= SLF_MIN)         vco_down <= 0;
 end
 
+// ---------------------------------------------------------------- Tomahawk 777
+//
+// 555 timers of drawing 93-324, in counts of 662 kHz
+
+// IC8: 1K, 47K, 2.2 uF, 6.9 Hz. It counts the sonar and bends the UFO explosion.
+wire clock7;
+timer555 t_ic8(clk, tick, 1'b1, 17'd48467, 17'd47463, clock7);
+
+// IC3 halves it, IC4 counts to ten: a ping of 73 ms at the counts 1, 2, 4 and 9
+reg       clock7_old = 0, half = 0;
+reg [3:0] count = 0;
+always @(posedge clk) begin
+	clock7_old <= clock7;
+	if (clock7 & ~clock7_old) begin
+		half <= ~half;
+		if (~half) count <= (count == 9) ? 4'd0 : count + 1'd1;
+	end
+end
+wire ping = clock7 & half & (count == 1 || count == 2 || count == 4 || count == 9) & p1[0];
+
+// IC6: 47K, 100K, 4700 pF, with 150K from IC8: 1302 and 777 Hz
+wire burst;
+timer555 t_ic6(clk, tick, 1'b1, clock7 ? 17'd293 : 17'd637, 17'd216, burst);
+
+// morse: 47K, 75K, 0.01 uF, 732 Hz
+wire morse;
+timer555 t_morse(clk, tick, p1[2], 17'd560, 17'd344, morse);
+
+// IC9, missile: 56K, 100K, 2200 pF. 10 uF at the control pin: from 3160 down to 2340 Hz
+wire       missile;
+reg [16:0] missile_h;
+always @(posedge clk) missile_h <= 17'd182 - ((r[VFIRE][24:18] * 7'd73) >> 6);
+timer555 t_ic9(clk, tick, 1'b1, missile_h, 17'd101, missile);
+
+// IC12, UFO: 47K, 47K, 0.01 uF, 1023 Hz, bent to 950 Hz by IC11
+wire ufo_lfo, ufo;
+timer555 t_ic11(clk, tick, 1'b1,  17'd94900, 17'd47450, ufo_lfo);
+timer555 t_ic12(clk, tick, p1[4], ufo_lfo ? 17'd481 : 17'd431, 17'd216, ufo);
+
 // ---------------------------------------------------------------- list of steps
 //
 // Every step: r[d] = r[c] + (a - r[s]) * b, limited to lo..hi
@@ -110,7 +156,9 @@ localparam [4:0]
 // sources that are not registers
 localparam [5:0]
 	X_HUM = 32, X_SHIP = 33, X_REF = 34, X_CHG = 35, X_BBD = 36, X_ON = 37, X_SN = 38,
-	X_NA = 39,  X_NS = 40,   X_NG = 41,  X_TF = 42,  X_TG = 43,  X_ZERO = 44, X_06 = 45, X_ONE = 46;
+	X_NA = 39,  X_NS = 40,   X_NG = 41,  X_TF = 42,  X_TG = 43,  X_ZERO = 44, X_06 = 45, X_ONE = 46,
+	X_43 = 47,  X_036 = 48,  X_084 = 49, X_MIS = 50, X_UEX = 51, X_MOR = 52, X_UFO = 53, X_NT = 54,
+	X_PING = 55, X_SON = 56;
 
 localparam [2:0] L_NONE = 0, L_WRAP = 1, L_SWEEP = 2, L_ONE = 3, L_NODE = 4, L_AMP = 5, L_OPAMP = 6, L_PM1 = 7;
 
@@ -141,7 +189,63 @@ always @(*) begin
 	`OP(X_ZERO, ZERO, ZERO, ZERO, 0, L_NONE)
 	b_reg = 0;
 	en = 1;
-	case (step)
+	if (game == GAME_TOMAHAWK) case (step)
+		// missile: the two capacitors, volume of the MC3340
+		// (step 0 is no place for a step that depends on slow_now: it changes there)
+		29: if (p1[3])         `OP(X_ONE,  VFIRE, VFIRE, VFIRE, 787, L_NONE)
+		    else if (slow_now) `OP(X_ZERO, VFIRE, VFIRE, VFIRE, 393, L_NONE)
+		    else en = 0;
+		1:  if (p1[3])         `OP(X_43,   VGAS,  VGAS,  VGAS,  240, L_NONE)
+		    else if (slow_now) `OP(X_036,  VGAS,  VGAS,  VGAS,  172, L_NONE)
+		    else en = 0;
+		2:  `OP(X_084, VGAS,  ZERO, XFIRE, -76218, L_ONE)
+		3:  `OP(XFIRE, ZERO,  ZERO, GN,   65536, L_NONE)
+		4:  begin `OP(XFIRE, ZERO, ZERO, GN, 0, L_ONE) b_reg = 1; end
+		5:  begin `OP(X_MIS, ZERO, ZERO, MIX, 0, L_NONE) b_reg = 1; end
+		6:  `OP(MIX,   ZERO, ZERO, MIX,  18678, L_NONE)
+
+		// UFO explosion: 10 uF, 15K
+		7:  if (p1[1])         `OP(X_ONE,  ES, ES, ES, 3500, L_NONE)
+		    else if (slow_now) `OP(X_ZERO, ES, ES, ES, 338,  L_NONE)
+		    else en = 0;
+		8:  `OP(ES,    ZERO, ZERO, GN,   65536, L_NONE)
+		9:  begin `OP(X_UEX, ZERO, ZERO, TMP, 0, L_NONE) b_reg = 1; end
+		10: `OP(TMP,   ZERO, MIX,  MIX,  91914, L_NONE)
+
+		11: `OP(X_MOR, ZERO, MIX,  MIX,  29983, L_NONE)
+		12: `OP(X_UFO, ZERO, MIX,  MIX,  7373,  L_NONE)
+		13: `OP(X_SN,  ZERO, MIX,  MIX,  30474, L_NONE)
+
+		// explosion: 3.3 uF and 220K, three filters, amplifier that overloads
+		14: if (p1[6])         `OP(X_43,   EG, EG, EG, 240, L_NONE)
+		    else if (slow_now) `OP(X_ZERO, EG, EG, EG, 70,  L_NONE)
+		    else en = 0;
+		15: `OP(X_NT,  G1,   G1,   G1,   247,   L_NONE)       // 32K, 0.1 uF
+		16: `OP(G1,    S1,   S1,   S1,   766,   L_NONE)       // 22K, 22K, 0.047 uF, 0.01 uF
+		17: `OP(S2,    S1,   S1,   S1,   766,   L_NONE)
+		18: `OP(S1,    S2,   S1,   S1,   3599,  L_NONE)
+		19: `OP(S1,    S2,   S2,   S2,   3599,  L_NONE)
+		20: `OP(S2,    G2,   G2,   G2,   528,   L_NONE)       // 0.1 uF, 15K
+		21: `OP(S2,    G2,   ZERO, TMP,  40 * 65536, L_AMP)
+		22: `OP(TMP,   ZERO, MIX,  MIX,  12124, L_NONE)
+
+		// sonar: swings up and dies away with 10 ms, 1055 Hz
+		23: `OP(X_PING, A1,  A1,   A1,   77,    L_NONE)
+		24: `OP(X_ONE, ZERO, PFIRE, PFIRE, 213941, L_WRAP)
+		25: `OP(A1,    ZERO, ZERO, GN,   65536, L_NONE)
+		26: begin `OP(X_SON, ZERO, ZERO, TMP, 0, L_NONE) b_reg = 1; end
+		27: `OP(TMP,   A2,   A2,   A2,   4790,  L_NONE)
+		28: `OP(A2,    ZERO, MIX,  MIX,  114688, L_NONE)
+
+		// coupling capacitor, operational amplifier, mute transistor
+		48: `OP(MIX,   DC,   DC,   DC,   100, L_NONE)
+		49: `OP(MIX,   DC,   ZERO, OUT,  65536, L_OPAMP)
+		50: `OP(X_ON,  GAIN, GAIN, GAIN, 400, L_NONE)
+		51: `OP(GAIN,  ZERO, ZERO, GN,   65536, L_NONE)
+		52: begin `OP(OUT, ZERO, ZERO, OUT, 0, L_NONE) b_reg = 1; end
+		default: en = 0;
+	endcase
+	else case (step)
 		// hum and ship tone: two RC stages of 22k, 10 nF loading each other: 276 and 1894 Hz
 		0:  `OP(X_HUM,  HUM1, HUM1, HUM1, 1359, L_NONE)
 		1:  `OP(HUM1,   HUM2, HUM2, HUM2, 8775, L_NONE)
@@ -218,7 +322,7 @@ always @(*) begin
 		44: `OP(TMP,   ZERO, MIX,  MIX,  29491, L_NONE)
 		45: `OP(G2,    ZERO, ZERO, TMP,  54 * 65536, L_AMP)
 		46: `OP(TMP,   ZERO, MIX,  MIX,  20316, L_NONE)
-		47: if (~astrof) `OP(X_SN, ZERO, ZERO, MIX, 65536, L_NONE)
+		47: if (~astrof) `OP(X_ZERO, ZERO, ZERO, MIX, 0, L_NONE)      // Space Fighter: not known
 		    else en = 0;
 
 		// coupling capacitor, operational amplifier, mute transistor
@@ -277,6 +381,16 @@ always @(*) case (a_sel)
 	X_TG:    a_mux = triangle(r[PGAS]);
 	X_06:    a_mux = V(600);
 	X_ONE:   a_mux = V(1000);
+	X_43:    a_mux = V(4300);
+	X_036:   a_mux = V(360);
+	X_084:   a_mux = V(840);
+	X_MIS:   a_mux = missile ? V(1000) : -V(1000);
+	X_UEX:   a_mux = burst   ? V(1000) : -V(1000);
+	X_MOR:   a_mux = morse   ? V(1000) : 0;
+	X_UFO:   a_mux = ufo     ? V(1000) : 0;
+	X_NT:    a_mux = (r[EG] < V(600)) ? 0 : noise[0] ? r[EG] - V(600) : V(600) - r[EG];
+	X_PING:  a_mux = ping ? V(1000) : 0;
+	X_SON:   a_mux = triangle(r[PFIRE]);
 	default: a_mux = a_sel[5] ? 0 : r[a_sel[4:0]];
 endcase
 

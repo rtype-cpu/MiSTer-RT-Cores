@@ -44,3 +44,4 @@ __pycache__
 sim/simcpu
 sim/*.mem
 sim/obj*
+obj_analog

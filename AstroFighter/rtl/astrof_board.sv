@@ -40,7 +40,8 @@ module astrof_board
 
 	input             osd_flip,     // inverts the flip latch, which only the program can set on the board
 	input             fire_high,    // player's shot ten times higher, see sound.sv
-	input             lines280,     // simulation only
+	input             lines280,     // Tomahawk 777
+	input             steps_h0,     // simulation only, see video_timing.sv
 	input       [3:0] h_adj,
 	input       [3:0] v_adj,
 
@@ -161,7 +162,7 @@ reg [7:0] noise;
 wire vbl;
 `ifdef VERILATOR
 reg vbl_long;             // one CPU clock longer
-always @(posedge clk) if (&div) vbl_long <= vbl & lines280;
+always @(posedge clk) if (&div) vbl_long <= vbl & steps_h0;
 `endif
 
 wire [8:0] coin_next = coin_toggle ? {8'd0, ~coin_count[0]} : (coin_count == 9'd256) ? 9'd0 : coin_count + 1'd1;
@@ -248,7 +249,7 @@ wire [7:0] v;
 wire hbl, hs, vs;
 video_timing timing
 (
-	.clk(clk), .ce_pix(ce_pix), .lines280(lines280), .h_adj(h_adj), .v_adj(v_adj),
+	.clk(clk), .ce_pix(ce_pix), .lines280(lines280), .steps_h0(steps_h0), .h_adj(h_adj), .v_adj(v_adj),
 	.h(h), .v(v), .vblank(vbl), .hblank(hbl), .hsync(hs), .vsync(vs)
 );
 
@@ -271,9 +272,10 @@ end
 // player 2 in a cocktail cabinet; the OSD setting works at the same place.
 // The visible lines are 08 to FF, so the board's own flip also moves the picture by 8 lines.
 // The OSD setting counts the visible lines from the other end: exactly 180 degrees.
+// Tomahawk 777 shows all 256 lines.
 wire       turn = flip_latch ^ osd_flip;
 wire [7:0] ph   = h[7:0] ^ {8{turn}};
-wire [7:0] line = osd_flip ? 8'h07 - v : v;
+wire [7:0] line = osd_flip ? (lines280 ? 8'hFF : 8'h07) - v : v;
 wire [7:0] pv   = line ^ {8{~flip_latch}};
 
 assign vid_addr = {ph[7:3], pv};

@@ -19,6 +19,9 @@ ROMs are not included. The `.mra` files name the zips they need.
 5.2975 MHz pixels, 336 x 263 total, 256 x 248 visible: 15.77 kHz, 59.95 Hz. These numbers
 come from the counters in the Gremlin drawing 800-3014.
 
+**Tomahawk 777** has 280 lines: 15.77 kHz, 56.3 Hz. Its CPU board (Electro-Sport drawing 93-325) starts
+the line counter at E8 instead of F1 and has 8 lines of vertical sync, F0 to F7.
+
 The board has a latch that runs both picture counters backwards. Only the program can set it,
 for player 2 of a cocktail table (*Cabinet* switch). **Flip Screen** works on the same counters, so
 it needs no frame buffer. It turns the picture by exactly 180 degrees; the board's own flip also
@@ -29,7 +32,9 @@ moves it by 8 lines.
 * **Astro Fighter and its copies**: the circuit of the Gremlin sound board 800-3017 is worked out
   part by part: timers, oscillators, noise, envelopes, filters, and the delay line with echo.
   No recordings are used.
-* **Tomahawk 777**: only the UFO under water, the one effect whose circuit is documented.
+* **Tomahawk 777**: all seven sounds of the sound board (Electro-Sport drawing 93-324): sonar, morse,
+  missile, UFO, UFO explosion, UFO under water, explosion. A few values can't be read or are missing on the
+  drawing and are chosen: R10 470K, R33 47K, R62 75K, R63 10K.
 * **Space Fighter and Saturn: no sound.** No drawing or recording of their sound was found.
 
 ## Additional functionality over original hardware
@@ -38,8 +43,9 @@ moves it by 8 lines.
 
 ## Open questions
 
-* **Refresh rate.** The emulation uses 280 lines (56.3 Hz). The drawing gives 263 (59.95 Hz). The
-  core follows the drawing. The games count frames, so they run 6% faster than in the emulation.
+* **Refresh rate of Astro Fighter.** The emulation uses 280 lines (56.3 Hz) for all games. The drawing of
+  Astro Fighter gives 263 (59.95 Hz), the one of Tomahawk 777 gives 280. The core follows the drawings.
+  Astro Fighter counts frames, so it runs 6% faster than in the emulation.
 * **Player's shot.** The drawing gives 0.1 uF for the timing capacitor, a low 240 Hz tone. With
   0.01 uF it would be 2.4 kHz. *Shot Sound (test)* switches until a recording settles it.
 * The amount of echo depends on a trimmer on the board, and is an estimate.
@@ -57,7 +63,8 @@ images from the zips. `sim/tb_sound.cpp` plays the sound circuit alone.
 * The core is GPL-2.0-or-later.
 * Memory maps, protection, colours and switches: MAME `astrof.cpp`; SN76477 figures: `sn76477.cpp`
   (both BSD-3-Clause; Lee Taylor, Zsolt Vasvari).
-* Picture timing and sound circuit: Gremlin's Astro Fighter owner's manual.
+* Astro Fighter, picture timing and sound circuit: Gremlin's Astro Fighter owner's manual, 800-3014 and 800-3017.
+* Tomahawk 777, picture timing and sound circuit: Electro-Sport drawings 93-325 and 93-324.
 * `rtl/cpu6502.v`, `rtl/alu6502.v`: 6502 processor, (C) Arlet Ottens, free for any use; its interrupt
   timing is changed here, see the notes in the file.
 * `sys/`: MiSTer framework.

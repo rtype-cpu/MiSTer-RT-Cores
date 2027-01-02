@@ -54,7 +54,7 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 **Still a guess or not solved:**
 
 - **One input of the processor is a guess.** With the wiring as drawn the game could never be finished, so the core holds that input on. MAME gives it a random value.
-- The colour levels were worked out from the resistors. No photo of a real screen was found.
+- The colour levels were worked out from the resistors in the schematics. Brown has become darker, because one of them had been misread. No photo of a real screen was found.
 
 This core builds on the work of the MAME authors named below.
 
@@ -76,7 +76,7 @@ MAME's licence text is in [licenses](licenses).
 
 ### Documents
 
-* Vega schematics, four sheets
+* Vega [schematics, four sheets](https://arcarc.xmission.com/Videogame/Olympia/Vega/Manuals/Olympia%20Vega.pdf)
 
 ### Parts by others
 

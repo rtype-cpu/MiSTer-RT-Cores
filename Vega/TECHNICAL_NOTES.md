@@ -46,8 +46,8 @@ The pitch of the sound is the same in all cases.
 ## Guessed
 - **T1.** The drawing ties this processor input to a sound chip output that the program leaves at 0. With 0 the MLS
   counter can never rise and the game can't be finished, so the core gives it 1. MAME gives a random value.
-- **Colour levels.** Worked out from the resistors with a black level of 2.5 V, so that the brown, orange and grey of the
-  drawing look like that. No photo of a real screen was found.
+- **Colour levels.** Worked out from the resistors of the schematic with a black level of 2.6 V (`tools/vega_colors.py`).
+  Brown follows the drawing's R61 = 560 ohm. The black level is a choice: no photo of a real screen was found.
 - **Order of rom5/rom6 and rom11/rom12.** Chosen by the picture; the wrong way round gives wrong outlines.
 - **Phase of the 5.35 MHz dot clock** and of the zoom lines: may shift a colour edge by one dot or a line.
 - **Border:** the left 30 and the right 6 dots show the background; the first text column takes its colour from its own character.

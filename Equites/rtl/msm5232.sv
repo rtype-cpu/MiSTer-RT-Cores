@@ -22,7 +22,8 @@ module msm5232           // with 0.47 uF envelope capacitors
 	output reg signed [13:0] o2_1, o4_1, o8_1, o16_1,
 	output reg signed [13:0] o2_2, o4_2, o8_2, o16_2,
 	output                   solo8, solo16,
-	output                   noise
+	output                   noise,
+	output                   gate         // voice 8 held, if control 2 bit 5 lets it out
 );
 
 // ---------------------------------------------------------------- notes
@@ -66,6 +67,9 @@ reg  [6:0] ndiv;
 reg  [3:0] nclk;
 assign noise = rng[16];
 
+reg held8, gate_on;
+assign gate = held8 & gate_on;
+
 wire [16:0] rng_n = (rng[0] ? rng ^ 17'h04000 : rng) >> 1 | (rng[0] ? 17'h10000 : 17'h0);
 
 function [2:0] dn(input [2:0] n, input [1:0] k);
@@ -108,7 +112,7 @@ always @(posedge clk) begin
 		for (i = 0; i < 8; i = i + 1) begin
 			per[i] <= 506; obit[i] <= 7; sect[i] <= 3; cnt[i] <= 1; tg[i] <= 0; eg[i] <= 0;
 		end
-		nmode <= 0; arm <= 0;
+		nmode <= 0; arm <= 0; held8 <= 0; gate_on <= 0;
 		ar[0] <= 0; ar[1] <= 0; dr[0] <= 0; dr[1] <= 0; en[0] <= 0; en[1] <= 0;
 		rng <= 1; ndiv <= 0; nclk <= 0; ediv <= 0; ev <= 8; est <= 0;
 	end
@@ -147,6 +151,7 @@ always @(posedge clk) begin
 
 		if (we) casez (addr)
 			4'b0???: begin
+				if (addr[2:0] == 7) held8 <= din[7];
 				if (din[7]) begin
 					sect[addr[2:0]]  <= 0;
 					nmode[addr[2:0]] <= (din >= 8'hD8);
@@ -159,6 +164,7 @@ always @(posedge clk) begin
 			4'd12, 4'd13: begin
 				en[addr[0]]  <= din[3:0];
 				arm[addr[0]] <= din[4];
+				if (addr[0]) gate_on <= din[5];
 				for (i = 0; i < 4; i = i + 1)
 					if (din[4] && sect[{addr[0], i[1:0]}] == 1) sect[{addr[0], i[1:0]}] <= 0;
 			end

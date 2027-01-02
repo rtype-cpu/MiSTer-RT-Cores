@@ -23,7 +23,7 @@ make_tb() {
 	verilator --cc --exe --build -j 4 -O3 -Wno-fatal -Wno-lint -Wno-style --x-initial 0 --x-assign fast --noassert --savable -DSIMLOG \
 	--top-module board -Mdir $O -o tb -GBOARDS=${BOARDS:-2} -CFLAGS "-O3 -march=native $X $1" -LDFLAGS "$L -lm $1" -MAKEFLAGS OPT_FAST=-O3 \
 	$CPU ../rtl/fx68k/fx68kAlu.sv ../rtl/fx68k/uaddrPla.sv ../rtl/cpu6802.sv ../rtl/pia6821.sv ../rtl/hc55516.sv ../rtl/dpram.sv \
-	../rtl/i8035.sv ../rtl/ptm6840.sv ../rtl/sequencer.sv ../rtl/picture.sv ../rtl/sound_board.sv ../rtl/io_board.sv ../rtl/board.sv tb.cpp
+	../rtl/i8035.sv ../rtl/ptm6840.sv ../rtl/sequencer.sv ../rtl/picture.sv ../rtl/sound_board.sv ../rtl/speech_filter.sv ../rtl/io_board.sv ../rtl/board.sv tb.cpp
 }
 [ -z "$1" ] && { make_tb ""; exit; }
 rm -rf "$P"; mkdir -p "$P"

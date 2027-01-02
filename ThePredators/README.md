@@ -49,11 +49,13 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 **In this core:**
 
 - **Lines:** a newer version of MAME, from November 2026, replaced that routine. Two PROMs of the board, with sine and cosine tables, set how fast each line moves across and down. That is Peter Wilhelmsen's work in MAME, and the core uses the same method with the board's PROMs.
+- **Speech:** its low pass filter follows the schematic of Williams' System 11, a related board with the same sound section. MAME does not model it.
 
 **Still a guess or not solved:**
 
 - It was compared with that version of MAME only, on the game's test pages. Whether every line matches a real machine is not proven. The newer MAME still marks the graphics as imperfect.
 - The speed of the drawing circuit is an estimate, as in MAME, and the meaning of some control bits is not certain.
+- The schematic of the game's own sound board is not known.
 
 This core builds on the work of the MAME authors named below.
 
@@ -76,7 +78,7 @@ MAME's licence text is in [licenses](licenses).
 
 ### Documents
 
-No schematics or manual of the board are named in the core's records.
+* Road Kings Instruction Manual, Williams (related board): [System 11 processor board, drawing 16-8947 revision C, sheet 3](https://arcarc.xmission.com/Pinball/Williams/Road%20Kings/Manuals/Road%20Kings%20Instruction%20Manual.pdf), filter of the speech
 
 ### Parts by others
 

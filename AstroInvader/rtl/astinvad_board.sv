@@ -291,6 +291,27 @@ end
 // seconds, so it can't also be the first of the four fleet notes. The manual
 // gives port A bit 2 for it, but the programs pulse that for the explosion.
 
+// The Kamikaze games have the sound board that Stern drew. The boards of Space
+// King 2 and Space Intruder are not known: they keep the circuits with the part
+// values of Space Invaders.
+
+wire [15:0] audio_other, audio_stern;
+assign audio = (spaceint | spcking2) ? audio_other : audio_stern;
+
+sound_stern #(.DIV(PIX == 10 ? 256 : 51)) sound_stern
+(
+	.clk(clk), .reset(~rst_n), .pause(halted),
+	.enable     (port_a[5]),
+	.ufo        (port_a[0]),
+	.fire       (port_a[1]),
+	.explosion  (port_a[2]),
+	.invader_hit(port_a[3]),
+	.bonus      (port_a[4]),
+	.fleet      ({port_b[3:1], 1'b0}),
+	.ufo_hit    (port_b[4]),
+	.audio(audio_stern)
+);
+
 sound #(.DIV(PIX == 10 ? 256 : 51)) sound      // 49.152 MHz / 256 = 192 kHz
 (
 	.clk(clk), .reset(~rst_n), .pause(halted),
@@ -302,7 +323,7 @@ sound #(.DIV(PIX == 10 ? 256 : 51)) sound      // 49.152 MHz / 256 = 192 kHz
 	.bonus      (~spaceint & port_a[4]),
 	.fleet      (spaceint ? port_a[7:4] : {port_b[3:1], port_b[0] & spcking2}),
 	.ufo_hit    (spaceint ? port_a[2] : port_b[4]),
-	.audio(audio)
+	.audio(audio_other)
 );
 
 endmodule

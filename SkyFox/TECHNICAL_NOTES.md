@@ -38,7 +38,9 @@ Added, not on the board: Pause and picture position.
   core takes it that E00F copies sprites and star positions there. The time the copy takes
   from the processor is not known and left out.
 * **Sprites per line.** The core draws all 256 if it must.
-* **Sound balance** of the square waves and FM follows MAME.
+* **Sound balance:** the square waves are about 10 dB weaker against FM than in MAME. That follows the schematics
+  of two related Jaleco boards with the YM2203, Argus (1986) and Psychic 5 (1987). Sky Fox writes its square waves
+  louder against its own FM than three other Jaleco games do, which fits but is no proof. Its own amplifier is not known.
 
 ## Differences from MAME
 

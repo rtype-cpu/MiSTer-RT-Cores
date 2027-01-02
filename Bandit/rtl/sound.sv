@@ -100,22 +100,39 @@ oki6295 oki
 
 ////////////////////   MIX   ////////////////////
 
-// The voice chip only gives 7576 values a second. Two filters of 3.7 kHz one after the
-// other take the steps away, close to what MAME does.
-reg         [5:0] fdiv = 0;
-reg signed [21:0] f1 = 0, f2 = 0;                      // 6 bits after the point
-wire signed [22:0] e1 = 23'($signed({voice, 6'd0})) - 23'(f1), e2 = 23'(f1) - 23'(f2);
+// Filter of the voice chip, from the drawing of the sub board (Data East DE-0293-1,
+// sheet 15 of 17): 10K and 0.01 uF, then an amplifier with 10K, 10K, 0.1 uF and
+// 150 pF. It is flat up to 4 kHz and falls steeply above. Steps of 0.67 us.
+// The filter follows the schematic of a related board, Heavy Barrel; MAME does not model it.
+reg         [4:0] fdiv = 0;
+reg signed [29:0] f1 = 0, f2 = 0, f3 = 0;              // 13 bits after the point
+function automatic signed [29:0] part(input signed [29:0] v, input [16:0] k);     // v * k / 2^18
+	logic signed [47:0] p;
+	p = v * $signed({1'b0, k});
+	return 30'(p >>> 18);
+endfunction
+wire signed [29:0] f0 = 30'($signed({voice, 13'd0}));
+reg signed [29:0] d1, d2, d3;
 always @(posedge clk) begin
 	fdiv <= fdiv + 1'd1;
-	if (fdiv == 0) begin f1 <= 22'(23'(f1) + (e1 >>> 5)); f2 <= 22'(23'(f2) + (e2 >>> 5)); end
-	if (reset) begin f1 <= 0; f2 <= 0; end
+	d1 <= part(f0 - f1, 17'd1748) - part(f1 - f2, 17'd1748);          // 0.01 uF
+	d3 <= part(f2 - f3, 17'd116508);                                  // 150 pF
+	d2 <= part(f1 - f2, 17'd175) - part(f2 - f3, 17'd175) + d3;       // 0.1 uF to the output
+	if (fdiv == 0) begin f1 <= f1 + d1; f2 <= f2 + d2; f3 <= f3 + d3; end
+	if (reset) begin f1 <= 0; f2 <= 0; f3 <= 0; end
 end
-wire signed [15:0] voice_f = f2[21:6];
+wire signed [16:0] voice_f = f3[29:13];
 
-wire  [9:0] ssg = {2'd0, sa} + {2'd0, sb} + {2'd0, sc};
+// Each channel of the YM2203's square wave part has its own 10 uF on the board, so
+// its constant part is taken out, about 2 Hz.
+wire         [9:0] ssg = {2'd0, sa} + {2'd0, sb} + {2'd0, sc};
+reg signed  [30:0] ssg_dc = 0;                         // 20 bits after the point
+wire signed [30:0] ssg_ac = $signed({1'b0, ssg, 20'd0}) - ssg_dc;
 reg signed [23:0] sum;
 always @(posedge clk) begin
-	sum   <= 24'(fm) * 24'sd41 + 24'(opl) * 24'sd41 + 24'(voice_f) * 24'sd92 + $signed({1'b0, ssg, 13'd0});
+	if (fdiv == 0) ssg_dc <= ssg_dc + (ssg_ac >>> 17);
+	if (reset) ssg_dc <= 0;
+	sum   <= 24'(fm) * 24'sd41 + 24'(opl) * 24'sd41 + 24'(voice_f) * 24'sd92 + 24'(ssg_ac >>> 7);
 	audio <= (sum > 24'sd4194303) ? 16'sh7FFF : (sum < -24'sd4194304) ? 16'sh8000 : sum[22:7];
 end
 

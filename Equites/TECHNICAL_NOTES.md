@@ -37,11 +37,15 @@ turns the picture itself.
 
 ## Open questions
 
-* **Picture timing.** The crystal is 12 MHz. The totals of 384 x 264 are an assumption.
+* **Picture timing.** The crystal is 12 MHz. The totals of 384 x 264 are those
+  drawn for the maker's Champion Baseball board (834-5210-01, sheet 1), not proven for this one.
 * **First interrupt.** The game copies its scroll values there. It is placed two lines before
   the picture starts, just after the sprite list has been copied.
-* **Bongos.** They are analog circuits on the board. The core makes three decaying tones with
-  guessed pitches (400, 280 and 190 Hz). Cymbal and hi-hat are plain noise with a guessed decay.
+* **Analog sound** (`rtl/analog.sv`): bongos (504, 222 and 108 Hz), cymbal, hi-hat, the envelope of the
+  bass notes, the filters behind the speech outputs and the mixing levels are worked out from the
+  drawing "Sound Board No. 59 MC 07" (redrawn from the board, revision 1.1, 2008).
+  `sim/analog_values.py` holds the part values. Left out: the kick through C106, whose sound depends on
+  a diode's leakage, and the depth of the vibrato, which a PROM and a trimmer decide.
 * **Music pitch.** The MSM5232 clock comes from an oscillator with a trimmer (FRQ). The standard
   value of each game is the emulator's. *Music Pitch (FRQ)* moves it a little.
 * The start-up test waits for the first word of sprite RAM to change by itself. The core

@@ -50,7 +50,7 @@ int main(int argc, char **argv)
 	auto apply = [&]() {
 		t->in0 = opt["in0"]; t->dsw = opt["dsw"]; t->cocktail = opt["cocktail"]; t->nmi = opt["nmi"];
 		t->prom_mod = opt["prom"]; t->copy_prot = opt["prot"]; t->coin_toggle = opt["toggle"];
-		t->scrambled = opt["scr"]; t->osd_flip = opt["flip"]; t->lines280 = opt["l280"];
+		t->scrambled = opt["scr"]; t->osd_flip = opt["flip"]; t->lines280 = opt["l280"] | opt["t280"]; t->steps_h0 = opt["l280"];
 		t->h_adj = opt["hadj"] & 15; t->v_adj = opt["vadj"] & 15; t->pause = opt["pause"];
 	};
 	auto tick = [&]() { t->clk = 0; t->eval(); t->clk = 1; t->eval(); };

@@ -165,7 +165,7 @@ astrof_board board
 	.rom_wr(ioctl_wr && ioctl_download && ioctl_index[7:0] == 0 && !ioctl_addr[26:15]),
 	.rom_addr(ioctl_addr[14:0]), .rom_data(ioctl_dout),
 	.in0(in0), .dsw(sw[0][6:0]), .cocktail(cocktail), .nmi(coin), .flip_latch(flip_latch),
-	.prom_mod(status[9:8]), .osd_flip(status[7]), .fire_high(status[14]), .lines280(1'b0),
+	.prom_mod(status[9:8]), .osd_flip(status[7]), .fire_high(status[14]), .lines280(tomahawk), .steps_h0(1'b0),
 	.h_adj(status[19:16]), .v_adj(status[23:20]),
 	.ce_pix(ce_pix), .rgb(rgb), .hblank(hblank), .vblank(vblank), .hsync(hsync), .vsync(vsync),
 	.audio(audio)

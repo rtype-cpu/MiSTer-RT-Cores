@@ -31,11 +31,13 @@ The line sync is made longer than on the board (4.9 instead of 1.6 us) for the s
 
 ## Open questions
 
-* **Sound.** The manual describes each sound circuit but not its part values, and the sheet with
-  them is not known. The circuits match the Space Invaders sound board, so its values are used.
-  The loudness of each sound was a trimmer on the board.
-* Space King 2 and Space Intruder: no manual is known. Sync places are assumed, and the sound of
-  Space Intruder uses the same circuits.
+* **Sound of Kamikaze and Astro Invader** (`rtl/sound_stern.sv`): worked out from Stern's "I/O Sound
+  Board schematic diagram", page 52 of the service manual. Read with care: a 560K in the explosion
+  filter is taken as 560 ohm and a 27M at the fire sound as 2.7M, because the circuits don't work with
+  the values as drawn. The loudness of each sound was a trimmer on the board; all are fully open here.
+  `sim/sound_stern_values.py` holds the values and makes the numbers in the source.
+* Space King 2 and Space Intruder: no manual is known. Sync places are assumed. Their
+  sound board is not known; they keep the circuits and values of the Space Invaders board (`rtl/sound.sv`).
 * The colours of Space Intruder follow MAME, which calls them almost certainly wrong.
 
 ## Simulation
@@ -60,7 +62,8 @@ Needs Verilator 5, GHDL 4, Python 3 and the ROM zips:
 
 * The core is GPL-3.0-or-later.
 * Memory maps, ports, colours and switches: MAME `astinvad.cpp` (BSD-3-Clause, Lee Taylor).
-* Sound circuits: MAME `mw8080bw_a.cpp` and discrete sound (BSD-3-Clause, Derrick Renaud and others).
+* Sound of Kamikaze and Astro Invader: Stern, Astro Invader Service Manual, page 52.
+* Sound of Space King 2 and Space Intruder: MAME `mw8080bw_a.cpp` and discrete sound (BSD-3-Clause, Derrick Renaud and others).
 * `rtl/T80/`: Z80 processor, Copyright (c) 2001-2002 Daniel Wallner and others, BSD style licence in the files.
   `T80pa.vhd` has one changed line, see its header.
 * `sys/`: MiSTer framework.

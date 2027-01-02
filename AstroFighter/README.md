@@ -63,7 +63,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 
 ## Tested
 
-All 21 versions ran on a cabinet with a 15 kHz CRT, upright and steady. About 9 lines were cut at the right.
+All 21 versions ran on a cabinet with a 15 kHz CRT, upright and steady. About 9 lines were cut at the right. Tomahawk 777 held at its new rate of 15.77 kHz and 56.3 Hz.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
@@ -74,12 +74,14 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 **In this core:**
 
 - **Astro Fighter and its copies:** the sound is calculated from the circuit of the sound board in the owner's manual, part by part. No recordings are used.
+- **Tomahawk 777:** all seven sounds follow the schematic of its own sound board. MAME does not model six of them. The picture has 280 lines at 56.3 Hz, also from its schematic.
 - **Coins:** in four copies MAME counts only the first coin. Here every coin counts.
 
 **Still a guess or not solved:**
 
 - **Saturn and Space Fighter Mark II are still silent.** No drawing or recording of their sound was found.
 - The pitch of the player's shot is uncertain, the menu has both readings. The amount of echo was set by a trimmer on the board.
+- Four part values of Tomahawk 777's sound board are not on the drawing and were chosen.
 
 This core builds on the work of the MAME authors named below.
 
@@ -87,6 +89,7 @@ This core builds on the work of the MAME authors named below.
 
 - The tone of the player's shot is not certain. Shot Sound (test) has both.
 - The colour PROM of one version, Saturn, is marked as a bad dump, so its colours may be wrong.
+- Tomahawk 777 runs at 56.3 Hz, like its board. Earlier builds had 59.95 Hz. Some monitors may not hold the lower rate.
 
 ## Credits and sources
 
@@ -104,6 +107,7 @@ MAME's licence text is in [licenses](licenses).
 ### Documents
 
 * Astro Fighter owner's manual, Gremlin: schematics 800-3014 (CPU board, picture timing) and 800-3017 (sound)
+* Tomahawk 777 [schematics, Electro-Sport 93-323 to 93-326](https://arcarc.xmission.com/Videogame/Data%20East/Tomahawk%20777/Schematics/Tomahawk%20Schematics.pdf): picture timing and sound
 
 ### Parts by others
 

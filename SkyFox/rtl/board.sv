@@ -283,15 +283,16 @@ always @(posedge clk)
 	sdi <= !sa[15] ? srom_q : (sa[15:12] == 4'h8) ? sram_q : (sa[15:12] == 4'hA) ? ym1_q :
 	       (sa[15:12] == 4'hB) ? sound_code : (sa[15:12] == 4'hC) ? ym2_q : 8'h00;
 
-// A voice of the square wave part at its loudest is half as loud as an FM voice at
-// the limit of the converter, as in MAME. The amplifier is coupled through
+// The balance follows the schematics of related boards, Jaleco's Argus (1986) and Psychic 5 (1987), and differs from MAME.
+// There the three square waves reach the mix through 1K each with 1K to ground, about 10 dB weaker against
+// FM than in MAME. Sky Fox's own amplifier is not known. The amplifier is coupled through
 // capacitors, so the level is centred slowly.
 reg  signed [18:0] raw;
 reg  signed [35:0] mean = 0;                                // about 9 Hz
 wire signed [18:0] ac = raw - $signed(mean[33:15]);
 wire signed [18:0] out = (ac >>> 1) + (ac >>> 2);           // x 0.75
 always @(posedge clk) begin
-	raw <= fm1 + fm2 + $signed({3'b000, psg1, 6'd0}) + $signed({3'b000, psg2, 6'd0});
+	raw <= fm1 + fm2 + $signed(19'(psg1) * 19'd20) + $signed(19'(psg2) * 19'd20);
 	if (!rst_n) mean <= {{2{raw[18]}}, raw, 15'd0};
 	else if (fm_cen) mean <= mean + ac;
 	audio <= halt ? 16'd0 : (out > 19'sd32767) ? 16'h7FFF : (out < -19'sd32768) ? 16'h8000 : out[15:0];

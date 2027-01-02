@@ -16,6 +16,7 @@ set_global_assignment -name SYSTEMVERILOG_FILE rtl/i8085.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/i8155.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/msm5232.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/sound_board.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/analog.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/video.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/controls.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/equites_board.sv

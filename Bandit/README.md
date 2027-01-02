@@ -47,6 +47,7 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 **In this core:**
 
 - **The order of the layers** comes from the board's own priority PROM. MAME has it fixed in the program. No difference was seen in play.
+- **Voices:** their filter follows the schematic of Heavy Barrel, a related Data East board with the same sound circuit. MAME does not model it. The difference is small.
 
 **Still a guess or not solved:**
 
@@ -74,7 +75,8 @@ MAME's licence text is in [licenses](licenses).
 
 ### Documents
 
-No schematics or manual of the board are named in the core's records.
+* Heavy Barrel manual (related board), [sub board DE-0293-1, drawing LK-10082 sheet 15](https://www.arcade-museum.com/manuals-videogames/H/HeavyBarrel.pdf): filter of the voices
+* RoboCop Technical Support Manual (related board), [main board DE-0297](https://www.arcade-museum.com/manuals-videogames/R/Robocop_Technical_Support_Manual.pdf): clocks, colours and processor waits, used as a check
 
 ### Parts by others
 

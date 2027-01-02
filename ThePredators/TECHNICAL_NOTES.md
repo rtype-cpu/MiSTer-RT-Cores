@@ -19,6 +19,9 @@ The settings memory (scores, prices, audits) is saved when the menu opens after 
 ## Where the core and MAME differ
 * MAME runs 256 lines at 60 Hz; the core has 260 lines of 15.625 kHz, 60.10 Hz, as other Williams boards. Not measured on a board.
 * Clocks of the video sequencer (4 MHz) and of the input processor are estimates, as in MAME.
+* The speech goes through a low pass filter: 3473 Hz, 3330 Hz (two poles each) and 1593 Hz (one pole). It follows the
+  schematic of a related board, the sound section of Williams' System 11 (drawing 16-8947 rev C, sheet 3, Road Kings manual),
+  which has the same processor, addresses, PIA wiring, converter and speech chip. The game's own drawing is not known.
 * Sound is at half of MAME's level, so that both boards of a station together never clip.
 * The game draws random numbers in its idle loop, as fast as it has time. So no two machines play the same game, MAME and the core neither.
 

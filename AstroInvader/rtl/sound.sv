@@ -1,11 +1,10 @@
 //============================================================================
-//  Astro Invader sound board
+//  Sound of Space King 2 and Space Intruder
 //
-//  Every sound is an analogue circuit of LM3900 amplifiers and 555 timers. The
-//  service manual describes each circuit but not its part values, and the
-//  sheet with them is not known. The circuits, the control bits and the values
-//  that the manual does name match the Space Invaders sound board, so the
-//  values of that board are used. Loudness was set by a trimmer for each sound.
+//  No drawing of these two sound boards is known. Their control bits match the
+//  Space Invaders sound board, a set of LM3900 amplifiers and 555 timers with a
+//  trimmer for each sound, so the values of that board are used. The Astro
+//  Invader games have their own drawing, see sound_stern.sv.
 //
 //  The circuits are calculated 192000 times a second in units of 2^-22 volt.
 //  sim/sound_values.py works out the constants from the part values.

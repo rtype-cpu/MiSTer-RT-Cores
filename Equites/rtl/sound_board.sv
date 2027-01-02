@@ -2,8 +2,10 @@
 //  Alpha Denshi sound board 59MC07
 //
 //  8085 at 3.072 MHz, 8155, MSM5232, AY-3-8910 and two 6-bit D/A outputs that
-//  play speech. Memory map and mixing levels follow MAME's ad_sound.cpp
-//  (BSD-3-Clause, Acho A. Tang, Nicola Salmoria).
+//  play speech. Memory map follows MAME's ad_sound.cpp (BSD-3-Clause, Acho A.
+//  Tang, Nicola Salmoria). Mixing levels and filters follow the schematic
+//  "SOUND BOARD NO.59 MC 07", Rev 1.1, 2008, see analog.sv. The balance of
+//  music, drums and voices was set by trimmers; its starting point is MAME's.
 //
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
@@ -137,13 +139,13 @@ end
 
 // ---------------------------------------------------------------- MSM5232
 wire signed [13:0] o2a, o4a, o8a, o16a, o2b, o4b, o8b, o16b;
-wire               solo8, solo16, noise;
+wire               solo8, solo16, noise, gate;
 msm5232 msm
 (
 	.clk(clk), .cen(cen_msm), .rst(reset), .addr(a[3:0]), .din(dout), .we(wr_msm),
 	.o2_1(o2a), .o4_1(o4a), .o8_1(o8a), .o16_1(o16a),
 	.o2_2(o2b), .o4_2(o4b), .o8_2(o8b), .o16_2(o16b),
-	.solo8(solo8), .solo16(solo16), .noise(noise)
+	.solo8(solo8), .solo16(solo16), .noise(noise), .gate(gate)
 );
 
 // ---------------------------------------------------------------- AY-3-8910
@@ -164,79 +166,80 @@ jt49 #(.COMP(3'd7), .MUTE_NULL_PERIOD(0), .ENV_RESET(1)) ay      // the AY-3-891
 	.IOA_in(8'hFF), .IOA_out(ioa), .IOA_oe(), .IOB_in(8'hFF), .IOB_out(iob), .IOB_oe()
 );
 
-// ---------------------------------------------------------------- cymbal, hi-hat, bongos
-// The board makes them with analog circuits. The noise levels are MAME's. The
-// bongos are plain decaying tones with guessed pitches (added: MAME needs
-// recordings for them).
-reg  [7:0] ioa_l, iob_l;
-reg [11:0] cym, hat;
-wire hit1 = ioa[7] & ~ioa_l[7], hit2 = ioa[3] & ~ioa_l[3], hit3 = iob[7] & ~iob_l[7];
-wire [18:0] cym_d = cym * 7'd123, hat_d = hat * 7'd123;
-always @(posedge clk) begin
-	ioa_l <= ioa; iob_l <= iob;
-	if (tick60 & ~pause) begin
-		cym <= cym - cym_d[18:11] - |cym;
-		hat <= hat - hat_d[18:11] - |hat;
-	end
-	if (iob[3] & ~iob_l[3]) cym <= 4095;
-	if (iob[2] & ~iob_l[2]) hat <= 3276;
-	if (iob != iob_l && !iob[6]) hat <= 0;
-	if (reset) begin cym <= 0; hat <= 0; ioa_l <= 0; iob_l <= 0; end
-end
-reg [12:0] nvol;
-wire [13:0] cym3 = cym * iob[1:0];                      // thirds
-always @(posedge clk) nvol <= {1'b0, hat} + {1'b0, cym3[13:2]} + {3'b0, cym3[13:4]} + {5'b0, cym3[13:6]};
-
-wire signed [15:0] bongo;
-bongos bongos
+// ---------------------------------------------------------------- bass, drums, D/A filters
+wire signed [25:0] bass, drums;              // 2^-20 volt
+wire signed [17:0] voice1, voice2;
+analog59 analog
 (
 	.clk(clk), .reset(reset), .pause(pause),
-	.hit({hit3, hit2, hit1}), .vol1(ioa[5:4]), .vol2(ioa[1:0]), .vol3(iob[5:4]), .out(bongo)
+	.gate(gate), .solo8(solo8), .solo16(solo16), .pc(pc), .bass_vol(weight(pc[3:0])), .bass(bass),
+	.ioa(ioa), .iob(iob), .noise(noise), .drums(drums),
+	.dac1(dac1), .dac2(dac2), .voice1(voice1), .voice2(voice2)
 );
 
+// 4066 switches with 82K, 39K, 22K and 10K
+function [7:0] weight(input [3:0] v);
+	case (v)
+		0: weight = 0;     1: weight = 16;    2: weight = 34;    3: weight = 50;
+		4: weight = 60;    5: weight = 76;    6: weight = 93;    7: weight = 109;
+		8: weight = 131;   9: weight = 147;   10: weight = 165;  11: weight = 181;
+		12: weight = 191;  13: weight = 207;  14: weight = 224;  default: weight = 240;
+	endcase
+endfunction
+
 // ---------------------------------------------------------------- mixer
-// Levels in 1/32768 of full scale, one product for each clk.
+// Levels in 1/32768 of full scale, every 16 clk. The four outputs of a group
+// meet through 22K, 15K, 10K and 10K and pass 0.1 uF: with the 7.5K pull-ups a
+// high-pass at 306 Hz. The amplifier of group 2 has 39K where group 1 has 22K.
 reg  [3:0] ms;
-reg signed [13:0] mx; reg [3:0] mv; reg [11:0] mk;
-reg signed [18:0] mp; reg [11:0] mk1;
-reg signed [31:0] mq;
-reg signed [21:0] sum, mix;
-reg  [2:0] mvld;
-wire signed [13:0] sol8  = solo8  ? 14'sd1024 : -14'sd1024;
-wire signed [13:0] sol16 = solo16 ? 14'sd1024 : -14'sd1024;
+reg signed [13:0] mx; reg [11:0] mk;
+reg signed [26:0] mp;
+reg signed [27:0] acc1, acc2, grp1, grp2;
+reg signed [37:0] low1, low2;
+wire signed [28:0] high1 = grp1 - $signed(low1[37:10]), high2 = grp2 - $signed(low2[37:10]);
+reg signed [47:0] hk1, hk2;
+reg signed [37:0] gv1, gv2;
+reg signed [47:0] gl1, gl2;
+reg signed [38:0] bd;
+reg signed [21:0] mix;
 always @(posedge clk) begin
 	ms <= ms + 1'd1;
-	mvld <= {mvld[1:0], ms < 10};
-	case (ms)
-		0: begin mx <= o2a;   mv <= pa[7:4]; mk <= 1390; end    // 22k
-		1: begin mx <= o4a;   mv <= pa[7:4]; mk <= 2039; end    // 15k
-		2: begin mx <= o8a;   mv <= pa[7:4]; mk <= 3058; end    // 10k
-		3: begin mx <= o16a;  mv <= pa[7:4]; mk <= 3058; end
-		4: begin mx <= o2b;   mv <= pa[3:0]; mk <= 1390; end
-		5: begin mx <= o4b;   mv <= pa[3:0]; mk <= 2039; end
-		6: begin mx <= o8b;   mv <= pa[3:0]; mk <= 3058; end
-		7: begin mx <= o16b;  mv <= pa[3:0]; mk <= 3058; end
-		8: begin mx <= sol8;  mv <= pc[3:0]; mk <= 3058; end
-		9: begin mx <= sol16; mv <= pc[5] ? pc[3:0] : 4'd0; mk <= 3058; end
-		default: begin mx <= 0; mv <= 0; end
+	case (ms[2:0])
+		0: begin mx <= o2a;  mk <= 1390; end    // 22k
+		1: begin mx <= o4a;  mk <= 2039; end    // 15k
+		2: begin mx <= o8a;  mk <= 3058; end    // 10k
+		3: begin mx <= o16a; mk <= 3058; end
+		4: begin mx <= o2b;  mk <= 1390; end
+		5: begin mx <= o4b;  mk <= 2039; end
+		6: begin mx <= o8b;  mk <= 3058; end
+		7: begin mx <= o16b; mk <= 3058; end
 	endcase
-	mp  <= mx * $signed({1'b0, mv}); mk1 <= mk;
-	mq  <= mp * $signed({1'b0, mk1});
-	if (mvld[2]) sum <= sum + {{6{mq[31]}}, mq[31:16]};
+	mp <= mx * $signed({1'b0, mk});
+	if (!ms[3] && ms >= 2 && ms < 6) acc1 <= acc1 + mp;
+	if (ms >= 6 && ms < 10)          acc2 <= acc2 + mp;
+	if (ms == 10) begin grp1 <= acc1; grp2 <= acc2; acc1 <= 0; acc2 <= 0; end
+	hk1 <= high1 * 19'sd1344; hk2 <= high2 * 19'sd1344;            // 2 pi 306 Hz / 3 MHz in 2^-21
+	gv1 <= high1 * $signed({1'b0, weight(pa[7:4])});
+	gv2 <= high2 * $signed({1'b0, weight(pa[3:0])});
+	gl1 <= gv1 * 10'sd192;                                         // 0.75
+	gl2 <= gv2 * 10'sd340;                                         // 0.75 * 39 / 22
+	bd  <= (27'(bass) + 27'(drums)) * 13'sd2400;                   // 2400 for 1 volt: a bass note starts as loud as in MAME
 	if (ms == 15) begin
-		mix <= sum + $signed({1'b0, ay_mix}) + $signed({1'b0, dac_mix}) + $signed({1'b0, noi_mix}) + {{6{bongo[15]}}, bongo};
-		sum <= 0;
+		low1 <= low1 + (hk1 >>> 11);
+		low2 <= low2 + (hk2 >>> 11);
+		mix  <= 22'(gl1 >>> 28) + 22'(gl2 >>> 28) + 22'(bd >>> 20) + $signed({1'b0, ay_mix}) + dac_mix;
 	end
+	if (reset) begin low1 <= 0; low2 <= 0; acc1 <= 0; acc2 <= 0; grp1 <= 0; grp2 <= 0; ms <= 0; end
 end
-reg [15:0] ay_mix, dac_mix, noi_mix;
+reg [15:0] ay_mix;
+reg signed [17:0] dac_mix;
+reg signed [27:0] dac_p;
 wire [9:0] ay_s = ay_a + ay_b + ay_c;
-wire [6:0] dac_s = dac1 + dac2;
 wire [16:0] ay_p = {ay_s, 2'b00} * 5'd27;
-wire [24:0] noi_p = nvol * 12'd2752;
 always @(posedge clk) begin
 	ay_mix  <= {3'd0, ay_p[16:4]};
-	dac_mix <= dac_s * 9'd364;
-	noi_mix <= noise ? {3'd0, noi_p[24:12]} : 16'd0;
+	dac_p   <= (19'(voice1) + 19'(voice2)) * 10'sd364;
+	dac_mix <= 18'(dac_p >>> 10);
 end
 
 // the constant part is taken out, about 8 Hz
@@ -250,44 +253,4 @@ always @(posedge clk) begin
 	if (reset) dc <= 0;
 end
 
-endmodule
-
-//----------------------------------------------------------------------------
-// Three decaying tones: x += k*y, y -= k*x, then both lose a little.
-module bongos
-(
-	input              clk, reset, pause,
-	input        [2:0] hit,
-	input        [1:0] vol1, vol2, vol3,
-	output reg signed [15:0] out
-);
-reg [9:0] div;
-reg signed [19:0] x[0:2], y[0:2];
-reg [1:0] n; reg [1:0] st;
-reg [2:0] pend;
-wire [1:0] vol = (n == 0) ? vol1 : (n == 1) ? vol2 : vol3;
-// k = 2 pi f / 46875 * 65536 for 400, 280 and 190 Hz
-wire signed [13:0] k = (n == 0) ? 14'sd3514 : (n == 1) ? 14'sd2460 : 14'sd1669;
-wire signed [19:0] xn = x[n], yn = y[n];
-wire signed [33:0] ky = yn * k, kx = xn * k;
-wire signed [17:0] dx = ky[33:16], dy = kx[33:16];
-reg signed [17:0] s;
-always @(posedge clk) begin
-	div  <= div + 1'd1;
-	pend <= pend | hit;
-	if (reset) begin
-		x[0] <= 0; x[1] <= 0; x[2] <= 0; y[0] <= 0; y[1] <= 0; y[2] <= 0; pend <= 0; n <= 3; st <= 0; out <= 0; s <= 0;
-	end
-	else if (div == 0 && !pause) begin n <= 0; st <= 0; s <= 0; end
-	else if (n != 3) begin
-		st <= st + 1'd1;
-		case (st)
-			0: if (pend[n]) begin y[n] <= vol * 17'd36700; x[n] <= 0; pend[n] <= hit[n]; end
-			1: x[n] <= xn + dx - (xn >>> 11);
-			2: y[n] <= yn - dy - (yn >>> 11);
-			3: begin s <= s + (xn >>> 4); n <= n + 1'd1; end
-		endcase
-	end
-	else out <= s[15:0];
-end
 endmodule

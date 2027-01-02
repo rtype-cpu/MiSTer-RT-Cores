@@ -42,7 +42,7 @@ The game is made for an upright monitor turned counter-clockwise. The game files
 
 ## Tested
 
-Kamikaze ran on a cabinet with a 15 kHz CRT at 15.36 kHz and 60.0 Hz: coins, start, steering and pause were fine. With Shorter Picture on, the whole picture was visible. The other versions have only run in simulation.
+Kamikaze ran on a cabinet with a 15 kHz CRT at 15.36 kHz and 60.0 Hz: coins, start, steering and pause were fine. With Shorter Picture on, the whole picture was visible. Astro Invader ran there too, with the newest build. The other versions have only run in simulation.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
@@ -52,11 +52,11 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 **In this core:**
 
-- **Sound:** the core calculates the analogue circuits. The service manual describes each one, and they match the sound board of Space Invaders, so the part values of that board are used.
+- **Sound:** the core calculates the analogue circuits and plays no recordings. For Astro Invader, Kamikaze and their copies the circuit and its part values follow the schematic of Stern's own sound board, which MAME does not model. Space King 2 and Space Intruder use the values of Space Invaders' sound board.
 
 **Still a guess or not solved:**
 
-- The real part values are not known, and the sound has not been compared with a real machine.
+- The part values of Space King 2 and Space Intruder are not known, and no sound has been compared with a real machine.
 - The colours of Space Intruder are the same as in MAME.
 
 This core builds on the work of the MAME authors named below.
@@ -82,6 +82,7 @@ MAME's licence text is in [licenses](licenses).
 ### Documents
 
 * Astro Invader service manual, Stern: picture timing, processor waits, interrupts and the description of each sound circuit
+* Astro Invader Service Manual, Stern: [I/O sound board schematic (page 52) and video board schematic (page 54)](https://arcarc.xmission.com/Videogame/Stern/Astro%20Invader/Manuals/Astro%20Invader.pdf)
 
 ### Parts by others
 

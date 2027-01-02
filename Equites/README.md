@@ -59,18 +59,19 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 **In this core:**
 
-- **Drums:** the core makes the bongos, cymbal and hi-hat itself, without recordings.
+- **Drums:** the core makes the bongos, cymbal and hi-hat itself, without recordings. Their pitches and lengths follow the schematic of the sound board, which MAME does not model.
+- **Bass and speech:** the bass notes die away, and the speech goes through its filters, as in the schematic. This differs from MAME.
 - **Moving objects** no longer run one picture ahead of the background.
 
 **Still a guess or not solved:**
 
-- The pitches of the bongos and the length of the cymbals are guesses, because the parts of the circuit are not known. The pitch of the music was set by a trimmer on the board.
+- Two details of the sound board are left out: a small part of the bass drum and the depth of the vibrato. The pitch of the music was set by a trimmer on the board.
 
 This core builds on the work of the MAME authors named below.
 
 ## Known issues
 
-- The pitch of the bongos and the length of the cymbals are guesses.
+- The sound follows a redrawn schematic. It has not been compared with a real machine.
 - The dumps of The Koukou Yakyuu and of Gekisou's protection chip are marked as doubtful.
 
 ## Credits and sources
@@ -95,8 +96,8 @@ MAME's licence text is in [licenses](licenses).
 
 * Intel MCS-80/85 Family User's Manual: machine cycles of the 8085
 * Hitachi HMCS40 data book: the protection chip's processor
-
-No schematics or manual of the board are named in the core's records.
+* Alpha Denshi sound board 59 MC 07, [schematic redrawn in 2008, revision 1.1](https://arcarc.xmission.com/Videogame/ADK/_General/Alpha%20Denshi-sound%20board.pdf): drums, bass, filters and levels
+* Champion Baseball, drawing 834-5210-01 (related board): the number of lines, used as a check
 
 ### Parts by others
 

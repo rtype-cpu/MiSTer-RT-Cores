@@ -45,6 +45,7 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 ## Known issues
 
 - The picture timing fits a measured rate of 62.65 Hz, but the number of lines is a guess.
+- The balance of effects and music is not proven. It follows the schematics of two related Jaleco boards, which differs from MAME: the square wave voices are about 10 dB weaker. No schematic of Sky Fox itself is known.
 
 ## Credits and sources
 
@@ -60,7 +61,8 @@ MAME's licence text is in [licenses](licenses).
 
 ### Documents
 
-No schematics or manual of the board are named in the core's records.
+* Argus, Jaleco 1986 (related board): [schematic drawn by JOTEGO](https://github.com/jotego/jtcores/tree/master/cores/argus/sch/argus), level of the square wave voices
+* Psychic 5, Jaleco 1987 (related board): [schematic redrawn by ika-musume](https://github.com/ika-musume/ikacore_Psychic5/blob/main/resources/Psychic5_CPU.pdf), level of the square wave voices
 
 ### Parts by others
 
