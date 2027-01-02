@@ -32,7 +32,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 ## Settings
 
 - **Flip Screen** (additional functionality over original hardware) turns the picture by 180 degrees, for monitors mounted the other way round.
-- **H Position and V Position** (added) move the picture on a CRT.
+- **H Position and V Position** (added) move the picture on a CRT. The picture is placed by the sync of the related board's schematic, about four lines further to the right on an upright screen than in the builds before January 2027. V Position 4 puts it back where it was.
 
 ## Tested
 
@@ -73,7 +73,8 @@ MAME's licence text is in [licenses](licenses).
 
 ### Documents
 
-* Super Rider manual sheet: switches and connector
+* [Super Rider manual sheet](https://www.arcade-museum.com/manuals-videogames/D/DIP-Switches--Pinouts--Super-Rider.pdf) G2500236A: switches and connector
+* Schematics of a related board: [The Pit](https://www.arcade-museum.com/manuals-videogames/T/The-Pit.pdf), Centuri 380-01-0500, and [Round-Up](https://www.arcade-museum.com/manuals-videogames/R/Round-Up-Schematics.pdf), 1981: place and length of the vertical sync, for which MAME has nothing. Likely the same here, not proven
 
 ### Parts by others
 

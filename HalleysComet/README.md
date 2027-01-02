@@ -36,7 +36,7 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 ## Settings
 
 - **Flip Screen**, the board's own switch under *DIP Switches*, turns the picture by 180 degrees, for monitors mounted the other way round. Use Reset after a change.
-- **See-through Comet Wall**: On, Off (as in MAME).
+- **Switches marked "hold Start"** (Invincible, Endless Lives, Start Area, Free Play) are the board's own. The game looks at Start once, a quarter of a second after a reset, so Start must already be down then: hold Start and press the MiSTer's user button.
 - **Colours**: Board PROM, As in MAME.
 - **Shorter Picture** (added) sends the same picture in less time per line, for tubes that hide its edges.
 - **H Position and V Position** (added) move the picture on a CRT.
@@ -44,6 +44,8 @@ The game is made for an upright monitor turned clockwise. The game files (`.mra`
 ## Tested
 
 The US version ran on two cabinets with 15 kHz CRTs. The score digits and the status bar were partly cut. On one 15 kHz tube turned clockwise, Shorter Picture fixed that, with both positions at 0. The other versions have only run in simulation.
+
+Hyperspace needs the small ships that fly behind yours, and a game starts with none. It uses one up each time.
 
 Inputs came from a virtual pad. Sound has not been compared with a real board, and real arcade controls have not been tried yet.
 
@@ -53,19 +55,19 @@ Inputs came from a virtual pad. Sound has not been compared with a real board, a
 
 **In this core:**
 
-- **Films of two real cabinets** showed some of what is missing, and the core was fitted to them. Parts of the ship disappear in front of the comet's inner wall.
-- **Colours** use the board's three colour PROMs, which MAME leaves out. The inside of the comet is deep blue, not grey-violet.
+- **The picture circuit** follows Taito's own schematics of 1984, which MAME does not use. Stars, nebulas, the comet's wall and the score come before or behind the ship by the board's own priority circuit, as films of two real cabinets show.
+- **Colours** use the schematic's three colour PROMs and resistors, which MAME leaves out. The inside of the comet is deep blue, not grey-violet.
+- **Sound** has the amplifiers and the filter of the schematic. In MAME all voices are equally loud.
+- **The coin and picture interrupts** come from the line counter as on the schematic, in lines 0 and 128. This differs from MAME, which has the picture interrupts in lines 56 and 112.
 
 **Still a guess or not solved:**
 
-- The exact rules of the board are not known, there is no schematic. Both changes can be switched in the menu.
-- On a real board the nebulas change the brightness of the score behind them. Here they cover it, as in MAME.
+- Three custom chips are only boxes on the schematic: the exact sync pulses and the blitter's modes are as in MAME.
 
 This core builds on the work of the MAME authors named below.
 
 ## Known issues
 
-- MAME marks the graphics as imperfect. The core follows films of two real cabinets, and MAME's way is in the menu.
 - Ben Bero Beh, which used the same board, is horizontal and not included.
 
 ## Credits and sources
@@ -82,7 +84,8 @@ MAME's licence text is in [licenses](licenses).
 
 ### Documents
 
-* Films of two real cabinets: see-through comet wall and colours
+* [Halley's Comet schematics](https://archive.org/download/new_arcade_pcb_schematics_2026/Halley_s%20Comet%20Schematics.pdf), Taito, October 1984 (W51 00035A to 00038A): picture, colours, interrupts, sound
+* Films of two real cabinets ([one](https://www.youtube.com/watch?v=wFL0_sj9IKA), [two](https://www.youtube.com/watch?v=wLc4D2iA51Y)): to check the picture
 
 ### Parts by others
 

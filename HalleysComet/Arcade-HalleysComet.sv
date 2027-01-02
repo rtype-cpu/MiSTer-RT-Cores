@@ -43,7 +43,6 @@ localparam CONF_STR = {
 	"H0O[2:1],Aspect ratio,Original,Full Screen,[ARC1],[ARC2];",
 	"H0O[3],Orientation,Vert,Horz;",
 	"O[6:4],Scandoubler Fx,None,HQ2x,CRT 25%,CRT 50%,CRT 75%;",
-	"O[8],See-through Comet Wall,On,Off (as in MAME);",
 	"O[9],Colours,Board PROM,As in MAME;",
 	"P1,CRT Position;",
 	"P1O[19:16],H Position,0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;",
@@ -183,7 +182,7 @@ halleys_board board
 	.rom_a(rom_a), .rom_rd(rom_rd), .rom_q(rom_q),
 	.srom_a(srom_a), .srom_rd(srom_rd), .srom_q(srom_q),
 	.gfx_wr(gfx_wr), .dl_a(gfx_a), .dl_d(ioctl_dout),
-	.hit_pc(16'd0), .hit_irq(1'b1), .see_through(~status[8]), .plain_colour(status[9]),
+	.hit_pc(16'd0), .hit_irq(1'b1), .plain_colour(status[9]),
 	.in0(in0), .in1(in1), .in2(in2), .dsw1(dsw[0]), .dsw2(dsw[1]), .dsw3(dsw[2]), .dsw4(dsw[3]),
 	.h_adj(status[19:16]), .v_adj(status[23:20]),
 	.ce_pix(ce_board), .rgb(rgb_board), .hblank(hb_board), .vblank(vb_board), .hsync(hs_board), .vsync(vs_board),
@@ -192,7 +191,7 @@ halleys_board board
 
 assign AUDIO_L = audio;
 assign AUDIO_R = audio;
-assign AUDIO_S = 0;
+assign AUDIO_S = 1;
 
 ////////////////////   CLOCK   ////////////////////
 

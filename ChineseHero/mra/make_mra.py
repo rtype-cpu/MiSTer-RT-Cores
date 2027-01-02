@@ -4,7 +4,7 @@ import os
 from xml.sax.saxutils import escape
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'releases')
 
-HERO_DIPS = ('01', [('Lives', '0,1', '3,4,5,Infinite', '1,2,3,0'), ('Unknown', '2', 'Off,On', None),
+HERO_DIPS = ('01', [('Lives', '0,1', '3,4,5,Free Play', '1,2,3,0'), ('One Credit', '2', '1 Play,1 or 2 Plays', None),
     ('Coinage', '3,4', '3c/1cr,2c/1cr,1c/1cr,1c/2cr', '3,2,0,1'), ('Demo Sounds', '5', 'On,Off', None),
     ('Difficulty', '6,7', 'Easy,Medium,Hard,Hardest', None)])
 SKI_DIPS = ('05', [('Unknown 1', '0,1', '0,1,2,3', None), ('Cabinet', '2', 'Cocktail,Upright', None),

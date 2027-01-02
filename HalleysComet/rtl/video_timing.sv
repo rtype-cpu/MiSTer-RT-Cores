@@ -3,8 +3,9 @@
 //
 //  The frame rate measured on a board is 59.50 Hz. The crystal is 19.968 MHz.
 //  A quarter of it for the pixels, 320 pixels per line and 262 lines give
-//  15.600 kHz and 59.54 Hz. No schematic was found, so the counts and the
-//  places of the sync pulses are assumed.
+//  15.600 kHz and 59.54 Hz. Taito's schematic gives these to a custom chip
+//  (MB15511), a box without contents. So the counts and the places of the sync
+//  pulses are assumed, as MAME's are.
 //
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================

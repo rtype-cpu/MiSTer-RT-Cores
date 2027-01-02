@@ -8,7 +8,7 @@ for z in glob.glob(os.path.join(sys.argv[1], '*.zip')):
         for i in f.infolist():
             if i.file_size: byc.setdefault(i.CRC, (z, i.filename))
 os.makedirs(sys.argv[2], exist_ok=True)
-for m in sorted(glob.glob(os.path.join(here, '../releases/*.mra'))):
+for m in sorted(glob.glob(os.path.join(here, '../releases/*.mra'), recursive=True)):
     r = ET.parse(m).getroot(); name = r.findtext('setname')
     for rom in r.findall('rom'):
         idx = rom.get('index'); out = b''; miss = []

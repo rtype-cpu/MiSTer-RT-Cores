@@ -20,6 +20,7 @@ set_global_assignment -name SYSTEMVERILOG_FILE rtl/loader.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/sdram.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/blitter.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/sound_board.sv
+set_global_assignment -name SYSTEMVERILOG_FILE rtl/sound_mix.sv
 set_global_assignment -name SYSTEMVERILOG_FILE rtl/halleys_board.sv
 set_global_assignment -name SDC_FILE Arcade-HalleysComet.sdc
 set_global_assignment -name SYSTEMVERILOG_FILE Arcade-HalleysComet.sv

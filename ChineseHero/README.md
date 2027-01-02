@@ -69,7 +69,7 @@ MAME's licence text is in [licenses](licenses).
 
 ### Documents
 
-No schematics or manual of the board are named in the core's records.
+* [Chinese Hero Operation and Service Manual](https://www.arcade-museum.com/manuals-videogames/C/ChineseHero.man.pdf), Kitco / Taiyo System, 1984, with the schematics of both boards: waits of the two processors, filter of the samples, colour resistors, layer PROM and switch names, where MAME has none or other ones
 
 ### Parts by others
 

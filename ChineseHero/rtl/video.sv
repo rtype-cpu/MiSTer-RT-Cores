@@ -6,7 +6,8 @@
 //  Chinese Hero: a scrolling layer of 64 x 32 characters and 64 sprites of
 //  16 x 16 or 32 x 32 dots that can shrink in 8 steps. Which dots a shrunk
 //  sprite keeps, which colours are see-through and which characters cover the
-//  sprites is read from the board's own PROMs.
+//  sprites is read from the board's own PROMs. PROM IC28, which MAME loads and does not
+//  use, picks the layer on the schematic. Its contents give the same order as the rule here.
 //
 //  Dynamic Ski: 36 x 28 fixed characters and 64 sprites of 16 x 16 dots.
 //
@@ -339,8 +340,9 @@ always @(*) begin
 	endcase
 end
 
+// 2k, 1k, 500 and 250 ohm on the schematic, made from networks of 1k. Each step is the same.
 function [7:0] level4(input [3:0] c);
-	level4 = (c[0] ? 8'h0E : 8'h00) + (c[1] ? 8'h1F : 8'h00) + (c[2] ? 8'h43 : 8'h00) + (c[3] ? 8'h8F : 8'h00);
+	level4 = {c, c};
 endfunction
 
 always @(posedge clk) begin

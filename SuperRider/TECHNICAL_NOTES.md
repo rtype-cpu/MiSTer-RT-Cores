@@ -59,8 +59,10 @@ latch and never sets it again. The connector has no coin lockout, so the core do
   reads two, bit 4 of A000 to accelerate and bit 5 to jump, and needs both. Where the second
   one is connected, and which of them SHOOT is, is not known.
 - No measurements of a real board. The line and picture counts (384 dots, 264 lines:
-  16.0 kHz and 60.6 Hz) come from The Pit and Round-Up, boards of the same family, and the
-  place of the sync pulses was chosen to centre the picture. MAME uses 60 Hz.
+  16.0 kHz and 60.6 Hz) come from The Pit and Round-Up, boards of the same family, and so
+  does the vertical sync: The Pit's schematic starts it 16 lines after the picture and keeps it for 8 lines. The Pit has
+  the same crystal, memory map and output latch, but another connector, so this is likely and not proven. The place
+  of the horizontal sync was chosen to centre the picture. MAME uses 60 Hz and has no sync pulses.
 - The loudness steps of the sound chips follow a measured curve that is up to 3 dB
   softer in the middle than the one in MAME; the loudest step is the same.
 - Bit 3 of the output latch is set once at the start. In The Pit it switches the sound on.

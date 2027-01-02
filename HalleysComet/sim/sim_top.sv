@@ -3,7 +3,7 @@ module sim_top
 (
 	input clk, reset, pause, output dl_wait,
 	input dl_wr, input [17:0] dl_a, input [7:0] dl_d,
-	input [15:0] hit_pc, input hit_irq, see_through, plain_colour,
+	input [15:0] hit_pc, input hit_irq, plain_colour,
 	input [7:0] in0, in1, in2, dsw1, dsw2, dsw3, dsw4,
 	input [3:0] h_adj, v_adj,
 	output ce_pix, output [23:0] rgb, output hblank, vblank, hsync, vsync, output [15:0] audio

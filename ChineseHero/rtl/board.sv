@@ -4,7 +4,8 @@
 //  Chinese Hero: three Z80. The main one runs the game, the second one
 //  (a sealed block called BBX on the later Shanghai Kid) shares all of its
 //  memory and looks after the sprites and the AY-3-8910, the third one plays
-//  samples through an 8 bit converter.
+//  samples through an 8 bit converter. Waits, colours and the sample filter follow the
+//  schematic in the game's service manual where it differs from MAME.
 //  Dynamic Ski: one Z80 and an AY-3-8910.
 //
 //  clk is 49.152 MHz (Chinese Hero, 18.432 MHz crystal) or 48 MHz (Dynamic
@@ -119,12 +120,30 @@ always @(posedge bus_clk) begin
 	{m_nmi_n, b_nmi_n}          <= ~{nmi_1, nmi_2};
 end
 
+// The waits of the two processors that share a bus follow the schematic (CPU board: IC13, IC14,
+// IC18, IC19, IC27, IC28), and MAME does not model them. PROMs IC8 and IC22 select the shared bus for
+// A000-FFFF. Once in two processor clocks the bus is given for one clock, to the main
+// processor first. Whoever asks and does not have it waits. So the main one waits 0 or 1
+// clock for each access, the second one also as long as the main one wants the bus.
+wire       m_rfsh_n, b_rfsh_n;
+wire       m_ask = ~ski & ~m_mreq_n & m_rfsh_n & (ma[15:13] > 3'd4);
+wire       b_ask = ~ski & ~b_mreq_n & b_rfsh_n & (ba[15:13] > 3'd4);
+reg        m_has = 0, b_has = 0, m_wait_n = 1, b_wait_n = 1;
+always @(posedge clk) begin
+	if (count == 4'd15 && h[1:0] == 2'd3) begin m_has <= m_ask; b_has <= b_ask; end
+	if (m_ask) b_has <= 0;
+end
+always @(posedge bus_clk) begin
+	m_wait_n <= ~m_ask | (m_has & ~h[1]);
+	b_wait_n <= ~b_ask | (b_has & ~h[1]);
+end
+
 T80pa main_cpu
 (
 	.RESET_n(m_rst_n), .CLK(cpu_clk), .CEN_p(cen_p), .CEN_n(cen_n),
-	.WAIT_n(1'b1), .INT_n(m_int_n), .NMI_n(m_nmi_n), .BUSRQ_n(1'b1),
+	.WAIT_n(m_wait_n), .INT_n(m_int_n), .NMI_n(m_nmi_n), .BUSRQ_n(1'b1),
 	.M1_n(m_m1_n), .MREQ_n(m_mreq_n), .IORQ_n(m_iorq_n), .RD_n(m_rd_n), .WR_n(m_wr_n),
-	.RFSH_n(), .HALT_n(), .BUSAK_n(), .OUT0(1'b0),
+	.RFSH_n(m_rfsh_n), .HALT_n(), .BUSAK_n(), .OUT0(1'b0),
 	.A(ma), .DI(mdi), .DO(mdo),
 	.REG(), .DIRSet(1'b0), .DIR(212'd0),
 	.SS_WZ_o(), .SS_NMI_o(), .SS_WZ_i(16'd0), .SS_NMI_i(1'b0), .SS_MC_o(), .SS_TS_o()
@@ -133,9 +152,9 @@ T80pa main_cpu
 T80pa bbx_cpu
 (
 	.RESET_n(b_rst_n), .CLK(cpu_clk), .CEN_p(cen_p), .CEN_n(cen_n),
-	.WAIT_n(1'b1), .INT_n(b_int_n), .NMI_n(b_nmi_n), .BUSRQ_n(1'b1),
+	.WAIT_n(b_wait_n), .INT_n(b_int_n), .NMI_n(b_nmi_n), .BUSRQ_n(1'b1),
 	.M1_n(b_m1_n), .MREQ_n(b_mreq_n), .IORQ_n(b_iorq_n), .RD_n(b_rd_n), .WR_n(b_wr_n),
-	.RFSH_n(), .HALT_n(), .BUSAK_n(), .OUT0(1'b0),
+	.RFSH_n(b_rfsh_n), .HALT_n(), .BUSAK_n(), .OUT0(1'b0),
 	.A(ba), .DI(bdi), .DO(bdo),
 	.REG(), .DIRSet(1'b0), .DIR(212'd0),
 	.SS_WZ_o(), .SS_NMI_o(), .SS_WZ_i(16'd0), .SS_NMI_i(1'b0), .SS_MC_o(), .SS_TS_o()
@@ -326,10 +345,17 @@ always @(posedge clk) begin
 	if (!rst3_n) begin irq_3 <= 0; dac <= 8'h80; end
 end
 
+// The samples pass three filters that follow Chinese Hero's schematic, and MAME does not model them
+// (CPU board: 10k with 0.01 uF, then two amplifiers with 0.015 uF and 3300 pF, 0.022 uF and 2200 pF):
+// -2.5 dB at 2 kHz, -15 dB at 3 kHz.
+wire signed [16:0] samples;
+sample_filter sample_filter (.clk(clk), .reset(reset), .dac(dac), .out(samples));
+
 // The amplifier is coupled through capacitors, so the level is centred slowly.
-// Balance as in MAME: the full range of the DAC is ten times one voice of the AY.
+// Two trimmers on the board set the balance. Here it is MAME's: the full range of the DAC is
+// ten times one voice of the AY.
 wire signed [16:0] raw = ski ? $signed({2'b00, ay_sound, 5'd0})
-                             : $signed({3'b000, ay_sound, 4'd0}) + $signed({2'b00, dac, 7'd0}) + $signed({4'b0000, dac, 5'd0});
+                             : $signed({3'b000, ay_sound, 4'd0}) + samples;
 // A tone of period 0 or 1 is far too high to be heard, but could fold back when the sound
 // is sampled at 48 kHz. The mean of now and half its period ago takes it out.
 reg  signed [16:0] past[0:7];

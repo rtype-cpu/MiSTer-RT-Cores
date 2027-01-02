@@ -32,12 +32,15 @@ localparam [8:0] H_TOTAL   = 9'd384;
 localparam [8:0] V_VISIBLE = 9'd224;
 localparam [8:0] V_TOTAL   = 9'd264;
 
-// The place of the sync pulses inside the blanking is not known from the
-// board, so they are placed to centre the picture.
+// No schematic of this board is known, and MAME has no sync pulses for it. The vertical
+// one follows the schematic of a related board, The Pit (Centuri 380-01-0500): it starts
+// 16 lines after the picture and lasts 8 lines. That board has the same crystal, the same memory map
+// and the same output latch, but another connector. The horizontal one is placed to
+// centre the picture.
 localparam [8:0] HS_START  = 9'd300;
 localparam [8:0] HS_LEN    = 9'd30;
-localparam [8:0] VS_START  = 9'd236;
-localparam [8:0] VS_LEN    = 9'd4;
+localparam [8:0] VS_START  = 9'd240;
+localparam [8:0] VS_LEN    = 9'd8;
 
 assign hblank = h >= H_VISIBLE;
 assign vblank = v >= V_VISIBLE;

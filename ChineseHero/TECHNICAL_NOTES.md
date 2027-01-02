@@ -2,7 +2,8 @@
 
 FPGA core for the board of Chinese Hero (Nihon Game / Taiyo, 1984) and its smaller
 relative Dynamic Ski. Built from the description of the hardware in MAME's
-`shangkid.cpp`, the games' own programs and the contents of the board's PROMs.
+`shangkid.cpp`, the games' own programs, the contents of the board's PROMs and the
+schematics in Chinese Hero's service manual (main board and video board).
 It is a new implementation and not a port of another core.
 
 ## Games
@@ -40,13 +41,27 @@ The board's PROMs are used for the sprites' zoom, for which dots of a sprite are
 visible and for which background colours cover a sprite. MAME approximates these, so
 a few sprites differ by some dots.
 
+From the schematics of Chinese Hero, not used for Dynamic Ski. MAME has none of these:
+
+* **Waits.** The main and the second processor share a bus for A000-FFFF. It is given out
+  once in two clocks, to the main processor first. The main one waits 0 or 1 clock for
+  each access, the second one longer if the main one keeps it out.
+* **Sample filter.** The samples pass three filters, together five poles: -0.7 dB at
+  1.5 kHz, -2.5 dB at 2 kHz, -15 dB at 3 kHz.
+* **Colours.** Resistors of 2k, 1k, 500 and 250 ohm, so all steps are the same. MAME's are
+  a little uneven.
+* **Order of the layers.** PROM IC28 decides it on the schematic. MAME loads this PROM and
+  does not use it. For every colour the game has, it gives the same order as this core.
+* The register for vertical scrolling (C002) is marked "not fitted" on the schematic.
+
 ## Open questions
 
-* The number of dots and lines outside the picture is assumed (384 x 264 in all).
+* The number of dots and lines outside the picture is assumed (384 x 264 in all). On the
+  schematic they come from a custom chip (IC62) without contents.
 * The crystal of Dynamic Ski is unknown. 12 MHz is assumed, which gives MAME's 3 MHz
   for the processor and 2 MHz for the sound chip.
-* The balance between the sound chip and the speech / drum samples and the volume steps
-  of the sound chip follow MAME.
+* The balance between the sound chip and the speech / drum samples follows MAME. On the
+  board it is set with two trimmers. The volume steps of the sound chip follow MAME too.
 
 ## Tests
 

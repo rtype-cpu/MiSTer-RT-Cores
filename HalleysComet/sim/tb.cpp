@@ -35,7 +35,7 @@ int main(int argc, char **argv)
 	long frames = atol(argv[2]); std::string prefix = argv[3];
 	auto *t = new Vsim_top; auto *r = t->rootp;
 	auto apply = [&]() { t->in0 = o["in0"]; t->in1 = o["in1"]; t->in2 = o["in2"]; t->dsw1 = o["dsw1"]; t->dsw2 = o["dsw2"]; t->dsw3 = o["dsw3"]; t->dsw4 = o["dsw4"];
-		t->hit_pc = o["pc"]; t->hit_irq = o["hitirq"]; t->see_through = o["see"]; t->plain_colour = o["plain"]; t->h_adj = o["hadj"] & 15; t->v_adj = o["vadj"] & 15; t->pause = o["pause"]; t->reset = o["reset"]; };
+		t->hit_pc = o["pc"]; t->hit_irq = o["hitirq"]; t->plain_colour = o["plain"]; t->h_adj = o["hadj"] & 15; t->v_adj = o["vadj"] & 15; t->pause = o["pause"]; t->reset = o["reset"]; };
 	unsigned rnd = 1;
 	auto tick = [&]() { if (o["refresh"]) { rnd = rnd * 1664525 + 1013904223; r->sim_top__DOT__sdram__DOT__age = 0; if ((long)(rnd >> 22) < o["refresh"]) r->sim_top__DOT__sdram__DOT__due = 1; }
 		t->clk = 0; t->eval(); t->clk = 1; t->eval(); };

@@ -7,17 +7,21 @@
 //    F000-FFBF  RAM, the end of it is also the hardware's registers:
 //      FF8A sound command     FF8B number of the slot that was hit
 //      FF8E FF9A              Y and X of the far stars
+//      FFA0                   brightness of the three guns, bar on and off
+//      FFA1                   which layers come before the others
 //      FFA2 FFA3              Y and X of the near stars and the background
 //      FF90-FF97 controls and switches (90-93 also at 80-83)
 //      FF98 ends the hit interrupt    FF9C ends the picture interrupt
+//      FF9B ends the coin interrupt
 //      FF9E bit 7             1: picture turned round (Flip Screen switch)
 //    FFC0-FFDF  32 colours, IIRRGGBB
 //    FFE0-FFFF  vectors, address bit 4 is an output of the board
 //
-//  Two picture interrupts per frame. In the lower border vector bit 4 is 1,
-//  in the middle of the picture it is 0, the other way round with the
-//  picture turned round: the program sends the colours in the one that comes
-//  with FF9C = 0, and that has to be the border.
+//  The interrupts follow Taito's schematic of the CPU board (W51 00035A, sheet 2) and differ
+//  from MAME, whose source says "fix this" there and raises FIRQ in lines 56 and 112. A flip-flop clocked by 64V raises FIRQ every 128 lines, and
+//  the multiplexer IC25 puts 128V into the vector address, so the program can tell the two
+//  apart. NMI comes from a coin flip-flop gated with 32V. The place of the six lines that
+//  the 8 bit line counter does not name is inside a custom chip and not known.
 //
 //  SPDX-License-Identifier: GPL-3.0-or-later
 //============================================================================
@@ -44,7 +48,6 @@ module halleys_board
 	input       [7:0] dl_d,
 
 	input      [15:0] hit_pc,       // where the program looks for hits
-	input             see_through,  // the comet's wall and the score shine through the objects
 	input             plain_colour, // colours as in MAME, not through the board's colour PROMs
 	input             hit_irq,      // 1: like the board, with an interrupt. 0: like MAME, straight from the list
 
@@ -79,10 +82,9 @@ wire       t_hb, t_vb, t_hs, t_vs;
 video_timing timing (.clk(clk), .ce_pix(ce_pix), .h_adj(h_adj), .v_adj(v_adj), .h(h), .v(v), .hblank(t_hb), .vblank(t_vb), .hsync(t_hs), .vsync(t_vs));
 
 wire line = ce_pix && (h == 9'd319);  // last pixel: v is still the old line
-wire at_border = line && (v == 9'd247);
-wire at_late   = line && (v == 9'd261);
-wire at_half   = line && (v == 9'd119);
-wire at_coin   = line && (v == 9'd183);
+wire at_border = line && (v == 9'd261);  // line 0 begins
+wire at_late   = line && (v == 9'd5);
+wire at_half   = line && (v == 9'd127);
 always @(posedge clk) if (reset) paused <= 0; else if (line && v == 9'd200) paused <= pause;
 
 ////////////////////////////////// processor ///////////////////////////////////
@@ -130,26 +132,31 @@ wire [7:0] ram_q, slot_q;
 sdpram #(12, 8) ram (.clk(clk), .we(wr && is_ram), .wa(a[11:0]), .wd(d), .ra(a[11:0]), .rd(ram_q));
 
 reg [7:0] scroll_y0 = 0, scroll_x0 = 0, scroll_y1 = 0, scroll_x1 = 0, second_hit = 0;
+// The data bus of the video board must be upside down: only so the program's values give
+// the picture of the filmed cabinets. The schematic draws the driver IC3 as not inverting.
+reg [7:0] bg_ctrl = 0, priority_ctrl = '1;
 reg       flipped = 0;
 wire      sound_wr = wr && (a == 16'hFF8A);
 always @(posedge clk) begin
 	if (wr) case (a)
 		16'hFF8E: scroll_y0 <= d;
 		16'hFF9A: scroll_x0 <= d;
+		16'hFFA0: bg_ctrl       <= ~d;
+		16'hFFA1: priority_ctrl <= ~d;
 		16'hFFA2: scroll_y1 <= d;
 		16'hFFA3: scroll_x1 <= d;
 		16'hFF9E: flipped   <= d[7];
 		16'hFF67: second_hit <= d;
 		default:;
 	endcase
-	if (!rst_n) begin {scroll_y0, scroll_x0, scroll_y1, scroll_x1} <= '1; flipped <= 0; second_hit <= 0; end
+	if (!rst_n) begin {scroll_y0, scroll_x0, scroll_y1, scroll_x1} <= '1; flipped <= 0; second_hit <= 0; bg_ctrl <= 0; end
 end
 
 //////////////////////////////////// colours ///////////////////////////////////
 
 reg  [7:0] pal[0:31];
 reg  [7:0] pal_show[0:31];               // as they were when the picture was put together
-wire [4:0] pal_a, cpal_a, upal_a;
+wire [4:0] cpal_a;
 wire       composing;
 integer k;
 always @(posedge clk) begin
@@ -188,16 +195,20 @@ end
 ////////////////////////////////// interrupts //////////////////////////////////
 
 reg border = 0;
+reg coin_seen = 0, coin_old = 0;
+wire coin_any = in0[7] | in0[6] | ~in0[5] | ~in0[4];   // either coin, service, tilt
 always @(posedge clk) begin
 	if (run) begin
 		if (at_border) begin firq_n <= 0; border <= 1; end
 		if (at_half)   begin firq_n <= 0; border <= 0; end
-		if (at_coin) nmi_n <= 0;
-		if (line && v == 9'd187) nmi_n <= 1;
 	end
+	coin_old <= coin_any;
+	if (coin_any && !coin_old) coin_seen <= 1;
+	if (wr && a == 16'hFF9B) coin_seen <= 0;
+	if (run) nmi_n <= !(coin_seen && !v[5]);
 	if (wr && a == 16'hFF9C) firq_n <= 1;
 	vec_a4 <= border ^ flipped;
-	if (!rst_n) begin firq_n <= 1; nmi_n <= 1; border <= 0; end
+	if (!rst_n) begin firq_n <= 1; nmi_n <= 1; border <= 0; coin_seen <= 0; end
 end
 
 ///////////////////////////////////// reads ////////////////////////////////////
@@ -229,16 +240,17 @@ end
 
 wire       flip = flipped;
 wire [7:0] show_d;
-wire [7:0] pal_d = pal[pal_a], cpal_d = pal_show[cpal_a], upal_d = pal_show[upal_a];
+wire [7:0] cpal_d = pal_show[cpal_a];
 blitter blitter
 (
 	.clk(clk), .reset(~rst_n),
 	.cpu_a(a[11:0]), .cpu_d(d), .cpu_we(wr && is_slot), .cpu_q(slot_q), .full(blit_full),
 	.rom_wr(gfx_wr), .rom_wa(dl_a), .rom_wd(dl_d),
-	.pal_a(pal_a), .pal_d(pal_d), .cpal_a(cpal_a), .cpal_d(cpal_d), .upal_a(upal_a), .upal_d(upal_d), .see_through(see_through),
+	.cpal_a(cpal_a), .cpal_d(cpal_d),
 	.hit(hit), .hit_id(hit_id),
-	.compose(at_border & run), .compose_now(late), .composing(composing),
-	.scroll_y0(scroll_y0), .scroll_x0(scroll_x0), .scroll_y1(scroll_y1), .scroll_x1(scroll_x1),
+	.compose(at_border & run), .compose_now(late), .composing(composing), .flip(flip),
+	.scroll_yh(scroll_y0), .scroll_x(scroll_x0), .scroll_yl(scroll_y1), .scroll_r(scroll_x1),
+	.bg_ctrl(bg_ctrl), .priority_ctrl(priority_ctrl),
 	.show_y(flip ? ~v[7:0] : v[7:0]), .show_x(flip ? ~h[7:0] : h[7:0]), .show_d(show_d),
 	.busy()
 );
@@ -248,21 +260,32 @@ always @(posedge clk) begin
 	if (at_border) late <= 0;
 end
 
-// The three PROMs (a26-13, all the same) turn colour and brightness of a gun into
-// 8 lines with a resistor each. The resistors are not known. With these weights the
-// PROM's values rise evenly, and colour 0 is black at any brightness.
-function [7:0] gun(input [1:0] c, input [1:0] i);
+// The colours follow the schematic (W51 00036A, sheet 3) with its three 6330 PROMs and their
+// resistors, which MAME does not model. The PROMs (a26-13, all the same) turn colour, brightness and a level bit of each gun into 8
+// open collector lines with 1.8k, 820, 510, 360, 240, 180, 160 and 30 ohms, 180 ohms to +5 V.
+// These are the voltages that come out, 255 is the highest. The level bits are in FFA0 and
+// dim the picture, one gun each.
+function [7:0] gun(input level, input [1:0] c, input [1:0] i);
 	if (plain_colour) gun = {c, i, c, i};
-	else case ({c, i})
-		4'h4: gun = 8'd82;  4'h5: gun = 8'd125; 4'h6: gun = 8'd164; 4'h7: gun = 8'd167;
-		4'h8: gun = 8'd171; 4'h9: gun = 8'd204; 4'hA: gun = 8'd206; 4'hB: gun = 8'd226;
-		4'hC: gun = 8'd234; 4'hD: gun = 8'd238; 4'hE: gun = 8'd244; 4'hF: gun = 8'd255;
+	else case ({level, c, i})
+		5'h04: gun = 8'd50;  5'h05: gun = 8'd63;  5'h06: gun = 8'd77;  5'h07: gun = 8'd90;
+		5'h08: gun = 8'd107; 5'h09: gun = 8'd126; 5'h0A: gun = 8'd142; 5'h0B: gun = 8'd162;
+		5'h0C: gun = 8'd182; 5'h0D: gun = 8'd205; 5'h0E: gun = 8'd230; 5'h0F: gun = 8'd255;
+		5'h14: gun = 8'd30;  5'h15: gun = 8'd37;  5'h16: gun = 8'd46;  5'h17: gun = 8'd7;
+		5'h18: gun = 8'd63;  5'h19: gun = 8'd72;  5'h1A: gun = 8'd5;   5'h1B: gun = 8'd90;
+		5'h1C: gun = 8'd102; 5'h1D: gun = 8'd115; 5'h1E: gun = 8'd126; 5'h1F: gun = 8'd135;
 		default: gun = 8'd0;
 	endcase
 endfunction
+reg [2:0] level = 0;                     // red, green, blue, as they were when the picture was put together
+reg       comp_old = 0;
+always @(posedge clk) begin
+	comp_old <= composing;
+	if (composing && !comp_old) level <= bg_ctrl[5:3];
+end
 always @(posedge clk) if (ce_pix) begin
 	{hblank, vblank, hsync, vsync} <= {t_hb, t_vb, t_hs, t_vs};
-	rgb <= {gun(show_d[5:4], show_d[7:6]), gun(show_d[3:2], show_d[7:6]), gun(show_d[1:0], show_d[7:6])};
+	rgb <= {gun(level[2], show_d[5:4], show_d[7:6]), gun(level[1], show_d[3:2], show_d[7:6]), gun(level[0], show_d[1:0], show_d[7:6])};
 end
 
 sound_board sound (.clk(clk), .reset(reset), .run(run), .rom_a(srom_a), .rom_rd(srom_rd), .rom_q(srom_q), .command_wr(sound_wr), .command(d), .audio(audio));
