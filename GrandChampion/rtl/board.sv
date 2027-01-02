@@ -55,6 +55,7 @@ module board
 	input       [3:0] h_adj,
 	input       [3:0] v_adj,
 	input       [1:0] trim,
+	input             dark,
 
 	output            running,      // 0 in a pause
 	output            ce_pix,
@@ -294,8 +295,12 @@ endcase
 
 // ---------------------------------------------------------------- inputs, page 40 and 41
 // Output 9 bit 1 lets the coins through. Coin B also needs switch 3 of DIP B off (1).
+// Added, not on the board: the lock counts only once the program has opened it. The program of
+// set 3 never does and would take no coin at all; how its own board handled coins is not known.
 
-wire       coin_on = o0[9][1];
+reg        lock_used = 0;
+always @(posedge clk) if (!rst_n) lock_used <= 0; else if (o0[9][1]) lock_used <= 1;
+wire       coin_on = o0[9][1] | ~lock_used;
 wire [7:0] port6 = mame ? in6 : {in6[7] & coin_on, in6[6] & coin_on & dswb[2], in6[5:0]};
 reg  [7:0] port;
 always @(*) case (ma[2:0])
@@ -339,7 +344,7 @@ sound sound
 `endif
 	.rst_n(rst_n), .run(run), .mame(mame), .skip(skip),
 	.rom_wr(rom_wr), .rom_addr(rom_addr), .rom_data(rom_data),
-	.cmd_wr(cmd_wr), .cmd(md), .port_c(o1[12]), .port_d(o1[13]), .port_e(o1[14][0]), .trim(trim),
+	.cmd_wr(cmd_wr), .cmd(md), .port_c(o1[12]), .port_d(o1[13]), .port_e(o1[14][0]), .trim(trim), .dark(dark),
 	.audio(snd)
 );
 assign audio = snd;

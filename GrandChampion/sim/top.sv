@@ -4,7 +4,7 @@ module top
 (
 	input clk, input ras_clk, input pic_clk, input aud_clk, input cpu_clk, input bus_clk, input snd_clk, input snd_bus, output cpu_go, output bus_go, output snd_go,
 	input mame, input [1:0] skip, input scan,
-	input reset, input pause, input flip, input low, input [3:0] h_adj, input [3:0] v_adj, input [1:0] trim,
+	input reset, input pause, input flip, input low, input [3:0] h_adj, input [3:0] v_adj, input [1:0] trim, input dark,
 	input rom_wr, input [16:0] rom_addr, input [7:0] rom_data,
 	input [7:0] accel, input [7:0] wheel, input [7:0] dswa, input [7:0] dswb, input [7:0] in6,
 	output ce_pix, output [23:0] rgb, output hblank, output vblank, output hsync, output vsync, output [15:0] audio
@@ -21,7 +21,7 @@ end
 board board
 (
 	.clk(clk), .ras_clk(ras_clk), .pic_clk(pic_clk), .aud_clk(aud_clk), .cpu_clk(cpu_clk), .bus_clk(bus_clk), .snd_clk(snd_clk), .snd_bus(snd_bus), .cpu_go(cpu_go), .bus_go(bus_go), .snd_go(snd_go), .mame(r_mame), .skip(skip), .scan(scan),
-	.reset(r_reset), .pause(r_pause), .flip(r_flip), .low_rate(r_low), .h_adj(r_h), .v_adj(r_v), .trim(r_trim),
+	.reset(r_reset), .pause(r_pause), .flip(r_flip), .low_rate(r_low), .h_adj(r_h), .v_adj(r_v), .trim(r_trim), .dark(dark),
 	.rom_wr(r_wr), .rom_addr(r_addr), .rom_data(r_data),
 	.accel(r_accel), .wheel(r_wheel), .dswa(r_dswa), .dswb(r_dswb), .in6(r_in6),
 	.ce_pix(ce_pix), .rgb(rgb), .hblank(hblank), .vblank(vblank), .hsync(hsync), .vsync(vsync), .audio(audio)

@@ -71,13 +71,15 @@ be found or missed: 2 of 5,400 pictures at 15.754 kHz, none at 16 kHz in the sam
 | Sound chips | one wait state | none | board: page 49 |
 | Sample volume | from the resistors | other table | board: page 50; the 3.3k branch is read as a choice |
 | Coin lock | OUT9 bit 1 blocks coins at 9 credits | not connected | board: page 40 |
+| Coin lock, set 3 | open, as this program never opens it (added) | not connected | own choice: its board is not known |
 | Coin System, Extra Race | 1 = 2 way; 5th, 6th in order | swapped | board: manual page 3, program 08D1 and 0D63 |
 
 **Which collisions count:** all three pairs (car/object, car/track, object/track), as in MAME. The program also sends 0 to 7 pulses on OUT1 to pin 23 of the
 collision chip after each clear; what they do is not known and they are not used. Up to cc4f336 the core took them as a choice of the pairs. That was wrong:
 with 3 pulses object/track did not count, a standing car touched a letter in every picture, and the program never came to its test for TIME 0.
 
-The filters after the last amplifier (page 52) are left out: a choice.
+The filters after the last amplifier (page 52) lift the bass: a pole at 72 Hz and a step of 2K to 22K. One part there, 390 ohm, is missing in
+the parts list, and with it the sound would be far darker. *Sound Tone: Darker* in the menu plays it that way; the default is without.
 
 **The loose digits "31" at the top of MAME's starting grid** are not on the board. MAME draws a second set of 8 sprites that takes line
 and colour from 40-5F but picture and place from 60-7F. The program keeps 60-7C and 7E at 00, so each of these is sprite picture 0, two

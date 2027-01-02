@@ -47,6 +47,7 @@ localparam CONF_STR = {
 	"O[7],Flip Screen (added),Off,On;",
 	"O[11],Line Rate (added),Original,15.75kHz;",
 	"O[9:8],Engine Volume,Normal,Low,Very Low,High;",
+	"O[12],Sound Tone,Normal,Darker;",
 	"P1,CRT Position (added);",
 	"P1O[19:16],H Position (added),0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;",
 	"P1O[23:20],V Position (added),0,1,2,3,4,5,6,7,-8,-7,-6,-5,-4,-3,-2,-1;",
@@ -162,7 +163,7 @@ board board
 	.rom_wr(ioctl_wr && ioctl_download && ioctl_index[7:0] == 0 && !ioctl_addr[26:17]),
 	.rom_addr(ioctl_addr[16:0]), .rom_data(ioctl_dout),
 	.accel(accel), .wheel(wheel), .dswa(dswa), .dswb(dswb), .in6(in6),
-	.flip(status[7]), .low_rate(status[11]), .h_adj(status[19:16]), .v_adj(status[23:20]), .trim(status[9:8]),
+	.flip(status[7]), .low_rate(status[11]), .h_adj(status[19:16]), .v_adj(status[23:20]), .trim(status[9:8]), .dark(status[12]),
 	.running(running), .ce_pix(ce_pix), .rgb(rgb), .hblank(hblank), .vblank(vblank), .hsync(hsync), .vsync(vsync),
 	.audio(audio)
 );

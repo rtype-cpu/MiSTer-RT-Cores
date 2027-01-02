@@ -34,6 +34,7 @@ module sound
 	input              [7:0] port_d,
 	input                    port_e,    // 0 = silent
 	input              [1:0] trim,      // engine volume, a trimmer on the board
+	input                    dark,      // the last amplifier with 390 ohm, see below
 
 	output reg signed [15:0] audio
 );
@@ -206,6 +207,25 @@ engine engine (.clk(aud_clk), .ce(ce), .rst_n(rst_n), .port_c(port_c), .port_d(p
 // The four sources weigh the same. The engine sound has trimmers on the board, so
 // its share is a choice.
 reg signed [19:0] eng_t, sum;
+
+// The filters behind the sum follow the schematic (page 52); MAME does not model them. 10K and 10K to the power amplifier, with 0.1 uF and 2K to
+// ground at its input. High tones come out 21 dB below the low ones, from 72 Hz to 800 Hz
+// it falls. Before that sits an LM3900 with 1M from output to input and beside it 0.01 uF
+// in series with a resistor that the drawing gives as 390 ohm. With 390 ohm the stage
+// takes away another 6 dB for each octave above 16 Hz; with 390K it would be flat. The
+// drawing and the parts list don't settle it, so "Sound Tone: Darker" has the 390 ohm.
+// The level afterwards is the volume pot's, so it is chosen: as loud as fits without cutting off a race.
+// Everything below 20 Hz goes first, as at the capacitors in front of a loudspeaker: a third of the sum's energy lies there.
+reg  signed [35:0] low0 = 0;
+wire signed [20:0] gap0  = sum - 20'(low0 >>> 16);
+wire signed [19:0] sum_ac = gap0 > 21'sd524287 ? 20'sd524287 : gap0 < -21'sd524288 ? -20'sd524288 : gap0[19:0];
+reg  signed [35:0] low1 = 0, low2 = 0;                        // 16 bits more
+wire signed [19:0] deep  = 20'(low1 >>> 16);
+wire signed [19:0] stage = !dark ? sum_ac : deep > 20'sd43600 ? 20'sd523200 : deep < -20'sd43600 ? -20'sd523200 : 20'(deep * 20'sd12);
+wire signed [20:0] gap1  = sum_ac - 20'(low1 >>> 16);
+wire signed [20:0] gap2  = stage - 20'(low2 >>> 16);
+wire signed [23:0] tone  = 24'(20'(low2 >>> 16)) + (24'(gap2) >>> 4) + (24'(gap2) >>> 5);      // 2K of 22K
+wire signed [23:0] loud  = dark ? tone >>> 1 : tone <<< 1;
 always @(posedge aud_clk) begin
 	dac_v <= $signed(lp[23:8]) * $signed({1'b0, vol});
 	if (ce) begin
@@ -233,7 +253,10 @@ always @(posedge aud_clk) begin
 			2'd3: eng_t <= (eng <<< 2) + eng;
 		endcase
 		sum   <= s1 + s2 + s3 + s4 + eng_t;
-		audio <= (!run || !port_e) ? 16'sd0 : (sum > 20'sd32767) ? 16'sh7FFF : (sum < -20'sd32768) ? 16'sh8000 : sum[15:0];
+		low0  <= low0 + 36'(gap0 * 18'sd22);                  // 20 Hz
+		low1  <= low1 + 36'(gap1 * 18'sd17);                  // 1M, 0.01 uF: 16 Hz
+		low2  <= low2 + 36'(gap2 * 18'sd79);                  // 22K, 0.1 uF: 72 Hz
+		audio <= (!run || !port_e) ? 16'sd0 : (loud > 24'sd32767) ? 16'sh7FFF : (loud < -24'sd32768) ? 16'sh8000 : loud[15:0];
 	end
 	if (!run) audio <= 0;
 end

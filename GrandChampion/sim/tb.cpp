@@ -2,7 +2,7 @@
 // 48 kHz), memory dumps and a log of the writes, in the format of cap.lua.
 //
 //   tb rom.bin frames out_prefix [key=value ...]
-//   keys: accel wheel dswa dswb in6 (input ports) flip pause hadj vadj trim
+//   keys: accel wheel dswa dswb in6 (input ports) flip pause hadj vadj trim dark
 //         low=1         "Line Rate (added)": 390 x 260 instead of 384 x 264. With sync=1 low=2 it also changes at any moment
 //         first every   pictures and memory of every n-th frame
 //         script=<file> lines "frame port value", as for cap.lua
@@ -41,7 +41,7 @@
 int main(int argc, char **argv)
 {
 	if (argc < 4) { fprintf(stderr, "usage: tb rom frames prefix [key=value]\n"); return 2; }
-	std::map<std::string, long> opt = {{"flip",0},{"low",0},{"first",0},{"every",60},{"hadj",0},{"vadj",0},{"pause",0},{"trim",0},{"mame",0},{"start",0},
+	std::map<std::string, long> opt = {{"flip",0},{"low",0},{"first",0},{"every",60},{"hadj",0},{"vadj",0},{"pause",0},{"trim",0},{"dark",0},{"mame",0},{"start",0},
 		{"accel",0},{"wheel",0},{"dswa",0},{"dswb",0x45},{"in6",0x3b}};
 	std::multimap<long, std::pair<std::string,long>> script;
 	std::string ram; FILE *log = nullptr;
@@ -74,7 +74,7 @@ int main(int argc, char **argv)
 	bool held = false;                                                 // pauses and pausefor
 	auto apply = [&]() {
 		t->accel = opt["accel"]; t->wheel = opt["wheel"]; t->dswa = opt["dswa"]; t->dswb = opt["dswb"]; t->in6 = opt["in6"];
-		t->flip = opt["flip"]; t->low = opt["low"]; t->pause = held || opt["pause"]; t->h_adj = opt["hadj"] & 15; t->v_adj = opt["vadj"] & 15; t->trim = opt["trim"];
+		t->flip = opt["flip"]; t->low = opt["low"]; t->pause = held || opt["pause"]; t->h_adj = opt["hadj"] & 15; t->v_adj = opt["vadj"] & 15; t->trim = opt["trim"]; t->dark = opt["dark"];
 	};
 	auto inputs = [&](long fr) { auto q = script.equal_range(fr); for (auto i = q.first; i != q.second; ++i) opt[i->second.first] = i->second.second; apply(); };
 	bool mame = opt["mame"], still = false;                             // still: only the picture circuit runs
